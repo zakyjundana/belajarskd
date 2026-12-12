@@ -31,9 +31,9 @@ test("the compact converter preserves each canonical TKP score against the sorte
 });
 
 test("runtime objective explanation coverage measures only notes that survive the app's exact-match import", () => {
-  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 300);
-  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 393);
-  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 187);
+  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 580);
+  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 580);
+  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 0);
   assert.equal(report.retainedAlternativeObjectiveExplanations, 93);
 });
 
@@ -230,5 +230,7 @@ test("Set 10 separates peaceful discussion from violence and records coercive ab
   assert.match(extortion.question, /menyalahgunakan kewenangannya dan memaksa/);
   assert.equal(extortion.answer, "D");
   const comcad = questions.get("SKD26-SET10-TWK-029");
-  assert.match(comcad.question, /mempelajari ketentuan resmi hak dan kewajiban/);
+  assert.match(comcad.question, /ingin menjadi anggota komponen cadangan/);
+  assert.equal(comcad.answer, "A");
+  assert.match(comcad.explanation, /bersifat sukarela/);
 });
