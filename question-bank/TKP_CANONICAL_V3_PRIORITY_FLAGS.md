@@ -60,3 +60,16 @@ Ini hanya mengukur konsistensi teks duplikat. Hal ini tidak membuktikan skor unt
 6. Setelah revisi, regenerasi data/bank.json dari sumber, jalankan semua tes dan audit, lalu lakukan E2E Preview.
 
 **Tidak ada usulan perubahan skor yang diberlakukan oleh dokumen ini.** Semua skor tetap editorial dan bukan kunci resmi per opsi BKN/PANRB.
+
+
+## 6. Pemeriksaan pola skor antarkonteks dan duplikasi opsi
+
+Pemeriksaan tambahan atas sumber kanonis menemukan:
+- 45 kelompok/archetype, masing-masing berisi 10 variasi konteks.
+- 32 kelompok memiliki 10 peta skor yang berbeda di antara 10 konteksnya.
+- 12 kelompok memiliki 9 peta skor berbeda.
+- 1 kelompok memiliki 8 peta skor berbeda.
+- Dari 2.250 teks opsi kanonis, terdapat 2 kelompok teks yang berulang (4 rekaman); tidak ada teks opsi identik yang diberi skor berbeda dalam sumber kanonis.
+
+Artinya, alasan skor tidak aman untuk disalin dari satu soal per kelompok lalu ditempel pada sembilan variasi lain. Skor ditetapkan per konteks dan setiap item perlu dibaca bersama stem serta teks opsinya. Temuan duplikasi hanya mengukur konsistensi frasa yang identik; tidak membuktikan bahwa skor untuk opsi unik sudah tepat.
+
