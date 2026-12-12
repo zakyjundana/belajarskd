@@ -276,6 +276,8 @@ fetch('/data/bank.json',{cache:'no-cache'})
   const existingIds=new Set(Q.map(x=>x.id).filter(Boolean));
   const missing=items.filter(x=>!existingIds.has(x.id));
   if(missing.length)throw new Error('ID bank tidak cocok dengan Batch 02: '+missing.length+' item tidak ditemukan');
+  const matched=new Set(Q.map(x=>x.id).filter(id=>id&&incoming.has(id)));
+  if(matched.size!==items.length)throw new Error('Jumlah ID pengganti tidak sesuai; membatalkan import');
   const removed=new Set();
   for(let i=Q.length-1;i>=0;i--){
    const old=Q[i],fresh=old.id?incoming.get(old.id):null;
@@ -289,7 +291,6 @@ fetch('/data/bank.json',{cache:'no-cache'})
    }
    Q.splice(i,1);
   }
-  if(removed.size!==items.length)throw new Error('Jumlah ID pengganti tidak sesuai; membatalkan import');
   BANK.push(...items);
   window.SKD_BANK_V3_STATUS={loaded:true,status:d.status||'unknown',version:d.version||null,count:BANK.length,replaced:removed.size};
   if(location.hash==='#latihan'&&$('#v-latihan')?.classList.contains('on')){tlist();if(!LSess)latihan(1);}
