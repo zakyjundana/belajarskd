@@ -1,77 +1,95 @@
-# Audit penjelasan opsi A–E — Batch 02
+# Audit Penjelasan Opsi A–E — Sumber Kanonis v3 dan Bank Alternatif
 
-**Tanggal:** 12 Desember 2026  
-**Cakupan:** 650 soal objektif Batch 02 (300 TWK, 350 TIU).  
-**Status pekerjaan:** first-pass editorial explanations added; human subject-matter review remains required.
+**Tanggal pembaruan:** 12 Desember 2026  
+**Status:** 650/650 soal objektif sumber kanonis mempunyai field penjelasan A–E dan masuk bank website. Semua tetap draft editorial; review manusia independen belum selesai.
 
-## Hasil cakupan
+## 1. Bedakan dua bank
 
-- Lima soal TWK sudah memiliki penjelasan opsi A–E dari sidecar editorial sebelumnya.
-- 645 soal yang sebelumnya belum lengkap kini memperoleh lima penjelasan opsi A–E: 295 TWK dan 350 TIU.
-- Total penjelasan yang ditambahkan pada pass ini: 3.225.
-- Penjelasan diterapkan berdasarkan ID soal dan teks opsi aslinya.
-- Stem, opsi, kunci jawaban, dan pembahasan utama tidak diubah.
-- Sidecar dimuat setelah `batch-02-editorial-explanations.js` dan sebelum logika aplikasi.
+Ada dua himpunan yang pernah memakai pola ID serupa, tetapi bukan konten yang sama:
 
-## Metode penulisan
+1. **Sumber kanonis website:** data/BelajarSKD_QuestionBank_v3_draft.json → tools/convert_bank.py → data/bank.json.
+2. **Bank editorial alternatif:** question-bank/batch-02.js dan sidecar penjelasannya.
 
-Penjelasan jawaban benar menghubungkan opsi dengan kaidah/pembahasan soal. Penjelasan distraktor menggunakan karakter opsi dan domain kompetensi; pada TIU, alasan merujuk pola, operasi hitung, hubungan premis, urutan, atau transformasi yang dinyatakan dalam pembahasan.
+Perbandingan ID menunjukkan hanya 141/1.100 stem dan 195/1.100 kumpulan opsi yang sama persis secara literal. Karena itu, sidecar alternatif tidak boleh dijadikan bukti bahwa alasan tertentu terpasang pada sumber website. Transfer lintas bank hanya boleh terjadi pada ID, stem, dan semua opsi yang cocok persis. Aplikasi menjaga catatan kanonis agar tidak ditimpa oleh sidecar alternatif.
 
-## Batasan dan status
+## 2. Status sumber kanonis dan runtime website
 
-Ini merupakan **first-pass editorial draft**, bukan hasil pemeriksaan independen. Penjelasan yang terbentuk dari pola redaksional masih harus diperiksa manusia, terutama:
-- kecermatan setiap alasan terhadap konteks skenario spesifik;
-- apakah distraktor benar-benar salah dan tidak memiliki interpretasi alternatif;
-- kebenaran langkah numerik, silogisme, urutan analitis, dan transformasi figural;
-- ketepatan klaim TWK bila menyentuh hak konstitusional, peraturan, atau fakta sejarah.
+Sumber v3 memuat 1.100 soal dalam 10 set:
 
-Jangan menyebut penjelasan ini telah disahkan BKN/PANRB atau telah divalidasi ahli. Bank tetap berstatus `review_required`.
+| Subtes | Jumlah item | Penjelasan A–E tersedia |
+|---|---:|---:|
+| TWK | 300 | 300/300 |
+| TIU | 350 | 350/350 |
+| TKP | 450 | Bukan format kunci objektif; menggunakan skor/rubrik TKP |
+| **Objektif total** | **650** | **650/650** |
 
-## Validasi otomatis yang ditambahkan
+Semua 650 soal objektif memiliki lima alasan untuk opsi A, B, C, D, dan E (total 3.250 catatan pada sumber kanonis). Hasil konversi data/bank.json berisi seluruh 1.100 soal dengan distribusi yang sama; tidak ada lagi 70 soal TIU yang dikecualikan dari bank ringkas.
 
-Tes memeriksa 650 soal objektif, cakupan A–E, jumlah 645 × 5 penjelasan baru, panjang minimum penjelasan, dan tidak berubahnya stem, opsi, kunci, maupun pembahasan utama. Tes ini mengukur integritas data dan kelengkapan field, bukan ketepatan substantif seluruh penjelasan.
+### 2.1 Kelompok TIU deret dan figural
 
+Sebelumnya 70 item deret/figural tidak disertakan pada bank ringkas karena kategori tersebut memakai generator. Sekarang 70 item sumber kanonis sudah dimasukkan ke pool tetap:
+- Deret angka: 30 item, kategori der.
+- Figural rotasi, pertambahan jumlah, dan pola posisi: 30 item, kategori fse.
+- Figural matriks simbol: 10 item, kategori fma.
 
-## Pass lanjutan — kekhususan distraktor TWK
+Generator dinamis tetap tersedia sebagai sumber variasi tambahan. Dengan demikian, 70 item kanonis tidak menggantikan generator, dan generator tidak lagi menggantikan sumber kanonis.
 
-Setelah pass pertama, audit teks menemukan 595 penjelasan TWK masih memakai kalimat fallback yang terlalu generik walaupun telah menyebut teks opsi. Kelima ratus sembilan puluh lima catatan itu kemudian diganti dengan alasan konseptual yang lebih spesifik berdasarkan opsi dan kompetensi, termasuk keseimbangan hak/kewajiban, pembagian kewenangan, anti-diskriminasi, konflik kepentingan/gratifikasi, akuntabilitas, bahasa resmi, partisipasi publik, kebebasan berpendapat, wawasan nusantara, akses layanan, pembatasan hak, keterbukaan informasi, lingkungan, kebijakan berbasis bukti, serta netralitas ASN.
+### 2.2 Cakupan otomatis
 
-Tes regresi kini menolak placeholder generik tersebut. Perubahan ini meningkatkan kekhususan editorial, namun tetap belum menggantikan review manusia atas seluruh opsi, konteks skenario, dan dasar hukum.
+GitHub Actions pada commit yang terakhir diverifikasi:
+- 154 automated tests passed, 0 failed.
+- Keselarasan sumber ke bank website: 1.100/1.100.
+- Penjelasan objektif A–E: 650/650.
+- Skor TKP eksplisit: 450/450.
+- Metadata topik dan kesulitan: 1.100/1.100.
+- Structural errors: 0.
 
+Tes mengukur jumlah, struktur, pemetaan, dan kelengkapan field. Tes tidak membuktikan bahwa alasan setiap opsi benar secara substantif.
 
-## Pass lanjutan — kekhususan penjelasan TIU
+## 3. Pass penulisan dan batas editorial
 
-Seluruh 350 soal TIU kini memiliki penjelasan benar/salah yang dirangkai menurut tipe penalarannya. Penjelasan distraktor diperinci untuk deret, perhitungan persentase, perbandingan, laju kerja, silogisme, analitis, penalaran induktif, analogi arah, serial simbol, dan matriks. Pemeriksaan contoh khusus memperbaiki pembedaan kesalahan silogisme (kontradiksi terhadap premis, pembalikan arah relasi, dan generalisasi kuantor) serta menghindari duplikasi satuan pada soal laju kerja. Tes regresi ditambahkan untuk melindungi contoh-contoh tersebut.
+Penjelasan objektif disimpan langsung pada sumber kanonis:
+- TWK menghubungkan tiap opsi ke prinsip Pancasila, konstitusi, dasar hukum, hak warga, bahasa, kebijakan atau kompetensi yang diuji.
+- TIU menghubungkan tiap opsi ke operasi/perhitungan, hubungan premis, kondisi logis, urutan, atau pola stimulus.
+- 70 item deret/figural kini memiliki catatan opsi A–E dan masuk pool tetap aplikasi.
 
-Ini memperbaiki kejelasan editorial, tetapi belum menggantikan pengecekan manual setiap soal dan semua distraktor oleh reviewer TIU independen. Untuk pola figural dan soal dengan beberapa kemungkinan aturan, reviewer tetap perlu memeriksa apakah satu aturan yang dimaksud memang cukup tegas dari stimulus.
+Penjelasan tetap first-pass editorial. Reviewer manusia perlu memastikan:
+- alasan pada pilihan benar membuktikan bahwa pilihan itu paling tepat;
+- setiap distraktor benar-benar salah atau kurang tepat dalam konteks, bukan sekadar diberi label “tidak tepat”;
+- rumus, langkah hitung, pembulatan, premis, inferensi, rotasi dan matriks benar;
+- stem hanya memiliki satu kunci yang dapat dipertahankan;
+- alasan tidak menyederhanakan aturan hukum, kewenangan atau hak warga secara berlebihan.
 
+## 4. TKP — status berbeda dari soal objektif
 
-## Batas cakupan runtime website — temuan 12 Desember 2026
+Sumber kanonis memuat 450 TKP, masing-masing dengan skor 1–5 pada lima opsi:
+- 450/450 array skor eksplisit dan terpetakan ke opsi yang benar.
+- 33/450 item memiliki lima alasan skor eksplisit dalam teks sumber.
+- 417/450 item masih hanya mempunyai pembahasan umum; alasan skor per opsi belum tersedia.
 
-**Penting:** cakupan 650 soal dan 3.225 catatan A–E di atas mengacu pada bank editorial alternatif **question-bank/batch-02.js**. Itu bukan bukti bahwa penjelasan yang sama sudah terpasang pada sumber kanonis website.
+Konverter tidak mengarang 417 set alasan. Ini tetap menjadi release blocker sampai lima alasan perilaku yang sesuai dengan konteks dan skor dikurasi untuk seluruh item.
 
-Website mengonversi **data/BelajarSKD_QuestionBank_v3_draft.json** menjadi **data/bank.json** melalui **tools/convert_bank.py**. Dua bank menggunakan banyak ID yang sama, tetapi isi tidak identik. Perbandingan berdasarkan ID menemukan hanya **141/1.100 stem** dan **195/1.100 kumpulan teks opsi** yang sama persis. Oleh karena itu, penjelasan hanya dipindahkan saat ID, stem, dan seluruh opsi cocok persis.
+## 5. Temuan konflik skor dengan bank alternatif
 
-Setelah seluruh sidecar editorial Batch 02 dimuat dan aturan transfer aplikasi diterapkan terhadap bank ringkas aktif:
-- Bank ringkas website memiliki 580 soal objektif (300 TWK + 280 TIU) dan 450 TKP.
-- **300/580** soal objektif memuat penjelasan A–E langsung dari sumber kanonis v3 (seluruh TWK Set 01–10).
-- **93/580** soal lain menerima catatan dari bank alternatif melalui exact-match import.
-- Total runtime saat ini **393/580**; masih **187/580** soal tanpa penjelasan A–E yang tampil, seluruhnya TIU.
-- Pembahasan utama per soal tidak sama dengan lima alasan per opsi. Sumber kanonis v3 masih memerlukan penulisan/kurasi pada 187 TIU yang dimuat ke bank ringkas, serta audit terpisah untuk 70 TIU generator.
+Pada 171 teks opsi yang cocok persis antara 45 item Set 01:
+- 112 opsi mempunyai skor sama;
+- 59 opsi mempunyai skor berbeda.
 
-Temuan ini memperjelas cakupan dokumen: klaim 645 × 5 merupakan cakupan sidecar bank alternatif, bukan cakupan runtime website. Contoh mismatch: ID SKD26-SET01-TWK-024 di sumber kanonis menguji anti-radikalisme/penolakan kekerasan, sedangkan ID yang sama di bank alternatif menguji kesiapsiagaan bencana. Transfer berbasis ID tanpa pemeriksaan isi akan menempelkan penjelasan yang keliru; aturan exact-match aplikasi mencegah sebagian besar transfer tersebut.
+Daftar konflik tersedia di question-bank/TKP_CANONICAL_V3_SCORE_RECONCILIATION.md. Ini perbandingan diagnostik; bank alternatif tidak dianggap sebagai kebenaran. Skor kanonis tidak boleh diganti otomatis. Minta reviewer menilai paket blind kanonis tanpa melihat skor lama, baru lakukan rekonsiliasi berdasarkan teks opsi dan konteks.
 
-**Release blocker:** tulis atau kurasi penjelasan A–E yang spesifik untuk sumber kanonis v3 dan jalur generator TIU secara terpisah. Jangan mengklaim 580 soal objektif website telah lengkap sebelum audit runtime menunjukkan 100% dan pemeriksaan manusia menyatakan alasan setiap opsi tepat. Status editorial tetap draft dan bukan validasi BKN/PANRB.
+## 6. Blind review dan status independen
 
+Paket question-bank/tkp-independent-review-packet.json, template response CSV, dan matriks 45 arketipe diperbarui langsung dari sumber kanonis website. Paket memuat 450 item dengan prompt/opsi yang cocok ke sumber dan urutan opsi diacak; skor/rationale internal tidak disertakan.
 
-## Sinkronisasi penjelasan pada sumber kanonis — 12 Desember 2026
+Belum ada reviewer independen yang mengembalikan penilaian. Kalibrasi tim, sidecar editorial, dan automated test bukan review independen. Jangan menulis “divalidasi ahli” atau “disetujui BKN/PANRB”.
 
-Pass sebelumnya melengkapi penjelasan A–E pada bank editorial alternatif. Pass lanjutan kemudian menyimpan catatan yang benar-benar relevan ke sumber kanonis website:
-- Seluruh 300 TWK sudah memiliki lima alasan A–E langsung pada sumber v3.
-- Sebanyak 93 TIU yang sudah memiliki exact-match notes telah dipindahkan ke sumber kanonis setelah pemeriksaan ID, stem, dan semua opsi.
-- Sebanyak 187 TIU lainnya yang masuk bank ringkas telah memperoleh alasan per opsi yang ditulis berdasarkan rumus, premis, atau kondisi analitis soal.
-- Total yang sekarang tersedia pada sumber v3 dan data/bank.json adalah **580/580 soal objektif aktif**, dengan 2.900 catatan A–E.
+## 7. Release gates
 
-70 soal deret/figural tidak dihitung dalam 580 karena aplikasi memproses kategori tersebut melalui generator tersendiri. Generator memiliki logika penjelasan pada output dinamis; kesesuaian seluruh pola, opsi salah, dan pembahasan aktual tetap harus dibuktikan melalui tes/e2e tersendiri.
+1. Review manusia atas seluruh 650 alasan opsi objektif, termasuk 70 deret/figural.
+2. Lengkapi dan telaah lima alasan skor untuk 417 TKP yang belum memilikinya.
+3. Rekonsiliasi seluruh konflik skor dengan reviewer independen dan catat alasan revisi.
+4. Selesaikan blind review 450 TKP oleh reviewer kompeten; idealnya sedikitnya dua orang yang bekerja terpisah.
+5. Jalankan E2E Preview untuk bank tetap, generator dinamis, pengacakan opsi, penjelasan, skor, login, penyimpanan, dan ekspor.
+6. Kumpulkan respons pilot nyata dengan persetujuan dan perlindungan privasi, lalu lakukan analisis psikometrik.
 
-Penjelasan 187 TIU yang baru ditambahkan merupakan draft editorial berbasis analisis item. Kebenaran setiap opsi belum mendapat persetujuan reviewer TIU independen. Kelengkapan tidak sama dengan validasi substansi.
+**Disclaimer:** Soal dan penjelasan merupakan materi latihan orisinal Belajar SKD, bukan soal resmi BKN/PANRB. Skor per opsi TKP adalah rubrik internal, bukan kunci resmi pemerintah. Status sumber tetap draft_requires_SME_review.
