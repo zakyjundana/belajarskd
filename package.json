@@ -6,6 +6,7 @@
     "test": "node --test",
     "audit:questions": "node scripts/audit-question-bank.mjs",
     "audit:tkp-scores": "node scripts/audit-tkp-scores.mjs",
-    "audit:psychometrics": "node scripts/analyze-pilot-responses.mjs"
+    "audit:psychometrics": "node scripts/analyze-pilot-responses.mjs",
+    "audit:runtime-bank": "node scripts/audit-runtime-bank.mjs"
   }
 }
