@@ -268,7 +268,7 @@ fetch('/data/bank.json',{cache:'no-cache'})
   if(!d||!Array.isArray(d.items))throw new Error('Format bank soal tidak valid');
   const ids=new Set(),items=[];
   for(const x of d.items){
-   if(!x||!T[x.k]||GEN[x.k]||!Array.isArray(x.o)||x.o.length!==5||typeof x.id!=='string'||ids.has(x.id))continue;
+   if(!x||!T[x.k]||!Array.isArray(x.o)||x.o.length!==5||typeof x.id!=='string'||ids.has(x.id))continue;
    if(x.tkp!==1&&(!Number.isInteger(x.a)||x.a<0||x.a>4))continue;
    ids.add(x.id);items.push(x);
   }
