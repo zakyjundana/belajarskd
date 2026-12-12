@@ -54,10 +54,10 @@ Website mengonversi **data/BelajarSKD_QuestionBank_v3_draft.json** menjadi **dat
 
 Setelah seluruh sidecar editorial Batch 02 dimuat dan aturan transfer aplikasi diterapkan terhadap bank ringkas aktif:
 - Bank ringkas website memiliki 580 soal objektif (300 TWK + 280 TIU) dan 450 TKP.
-- **180/580** soal objektif memuat penjelasan A–E langsung dari sumber kanonis v3 (TWK Set 01–06).
+- **240/580** soal objektif memuat penjelasan A–E langsung dari sumber kanonis v3 (TWK Set 01–08).
 - **93/580** soal lain menerima catatan dari bank alternatif melalui exact-match import.
-- Total runtime saat ini **273/580**; masih **307/580** soal tanpa penjelasan A–E yang tampil.
-- Pembahasan utama per soal tidak sama dengan lima alasan per opsi. Sumber kanonis v3 masih memerlukan penulisan/kurasi pada 120 TWK lainnya dan 187 TIU lainnya.
+- Total runtime saat ini **333/580**; masih **247/580** soal tanpa penjelasan A–E yang tampil.
+- Pembahasan utama per soal tidak sama dengan lima alasan per opsi. Sumber kanonis v3 masih memerlukan penulisan/kurasi pada 60 TWK lainnya dan 187 TIU lainnya.
 
 Temuan ini memperjelas cakupan dokumen: klaim 645 × 5 merupakan cakupan sidecar bank alternatif, bukan cakupan runtime website. Contoh mismatch: ID SKD26-SET01-TWK-024 di sumber kanonis menguji anti-radikalisme/penolakan kekerasan, sedangkan ID yang sama di bank alternatif menguji kesiapsiagaan bencana. Transfer berbasis ID tanpa pemeriksaan isi akan menempelkan penjelasan yang keliru; aturan exact-match aplikasi mencegah sebagian besar transfer tersebut.
 
