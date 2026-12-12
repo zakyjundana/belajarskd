@@ -121,6 +121,10 @@ Label yang sama tidak berarti seluruh butir menguji satu fakta hukum yang sama. 
 - [UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara — JDIH BPK](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009)
 - [KepmenPANRB 674/2026 — JDIH PANRB](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf) untuk kerangka seleksi/SKD, bukan untuk menyebut soal orisinal ini sebagai soal pemerintah.
 
+### Catatan koreksi fakta tanggal pada SKD26-SET01-TWK-015
+
+Opsi A sebelumnya mencantumkan “Senin, 12 Januari 2027”. Hari yang benar untuk tanggal 12 Januari 2027 adalah **Selasa**. Opsi A dan penjelasan terkait telah dikoreksi pada sumber kanonis v3. Pemeriksaan ini merupakan koreksi fakta kalender, bukan perubahan kaidah EYD.
+
 ## 6. Batas validasi dan versi
 
 1. Matriks mengikuti sumber kanonis v3 per 12 Desember 2026, bukan bank alternatif question-bank/batch-02.js.
