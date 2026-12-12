@@ -136,3 +136,16 @@ Catatan A–E per opsi telah ditambahkan ke seluruh 300 soal TWK kanonis pada Se
 3. Untuk pasal, tanggal, tenggat atau kewenangan, periksa naskah peraturan terkini dan perubahannya pada tanggal penggunaan.
 4. Peta sumber bukan audit substansi penuh. Reviewer tetap perlu memastikan satu opsi paling tepat, distraktor tidak ambigu, alasan sesuai setiap variasi, serta tidak ada klaim terlalu absolut.
 5. Belajar SKD adalah materi latihan independen; tidak diterbitkan, disahkan atau didukung BKN/PANRB. Ketentuan seleksi peserta harus dirujuk ke pengumuman dan peraturan resmi pemerintah terbaru.
+
+
+## Catatan koreksi kronologi — Hari Bela Negara (SKD26-SET09-TWK-025)
+
+Pemeriksaan terhadap sumber pemerintah menemukan bahwa 19 Desember 1948 berkaitan dengan dimulainya Agresi Militer Belanda II dan mandat Soekarno-Hatta kepada Syafruddin Prawiranegara untuk membentuk pemerintahan darurat. Arsip ANRI membedakan mandat tersebut dari proses pembentukan/pengumuman PDRI di Sumatera Barat. Sebagian bahan sejarah pemerintah menguraikan tanggal rapat, pembentukan, dan pengumuman PDRI dengan penekanan yang berbeda. Karena soal hanya menanyakan tanggal Hari Bela Negara, penjelasan kanonis sekarang tidak menyamakan 19 Desember dengan tanggal pembentukan atau pengumuman PDRI.
+
+Rujukan pemerintah:
+- [Kementerian Pertahanan — Peringatan Hari Bela Negara 2017](https://www.kemhan.go.id/itjen/2017/12/22/kemenhan-ri-peringatan-hari-bela-negara-2017.html): mengaitkan peringatan 19 Desember dengan Agresi Militer Belanda II dan mandat darurat 19 Desember 1948.
+- [ANRI — Pameran arsip perpindahan ibu kota](https://pemanfaatan.anri.go.id/pameran/detail/pameran-arsip-pindah-menuju-ibu-kota-nusantara): mencatat mandat 19 Desember 1948 kepada Syafruddin Prawiranegara.
+- [ANRI/JDIH — Artikel sejarah mengenai Syafruddin Prawiranegara dan PDRI](https://jdih.anri.go.id/storage/artikel-hukums/February2024/JaDuUNmhOZ8suTzsIh0r.pdf): membedakan mandat 19 Desember dan pengumuman PDRI pada tahap berikutnya.
+- [Kementerian Pertahanan — Majalah WIRA, “Kontribusi Syafruddin Prawiranegara dan Momen Hari Bela Negara”](https://www.kemhan.go.id/wp-content/uploads/2020/01/WIRA-MASTER-NOV-DES2019komplit.pdf): menguraikan proses pembentukan dan pengumuman PDRI setelah serangan 19 Desember.
+
+Perubahan dibatasi pada ketepatan kronologi di penjelasan utama dan alasan opsi B. Kunci jawaban tetap B (19 Desember). Butir tetap berstatus draft dan wajib melalui review SME.
