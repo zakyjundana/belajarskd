@@ -20,7 +20,7 @@ def tiu(t):
     return None  # deret & figural: website memakai generator sendiri (SVG), jadi dilewati
 def tkp(t):
     t = t.lower()
-    for k, ws in [('rad', ['radikal']), ('tik', ['teknologi', 'informasi', 'ai', 'data', 'digital']),
+    for k, ws in [('rad', ['radikal', 'radikalisme']), ('tik', ['teknologi', 'informasi', 'ai', 'data', 'digital']),
                   ('sos', ['sosial', 'empati', 'inklusif', 'perspektif', 'keadilan']),
                   ('jej', ['jejaring', 'kerja sama', 'lintas unit', 'komunikasi', 'negosiasi', 'konflik']),
                   ('pel', ['pelayanan', 'antrean', 'pengaduan', 'masyarakat', 'pengguna', 'darurat'])]:
