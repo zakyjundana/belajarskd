@@ -152,6 +152,11 @@ for question_set in source["sets"]:
             })
             if "kecukupan" in topic.lower():
                 item["fixed"] = 1
+            option_notes = question.get("option_explanations")
+            if option_notes is not None:
+                if set(option_notes) != set(L) or any(not str(option_notes[key]).strip() for key in L):
+                    raise ValueError(str(question.get("id")) + ": option_explanations must define non-empty A-E")
+                item["option_explanations"] = option_notes
             explanation = question.get("explanation", "")
 
         item["p"] = txt(explanation)
