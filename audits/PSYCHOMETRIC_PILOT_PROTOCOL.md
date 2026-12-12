@@ -1,47 +1,77 @@
 # Protokol pilot psikometrik bank soal Belajar SKD
 
-**Status: belum ada data respons peserta.** Belum ada statistik tingkat kesulitan, daya pembeda, atau kualitas distraktor yang sah untuk dilaporkan.
+**Status: alat dan Mode Pilot Anonim sudah tersedia; belum ada respons peserta yang diserahkan untuk dianalisis.** Karena belum ada data nyata, belum boleh ada klaim empiris tentang tingkat kesulitan, fungsi distraktor, atau daya pembeda.
 
 ## Tujuan
 
-Mengumpulkan respons latihan dalam kondisi terkontrol untuk menilai:
-- tingkat kesulitan/fasilitas item objektif;
-- daya pembeda item;
-- frekuensi pemilihan tiap distraktor;
-- rerata dan distribusi skor item TKP;
-- konsistensi hasil antar kelompok dan versi soal.
+Mengumpulkan respons tryout secara sukarela untuk menilai:
+- tingkat kesulitan/fasilitas soal objektif;
+- daya pembeda soal;
+- frekuensi pemilihan setiap distraktor;
+- rerata dan variasi skor editorial TKP 1–5;
+- sinyal item yang perlu ditinjau ulang.
 
-## Data minimal yang diekspor
+## Pengumpulan data melalui website
 
-Satu baris per respons peserta untuk setiap soal, dengan kolom:
-response_id, question_id, selected_option_index, total_subtest_score.
+Halaman Tryout menyediakan **Mode Pilot Anonim**. Mode ini memilih 110 soal ber-ID stabil (TWK 30, TIU 35, TKP 45), mengacak pilihan seperti tryout biasa, dan mengekspor indeks opsi asli bank (0–4) setelah peserta menyelesaikan sesi.
 
-- response_id: kode acak pilot, bukan nama, email, atau nomor identitas.
-- question_id: ID permanen dari bank.
-- selected_option_index: indeks opsi asli pada bank (0–4), bukan huruf tampilan setelah opsi diacak.
-- total_subtest_score: total nilai peserta pada subtes yang sama termasuk nilai item. TWK/TIU memakai 5 untuk benar dan 0 untuk salah; TKP memakai bobot opsi 1–5. Skrip mengurangkan skor item untuk memperoleh corrected rest score.
+Ekspor:
+- terjadi hanya setelah peserta secara sadar menekan tombol **Unduh CSV respons**;
+- dibuat lokal pada browser dan tidak mengirim jawaban ke server;
+- memakai ID peserta pseudonim dan ID sesi;
+- tidak memuat nama, email, nomor identitas, atau isi jawaban;
+- tetap menyertakan butir yang dilewati dengan \`option_index\` kosong agar omission masuk denominator dan dihitung nol.
 
-Jangan mengumpulkan NIK, nomor telepon, alamat, data sensitif, atau identitas yang tidak diperlukan. Jelaskan tujuan pilot, retensi data, dan siapa yang dapat mengakses data sebelum meminta partisipasi.
+Pada perangkat bersama, peserta berikutnya perlu memakai tombol **Ganti ID peserta anonim**. File yang berasal dari browser bersama harus ditinjau agar beberapa orang tidak tercampur dalam satu ID peserta.
 
-## Prosedur
+## Format CSV kanonis
 
-1. Jalankan satu paket pilot dengan versi bank dan instruksi yang konsisten.
-2. Mulai dengan 100 respons sebagai pemeriksaan awal operasional; targetkan 200–300+ peserta yang cukup beragam sebelum menarik kesimpulan stabil. Angka ini target praktis, bukan standar resmi universal.
-3. Catat kondisi administrasi dan pastikan setiap peserta mendapat item yang sama atau simpan versi/rute adaptif yang diterima.
-4. Jangan gunakan statistik pilot untuk mengubah nilai seleksi atau membuat klaim setara CAT BKN.
-5. Setelah respons aktual terkumpul, jalankan npm run audit:psychometrics -- pilots/responses.csv.
-6. Telaah manual item yang sangat mudah/sulit, item dengan korelasi rendah/negatif, serta distraktor yang hampir tidak pernah dipilih.
-7. Revisi hanya dengan alasan substansi yang jelas dan lakukan pilot ulang untuk versi yang berubah.
+Gunakan satu baris per respons soal dengan kolom:
 
-## Definisi statistik laporan
+\`participant_id,session_id,question_id,option_index\`
 
-- Objektif: proporsi benar (p). Nilai mendekati 1 lebih mudah, mendekati 0 lebih sulit.
-- Daya pembeda: corrected point-biserial antara skor item dan skor subtes tanpa item tersebut. Skrip juga melaporkan selisih rerata kelompok atas dan bawah, masing-masing 27% berdasarkan rest score.
-- Distraktor: proporsi pemilih untuk setiap opsi salah. Opsi yang dipilih kurang dari 5% diberi tanda telaah, bukan otomatis dibuang.
-- TKP: rerata skor 1–5, distribusi pilihan, korelasi item-rest, dan selisih kelompok atas/bawah. Jangan menafsirkan proporsi skor 5 sebagai “jawaban resmi”.
+- \`participant_id\`: kode pseudonim acak, bukan nama/email/NIK.
+- \`session_id\`: pengenal satu sesi tryout.
+- \`question_id\`: ID stabil soal.
+- \`option_index\`: indeks opsi asli bank 0–4, bukan huruf A–E yang terlihat setelah pengacakan.
+- Nilai kosong untuk \`option_index\` berarti soal dilewati. Jangan menghapus baris tersebut.
 
-## Batas interpretasi
+Template: \`data/pilot-response-template.csv\`.
 
-Ambang flag dalam skrip (misalnya p di bawah 0,20 atau di atas 0,90, korelasi di bawah 0,20, pemilih distraktor di bawah 5%) adalah penanda editorial awal. Tidak ada satu ambang yang otomatis menentukan item baik/buruk untuk semua tujuan. Pertimbangkan blueprint, rentang kemampuan peserta, reliabilitas tes, konten, dan telaah ahli.
+## Menjalankan analisis
 
-Tidak ada hasil yang dapat dihitung sebelum respons aktual tersedia. Data sintetis yang dibuat untuk menguji kode tidak boleh dilaporkan sebagai hasil peserta.
+Setelah file CSV pilot nyata dikumpulkan, jalankan:
+
+\`\`\`bash
+npm run audit:psychometrics -- --input data/pilot-responses.csv --output data/pilot-analysis.json --min-sample 100
+\`\`\`
+
+Analyzer kanonis: \`scripts/analyze-pilot-responses.mjs\`. Hasilnya memuat jumlah peserta unik/sesi, validasi baris, laporan per soal, ringkasan subtes, serta peringatan untuk sampel kecil dan ID peserta yang berulang.
+
+## Statistik yang dihitung
+
+Untuk TWK/TIU:
+- proporsi benar sebagai indeks kesulitan empiris; semakin tinggi nilai, semakin mudah soal;
+- distribusi pemilihan A–E dan distraktor yang dipilih kurang dari 5%;
+- selisih proporsi benar kelompok atas 27% dan bawah 27% berdasarkan skor subtes tanpa soal yang sedang dihitung;
+- korelasi Pearson antara skor soal dan skor sisa subtes (*item-rest correlation*);
+- sinyal distraktor salah yang dipilih lebih sering oleh kelompok berkemampuan lebih tinggi.
+
+Untuk TKP:
+- distribusi pilihan dan skor editorial 1–5;
+- rerata dan simpangan baku skor yang dipilih;
+- selisih rerata kelompok atas/bawah dan korelasi item-rest.
+
+Skor TKP dalam analisis adalah rubrik editorial internal. Statistik pilihan tidak menjadikannya kunci resmi dan tidak membuktikan kebenaran rubrik tersebut.
+
+## Sampel dan kehati-hatian
+
+- Respons di bawah 30 peserta unik per item sangat tidak stabil; di bawah 100 diberi flag untuk pemeriksaan awal. Sampel 200–300 peserta yang beragam lebih membantu, tetapi bukan standar universal.
+- Satu peserta yang mengirim beberapa sesi tidak boleh dihitung sebagai beberapa peserta independen. Analyzer memberi peringatan atas ID peserta yang berulang; analisis utama sebaiknya menggunakan satu sesi per peserta pada satu gelombang pilot.
+- Opsi yang jarang dipilih, nilai p ekstrem, korelasi item-rest rendah/negatif, atau distraktor berkorelasi positif dengan kemampuan adalah sinyal telaah, bukan aturan otomatis untuk menghapus soal.
+- Pastikan peserta memahami tujuan, penggunaan, retensi, serta akses terhadap data sebelum meminta mereka menyerahkan CSV.
+- Jangan mengumpulkan identitas sensitif. Simpan file mentah dengan akses terbatas dan tetapkan masa retensi yang wajar.
+
+## Batas klaim
+
+Analisis ini bersifat eksploratif dan tidak menggantikan review materi, ahli asesmen, reliabilitas tes, atau proses validasi yang lebih luas. Data sintetis untuk menguji kode tidak boleh dilaporkan sebagai hasil peserta. Sampai CSV respons nyata dikumpulkan dan dianalisis, status psikometrik bank tetap **belum diuji melalui pilot peserta**.
