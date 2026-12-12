@@ -53,7 +53,7 @@ function standardDeviation(values) {
   return Math.sqrt(values.reduce((sum, value) => sum + (value - m) ** 2, 0) / (values.length - 1));
 }
 
-function loadQuestionBanks(root = process.cwd()) {
+export function loadQuestionBanks(root = process.cwd()) {
   const context = { window: {} };
   const files = [
     ["question-bank/batch-01.js", "SKD_BATCH_01"],
