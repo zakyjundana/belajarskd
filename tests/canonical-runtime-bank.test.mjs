@@ -31,9 +31,9 @@ test("the compact converter preserves each canonical TKP score against the sorte
 });
 
 test("runtime objective explanation coverage measures only notes that survive the app's exact-match import", () => {
-  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 30);
-  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 123);
-  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 457);
+  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 60);
+  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 153);
+  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 427);
   assert.equal(report.retainedAlternativeObjectiveExplanations, 93);
 });
 
@@ -55,7 +55,7 @@ test("compact omissions are the separate TIU generator-path items, not missing T
 test("canonical TWK set 01 carries five item-specific explanations in the compact bank", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 30);
+  assert.equal(canonical.length, 60);
   for (const question of canonical) {
     assert.deepEqual(Object.keys(question.option_explanations).sort(), ["A","B","C","D","E"]);
     assert.match(question.option_explanations[question.answer], /^Tepat/);
@@ -73,4 +73,24 @@ test("TWK EYD answer uses the correct weekday for 12 January 2027", () => {
   assert.equal(question.answer, "A");
   assert.match(question.options.find((option) => option.key === "A").text, /Selasa, 12 Januari 2027/);
   assert.doesNotMatch(question.options.find((option) => option.key === "A").text, /Senin, 12 Januari 2027/);
+});
+
+test("the revised TWK correlation distractor has only one intended correct answer", () => {
+  const question = source.sets.flatMap((set) => set.questions)
+    .find((item) => item.id === "SKD26-SET02-TWK-012");
+  assert.equal(question.answer, "D");
+  assert.match(question.options.find((option) => option.key === "E").text, /melainkan tetapi/);
+  assert.match(question.option_explanations.E, /mencampur dua penghubung/);
+});
+
+test("all 60 canonical TWK Set 01 and Set 02 items have five mapped explanations in compact data", () => {
+  const canonical = source.sets.flatMap((set) => set.questions)
+    .filter((question) => question.section === "TWK" && question.option_explanations);
+  assert.equal(canonical.length, 60);
+  for (const question of canonical) {
+    const item = compact.items.find((candidate) => candidate.id === question.id);
+    assert.ok(item, question.id);
+    assert.deepEqual(item.option_explanations, question.option_explanations);
+    assert.equal(Object.keys(item.option_explanations).sort().join(""), "ABCDE");
+  }
 });
