@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyzePilot, parseCsv } from "../scripts/analyze-pilot-responses.mjs";
+import { analyzePilot, loadQuestionBanks, parseCsv } from "../scripts/analyze-pilot-responses.mjs";
 
 test("CSV parser handles quoted commas and escaped quotes", () => {
   const rows = parseCsv('participant_id,session_id,question_id,option_index,note\nP1,S1,Q1,0,"quoted, value"\nP2,S1,Q1,1,"say ""hi"""');
@@ -89,4 +89,18 @@ test("repeated participant IDs are counted separately from unique participants a
   assert.equal(report.sample.participantSessions, 3);
   assert.equal(report.sample.repeatedParticipants, 1);
   assert.ok(report.warnings.some((warning) => warning.includes("multiple sessions")));
+});
+
+
+test("production pilot loader uses the website's calibrated TKP scores", () => {
+  const questions = loadQuestionBanks();
+  const item = questions.get("SKD26-SET01-TKP-003");
+  assert.ok(item, "representative Batch 02 TKP item must load");
+  assert.ok(Array.isArray(item.scores) && item.scores.length === 5);
+  assert.ok(item.scoreRationales, "calibration sidecar rationales must be loaded");
+  for (const letter of ["A", "B", "C", "D", "E"]) {
+    assert.match(item.scoreRationales[letter], /^Skor /, letter + " rationale must be present");
+  }
+  const tkpCount = [...questions.values()].filter((question) => question.subtest === "TKP").length;
+  assert.equal(tkpCount, 480, "pilot registry includes 10 Batch 01, 450 Batch 02, and 20 supplemental TKP items");
 });
