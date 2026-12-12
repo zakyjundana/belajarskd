@@ -251,7 +251,7 @@ function transferBankNotes(oldItem,newItem,field){
  const existing=newItem&&newItem[field];
  if(existing&&L.every(letter=>typeof existing[letter]==='string'&&existing[letter].trim()))return;
  const notes=oldItem&&oldItem[field];
- if(!notes||oldItem.q!==newItem.q||!Array.isArray(oldItem.o)||!Array.isArray(newItem.o))return;
+ if(!notes||newItem[field]||oldItem.q!==newItem.q||!Array.isArray(oldItem.o)||!Array.isArray(newItem.o))return;
  const used=new Set(),mapped={};
  for(let i=0;i<newItem.o.length;i++){
   const j=oldItem.o.findIndex((option,n)=>!used.has(n)&&option===newItem.o[i]);
