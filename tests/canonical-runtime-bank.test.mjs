@@ -171,7 +171,7 @@ test("Set 08 definitions distinguish nepotism from collusion and reflect the ame
   const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
   const nepotism = questions.get("SKD26-SET08-TWK-019");
   assert.equal(nepotism.answer, "E");
-  assert.match(nepotism.explanation, /UU 28\\/1999 Pasal 1 angka 5/);
+  assert.match(nepotism.explanation, /UU 28\/1999 Pasal 1 angka 5/);
   assert.match(nepotism.option_explanations.E, /nepotisme/);
   assert.match(nepotism.explanation, /Kolusi memiliki definisi berbeda/);
   const tni = questions.get("SKD26-SET08-TWK-026");
