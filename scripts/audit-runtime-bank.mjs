@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
+import { pathToFileURL } from "node:url";
 
 const root = new URL("../", import.meta.url);
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, root), "utf8"));
@@ -16,7 +17,7 @@ function escapeHtml(value) {
     .replace(/\n/g, "<br>");
 }
 
-function loadEditorialBatch02() {
+export function loadEditorialBatch02() {
   const context = { window: {} };
   const paths = [
     "question-bank/batch-02.js",
@@ -191,28 +192,31 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
   };
 }
 
-const source = readJson("data/BelajarSKD_QuestionBank_v3_draft.json");
-const compactBank = readJson("data/bank.json");
-const editorialQuestions = loadEditorialBatch02();
-const report = auditRuntimeBank(source, compactBank, editorialQuestions);
-const objectiveTotal = report.objectiveCompactCount;
-const objectiveCoverage = objectiveTotal
-  ? (report.retainedAlternativeObjectiveExplanations / objectiveTotal) * 100
-  : 0;
-
-console.log("Belajar SKD — Canonical Runtime Bank Audit");
-console.log("=========================================");
-console.log("Canonical source: " + report.sourceQuestionCount + " (" + Object.entries(report.sourceDistribution).map(([key, value]) => key + " " + value).join(" · ") + ")");
-console.log("Compact website bank: " + report.compactQuestionCount + " (" + Object.entries(report.compactDistribution).map(([key, value]) => key + " " + value).join(" · ") + ")");
-console.log("Objective source-to-compact alignment: " + report.alignedObjectiveItems + "/" + objectiveTotal);
-console.log("TKP source-to-compact alignment: " + report.alignedTkpItems + "/" + report.tkpCompactCount);
-console.log("TKP explicit score arrays: " + report.tkpItemsWithExplicitScores + "/" + report.tkpCompactCount);
-console.log("Canonical TKP A-E score rationales: " + report.tkpItemsWithCanonicalRationales + "/" + report.tkpCompactCount);
-console.log("Canonical objective A-E explanations: " + report.objectiveItemsWithCanonicalOptionExplanations + "/" + objectiveTotal);
-console.log("Alternative-bank objective notes retained by exact-match import: " + report.retainedAlternativeObjectiveExplanations + "/" + objectiveTotal + " (" + objectiveCoverage.toFixed(1) + "%)");
-console.log("Alternative-bank TKP rationales retained by exact-match import: " + report.retainedAlternativeTkpRationales + "/" + report.tkpCompactCount);
-console.log("Canonical source items omitted from compact bank (separate TIU generator path): " + report.missingFromCompactCount);
-console.log("Structural errors: " + report.errors.length);
-for (const error of report.errors) console.error("ERROR: " + error);
-console.log("Release blockers: objective A-E explanations are not authored in the canonical v3 source; TKP score rationales are only present for records whose source explanation contains a five-level breakdown.");
-if (report.errors.length) process.exitCode = 1;
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const source = readJson("data/BelajarSKD_QuestionBank_v3_draft.json");
+  const compactBank = readJson("data/bank.json");
+  const editorialQuestions = loadEditorialBatch02();
+  const report = auditRuntimeBank(source, compactBank, editorialQuestions);
+  const objectiveTotal = report.objectiveCompactCount;
+  const objectiveCoverage = objectiveTotal
+    ? (report.retainedAlternativeObjectiveExplanations / objectiveTotal) * 100
+    : 0;
+  
+  console.log("Belajar SKD — Canonical Runtime Bank Audit");
+  console.log("=========================================");
+  console.log("Canonical source: " + report.sourceQuestionCount + " (" + Object.entries(report.sourceDistribution).map(([key, value]) => key + " " + value).join(" · ") + ")");
+  console.log("Compact website bank: " + report.compactQuestionCount + " (" + Object.entries(report.compactDistribution).map(([key, value]) => key + " " + value).join(" · ") + ")");
+  console.log("Objective source-to-compact alignment: " + report.alignedObjectiveItems + "/" + objectiveTotal);
+  console.log("TKP source-to-compact alignment: " + report.alignedTkpItems + "/" + report.tkpCompactCount);
+  console.log("TKP explicit score arrays: " + report.tkpItemsWithExplicitScores + "/" + report.tkpCompactCount);
+  console.log("Canonical TKP A-E score rationales: " + report.tkpItemsWithCanonicalRationales + "/" + report.tkpCompactCount);
+  console.log("Canonical objective A-E explanations: " + report.objectiveItemsWithCanonicalOptionExplanations + "/" + objectiveTotal);
+  console.log("Alternative-bank objective notes retained by exact-match import: " + report.retainedAlternativeObjectiveExplanations + "/" + objectiveTotal + " (" + objectiveCoverage.toFixed(1) + "%)");
+  console.log("Alternative-bank TKP rationales retained by exact-match import: " + report.retainedAlternativeTkpRationales + "/" + report.tkpCompactCount);
+  console.log("Canonical source items omitted from compact bank (separate TIU generator path): " + report.missingFromCompactCount);
+  console.log("Structural errors: " + report.errors.length);
+  for (const error of report.errors) console.error("ERROR: " + error);
+  console.log("Release blockers: objective A-E explanations are not authored in the canonical v3 source; TKP score rationales are only present for records whose source explanation contains a five-level breakdown.");
+  if (report.errors.length) process.exitCode = 1;
+  
+}
