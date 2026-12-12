@@ -1576,7 +1576,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 34 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+            "B": "Nilai 27 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+            "C": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+            "D": "Nilai 46 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-005",
@@ -1615,7 +1622,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 231 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224.",
+            "B": "Nilai 219 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224.",
+            "C": "Nilai 212 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224.",
+            "D": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan.",
+            "E": "Nilai 237 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-006",
@@ -1654,7 +1668,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+            "B": "Nilai 71 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+            "C": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+            "D": "Nilai 83 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-007",
@@ -1693,7 +1714,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 238 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231.",
+            "B": "Nilai 244 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231.",
+            "C": "Nilai 219 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231.",
+            "D": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan.",
+            "E": "Nilai 226 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-008",
@@ -1732,7 +1760,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+            "B": "Nilai 132 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+            "C": "Nilai 126 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+            "D": "Nilai 107 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-009",
@@ -1771,7 +1806,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan.",
+            "B": "Nilai 235 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222.",
+            "C": "Nilai 229 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222.",
+            "D": "Nilai 217 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222.",
+            "E": "Nilai 210 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-010",
@@ -2161,7 +2203,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis universal menyatakan semua arsip digital memenuhi kriteria dokumen terverifikasi. Karena itu, pernyataan bahwa sebagian anggota kelompok arsip digital bukan dokumen terverifikasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
+            "B": "Premis sudah menjamin keberadaan sebagian anggota berkas layanan yang dokumen terverifikasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
+            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan berkas layanan dengan dokumen terverifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen terverifikasi termasuk berkas layanan. Kesimpulan yang sah adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
+            "D": "Tepat. Sebagian berkas layanan termasuk arsip digital, dan semua arsip digital memenuhi kriteria dokumen terverifikasi; maka sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
+            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota berkas layanan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-020",
@@ -2200,7 +2249,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Karena semua berkas layanan termasuk arsip digital dan tidak ada arsip digital yang termasuk dokumen terverifikasi, maka tidak ada berkas layanan yang termasuk dokumen terverifikasi.",
+            "B": "Premis menyimpulkan bahwa tidak ada anggota berkas layanan yang dokumen terverifikasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
+            "C": "Premis menyimpulkan bahwa tidak ada anggota berkas layanan yang dokumen terverifikasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
+            "D": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
+            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan berkas layanan dengan dokumen terverifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen terverifikasi termasuk berkas layanan. Kesimpulan yang sah adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-021",
@@ -2278,7 +2334,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan arsip digital dengan berkas layanan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh berkas layanan termasuk arsip digital. Kesimpulan yang sah adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota arsip digital. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
+            "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”, bukan klaim negatif pada opsi ini.",
+            "D": "Premis sudah menjamin keberadaan sebagian anggota arsip digital yang berkas layanan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
+            "E": "Tepat. Sebagian arsip digital memiliki karakteristik dokumen terverifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-023",
@@ -2317,7 +2380,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian berkas layanan tidak termasuk arsip digital”.",
+            "B": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "C": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian berkas layanan tidak termasuk arsip digital”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "D": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian berkas layanan tidak termasuk arsip digital”.",
+            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota berkas layanan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian berkas layanan tidak termasuk arsip digital”."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-024",
@@ -6392,7 +6462,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+            "B": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas.",
+            "C": "Nilai 49 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+            "D": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+            "E": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-005",
@@ -6431,7 +6508,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 224 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
+            "B": "Nilai 243 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
+            "C": "Nilai 231 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
+            "D": "Nilai 249 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-006",
@@ -6470,7 +6554,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 75 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+            "B": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas.",
+            "C": "Nilai 93 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+            "D": "Nilai 87 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+            "E": "Nilai 68 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-007",
@@ -6509,7 +6600,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 233 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238.",
+            "B": "Nilai 245 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238.",
+            "C": "Nilai 226 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238.",
+            "D": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan.",
+            "E": "Nilai 251 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-008",
@@ -6548,7 +6646,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 133 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126.",
+            "B": "Nilai 121 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126.",
+            "C": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas.",
+            "D": "Nilai 139 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126.",
+            "E": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-009",
@@ -6587,7 +6692,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 229 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
+            "B": "Nilai 241 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
+            "C": "Nilai 222 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
+            "D": "Nilai 247 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-010",
@@ -6977,7 +7089,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai unit. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
+            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai unit dengan petugas evaluasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh petugas evaluasi termasuk pegawai unit. Kesimpulan yang sah adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
+            "C": "Tepat. Sebagian pegawai unit termasuk analis data, dan semua analis data memenuhi kriteria petugas evaluasi; maka sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
+            "D": "Premis universal menyatakan semua analis data memenuhi kriteria petugas evaluasi. Karena itu, pernyataan bahwa sebagian anggota kelompok analis data bukan petugas evaluasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
+            "E": "Premis sudah menjamin keberadaan sebagian anggota pegawai unit yang petugas evaluasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-020",
@@ -7016,7 +7135,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis menyimpulkan bahwa tidak ada anggota pegawai unit yang petugas evaluasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+            "B": "Premis menyimpulkan bahwa tidak ada anggota pegawai unit yang petugas evaluasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+            "C": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+            "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai unit dengan petugas evaluasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh petugas evaluasi termasuk pegawai unit. Kesimpulan yang sah adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+            "E": "Tepat. Karena semua pegawai unit termasuk analis data dan tidak ada analis data yang termasuk petugas evaluasi, maka tidak ada pegawai unit yang termasuk petugas evaluasi."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-021",
@@ -7094,7 +7220,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan analis data dengan pegawai unit tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pegawai unit termasuk analis data. Kesimpulan yang sah adalah “Sebagian analis data memenuhi kriteria pegawai unit”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota analis data. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian analis data memenuhi kriteria pegawai unit”.",
+            "C": "Tepat. Sebagian analis data memiliki karakteristik petugas evaluasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "D": "Premis sudah menjamin keberadaan sebagian anggota analis data yang pegawai unit. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian analis data memenuhi kriteria pegawai unit”.",
+            "E": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian analis data memenuhi kriteria pegawai unit”, bukan klaim negatif pada opsi ini."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-023",
@@ -7133,7 +7266,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian pegawai unit tidak termasuk analis data”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai unit. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pegawai unit tidak termasuk analis data”.",
+            "C": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pegawai unit tidak termasuk analis data”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "D": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian pegawai unit tidak termasuk analis data”."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-024",
@@ -11253,7 +11393,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas.",
+            "B": "Nilai 58 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+            "C": "Nilai 33 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+            "D": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+            "E": "Nilai 40 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-005",
@@ -11292,7 +11439,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252.",
+            "B": "Nilai 265 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252.",
+            "C": "Nilai 240 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252.",
+            "D": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan.",
+            "E": "Nilai 247 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-006",
@@ -11331,7 +11485,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 97 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84.",
+            "B": "Nilai 79 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84.",
+            "C": "Nilai 72 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84.",
+            "D": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas.",
+            "E": "Nilai 91 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-007",
@@ -11370,7 +11531,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252.",
+            "B": "Nilai 265 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252.",
+            "C": "Nilai 240 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252.",
+            "D": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan.",
+            "E": "Nilai 247 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-008",
@@ -11409,7 +11577,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 121 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133.",
+            "B": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas.",
+            "C": "Nilai 128 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133.",
+            "D": "Nilai 140 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133.",
+            "E": "Nilai 146 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-009",
@@ -11448,7 +11623,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 256 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
+            "B": "Nilai 231 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
+            "C": "Nilai 238 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
+            "D": "Nilai 250 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-010",
@@ -11838,7 +12020,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis universal menyatakan semua proposal layak memenuhi kriteria dokumen lengkap. Karena itu, pernyataan bahwa sebagian anggota kelompok proposal layak bukan dokumen lengkap bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota pengajuan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
+            "C": "Premis sudah menjamin keberadaan sebagian anggota pengajuan yang dokumen lengkap. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
+            "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengajuan dengan dokumen lengkap tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen lengkap termasuk pengajuan. Kesimpulan yang sah adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
+            "E": "Tepat. Sebagian pengajuan termasuk proposal layak, dan semua proposal layak memenuhi kriteria dokumen lengkap; maka sebagian pengajuan memenuhi kriteria dokumen lengkap."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-020",
@@ -11877,7 +12066,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
+            "B": "Tepat. Karena semua pengajuan termasuk proposal layak dan tidak ada proposal layak yang termasuk dokumen lengkap, maka tidak ada pengajuan yang termasuk dokumen lengkap.",
+            "C": "Premis menyimpulkan bahwa tidak ada anggota pengajuan yang dokumen lengkap. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
+            "D": "Premis menyimpulkan bahwa tidak ada anggota pengajuan yang dokumen lengkap. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
+            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengajuan dengan dokumen lengkap tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen lengkap termasuk pengajuan. Kesimpulan yang sah adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-021",
@@ -11955,7 +12151,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan proposal layak dengan pengajuan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pengajuan termasuk proposal layak. Kesimpulan yang sah adalah “Sebagian proposal layak memenuhi kriteria pengajuan”.",
+            "B": "Tepat. Sebagian proposal layak memiliki karakteristik dokumen lengkap, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "C": "Premis sudah menjamin keberadaan sebagian anggota proposal layak yang pengajuan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian proposal layak memenuhi kriteria pengajuan”.",
+            "D": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian proposal layak memenuhi kriteria pengajuan”, bukan klaim negatif pada opsi ini.",
+            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota proposal layak. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian proposal layak memenuhi kriteria pengajuan”."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-023",
@@ -11994,7 +12197,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "B": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pengajuan tidak termasuk proposal layak”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian pengajuan tidak termasuk proposal layak”.",
+            "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian pengajuan tidak termasuk proposal layak”.",
+            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota pengajuan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengajuan tidak termasuk proposal layak”."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-024",
@@ -16153,7 +16363,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 271 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264.",
+            "B": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan.",
+            "C": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264.",
+            "D": "Nilai 277 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264.",
+            "E": "Nilai 252 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-006",
@@ -16231,7 +16448,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 279 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
+            "B": "Nilai 273 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
+            "C": "Nilai 261 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
+            "D": "Nilai 254 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-008",
@@ -16270,7 +16494,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 135 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
+            "B": "Nilai 147 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
+            "C": "Nilai 153 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
+            "D": "Nilai 128 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-009",
@@ -16309,7 +16540,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
+            "B": "Nilai 243 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
+            "C": "Nilai 262 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
+            "D": "Nilai 250 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-010",
@@ -16699,7 +16937,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis sudah menjamin keberadaan sebagian anggota alat ukur yang perangkat terpantau. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
+            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan alat ukur dengan perangkat terpantau tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh perangkat terpantau termasuk alat ukur. Kesimpulan yang sah adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
+            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota alat ukur. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
+            "D": "Tepat. Sebagian alat ukur termasuk sensor aktif, dan semua sensor aktif memenuhi kriteria perangkat terpantau; maka sebagian alat ukur memenuhi kriteria perangkat terpantau.",
+            "E": "Premis universal menyatakan semua sensor aktif memenuhi kriteria perangkat terpantau. Karena itu, pernyataan bahwa sebagian anggota kelompok sensor aktif bukan perangkat terpantau bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-020",
@@ -16738,7 +16983,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis menyimpulkan bahwa tidak ada anggota alat ukur yang perangkat terpantau. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+            "B": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan alat ukur dengan perangkat terpantau tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh perangkat terpantau termasuk alat ukur. Kesimpulan yang sah adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+            "D": "Premis menyimpulkan bahwa tidak ada anggota alat ukur yang perangkat terpantau. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+            "E": "Tepat. Karena semua alat ukur termasuk sensor aktif dan tidak ada sensor aktif yang termasuk perangkat terpantau, maka tidak ada alat ukur yang termasuk perangkat terpantau."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-021",
@@ -16816,7 +17068,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis sudah menjamin keberadaan sebagian anggota sensor aktif yang alat ukur. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota sensor aktif. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
+            "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”, bukan klaim negatif pada opsi ini.",
+            "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan sensor aktif dengan alat ukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh alat ukur termasuk sensor aktif. Kesimpulan yang sah adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
+            "E": "Tepat. Sebagian sensor aktif memiliki karakteristik perangkat terpantau, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-023",
@@ -16855,7 +17114,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian alat ukur tidak termasuk sensor aktif”.",
+            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota alat ukur. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian alat ukur tidak termasuk sensor aktif”.",
+            "D": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian alat ukur tidak termasuk sensor aktif”.",
+            "E": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian alat ukur tidak termasuk sensor aktif”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-024",
@@ -21014,7 +21280,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 275 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280.",
+            "B": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan.",
+            "C": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280.",
+            "D": "Nilai 287 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280.",
+            "E": "Nilai 293 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-006",
@@ -21053,7 +21326,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 100 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
+            "B": "Nilai 81 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
+            "C": "Nilai 106 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
+            "D": "Nilai 88 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-007",
@@ -21092,7 +21372,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 286 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273.",
+            "B": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan.",
+            "C": "Nilai 261 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273.",
+            "D": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273.",
+            "E": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-008",
@@ -21131,7 +21418,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 135 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147.",
+            "B": "Nilai 160 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147.",
+            "C": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas.",
+            "D": "Nilai 142 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147.",
+            "E": "Nilai 154 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-009",
@@ -21170,7 +21464,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264.",
+            "B": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan.",
+            "C": "Nilai 252 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264.",
+            "D": "Nilai 277 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264.",
+            "E": "Nilai 271 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-010",
@@ -21560,7 +21861,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
+            "B": "Tepat. Sebagian pegawai termasuk peserta tersertifikasi, dan semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan; maka sebagian pegawai memenuhi kriteria pelatihan lanjutan.",
+            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai dengan pelatihan lanjutan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pelatihan lanjutan termasuk pegawai. Kesimpulan yang sah adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
+            "D": "Premis sudah menjamin keberadaan sebagian anggota pegawai yang pelatihan lanjutan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
+            "E": "Premis universal menyatakan semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan. Karena itu, pernyataan bahwa sebagian anggota kelompok peserta tersertifikasi bukan pelatihan lanjutan bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-020",
@@ -21599,7 +21907,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Karena semua pegawai termasuk peserta tersertifikasi dan tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan, maka tidak ada pegawai yang termasuk pelatihan lanjutan.",
+            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai dengan pelatihan lanjutan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pelatihan lanjutan termasuk pegawai. Kesimpulan yang sah adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+            "C": "Premis menyimpulkan bahwa tidak ada anggota pegawai yang pelatihan lanjutan. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+            "D": "Premis menyimpulkan bahwa tidak ada anggota pegawai yang pelatihan lanjutan. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+            "E": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-021",
@@ -21677,7 +21992,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan peserta tersertifikasi dengan pegawai tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pegawai termasuk peserta tersertifikasi. Kesimpulan yang sah adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota peserta tersertifikasi. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”.",
+            "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”, bukan klaim negatif pada opsi ini.",
+            "D": "Tepat. Sebagian peserta tersertifikasi memiliki karakteristik pelatihan lanjutan, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "E": "Premis sudah menjamin keberadaan sebagian anggota peserta tersertifikasi yang pegawai. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-023",
@@ -21716,7 +22038,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
+            "C": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
+            "E": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-024",
@@ -25836,7 +26165,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
+            "B": "Nilai 58 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
+            "C": "Nilai 46 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
+            "D": "Nilai 39 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-005",
@@ -25875,7 +26211,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 299 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
+            "B": "Nilai 287 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
+            "C": "Nilai 305 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
+            "D": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-006",
@@ -25914,7 +26257,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 110 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
+            "B": "Nilai 104 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
+            "C": "Nilai 92 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
+            "D": "Nilai 85 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-007",
@@ -25953,7 +26303,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 282 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287.",
+            "B": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan.",
+            "C": "Nilai 294 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287.",
+            "D": "Nilai 300 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287.",
+            "E": "Nilai 275 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-008",
@@ -25992,7 +26349,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 167 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+            "B": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas.",
+            "C": "Nilai 161 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+            "D": "Nilai 149 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+            "E": "Nilai 142 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-009",
@@ -26031,7 +26395,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan.",
+            "B": "Nilai 261 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273.",
+            "C": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273.",
+            "D": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273.",
+            "E": "Nilai 286 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-010",
@@ -26421,7 +26792,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis sudah menjamin keberadaan sebagian anggota komoditas yang barang berstandar. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian komoditas memenuhi kriteria barang berstandar”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota komoditas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
+            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan komoditas dengan barang berstandar tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh barang berstandar termasuk komoditas. Kesimpulan yang sah adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
+            "D": "Premis universal menyatakan semua produk lokal memenuhi kriteria barang berstandar. Karena itu, pernyataan bahwa sebagian anggota kelompok produk lokal bukan barang berstandar bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
+            "E": "Tepat. Sebagian komoditas termasuk produk lokal, dan semua produk lokal memenuhi kriteria barang berstandar; maka sebagian komoditas memenuhi kriteria barang berstandar."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-020",
@@ -26460,7 +26838,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Karena semua komoditas termasuk produk lokal dan tidak ada produk lokal yang termasuk barang berstandar, maka tidak ada komoditas yang termasuk barang berstandar.",
+            "B": "Premis menyimpulkan bahwa tidak ada anggota komoditas yang barang berstandar. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada komoditas yang termasuk barang berstandar”.",
+            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan komoditas dengan barang berstandar tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh barang berstandar termasuk komoditas. Kesimpulan yang sah adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
+            "D": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
+            "E": "Premis menyimpulkan bahwa tidak ada anggota komoditas yang barang berstandar. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada komoditas yang termasuk barang berstandar”."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-021",
@@ -26538,7 +26923,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Sebagian produk lokal memiliki karakteristik barang berstandar, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "B": "Premis sudah menjamin keberadaan sebagian anggota produk lokal yang komoditas. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian produk lokal memenuhi kriteria komoditas”.",
+            "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian produk lokal memenuhi kriteria komoditas”, bukan klaim negatif pada opsi ini.",
+            "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan produk lokal dengan komoditas tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh komoditas termasuk produk lokal. Kesimpulan yang sah adalah “Sebagian produk lokal memenuhi kriteria komoditas”.",
+            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota produk lokal. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian produk lokal memenuhi kriteria komoditas”."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-023",
@@ -26577,7 +26969,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian komoditas tidak termasuk produk lokal”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian komoditas tidak termasuk produk lokal”.",
+            "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian komoditas tidak termasuk produk lokal”.",
+            "D": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota komoditas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian komoditas tidak termasuk produk lokal”."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-024",
@@ -30697,7 +31096,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 49 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+            "B": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas.",
+            "C": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+            "D": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+            "E": "Nilai 67 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-005",
@@ -30736,7 +31142,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 292 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304.",
+            "B": "Nilai 311 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304.",
+            "C": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan.",
+            "D": "Nilai 317 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304.",
+            "E": "Nilai 299 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-006",
@@ -30775,7 +31188,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 96 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+            "B": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+            "C": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas.",
+            "D": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+            "E": "Nilai 108 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-007",
@@ -30814,7 +31234,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan.",
+            "B": "Nilai 289 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301.",
+            "C": "Nilai 296 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301.",
+            "D": "Nilai 314 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301.",
+            "E": "Nilai 308 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-008",
@@ -30853,7 +31280,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 168 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161.",
+            "B": "Nilai 156 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161.",
+            "C": "Nilai 149 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161.",
+            "D": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas.",
+            "E": "Nilai 174 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-009",
@@ -30892,7 +31326,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 298 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285.",
+            "B": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan.",
+            "C": "Nilai 273 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285.",
+            "D": "Nilai 292 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285.",
+            "E": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-010",
@@ -31282,7 +31723,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis sudah menjamin keberadaan sebagian anggota hasil pemeriksaan yang temuan terdokumentasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
+            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan hasil pemeriksaan dengan temuan terdokumentasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh temuan terdokumentasi termasuk hasil pemeriksaan. Kesimpulan yang sah adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
+            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota hasil pemeriksaan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
+            "D": "Tepat. Sebagian hasil pemeriksaan termasuk laporan audit, dan semua laporan audit memenuhi kriteria temuan terdokumentasi; maka sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi.",
+            "E": "Premis universal menyatakan semua laporan audit memenuhi kriteria temuan terdokumentasi. Karena itu, pernyataan bahwa sebagian anggota kelompok laporan audit bukan temuan terdokumentasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-020",
@@ -31321,7 +31769,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
+            "B": "Tepat. Karena semua hasil pemeriksaan termasuk laporan audit dan tidak ada laporan audit yang termasuk temuan terdokumentasi, maka tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
+            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan hasil pemeriksaan dengan temuan terdokumentasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh temuan terdokumentasi termasuk hasil pemeriksaan. Kesimpulan yang sah adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
+            "D": "Premis menyimpulkan bahwa tidak ada anggota hasil pemeriksaan yang temuan terdokumentasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
+            "E": "Premis menyimpulkan bahwa tidak ada anggota hasil pemeriksaan yang temuan terdokumentasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-021",
@@ -31399,7 +31854,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”, bukan klaim negatif pada opsi ini.",
+            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan laporan audit dengan hasil pemeriksaan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh hasil pemeriksaan termasuk laporan audit. Kesimpulan yang sah adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
+            "C": "Tepat. Sebagian laporan audit memiliki karakteristik temuan terdokumentasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "D": "Premis hanya menjamin hubungan itu pada sebagian anggota laporan audit. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
+            "E": "Premis sudah menjamin keberadaan sebagian anggota laporan audit yang hasil pemeriksaan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-023",
@@ -31438,7 +31900,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota hasil pemeriksaan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
+            "B": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
+            "C": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
+            "E": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-024",
@@ -35558,7 +36027,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 45 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57.",
+            "B": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57.",
+            "C": "Nilai 70 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57.",
+            "D": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas.",
+            "E": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-005",
@@ -35597,7 +36073,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 327 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
+            "B": "Nilai 308 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
+            "C": "Nilai 315 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
+            "D": "Nilai 333 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-006",
@@ -35636,7 +36119,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 101 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
+            "B": "Nilai 94 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
+            "C": "Nilai 113 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
+            "D": "Nilai 119 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-007",
@@ -35753,7 +36243,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 289 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
+            "B": "Nilai 307 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
+            "C": "Nilai 282 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
+            "D": "Nilai 301 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-010",
@@ -36143,7 +36640,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengguna dengan akses terotorisasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh akses terotorisasi termasuk pengguna. Kesimpulan yang sah adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
+            "B": "Premis sudah menjamin keberadaan sebagian anggota pengguna yang akses terotorisasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
+            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota pengguna. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
+            "D": "Tepat. Sebagian pengguna termasuk akun resmi, dan semua akun resmi memenuhi kriteria akses terotorisasi; maka sebagian pengguna memenuhi kriteria akses terotorisasi.",
+            "E": "Premis universal menyatakan semua akun resmi memenuhi kriteria akses terotorisasi. Karena itu, pernyataan bahwa sebagian anggota kelompok akun resmi bukan akses terotorisasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-020",
@@ -36182,7 +36686,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengguna dengan akses terotorisasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh akses terotorisasi termasuk pengguna. Kesimpulan yang sah adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+            "B": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+            "C": "Premis menyimpulkan bahwa tidak ada anggota pengguna yang akses terotorisasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+            "D": "Premis menyimpulkan bahwa tidak ada anggota pengguna yang akses terotorisasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+            "E": "Tepat. Karena semua pengguna termasuk akun resmi dan tidak ada akun resmi yang termasuk akses terotorisasi, maka tidak ada pengguna yang termasuk akses terotorisasi."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-021",
@@ -36260,7 +36771,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota akun resmi. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian akun resmi memenuhi kriteria pengguna”.",
+            "B": "Tepat. Sebagian akun resmi memiliki karakteristik akses terotorisasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "C": "Premis sudah menjamin keberadaan sebagian anggota akun resmi yang pengguna. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian akun resmi memenuhi kriteria pengguna”.",
+            "D": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian akun resmi memenuhi kriteria pengguna”, bukan klaim negatif pada opsi ini.",
+            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan akun resmi dengan pengguna tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pengguna termasuk akun resmi. Kesimpulan yang sah adalah “Sebagian akun resmi memenuhi kriteria pengguna”."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-023",
@@ -36299,7 +36817,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "B": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pengguna tidak termasuk akun resmi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota pengguna. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengguna tidak termasuk akun resmi”.",
+            "D": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian pengguna tidak termasuk akun resmi”.",
+            "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian pengguna tidak termasuk akun resmi”."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-024",
@@ -40419,7 +40944,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60.",
+            "B": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60.",
+            "C": "Nilai 67 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60.",
+            "D": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas.",
+            "E": "Nilai 73 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-005",
@@ -40458,7 +40990,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 320 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
+            "B": "Nilai 345 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
+            "C": "Nilai 339 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
+            "D": "Nilai 327 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-006",
@@ -40497,7 +41036,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 117 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+            "B": "Nilai 98 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+            "C": "Nilai 105 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+            "D": "Nilai 123 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+            "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-007",
@@ -40536,7 +41082,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 317 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
+            "B": "Nilai 329 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
+            "C": "Nilai 310 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
+            "D": "Nilai 335 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-008",
@@ -40614,7 +41167,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan.",
+            "B": "Nilai 319 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306.",
+            "C": "Nilai 301 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306.",
+            "D": "Nilai 294 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306.",
+            "E": "Nilai 313 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-010",
@@ -41004,7 +41564,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota rencana kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
+            "B": "Premis sudah menjamin keberadaan sebagian anggota rencana kerja yang kegiatan terukur. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
+            "C": "Premis universal menyatakan semua program prioritas memenuhi kriteria kegiatan terukur. Karena itu, pernyataan bahwa sebagian anggota kelompok program prioritas bukan kegiatan terukur bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
+            "D": "Tepat. Sebagian rencana kerja termasuk program prioritas, dan semua program prioritas memenuhi kriteria kegiatan terukur; maka sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
+            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan rencana kerja dengan kegiatan terukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh kegiatan terukur termasuk rencana kerja. Kesimpulan yang sah adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-020",
@@ -41043,7 +41610,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis menyimpulkan bahwa tidak ada anggota rencana kerja yang kegiatan terukur. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
+            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan rencana kerja dengan kegiatan terukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh kegiatan terukur termasuk rencana kerja. Kesimpulan yang sah adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
+            "C": "Tepat. Karena semua rencana kerja termasuk program prioritas dan tidak ada program prioritas yang termasuk kegiatan terukur, maka tidak ada rencana kerja yang termasuk kegiatan terukur.",
+            "D": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
+            "E": "Premis menyimpulkan bahwa tidak ada anggota rencana kerja yang kegiatan terukur. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada rencana kerja yang termasuk kegiatan terukur”."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-021",
@@ -41121,7 +41695,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”, bukan klaim negatif pada opsi ini.",
+            "B": "Tepat. Sebagian program prioritas memiliki karakteristik kegiatan terukur, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota program prioritas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
+            "D": "Premis sudah menjamin keberadaan sebagian anggota program prioritas yang rencana kerja. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
+            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan program prioritas dengan rencana kerja tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh rencana kerja termasuk program prioritas. Kesimpulan yang sah adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-023",
@@ -41160,7 +41741,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota rencana kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian rencana kerja tidak termasuk program prioritas”.",
+            "B": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "C": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian rencana kerja tidak termasuk program prioritas”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "D": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian rencana kerja tidak termasuk program prioritas”.",
+            "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian rencana kerja tidak termasuk program prioritas”."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-024",
@@ -45319,7 +45907,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan.",
+            "B": "Nilai 355 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348.",
+            "C": "Nilai 361 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348.",
+            "D": "Nilai 343 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348.",
+            "E": "Nilai 336 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-006",
@@ -45358,7 +45953,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 102 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114.",
+            "B": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas.",
+            "C": "Nilai 109 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114.",
+            "D": "Nilai 127 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114.",
+            "E": "Nilai 121 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-007",
@@ -45397,7 +45999,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 349 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336.",
+            "B": "Nilai 343 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336.",
+            "C": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan.",
+            "D": "Nilai 324 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336.",
+            "E": "Nilai 331 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-008",
@@ -45436,7 +46045,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "WRONG_KEY",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 163 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175.",
+            "B": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas.",
+            "C": "Nilai 188 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175.",
+            "D": "Nilai 182 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175.",
+            "E": "Nilai 170 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-009",
@@ -45475,7 +46091,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Nilai 310 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
+            "B": "Nilai 303 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
+            "C": "Nilai 322 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
+            "D": "Nilai 328 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
+            "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-010",
@@ -45865,7 +46488,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan lokasi kerja dengan bahaya teridentifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh bahaya teridentifikasi termasuk lokasi kerja. Kesimpulan yang sah adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
+            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota lokasi kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
+            "C": "Tepat. Sebagian lokasi kerja termasuk peta risiko, dan semua peta risiko memenuhi kriteria bahaya teridentifikasi; maka sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
+            "D": "Premis sudah menjamin keberadaan sebagian anggota lokasi kerja yang bahaya teridentifikasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
+            "E": "Premis universal menyatakan semua peta risiko memenuhi kriteria bahaya teridentifikasi. Karena itu, pernyataan bahwa sebagian anggota kelompok peta risiko bukan bahaya teridentifikasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-020",
@@ -45904,7 +46534,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
+            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan lokasi kerja dengan bahaya teridentifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh bahaya teridentifikasi termasuk lokasi kerja. Kesimpulan yang sah adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
+            "C": "Premis menyimpulkan bahwa tidak ada anggota lokasi kerja yang bahaya teridentifikasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
+            "D": "Tepat. Karena semua lokasi kerja termasuk peta risiko dan tidak ada peta risiko yang termasuk bahaya teridentifikasi, maka tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
+            "E": "Premis menyimpulkan bahwa tidak ada anggota lokasi kerja yang bahaya teridentifikasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-021",
@@ -45982,7 +46619,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota peta risiko. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
+            "B": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”, bukan klaim negatif pada opsi ini.",
+            "C": "Tepat. Sebagian peta risiko memiliki karakteristik bahaya teridentifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "D": "Premis sudah menjamin keberadaan sebagian anggota peta risiko yang lokasi kerja. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
+            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan peta risiko dengan lokasi kerja tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh lokasi kerja termasuk peta risiko. Kesimpulan yang sah adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-023",
@@ -46021,7 +46665,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian lokasi kerja tidak termasuk peta risiko”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+            "B": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota lokasi kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian lokasi kerja tidak termasuk peta risiko”.",
+            "D": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian lokasi kerja tidak termasuk peta risiko”.",
+            "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian lokasi kerja tidak termasuk peta risiko”."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-024",
