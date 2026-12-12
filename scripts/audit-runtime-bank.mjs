@@ -119,11 +119,11 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
       ) {
         objectiveItemsWithCanonicalOptionExplanations += 1;
       }
-      if (oldItem) transferNotes(oldItem, imported, "option_explanations");
-      if (imported.option_explanations) {
-        retainedAlternativeObjectiveExplanations += 1;
-        objectiveItemsWithRuntimeOptionExplanations += 1;
-      }
+      const transferred = oldItem
+        ? transferNotes(oldItem, imported, "option_explanations")
+        : false;
+      if (transferred) retainedAlternativeObjectiveExplanations += 1;
+      if (imported.option_explanations) objectiveItemsWithRuntimeOptionExplanations += 1;
     } else {
       const order = getExpectedOptionOrder(sourceQuestion);
       const expectedOptions = order.map((key) => {
@@ -158,11 +158,11 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
       if (/Skor\s+[1-5]\s*\([A-E]\)\s*:/i.test(item.p ?? "")) {
         errors.push(item.id + ": main TKP explanation still uses original source option letters");
       }
-      if (oldItem) transferNotes(oldItem, imported, "score_rationales");
-      if (imported.score_rationales) {
-        retainedAlternativeTkpRationales += 1;
-        tkpItemsWithRuntimeScoreRationales += 1;
-      }
+      const transferred = oldItem
+        ? transferNotes(oldItem, imported, "score_rationales")
+        : false;
+      if (transferred) retainedAlternativeTkpRationales += 1;
+      if (imported.score_rationales) tkpItemsWithRuntimeScoreRationales += 1;
     }
   }
 
