@@ -66,8 +66,8 @@ Ini hanya mengukur konsistensi teks duplikat. Hal ini tidak membuktikan skor unt
 
 Pemeriksaan tambahan atas sumber kanonis menemukan:
 - 45 kelompok/archetype, masing-masing berisi 10 variasi konteks.
-- 32 kelompok memiliki 10 peta skor yang berbeda di antara 10 konteksnya.
-- 12 kelompok memiliki 9 peta skor berbeda.
+- 31 kelompok memiliki 10 peta skor yang berbeda di antara 10 konteksnya.
+- 13 kelompok memiliki 9 peta skor berbeda.
 - 1 kelompok memiliki 8 peta skor berbeda.
 - Dari 2.250 teks opsi kanonis, terdapat 2 kelompok teks yang berulang (4 rekaman); tidak ada teks opsi identik yang diberi skor berbeda dalam sumber kanonis.
 
