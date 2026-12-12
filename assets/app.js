@@ -248,6 +248,8 @@ const BANK=[];
 const pool=k=>Q.concat(BANK).filter(x=>x.k==k);
 window.SKD_BANK_V3_STATUS={loaded:false,status:'loading',count:0,replaced:0};
 function transferBankNotes(oldItem,newItem,field){
+ const existing=newItem&&newItem[field];
+ if(existing&&L.every(letter=>typeof existing[letter]==='string'&&existing[letter].trim()))return;
  const notes=oldItem&&oldItem[field];
  if(!notes||oldItem.q!==newItem.q||!Array.isArray(oldItem.o)||!Array.isArray(newItem.o))return;
  const used=new Set(),mapped={};
