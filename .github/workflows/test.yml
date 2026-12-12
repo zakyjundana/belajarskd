@@ -34,3 +34,6 @@ jobs:
 
       - name: Audit TKP score consistency
         run: npm run audit:tkp-scores
+
+      - name: Audit canonical runtime bank alignment
+        run: npm run audit:runtime-bank
