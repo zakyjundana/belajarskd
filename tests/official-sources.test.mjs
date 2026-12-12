@@ -131,3 +131,30 @@ test("canonical Hari Bela Negara rationale separates the commemoration date from
   assert.equal(compact.p, question.explanation);
   assert.equal(compact.option_explanations.B, question.option_explanations.B);
 });
+
+
+test("canonical TWK PDRI and Harkitnas wording preserves chronology and a narrow claim", () => {
+  const canonical = JSON.parse(read("data/BelajarSKD_QuestionBank_v3_draft.json"));
+  const runtime = JSON.parse(read("data/bank.json"));
+  const questions = canonical.sets.flatMap((set) => set.questions);
+  const pdri = questions.find((item) => item.id === "SKD26-SET05-TWK-014");
+  const harkitnas = questions.find((item) => item.id === "SKD26-SET02-TWK-013");
+  const runtimePdri = runtime.items.find((item) => item.id === pdri.id);
+  const runtimeHarkitnas = runtime.items.find((item) => item.id === harkitnas.id);
+
+  assert.equal(pdri.answer, "B");
+  assert.match(pdri.explanation, /mandat.*19 Desember 1948/);
+  assert.match(pdri.explanation, /rapat pembentukan PDRI/);
+  assert.match(pdri.explanation, /22 Desember 1948/);
+  assert.match(pdri.option_explanations.B, /Sjafruddin Prawiranegara/);
+  assert.equal(runtimePdri.q, pdri.question);
+  assert.equal(runtimePdri.p, pdri.explanation);
+  assert.equal(runtimePdri.option_explanations.B, pdri.option_explanations.B);
+
+  assert.equal(harkitnas.answer, "B");
+  assert.doesNotMatch(harkitnas.question, /organisasi modern pertama/i);
+  assert.match(harkitnas.question, /diperingati sebagai Hari Kebangkitan Nasional/);
+  assert.match(harkitnas.explanation, /Budi Utomo.*20 Mei 1908/);
+  assert.equal(runtimeHarkitnas.q, harkitnas.question);
+  assert.equal(runtimeHarkitnas.p, harkitnas.explanation);
+});
