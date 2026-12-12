@@ -116,3 +116,17 @@ Tidak ada respons peserta pilot atau hasil reviewer eksternal yang boleh dikaran
 - Soal dan penjelasan adalah materi latihan orisinal independen, tidak diterbitkan atau disahkan BKN/PANRB.
 - Peraturan dan fakta harus diverifikasi terhadap naskah pemerintah/JDIH terbaru yang berlaku pada tanggal penggunaan.
 - Pertahankan PR sebagai Draft sampai release gates ditutup dengan bukti yang dapat diperiksa.
+
+
+## 8. Hasil CI dan pemeriksaan konsistensi lanjutan — 12 Desember 2026
+
+Run GitHub Actions #271 pada branch QA:
+- 156 automated tests passed, 0 failed.
+- Python converter menghasilkan output yang identik dengan data/bank.json (pemeriksaan cmp).
+- 1.100/1.100 ID, stem, opsi, pembahasan utama, topik dan tingkat kesulitan cocok dengan sumber.
+- 650/650 objective A–E explanations lengkap.
+- 450/450 TKP score arrays eksplisit; 33 set score rationales berasal dari sumber, 417 masih belum lengkap.
+- 0 structural errors.
+
+Peta skor TKP juga diperiksa per kelompok suffix: dari 45 keluarga dengan 10 variasi, 31 keluarga mempunyai 10 peta skor berbeda, 13 keluarga mempunyai 9, dan 1 keluarga mempunyai 8. Artinya, alasan tidak dapat dipindahkan hanya berdasarkan suffix/archetype. Setiap variasi perlu diperiksa menurut stem dan opsi yang sebenarnya.
+
