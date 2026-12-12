@@ -178,13 +178,46 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
   const missingCompactIds = sourceQuestions.filter((question) =>
     !compactById.has(question.id)
   );
+  const compactCategories = {};
+  let topicMetadataMatches = 0;
+  let difficultyMetadataMatches = 0;
+  let allObjectiveExplanationsComplete = 0;
+  for (const item of compactBank.items ?? []) {
+    compactCategories[item.k] = (compactCategories[item.k] || 0) + 1;
+    const question = sourceById.get(item.id);
+    if (!question) continue;
+    if (item.topic === question.topic) topicMetadataMatches += 1;
+    else errors.push(item.id + ": topic metadata does not match canonical source");
+    if (item.difficulty === question.difficulty) difficultyMetadataMatches += 1;
+    else errors.push(item.id + ": difficulty metadata does not match canonical source");
+    if (question.section !== "TKP") {
+      const notes = item.option_explanations;
+      if (notes && Object.keys(notes).sort().join("") === "ABCDE" &&
+          LETTERS.every((letter) => String(notes[letter] || "").trim())) {
+        allObjectiveExplanationsComplete += 1;
+      } else {
+        errors.push(item.id + ": canonical objective item must include complete A-E explanations");
+      }
+    }
+  }
+
+  if (missingCompactIds.length) {
+    errors.push("Canonical source IDs missing from compact website bank: " + missingCompactIds.length);
+  }
+  if ((compactBank.items?.length ?? 0) !== sourceQuestions.length) {
+    errors.push("Compact website bank item count must equal the 1,100 canonical source records");
+  }
 
   return {
     sourceQuestionCount: sourceQuestions.length,
     sourceDistribution,
     compactQuestionCount: compactBank.items?.length ?? 0,
     compactDistribution,
+    compactCategories,
     missingFromCompactCount: missingCompactIds.length,
+    topicMetadataMatches,
+    difficultyMetadataMatches,
+    allObjectiveExplanationsComplete,
     objectiveCompactCount,
     tkpCompactCount,
     alignedObjectiveItems,
@@ -218,19 +251,23 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   console.log("=========================================");
   console.log("Canonical source: " + report.sourceQuestionCount + " (" + Object.entries(report.sourceDistribution).map(([key, value]) => key + " " + value).join(" · ") + ")");
   console.log("Compact website bank: " + report.compactQuestionCount + " (" + Object.entries(report.compactDistribution).map(([key, value]) => key + " " + value).join(" · ") + ")");
+  console.log("Website topic-category pools: " + Object.entries(report.compactCategories).map(([key, value]) => key + " " + value).join(" · "));
   console.log("Objective source-to-compact alignment: " + report.alignedObjectiveItems + "/" + objectiveTotal);
   console.log("TKP source-to-compact alignment: " + report.alignedTkpItems + "/" + report.tkpCompactCount);
   console.log("TKP explicit score arrays: " + report.tkpItemsWithExplicitScores + "/" + report.tkpCompactCount);
   console.log("Canonical TKP A-E score rationales: " + report.tkpItemsWithCanonicalRationales + "/" + report.tkpCompactCount);
   console.log("Canonical objective A-E explanations: " + report.objectiveItemsWithCanonicalOptionExplanations + "/" + objectiveTotal);
+  console.log("Complete canonical objective A-E records in compact bank: " + report.allObjectiveExplanationsComplete + "/" + objectiveTotal);
+  console.log("Canonical topic metadata aligned: " + report.topicMetadataMatches + "/" + report.compactQuestionCount);
+  console.log("Canonical difficulty metadata aligned: " + report.difficultyMetadataMatches + "/" + report.compactQuestionCount);
   console.log("Runtime objective A-E explanations after exact-match transfer: " + report.objectiveItemsWithRuntimeOptionExplanations + "/" + objectiveTotal);
   console.log("Runtime TKP A-E score rationales: " + report.tkpItemsWithRuntimeScoreRationales + "/" + report.tkpCompactCount);
   console.log("Alternative-bank objective notes retained by exact-match import: " + report.retainedAlternativeObjectiveExplanations + "/" + objectiveTotal + " (" + objectiveCoverage.toFixed(1) + "%)");
   console.log("Alternative-bank TKP rationales retained by exact-match import: " + report.retainedAlternativeTkpRationales + "/" + report.tkpCompactCount);
-  console.log("Canonical source items omitted from compact bank (separate TIU generator path): " + report.missingFromCompactCount);
+  console.log("Canonical source items omitted from compact bank: " + report.missingFromCompactCount);
   console.log("Structural errors: " + report.errors.length);
   for (const error of report.errors) console.error("ERROR: " + error);
-  console.log("Release blockers: objective A-E explanations are not authored in the canonical v3 source; TKP score rationales are only present for records whose source explanation contains a five-level breakdown.");
+  console.log("Release blockers: 417 canonical TKP items still lack five explicit score rationales; the 70 fixed deret/figural items are included in generator pools while dynamic generation remains available. Score-quality and human review remain open.");
   if (report.errors.length) process.exitCode = 1;
   
 }
