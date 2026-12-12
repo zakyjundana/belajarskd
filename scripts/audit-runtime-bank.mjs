@@ -61,6 +61,13 @@ function transferNotes(oldItem, newItem, field) {
   return true;
 }
 
+function expectedTkpMainExplanation(explanation) {
+  return escapeHtml(String(explanation ?? "").replace(
+    /(Skor\\s+[1-5])\\s*\\([A-E]\\)\\s*:/gi,
+    "$1:"
+  ));
+}
+
 function getExpectedOptionOrder(question) {
   return LETTERS.slice().sort(
     (left, right) => Number(question.scoring[right]) - Number(question.scoring[left])
@@ -103,8 +110,14 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
     const imported = { ...item };
     const objective = sourceQuestion.section !== "TKP";
     compactDistribution[sourceQuestion.section] += 1;
+    if (item.q !== escapeHtml(sourceQuestion.question)) {
+      errors.push(item.id + ": prompt does not match canonical source");
+    }
 
     if (objective) {
+      if (item.p !== escapeHtml(sourceQuestion.explanation)) {
+        errors.push(item.id + ": main explanation does not match canonical source");
+      }
       const expectedOptions = sourceQuestion.options.map((option) => escapeHtml(option.text));
       if (JSON.stringify(item.o) !== JSON.stringify(expectedOptions)) {
         errors.push(item.id + ": objective options do not match canonical source order/text");
@@ -126,6 +139,9 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
       if (transferred) retainedAlternativeObjectiveExplanations += 1;
       if (imported.option_explanations) objectiveItemsWithRuntimeOptionExplanations += 1;
     } else {
+      if (item.p !== expectedTkpMainExplanation(sourceQuestion.explanation)) {
+        errors.push(item.id + ": TKP main explanation does not match canonical source after option-label cleanup");
+      }
       const order = getExpectedOptionOrder(sourceQuestion);
       const expectedOptions = order.map((key) => {
         const option = sourceQuestion.options.find((candidate) => candidate.key === key);
