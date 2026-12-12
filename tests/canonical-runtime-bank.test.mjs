@@ -31,9 +31,9 @@ test("the compact converter preserves each canonical TKP score against the sorte
 });
 
 test("runtime objective explanation coverage measures only notes that survive the app's exact-match import", () => {
-  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 150);
-  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 243);
-  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 337);
+  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 180);
+  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 273);
+  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 307);
   assert.equal(report.retainedAlternativeObjectiveExplanations, 93);
 });
 
@@ -52,10 +52,10 @@ test("compact omissions are the separate TIU generator-path items, not missing T
   ));
 });
 
-test("canonical TWK sets 01–03 carry five item-specific explanations in the compact bank", () => {
+test("canonical TWK sets 01–06 carry five item-specific explanations in the compact bank", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 150);
+  assert.equal(canonical.length, 180);
   for (const question of canonical) {
     assert.deepEqual(Object.keys(question.option_explanations).sort(), ["A","B","C","D","E"]);
     assert.match(question.option_explanations[question.answer], /^Tepat/);
@@ -83,10 +83,10 @@ test("the revised TWK correlation distractor has only one intended correct answe
   assert.match(question.option_explanations.E, /mencampur dua penghubung/);
 });
 
-test("all 150 canonical TWK Set 01–05 items have five mapped explanations in compact data", () => {
+test("all 180 canonical TWK Set 01–06 items have five mapped explanations in compact data", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 90);
+  assert.equal(canonical.length, 180);
   for (const question of canonical) {
     const item = compact.items.find((candidate) => candidate.id === question.id);
     assert.ok(item, question.id);
@@ -142,4 +142,27 @@ test("Set 05 symbols, legal references and official duties retain their keyed me
   assert.match(report.question, /teks yang merendahkan kehormatan lambang negara/);
   const teacher = questions.get("SKD26-SET05-TWK-030");
   assert.match(teacher.options.find((option) => option.key === "B").text, /sekolah dan dinas pendidikan/);
+});
+
+test("Set 06 constitutional references distinguish MA and MK review powers", () => {
+  const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
+  const pardon = questions.get("SKD26-SET06-TWK-002");
+  assert.equal(pardon.answer, "D");
+  assert.match(pardon.option_explanations.D, /Mahkamah Agung/);
+  const judicialReview = questions.get("SKD26-SET06-TWK-003");
+  assert.equal(judicialReview.answer, "D");
+  assert.match(judicialReview.option_explanations.D, /Mahkamah Konstitusi/);
+  const lowerRegulation = questions.get("SKD26-SET05-TWK-003");
+  assert.equal(lowerRegulation.answer, "E");
+  assert.match(lowerRegulation.option_explanations.E, /Mahkamah Agung/);
+});
+
+test("Set 06 community patrol and maritime safety options avoid vigilante action", () => {
+  const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
+  const patrol = questions.get("SKD26-SET06-TWK-027");
+  assert.equal(patrol.answer, "A");
+  assert.match(patrol.option_explanations.A, /aman serta terkoordinasi/);
+  const maritime = questions.get("SKD26-SET06-TWK-030");
+  assert.equal(maritime.answer, "A");
+  assert.match(maritime.option_explanations.E, /berbahaya/);
 });
