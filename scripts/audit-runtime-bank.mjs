@@ -63,7 +63,7 @@ function transferNotes(oldItem, newItem, field) {
 
 function expectedTkpMainExplanation(explanation) {
   return escapeHtml(String(explanation ?? "").replace(
-    /(Skor\\s+[1-5])\\s*\\([A-E]\\)\\s*:/gi,
+    /(Skor\s+[1-5])\s*\([A-E]\)\s*:/gi,
     "$1:"
   ));
 }
