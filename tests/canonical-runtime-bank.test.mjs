@@ -52,7 +52,7 @@ test("compact omissions are the separate TIU generator-path items, not missing T
   ));
 });
 
-test("canonical TWK set 01 carries five item-specific explanations in the compact bank", () => {
+test("canonical TWK sets 01–03 carry five item-specific explanations in the compact bank", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
   assert.equal(canonical.length, 90);
@@ -86,7 +86,7 @@ test("the revised TWK correlation distractor has only one intended correct answe
 test("all 90 canonical TWK Set 01–03 items have five mapped explanations in compact data", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 60);
+  assert.equal(canonical.length, 90);
   for (const question of canonical) {
     const item = compact.items.find((candidate) => candidate.id === question.id);
     assert.ok(item, question.id);
