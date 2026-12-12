@@ -5645,7 +5645,7 @@
           "number": 13,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Organisasi modern pertama yang hari berdirinya diperingati sebagai Hari Kebangkitan Nasional adalah ...",
+          "question": "Organisasi yang tanggal berdirinya diperingati sebagai Hari Kebangkitan Nasional adalah ...",
           "options": [
             {
               "key": "A",
@@ -5669,7 +5669,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Budi Utomo berdiri 20 Mei 1908; tanggal itu diperingati sebagai Hari Kebangkitan Nasional.",
+          "explanation": "Budi Utomo berdiri pada 20 Mei 1908, dan tanggal tersebut diperingati sebagai Hari Kebangkitan Nasional. Butir ini menanyakan organisasi yang dikaitkan dengan tanggal peringatan tersebut, bukan menyatakan bahwa tidak ada organisasi pergerakan lain yang berdiri lebih awal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -21010,7 +21010,7 @@
           "number": 14,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pemerintahan Darurat Republik Indonesia (PDRI) yang dibentuk saat Agresi Militer Belanda II dipimpin oleh ...",
+          "question": "Pemerintahan Darurat Republik Indonesia (PDRI) selama masa Agresi Militer Belanda II dipimpin oleh ...",
           "options": [
             {
               "key": "A",
@@ -21034,7 +21034,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "PDRI dibentuk 19 Desember 1948 di Sumatra Barat dan dipimpin Sjafruddin Prawiranegara; tanggal itu kini diperingati sebagai Hari Bela Negara.",
+          "explanation": "PDRI dipimpin oleh Sjafruddin Prawiranegara. Pada 19 Desember 1948, setelah Agresi Militer Belanda II menyerang Yogyakarta dan para pemimpin RI ditangkap, Soekarno-Hatta memberi mandat kepadanya untuk membentuk pemerintahan darurat di Sumatra. Arsip ANRI mencatat perpindahan rombongan menuju Halaban dan rapat pembentukan PDRI; artikel JDIH ANRI menyebut PDRI diproklamasikan di Halaban pada 22 Desember 1948. Karena itu, tanggal mandat 19 Desember perlu dibedakan dari tahapan pembentukan dan pengumuman berikutnya.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -21043,7 +21043,7 @@
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
             "A": "Tidak tepat: Amir Sjarifuddin pernah memimpin kabinet, tetapi bukan ketua/pemimpin PDRI.",
-            "B": "Tepat: PDRI dibentuk pada Desember 1948 dan dipimpin oleh Sjafruddin Prawiranegara untuk menjaga keberlanjutan pemerintahan RI.",
+            "B": "Tepat: pemimpin PDRI adalah Sjafruddin Prawiranegara. Mandat untuk membentuk pemerintahan darurat diberikan pada 19 Desember 1948; tahapan pembentukan dan proklamasi di Halaban berlangsung sesudahnya.",
             "C": "Tidak tepat: Mohammad Natsir berperan penting dalam politik Indonesia, tetapi bukan pemimpin PDRI.",
             "D": "Tidak tepat: Jenderal Soedirman memimpin perjuangan militer, bukan pemerintahan darurat PDRI.",
             "E": "Tidak tepat: Sutan Sjahrir pernah menjadi perdana menteri dan diplomat, tetapi bukan pemimpin PDRI."
