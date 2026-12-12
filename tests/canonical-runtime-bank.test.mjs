@@ -31,9 +31,9 @@ test("the compact converter preserves each canonical TKP score against the sorte
 });
 
 test("runtime objective explanation coverage measures only notes that survive the app's exact-match import", () => {
-  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 120);
-  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 213);
-  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 367);
+  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 150);
+  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 243);
+  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 337);
   assert.equal(report.retainedAlternativeObjectiveExplanations, 93);
 });
 
@@ -55,7 +55,7 @@ test("compact omissions are the separate TIU generator-path items, not missing T
 test("canonical TWK sets 01–03 carry five item-specific explanations in the compact bank", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 120);
+  assert.equal(canonical.length, 150);
   for (const question of canonical) {
     assert.deepEqual(Object.keys(question.option_explanations).sort(), ["A","B","C","D","E"]);
     assert.match(question.option_explanations[question.answer], /^Tepat/);
@@ -83,7 +83,7 @@ test("the revised TWK correlation distractor has only one intended correct answe
   assert.match(question.option_explanations.E, /mencampur dua penghubung/);
 });
 
-test("all 120 canonical TWK Set 01–04 items have five mapped explanations in compact data", () => {
+test("all 150 canonical TWK Set 01–05 items have five mapped explanations in compact data", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
   assert.equal(canonical.length, 90);
@@ -131,4 +131,15 @@ test("Set 04 constitutional and EYD distractors are distinct from the keyed answ
   const preposition = questions.get("SKD26-SET04-TWK-010");
   assert.equal(preposition.answer, "D");
   assert.match(preposition.options.find((option) => option.key === "E").text, /keluar diruang/);
+});
+
+test("Set 05 symbols, legal references and official duties retain their keyed meaning", () => {
+  const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
+  const mpr = questions.get("SKD26-SET05-TWK-001");
+  assert.equal(mpr.answer, "E");
+  assert.match(mpr.options.find((option) => option.key === "E").text, /anggota DPR dan anggota DPD/);
+  const report = questions.get("SKD26-SET05-TWK-018");
+  assert.match(report.question, /teks yang merendahkan kehormatan lambang negara/);
+  const teacher = questions.get("SKD26-SET05-TWK-030");
+  assert.match(teacher.options.find((option) => option.key === "B").text, /sekolah dan dinas pendidikan/);
 });
