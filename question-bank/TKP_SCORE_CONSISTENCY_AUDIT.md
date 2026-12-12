@@ -1,8 +1,8 @@
-# TKP score consistency audit — 12 December 2026
+# TKP score consistency audit — Alternative Batch 02 bank
 
 ## Scope and standard
 
-This audit covers the 450 explicit-score TKP items in Batch 02 and the 10 legacy TKP items in Batch 01.
+This document audits only the alternative editorial bank in `question-bank/batch-02.js` (450 explicit-score items) and the 10 legacy items in `question-bank/batch-01.js`. It does **not** audit the canonical website source `data/BelajarSKD_QuestionBank_v3_draft.json`. Use `TKP_CANONICAL_V3_SCORE_RECONCILIATION.md` and the canonical blind-review packet for website-bank decisions.
 
 The official 2026 SKD framework defines six TKP competency domains: public service, work networking, socio-cultural relations, adaptation to information and communication technology, professionalism, and anti-radicalism. It states that a TKP answer is weighted from 1 to 5, while a blank response receives 0. The decree does not publish an answer-level scoring key for these original practice options. Therefore, the findings below are editorial calibration concerns, not claims about an official BKN score.
 
