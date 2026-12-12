@@ -228,3 +228,31 @@ test("TWK gratification reporting deadline remains 30 working days under current
   assert.match(question.explanation, /Surat Edaran KPK 2\/2026/);
   assert.equal(compact.p, question.explanation);
 });
+
+
+test("TWK official-language and national-emblem rationales reflect current legal references", () => {
+  const canonical = JSON.parse(read("data/BelajarSKD_QuestionBank_v3_draft.json"));
+  const runtime = JSON.parse(read("data/bank.json"));
+  const questions = canonical.sets.flatMap((set) => set.questions);
+  const language = questions.find((item) => item.id === "SKD26-SET08-TWK-018");
+  const emblem = questions.find((item) => item.id === "SKD26-SET05-TWK-018");
+  const runtimeLanguage = runtime.items.find((item) => item.id === language.id);
+  const runtimeEmblem = runtime.items.find((item) => item.id === emblem.id);
+
+  assert.equal(language.answer, "A");
+  assert.match(language.question, /komunikasi resmi instansi pemerintah/);
+  assert.match(language.explanation, /Perpres 63\/2019 Pasal 28/);
+  assert.match(language.explanation, /Pasal 29/);
+  assert.match(language.option_explanations.A, /Pasal 28/);
+  assert.equal(runtimeLanguage.q, language.question);
+  assert.equal(runtimeLanguage.p, language.explanation);
+  assert.equal(runtimeLanguage.option_explanations.A, language.option_explanations.A);
+
+  assert.equal(emblem.answer, "D");
+  assert.match(emblem.explanation, /UU 24\/2009 Pasal 57 huruf a/);
+  assert.match(emblem.explanation, /Pasal 622 ayat \(13\) huruf c UU 1\/2023/);
+  assert.match(emblem.explanation, /Pasal 236 KUHP/);
+  assert.match(emblem.option_explanations.C, /tidak otomatis membuktikan tindak pidana/);
+  assert.equal(runtimeEmblem.p, emblem.explanation);
+  assert.equal(runtimeEmblem.option_explanations.D, emblem.option_explanations.D);
+});

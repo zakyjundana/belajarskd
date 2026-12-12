@@ -21222,7 +21222,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "UU 24/2009 melarang tindakan tertentu terhadap lambang negara yang dimaksudkan untuk menodai atau merendahkan kehormatannya. Penanganan tetap perlu mempertimbangkan isi, maksud, dan konteks; respons yang bertanggung jawab adalah tidak memperluas penyebaran dan mengingatkan penghormatan terhadap lambang negara.",
+          "explanation": "UU 24/2009 Pasal 57 huruf a melarang tindakan mencoret, menulisi, menggambari, atau merusak Lambang Negara dengan maksud menodai, menghina, atau merendahkan kehormatannya. Penerapan ketentuan harus menilai bentuk perbuatan, maksud, isi, dan konteks; tidak setiap kritik atau penggunaan gambar otomatis dapat disimpulkan sebagai pelanggaran. Untuk rujukan pidana yang berlaku sejak KUHP baru efektif pada 2 Januari 2026, Pasal 622 ayat (13) huruf c UU 1/2023 mengalihkan rujukan ketentuan pidana lama Pasal 68 UU 24/2009 ke Pasal 236 KUHP. Dalam skenario ini, tindakan yang bertanggung jawab adalah tidak menyebarkan konten yang secara jelas merendahkan Lambang Negara dan mengingatkan secara proporsional, tanpa membuat kesimpulan hukum otomatis hanya dari label 'meme'.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -21230,11 +21230,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: menyebarkan meme yang merendahkan kehormatan lambang negara memperluas konten yang berpotensi menghina simbol negara.",
-            "B": "Tidak cukup: menertawakan tanpa menyebarkan menghindari penyebaran, tetapi tidak membantu mengingatkan penghormatan terhadap lambang negara.",
-            "C": "Tidak cukup: menyimpan untuk koleksi tetap menyimpan materi yang merendahkan; langkah lebih tepat adalah tidak menyebarkan dan mengingatkan dengan proporsional.",
-            "D": "Tepat: tidak menyebarkan dan mengingatkan pentingnya menghormati lambang negara merupakan respons yang bertanggung jawab.",
-            "E": "Tidak tepat: membuat meme tandingan berisiko memperpanjang penghinaan dan memperluas penyebaran materi yang merendahkan."
+            "A": "Tidak tepat: menyebarkan ulang konten yang secara jelas merendahkan Lambang Negara memperluas jangkauan konten tersebut.",
+            "B": "Belum memadai: tidak menyebarkan memang menghindari amplifikasi, tetapi tidak memberi pengingat yang proporsional tentang penghormatan terhadap Lambang Negara.",
+            "C": "Belum memadai: menyimpan untuk koleksi tidak menyelesaikan persoalan dan tidak memberi pengingat; penyimpanan pribadi sendiri tidak otomatis membuktikan tindak pidana.",
+            "D": "Tepat: tidak memperluas penyebaran dan mengingatkan secara proporsional merupakan respons bertanggung jawab. Penilaian hukum tetap harus melihat perbuatan, maksud, dan konteks.",
+            "E": "Tidak tepat: membuat meme tandingan berisiko memperpanjang penyebaran dan perdebatan yang merendahkan, bukan menyelesaikan persoalan."
           }
         },
         {
@@ -36516,7 +36516,7 @@
           "number": 18,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Sebuah acara kantor menghadirkan tamu dari luar negeri. Panitia ingin seluruh acara memakai bahasa asing. Saran yang paling tepat adalah ...",
+          "question": "Dalam komunikasi resmi instansi pemerintah di Indonesia dengan perwakilan lembaga pemerintah asing, panitia ingin menggunakan bahasa asing sebagai bahasa utama. Saran yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -36540,7 +36540,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "UU 24/2009 dan Perpres 63/2019 mewajibkan bahasa Indonesia dalam forum resmi di Indonesia; penerjemah dapat dipakai untuk peserta asing.",
+          "explanation": "Perpres 63/2019 Pasal 28 mewajibkan Bahasa Indonesia dalam komunikasi resmi di lingkungan kerja pemerintah dan swasta, termasuk komunikasi antarinstansi yang berkaitan dengan tugas dan fungsi. Pasal 29 mengizinkan penggunaan penerjemah untuk membantu kelancaran komunikasi resmi dengan lembaga internasional atau lembaga negara asing. Karena itu, Bahasa Indonesia tetap digunakan dalam komunikasi resmi, sementara penerjemah membantu perwakilan asing memahami pembahasan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -36548,11 +36548,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tepat: Bahasa Indonesia digunakan sebagai bahasa utama dalam forum resmi di Indonesia; penerjemah membantu tamu asing memahami isi acara.",
+            "A": "Tepat: Pasal 28 Perpres 63/2019 mewajibkan Bahasa Indonesia dalam komunikasi resmi di lingkungan kerja; Pasal 29 memperbolehkan penerjemah untuk komunikasi resmi dengan lembaga negara asing.",
             "B": "Tidak tepat: menghilangkan sambutan bukan solusi terhadap kebutuhan komunikasi multibahasa.",
             "C": "Tidak tepat: bahasa daerah tuan rumah tidak menggantikan kewajiban Bahasa Indonesia dalam konteks resmi.",
-            "D": "Tidak tepat: kehadiran tamu asing tidak otomatis menghapus kewajiban penggunaan Bahasa Indonesia pada forum resmi di Indonesia.",
-            "E": "Kurang memadai: Bahasa Indonesia tetap menjadi bahasa utama, tetapi penerjemah diperlukan agar tamu asing dapat memahami informasi secara efektif."
+            "D": "Tidak tepat: kehadiran perwakilan lembaga pemerintah asing tidak menghapus kewajiban Bahasa Indonesia dalam komunikasi resmi instansi pemerintah; penerjemah dapat membantu.",
+            "E": "Kurang memadai: Bahasa Indonesia tetap digunakan, tetapi penerjemah diperlukan untuk membantu kelancaran komunikasi resmi dengan lembaga negara asing."
           }
         },
         {

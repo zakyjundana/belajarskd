@@ -214,3 +214,17 @@ Rujukan resmi:
 - [UU 31/1999 jo. UU 20/2001 — dasar hukum Pasal 12B dan 12C](https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999).
 
 Catatan: SE KPK merupakan pedoman/imbauan administratif; dasar tenggat 30 hari kerja dalam soal tetap berasal dari UU Tipikor Pasal 12C ayat (2). Status regulasi harus dicek kembali melalui JDIH pemerintah saat materi digunakan.
+
+
+### Audit bahasa negara dan lambang negara — Perpres 63/2019 dan KUHP (13 Desember 2026)
+
+- **SKD26-SET08-TWK-018 — bahasa dalam komunikasi resmi:** stem kini menyebut komunikasi resmi instansi pemerintah dengan perwakilan lembaga pemerintah asing. Perpres 63/2019 Pasal 28 mewajibkan Bahasa Indonesia dalam komunikasi resmi di lingkungan kerja pemerintah/swasta, termasuk antarinstansi; Pasal 29 membolehkan penerjemah untuk komunikasi resmi dengan lembaga internasional atau lembaga negara asing. Kunci A tetap menggunakan Bahasa Indonesia dan menyediakan penerjemah.
+- **SKD26-SET05-TWK-018 — penghormatan Lambang Negara:** penjelasan kini menunjuk UU 24/2009 Pasal 57 huruf a secara spesifik dan menegaskan unsur maksud serta konteks; tidak semua kritik atau penggunaan gambar otomatis merupakan pelanggaran. JDIH BPK mencatat Pasal 66–71 UU 24/2009 dicabut sebagian oleh KUHP. Untuk pemetaan ketentuan pidana, Pasal 622 ayat (13) huruf c UU 1/2023 mengalihkan rujukan lama Pasal 68 UU 24/2009 ke Pasal 236 KUHP; jangan memakai angka ancaman pidana lama dari Pasal 68/69 UU 24/2009. KUHP berlaku sejak 2 Januari 2026. Kunci D tetap respons tidak menyebarkan konten yang jelas merendahkan dan mengingatkan dengan proporsional.
+
+Rujukan resmi:
+- [Perpres 63/2019 — JDIH BPK, naskah lengkap](https://peraturan.bpk.go.id/Download/112437/Perpres%20Nomor%2063%20Tahun%202019.pdf): Pasal 28–29.
+- [UU 24/2009 — JDIH BPK, status dan putusan uji materi](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009): status berlaku dengan pencabutan sebagian Pasal 66–71; putusan MK atas Pasal 57 huruf d dan Pasal 69 huruf c.
+- [UU 24/2009 — naskah lengkap, Pasal 57 huruf a](https://peraturan.bpk.go.id/Download/27970/UU%20Nomor%2024%20Tahun%202009.pdf).
+- [UU 1/2023 — KUHP, Pasal 236 dan Pasal 622 ayat (13) huruf c](https://peraturan.bpk.go.id/Download/287456/UU%20Nomor%201%20Tahun%202023.pdf).
+
+Perubahan ini membatasi klaim pada bunyi pasal dan rujukan yang berlaku; kunci jawaban tidak berubah. Tetap perlu penilaian SME atas kesesuaian konteks soal.
