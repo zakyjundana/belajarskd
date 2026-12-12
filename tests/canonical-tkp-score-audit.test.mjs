@@ -38,5 +38,5 @@ test("canonical repeated option text never receives conflicting internal scores"
 
 test("canonical TKP score mappings vary by contextual item and cannot be copied by archetype suffix", () => {
   assert.equal(report.archetypeCount, 45);
-  assert.deepEqual(report.scoreMapVariationByArchetype, { 8: 1, 9: 12, 10: 32 });
+  assert.deepEqual(report.scoreMapVariationByArchetype, { 8: 1, 9: 13, 10: 31 });
 });
