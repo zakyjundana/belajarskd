@@ -16,6 +16,8 @@ export function auditCanonicalTkp(sourceQuestions, alternativeQuestions = []) {
   const alternativeById = new Map(alternativeQuestions.map((question) => [question.id, question]));
   const scoreDistribution = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
   const matchedOptions = [];
+  const canonicalOptionScores = new Map();
+  const scoreMapsByArchetype = new Map();
   let completeFiveLevelBreakdowns = 0;
   let invalidScoreMaps = 0;
   let exactNormalizedStems = 0;
@@ -35,6 +37,14 @@ export function auditCanonicalTkp(sourceQuestions, alternativeQuestions = []) {
       continue;
     }
     for (const score of scores) scoreDistribution[score] += 1;
+    const archetype = id.match(/-TKP-(\\d+)$/)?.[1] || "unknown";
+    if (!scoreMapsByArchetype.has(archetype)) scoreMapsByArchetype.set(archetype, new Set());
+    scoreMapsByArchetype.get(archetype).add(scores.join(""));
+    for (const option of options) {
+      const key = normalize(option.text);
+      if (!canonicalOptionScores.has(key)) canonicalOptionScores.set(key, []);
+      canonicalOptionScores.get(key).push(Number(scoring[option.key]));
+    }
 
     const breakdowns = [...String(question.explanation || "").matchAll(/Skor\s+([1-5])\s*\(([A-E])\)\s*:/g)];
     if (breakdowns.length === 5) {
@@ -67,6 +77,13 @@ export function auditCanonicalTkp(sourceQuestions, alternativeQuestions = []) {
   }
 
   const disagreements = matchedOptions.filter((item) => !item.agrees);
+  const duplicateOptionGroups = [...canonicalOptionScores.entries()].filter(([, scores]) => scores.length > 1);
+  const conflictingDuplicateOptionGroups = duplicateOptionGroups.filter(([, scores]) => new Set(scores).size > 1);
+  const scoreMapVariation = { 8: 0, 9: 0, 10: 0 };
+  for (const maps of scoreMapsByArchetype.values()) {
+    const count = maps.size;
+    if (scoreMapVariation[count] !== undefined) scoreMapVariation[count] += 1;
+  }
   const bySet = {};
   for (const item of matchedOptions) {
     const set = item.id.match(/SET\d+/)?.[0] || "unknown";
@@ -89,6 +106,10 @@ export function auditCanonicalTkp(sourceQuestions, alternativeQuestions = []) {
     missingFiveLevelBreakdowns: questions.length - completeFiveLevelBreakdowns,
     normalizedStemMatchesWithAlternative: exactNormalizedStems,
     matchedOptionTextsWithAlternative: matchedOptions.length,
+    duplicateCanonicalOptionTextGroups: duplicateOptionGroups.length,
+    conflictingDuplicateCanonicalOptionTextGroups: conflictingDuplicateOptionGroups.length,
+    archetypeCount: scoreMapsByArchetype.size,
+    scoreMapVariationByArchetype: scoreMapVariation,
     scoreAgreementsOnMatchedTexts: matchedOptions.length - disagreements.length,
     scoreDisagreementsOnMatchedTexts: disagreements.length,
     agreementPercent: matchedOptions.length
@@ -120,6 +141,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   for (const [set, counts] of Object.entries(report.disagreementBySet)) {
     console.log(set + ": " + counts.disagreed + " disagreements / " + counts.matched + " matching option texts");
   }
+  console.log("Canonical duplicate option-text groups: " + report.duplicateCanonicalOptionTextGroups);
+  console.log("Duplicate canonical option texts with conflicting weights: " + report.conflictingDuplicateCanonicalOptionTextGroups);
+  console.log("Archetype score-map variation counts (8/9/10 unique maps per 10 variants): " + JSON.stringify(report.scoreMapVariationByArchetype));
   for (const error of report.errors) console.error("ERROR: " + error);
   console.log("Comparison with the alternative bank is diagnostic only; neither score map is an official per-option key.");
   if (report.errors.length) process.exitCode = 1;
