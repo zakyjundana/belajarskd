@@ -37,7 +37,7 @@ export function auditCanonicalTkp(sourceQuestions, alternativeQuestions = []) {
       continue;
     }
     for (const score of scores) scoreDistribution[score] += 1;
-    const archetype = id.match(/-TKP-(\\d+)$/)?.[1] || "unknown";
+    const archetype = id.match(/-TKP-(\d+)$/)?.[1] || "unknown";
     if (!scoreMapsByArchetype.has(archetype)) scoreMapsByArchetype.set(archetype, new Set());
     scoreMapsByArchetype.get(archetype).add(scores.join(""));
     for (const option of options) {
