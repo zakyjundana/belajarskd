@@ -1,13 +1,13 @@
-# Audit Rujukan Primer TWK — Rekonsiliasi terhadap Bank Preview
+# Audit Rujukan Primer TWK — Bank Editorial Alternatif batch-02.js
 
 **Tanggal pemeriksaan:** 12 Desember 2026  
 **Branch:** `qa/batch-01-reviewed-preview-20261212`  
-**Cakupan:** 300 butir TWK pada `question-bank/batch-02.js`  
+**Cakupan:** 300 butir TWK pada `question-bank/batch-02.js` (bank editorial alternatif, bukan sumber kanonis website)  
 **Status:** audit rujukan terarah dan rekonsiliasi ID selesai untuk tema hukum utama; **bukan sertifikasi legal oleh ahli dan bukan persetujuan BKN/PANRB**.
 
 ## 1. Kesimpulan dan batas cakupan
 
-Bank TWK saat ini berisi 30 arketipe × 10 variasi konteks. Mayoritas butir menguji penerapan nilai dan prinsip kewarganegaraan melalui skenario, bukan meminta peserta menghafal nomor pasal. Karena itu, rujukan hukum hanya ditambahkan ketika benar-benar relevan dengan klaim atau situasi soal. Jangan menempelkan nomor undang-undang ke skenario yang tidak membutuhkannya.
+Dokumen ini hanya memeriksa 300 butir TWK dalam `question-bank/batch-02.js`, yaitu bank editorial alternatif yang terdapat di branch Preview. File tersebut bukan sumber konten kanonis website. Website memuat konten dari `data/BelajarSKD_QuestionBank_v3_draft.json` melalui `tools/convert_bank.py` menjadi `data/bank.json`; gunakan dokumen `question-bank/CANONICAL_V3_TWK_SOURCE_MATRIX.md` untuk pemetaan sumber hukum bank kanonis tersebut. Jangan memindahkan temuan atau rujukan antarbank hanya berdasarkan ID yang kebetulan sama. Mayoritas butir menguji penerapan nilai melalui skenario, bukan hafalan nomor pasal; tautkan aturan hanya ketika relevan dengan fakta soal.
 
 Pemeriksaan pada branch ini menemukan beberapa catatan audit dari versi/branch sebelumnya sudah tidak cocok dengan isi butir yang kini memakai ID yang sama. Rujukan lama tidak boleh dianggap berlaku tanpa memeriksa teks soal aktif. Daftar rekonsiliasi disajikan pada bagian 4.
 
@@ -126,3 +126,8 @@ Matriks ini mengikat tema pada teks aktif di `question-bank/batch-02.js` (30 ark
 9. **TWK-030:** gunakan UU ASN sebagai kerangka netralitas. Detail larangan/sanksi politik praktis harus cocok dengan aturan pemilu/pilkada yang berlaku, bukan diturunkan hanya dari slogan netralitas.
 
 Pemetaan 30 arketipe ini memperluas **cakupan tautan dan arahan pemeriksaan**, tetapi belum menyatakan seluruh 300 butir dan 1.500 opsi telah disahkan secara hukum. Setiap variasi tetap harus ditelaah berdasarkan stem, opsi, kunci, konteks faktual, serta tanggal/versi aturan pada saat digunakan.
+
+
+## 9. Rujukan untuk bank kanonis website
+
+Untuk bank yang benar-benar dikonversi dan dipakai website, gunakan dokumen terpisah: [Matriks Rujukan TWK — Sumber Kanonis v3 Website](CANONICAL_V3_TWK_SOURCE_MATRIX.md). Matriks ini mengikuti 300 TWK pada `data/BelajarSKD_QuestionBank_v3_draft.json`; jangan memakai tabel pada dokumen ini sebagai pemetaan hukum bank kanonis.
