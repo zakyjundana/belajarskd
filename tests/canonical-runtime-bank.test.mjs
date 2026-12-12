@@ -86,7 +86,7 @@ test("the revised TWK correlation distractor has only one intended correct answe
 test("all 240 canonical TWK Set 01–08 items have five mapped explanations in compact data", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 180);
+  assert.equal(canonical.length, 240);
   for (const question of canonical) {
     const item = compact.items.find((candidate) => candidate.id === question.id);
     assert.ok(item, question.id);
