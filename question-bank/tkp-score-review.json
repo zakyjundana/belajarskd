@@ -1,7 +1,7 @@
 {
   "audit_date": "2026-12-12",
   "status": "all_45_archetypes_editorially_calibrated",
-  "note": "All 45 TKP archetypes (19 high-priority and 26 medium-priority) are covered across 10 contextual variants each, with five A–E score rationales per question. This is an internal editorial rubric, not an official BKN per-option key or independent expert certification. A further independent review remains required.",
+  "note": "All 45 TKP archetypes (19 high-priority and 26 medium-priority) are internally editorially calibrated across 450 contextual variants. A–E rationales are internal; external independent review remains pending. This is not an official BKN per-option key.",
   "items": [
     {
       "question_id": "SKD26-SET01-TKP-003",
@@ -453,5 +453,14 @@
       "calibrated_question_count": 10,
       "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
     }
-  ]
+  ],
+  "independent_review": {
+    "status": "pending_external_review",
+    "reviewer_count_required": 2,
+    "reviewed_question_count": 0,
+    "reviewed_archetype_count": 0,
+    "blind_packet": "question-bank/tkp-independent-review-packet.json",
+    "response_template": "question-bank/tkp-independent-review-response-template.csv",
+    "note": "No external reviewer has submitted a scored assessment. The internal score mapping is not independent certification and is not an official BKN key."
+  }
 }
