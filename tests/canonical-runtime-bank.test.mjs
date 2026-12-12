@@ -31,9 +31,9 @@ test("the compact converter preserves each canonical TKP score against the sorte
 });
 
 test("runtime objective explanation coverage measures only notes that survive the app's exact-match import", () => {
-  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 240);
-  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 333);
-  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 247);
+  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 270);
+  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 363);
+  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 217);
   assert.equal(report.retainedAlternativeObjectiveExplanations, 93);
 });
 
@@ -52,10 +52,10 @@ test("compact omissions are the separate TIU generator-path items, not missing T
   ));
 });
 
-test("canonical TWK sets 01–08 carry five item-specific explanations in the compact bank", () => {
+test("canonical TWK sets 01–09 carry five item-specific explanations in the compact bank", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 240);
+  assert.equal(canonical.length, 270);
   for (const question of canonical) {
     assert.deepEqual(Object.keys(question.option_explanations).sort(), ["A","B","C","D","E"]);
     assert.match(question.option_explanations[question.answer], /^Tepat/);
@@ -83,7 +83,7 @@ test("the revised TWK correlation distractor has only one intended correct answe
   assert.match(question.option_explanations.E, /mencampur dua penghubung/);
 });
 
-test("all 240 canonical TWK Set 01–08 items have five mapped explanations in compact data", () => {
+test("all 270 canonical TWK Set 01–09 items have five mapped explanations in compact data", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
   assert.equal(canonical.length, 240);
@@ -187,4 +187,24 @@ test("Set 08 HR law and environmental investment questions retain lawful alterna
   const overseas = questions.get("SKD26-SET08-TWK-018");
   assert.equal(overseas.answer, "A");
   assert.match(overseas.option_explanations.A, /penerjemah/);
+});
+
+test("Set 09 definitions keep the third Sumpah Pemuda pledge and government-service roles distinct", () => {
+  const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
+  const pledge = questions.get("SKD26-SET09-TWK-015");
+  assert.equal(pledge.answer, "A");
+  assert.match(pledge.option_explanations.A, /bahasa persatuan, bahasa Indonesia/);
+  const ombudsman = questions.get("SKD26-SET09-TWK-019");
+  assert.equal(ombudsman.answer, "C");
+  assert.match(ombudsman.option_explanations.C, /Ombudsman Republik Indonesia/);
+});
+
+test("Set 09 bribery and gratuity scenarios include distinct legal treatment", () => {
+  const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
+  const bribery = questions.get("SKD26-SET09-TWK-020");
+  assert.match(bribery.question, /melanggar urutan pelayanan/);
+  assert.equal(bribery.answer, "A");
+  const parcel = questions.get("SKD26-SET09-TWK-024");
+  assert.equal(parcel.answer, "E");
+  assert.match(parcel.explanation, /30 hari kerja/);
 });
