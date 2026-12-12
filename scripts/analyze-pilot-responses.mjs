@@ -65,6 +65,18 @@ function loadQuestionBanks(root = process.cwd()) {
     const source = readFileSync(resolve(root, file), "utf8");
     vm.runInNewContext(source, context, { filename: file });
     const bank = context.window[globalName];
+    if (bank?.questions && globalName === "SKD_BATCH_02") {
+      // Apply the same TKP calibration layers as the website before reading pilot scores.
+      const sidecars = [
+        "question-bank/batch-02-editorial-explanations.js",
+        "question-bank/batch-02-tkp-calibration.js",
+        "question-bank/batch-02-tkp-calibration-rest.js"
+      ];
+      for (const sidecar of sidecars) {
+        const sidecarSource = readFileSync(resolve(root, sidecar), "utf8");
+        vm.runInNewContext(sidecarSource, context, { filename: sidecar });
+      }
+    }
     if (bank?.questions) questions.push(...bank.questions);
   }
   const registry = new Map();
@@ -76,6 +88,7 @@ function loadQuestionBanks(root = process.cwd()) {
       id: q.id, subtest, topic: q.topic || "", options: q.o,
       keyIndex: Number.isInteger(q.a) ? q.a : null,
       scores: Array.isArray(q.scores) ? q.scores.map(Number) : (q.tkp ? [5, 4, 3, 2, 1] : null),
+      scoreRationales: q.score_rationales || null,
       difficultyLabel: q.difficulty || null
     });
   }
