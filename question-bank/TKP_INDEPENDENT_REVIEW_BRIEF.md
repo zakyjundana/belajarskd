@@ -1,53 +1,53 @@
 # Permintaan Pemeriksaan Independen — Rubrik TKP Belajar SKD
 
-**Tujuan:** meminta reviewer/panel independen menilai kewajaran skor A–E pada 45 arketipe TKP (450 variasi konteks) dalam bank latihan orisinal Belajar SKD.
+**Tujuan:** meminta reviewer/panel independen menilai 450 soal TKP yang benar-benar menjadi sumber bank website Belajar SKD v3, mencakup 45 kelompok topik/ID × 10 variasi konteks.
 
 ## Status yang perlu diketahui
 
-- Bank berisi 45 arketipe dengan 10 variasi konteks per arketipe.
+- Sumber kanonis: `data/BelajarSKD_QuestionBank_v3_draft.json`, versi 3.0.0-draft.
+- Paket blind review dan template respons baru dibuat langsung dari 450 soal TKP pada sumber kanonis tersebut. Paket sebelumnya berasal dari bank editorial alternatif dan tidak boleh dipakai untuk menilai bank website.
 - Belum ada reviewer independen yang menyelesaikan atau menandatangani penilaian.
-- Skor A–E yang digunakan tim penyusun adalah rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.
-- Rujukan kerangka kompetensi: [KepmenPANRB Nomor 674 Tahun 2026](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf), Lampiran I dan II bagian TKP (domain dan rentang skor 1–5).
-- KepmenPANRB menetapkan kerangka kompetensi dan rentang skor TKP; keputusan tersebut tidak memuat skor resmi per opsi untuk soal latihan orisinal ini.
+- Skor A–E yang digunakan penyusun adalah rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.
+- Rujukan kerangka kompetensi: [KepmenPANRB Nomor 674 Tahun 2026](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf), Lampiran I dan II bagian TKP. Keputusan tersebut menetapkan domain kompetensi dan rentang skor 1–5, bukan skor resmi per opsi untuk soal latihan orisinal ini.
 
 ## Ronde 1 — penilaian independen tanpa melihat skor internal
 
-Untuk menjaga independensi penilaian:
+Sebelum penilaian dikunci, reviewer hanya menerima dua berkas:
+1. [Paket blind review 450 soal kanonis v3 (JSON)](./tkp-independent-review-packet.json)
+2. [Template respons 450 soal kanonis v3 (CSV)](./tkp-independent-review-response-template.csv)
 
-1. Buka **hanya** dua berkas berikut sebelum menyelesaikan penilaian:
-   - [Paket blind review 450 soal (JSON)](./tkp-independent-review-packet.json)
-   - [Template respons 450 soal (CSV)](./tkp-independent-review-response-template.csv)
-2. Jangan membuka bank sumber, sidecar kalibrasi, manifest review, atau dokumen audit internal sampai penilaian mandiri dikembalikan.
-3. Opsi A–E dalam paket telah diacak secara deterministik per soal. Urutan tersebut berbeda dari urutan internal pada source bank dan tidak mengungkap skor sebelumnya.
-4. Berikan skor 1–5 untuk setiap opsi, disertai alasan singkat. Gunakan teks opsi sebagai acuan, bukan indeks atau urutan pada source bank.
-5. Periksa seluruh 10 variasi untuk setiap arketipe. Jangan memaksakan tangga skor identik jika perubahan konteks mengubah kualitas tindakan.
-6. Tandai ambiguitas, dua opsi yang sama-sama kuat, respons tidak realistis, risiko bias, dan masalah hukum/privasi/keselamatan.
-7. Beri keputusan per soal: **accept**, **revise**, atau **hold**. Catat kualifikasi profesional reviewer secukupnya.
+Jangan membuka sumber JSON kanonis, `data/bank.json`, `question-bank/batch-02.js`, sidecar kalibrasi, manifest review, atau audit konflik skor sampai penilaian mandiri dikembalikan. Jangan menyampaikan angka skor lama atau arahan review internal.
+
+Opsi dalam paket diacak secara deterministik per soal. Paket memuat prompt dan teks opsi yang persis sama dengan sumber kanonis, tetapi tidak memuat skor, kunci, pembahasan, tingkat kesulitan atau prioritas internal. Pemetaan kembali dilakukan berdasarkan teks opsi, bukan huruf tampilan.
+
+### Instruksi reviewer
+
+- Beri skor 1–5 untuk setiap opsi dan tulis alasan singkat yang merujuk perilaku pada opsi.
+- Nilai setiap soal berdasarkan konteksnya; jangan memaksakan semua skor 1–5 harus muncul tepat satu kali.
+- Periksa seluruh 10 variasi dalam setiap kelompok. Kesamaan tema tidak berarti konteks atau dampak tiap tindakan sama.
+- Tandai ambiguitas, dua opsi sama-sama kuat, tindakan tidak realistis, risiko bias, keselamatan, privasi, aturan dan kewenangan.
+- Isi `preferred_option`, `decision` (accept/revise/hold), komentar dan kualifikasi reviewer pada CSV.
+- Ungkap konflik kepentingan sebelum review.
 
 ### Fokus penilaian
 
-- Efektivitas dan ketepatan tindakan terhadap masalah yang ditanyakan.
-- Etika, integritas, kepatuhan pada aturan, serta kewenangan pelaksana.
-- Keselamatan pihak terdampak dan proporsionalitas tindakan.
-- Kualitas pembeda antara opsi yang nilainya berdekatan (terutama 4 vs 5 dan 2 vs 3).
-- Ketiadaan bias terhadap identitas, keyakinan, asal daerah, gender, kondisi sosial, atau pendapat damai.
-- Konsistensi penerapan penilaian pada 10 variasi konteks tanpa mengabaikan fakta spesifik tiap skenario.
+Efektivitas tindakan, relevansi kompetensi, kewenangan, kepatuhan, etika, keselamatan, hak warga, perlakuan setara, akuntabilitas, dan perbedaan mutu antaropsi yang berdekatan. Reviewer tidak boleh menjadikan urutan opsi atau skor internal sebagai petunjuk.
 
-## Kriteria khusus domain Anti Radikalisme
+## Batasan independensi
 
-Nilai penolakan terhadap kekerasan/pemaksaan, perlindungan keselamatan, pemeriksaan fakta, penghormatan perbedaan, dan penggunaan jalur yang berwenang. Kritik kebijakan, aksi damai, perbedaan pendapat, agama, etnis, pakaian, atau identitas pribadi bukan indikator otomatis radikalisme. Hindari memberi nilai rendah hanya karena seseorang menyampaikan kritik damai.
-
-## Batasan akses dan independensi
-
-Repositori ini bersifat publik sehingga berkas kalibrasi internal secara teknis tetap dapat ditemukan melalui penelusuran repositori. Agar penilaian awal tetap independen, kirimkan dua berkas blind di atas secara langsung dan minta reviewer tidak membuka berkas lain sampai hasil penilaian diserahkan. Blind review ini bersifat prosedural, bukan pembatasan akses teknis.
+Repositori bersifat publik; file internal secara teknis dapat diakses melalui penelusuran. Blind review ini prosedural, bukan pembatasan akses teknis. Kirimkan hanya dua berkas blind di atas secara langsung dan minta reviewer tidak mencari sumber lain sebelum menyerahkan hasil.
 
 ## Rekonsiliasi setelah ronde 1
 
-Setelah file respons dikembalikan, tim akan:
-- mencocokkan nilai reviewer berdasarkan teks opsi, bukan huruf/urutan lama;
-- membandingkan perbedaan nilai dan alasan antar reviewer;
-- mengidentifikasi soal yang perlu ditulis ulang atau ditahan;
-- baru kemudian membuka rubrik internal untuk analisis selisih;
-- menyimpan keputusan, versi, tanggal, dan kualifikasi reviewer.
+Setelah respons reviewer diterima:
+1. Cocokkan nilai reviewer ke teks opsi kanonis.
+2. Bandingkan skor dan alasan antarreviewer.
+3. Tinjau opsi yang memiliki perbedaan skor besar atau keputusan revise/hold.
+4. Baru setelah penilaian independen dikunci, buka rubrik dan catatan konflik internal.
+5. Catat keputusan, versi, tanggal, kualifikasi reviewer dan alasan setiap revisi.
 
-Jangan mengubah bank Production sebelum hasil penilaian direkonsiliasi, tes dijalankan ulang, dan keputusan rilis dibuat secara terpisah.
+Jangan mengubah bank Production sebelum penilaian independen direkonsiliasi, seluruh tes lulus, dan keputusan rilis dibuat terpisah.
+
+## Disclaimer
+
+Materi ini adalah latihan orisinal Belajar SKD, bukan soal resmi BKN/PANRB. Skor per opsi merupakan rubrik internal dan belum disahkan pemerintah atau reviewer eksternal.
