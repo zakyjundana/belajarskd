@@ -1,0 +1,130 @@
+# Matriks Rujukan TWK — Sumber Kanonis v3 Website
+
+**Tanggal pemeriksaan:** 12 Desember 2026  
+**Sumber kanonis:** data/BelajarSKD_QuestionBank_v3_draft.json  
+**Turunan website:** data/bank.json, dibuat oleh tools/convert_bank.py  
+**Versi/status:** v3.0.0-draft / draft_requires_SME_review  
+**Cakupan:** 300 butir TWK pada 10 set.
+
+> **Batas penggunaan:** Ini peta rujukan untuk bank v3 yang dipakai website. Bukan sertifikasi hukum, validasi kunci 300 soal, pengesahan pemerintah, atau pengganti pemeriksaan setiap stem, opsi, jawaban, dan versi peraturan oleh reviewer kompeten. Bank tetap berstatus draft_requires_SME_review.
+
+## 1. Identifikasi bank yang benar
+
+Urutan pemeriksaan website adalah:
+1. data/BelajarSKD_QuestionBank_v3_draft.json — sumber kanonis 1.100 soal.
+2. tools/convert_bank.py — konverter ke format ringkas.
+3. data/bank.json — hasil konversi yang dimuat website.
+
+Jangan memindahkan penjelasan atau catatan hukum berdasarkan ID saja dari question-bank/batch-02.js. File itu merupakan bank editorial alternatif. Pemeriksaan per 12 Desember 2026 menunjukkan kedua bank berbagi ID, tetapi isi tidak identik: dari 1.100 pasangan ID, hanya 141 stem dan 195 kumpulan teks opsi yang sama persis. ID yang sama bukan bukti tema, skenario, opsi, atau kunci sama.
+
+## 2. Distribusi 300 soal TWK kanonis
+
+Ada 36 label topik pada sumber. Tiga puluh topik berikut muncul masing-masing sekali di Set 01; enam label terakhir berulang pada Set 02–10.
+
+| Label topik sumber | Jumlah |
+|---|---:|
+| Pancasila – Ketuhanan | 1 |
+| Pancasila – Kemanusiaan | 1 |
+| Pancasila – Persatuan Indonesia | 1 |
+| Pancasila – Kerakyatan/Musyawarah | 1 |
+| Pancasila – Keadilan Sosial | 1 |
+| UUD 1945 – Hak dan kewajiban | 1 |
+| UUD 1945 – Persamaan di hadapan hukum | 1 |
+| NKRI – Otonomi daerah | 1 |
+| Bhinneka Tunggal Ika | 1 |
+| Nasionalisme – Kepentingan nasional | 1 |
+| Bela Negara – Partisipasi warga | 1 |
+| Integritas – Konflik kepentingan | 1 |
+| Antikorupsi – Gratifikasi | 1 |
+| Akuntabilitas – Pelaporan kinerja | 1 |
+| Bahasa Indonesia – Bahasa negara | 1 |
+| Demokrasi – Partisipasi publik | 1 |
+| Hak berpendapat | 1 |
+| Ketahanan nasional | 1 |
+| Wawasan Nusantara | 1 |
+| Etika digital ASN | 1 |
+| Pelayanan publik – Non-diskriminasi | 1 |
+| Profesionalisme – Kompetensi | 1 |
+| Kolaborasi – Kepentingan umum | 1 |
+| Anti-radikalisme – Penolakan kekerasan | 1 |
+| Keadilan – Kelompok rentan | 1 |
+| Konstitusi – Pembatasan hak | 1 |
+| Pemerintahan bersih – Transparansi | 1 |
+| Lingkungan hidup – Tanggung jawab warga | 1 |
+| Kebijakan publik – Berbasis bukti | 1 |
+| Etika jabatan – Netralitas | 1 |
+| Empat Konsensus Dasar Negara | 54 |
+| Bahasa Indonesia – Kata baku | 18 |
+| Bahasa Indonesia – Kaidah EYD | 36 |
+| Nasionalisme | 54 |
+| Integritas | 54 |
+| Bela Negara | 54 |
+| **Total** | **300** |
+
+Label yang sama tidak berarti seluruh butir menguji satu fakta hukum yang sama. Periksa stem dan opsi per item.
+
+## 3. Rujukan primer untuk 30 tema Set 01
+
+| ID aktif | Tema/konteks pada soal kanonis | Rujukan resmi yang relevan | Batas klaim / arahan editorial |
+|---|---|---|---|
+| SKD26-SET01-TWK-001 | Pancasila – Ketuhanan; agenda hari besar warga lintas agama | [UUD 1945 Pasal 28E(1) dan 29(2)](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf) | Tekankan kebebasan memeluk agama dan beribadat serta larangan pemaksaan. Jangan menyimpulkan seluruh kegiatan bersama harus memiliki bentuk ibadah identik. |
+| SKD26-SET01-TWK-002 | Pancasila – Kemanusiaan; pemohon lanjut usia kesulitan memahami formulir digital | [UU 25/2009 Pasal 4 huruf j](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf) | Mengatur asas fasilitas/perlakuan khusus bagi kelompok rentan. Jangan otomatis menganggap usia lanjut sama dengan status disabilitas. UU 8/2016 hanya relevan bila fakta soal menyebut disabilitas: [JDIH BPK](https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016). |
+| SKD26-SET01-TWK-003 | Persatuan Indonesia; alokasi porsi tampil komunitas pada festival budaya | [Pembukaan dan Pasal 1(1) UUD 1945](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf) | Nilai persatuan dan kesetaraan; jangan menyamakan persatuan dengan penyeragaman atau penghapusan identitas daerah. |
+| SKD26-SET01-TWK-004 | Kerakyatan/Musyawarah; musyawarah tidak mencapai mufakat | [UUD 1945 Pasal 1(2)](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf) | Keputusan mengikuti mekanisme yang berlaku. Voting sesuai tata tertib dapat relevan setelah musyawarah; jangan mengklaim semua keputusan wajib mufakat mutlak. |
+| SKD26-SET01-TWK-005 | Keadilan Sosial; anggaran pelatihan terbatas dan kebutuhan pendaftar berbeda | [UUD 1945 Pasal 33 dan 34](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf) | Keadilan tidak selalu pembagian sama rata. Kriteria harus terbuka dan relevan dengan kebutuhan dan tujuan program. |
+| SKD26-SET01-TWK-006 | Hak/kewajiban; warga menolak mengisi formulir yang menjadi syarat sah layanan | [UUD 1945 Pasal 27(1) dan 28J](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 25/2009 Pasal 4 huruf d](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf) | Jelaskan dasar persyaratan dan bantu warga memenuhinya. Prosedur tidak membenarkan penolakan sewenang-wenang atau pengisian data tanpa persetujuan. |
+| SKD26-SET01-TWK-007 | Persamaan di hadapan hukum; pejabat meminta kerabat didahulukan | [UUD 1945 Pasal 27(1) dan 28D(1)](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf) | Kerabat tidak boleh diistimewakan atau dirugikan dengan pemeriksaan lebih ketat/penolakan tanpa alasan objektif. |
+| SKD26-SET01-TWK-008 | Otonomi daerah; inovasi perizinan sesuai kondisi lokal | [UUD 1945 Pasal 18, 18A, 18B](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 23/2014](https://peraturan.bpk.go.id/Details/38685/uu-no-23-tahun-2014) beserta perubahan | Periksa pembagian kewenangan, norma, standar, prosedur dan kriteria nasional. UU 23/2014 telah berubah; jangan gunakan naskah awal seolah belum diubah. |
+| SKD26-SET01-TWK-009 | Bhinneka Tunggal Ika; kelompok kerja dengan bahasa ibu beragam | [UUD 1945 Pasal 28I(2), 36 dan 36A](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 24/2009 Pasal 33](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009) | Hormati identitas dan gunakan Bahasa Indonesia dalam komunikasi resmi yang diwajibkan. Jangan menyatakan bahasa daerah harus ditinggalkan pada semua konteks. |
+| SKD26-SET01-TWK-010 | Nasionalisme; pengadaan membandingkan produk domestik dan impor dengan spesifikasi setara | [Perpres 46/2025 Pasal 66](https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025) | PDN memiliki syarat dan mekanisme pengadaan. Jangan menyatakan pemerintah wajib menerima harga berapa pun atau mengabaikan mutu/harga wajar. |
+| SKD26-SET01-TWK-011 | Bela Negara; informasi bencana belum terverifikasi memicu kepanikan | [UUD 1945 Pasal 27(3) dan 30(1)](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 24/2007](https://peraturan.bpk.go.id/Details/39901/uu-no-24-tahun-2007); [UU 23/2019](https://peraturan.bpk.go.id/Details/123685/uu-no-23-tahun-2019) | Pisahkan kontribusi warga dari fungsi aparat/kewenangan penanggulangan bencana. Tekankan verifikasi, klarifikasi, koordinasi dan keselamatan. |
+| SKD26-SET01-TWK-012 | Konflik kepentingan; pegawai menilai proposal hibah kerabat dekat | [UU 30/2014](https://peraturan.bpk.go.id/Details/38695/uu-no-30-tahun-2014); [UU 20/2023](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023) | Periksa kewajiban mengungkap dan mengelola konflik sesuai ketentuan. Hubungan keluarga saja bukan bukti tindak pidana atau pelanggaran otomatis. |
+| SKD26-SET01-TWK-013 | Gratifikasi; parsel ke rumah petugas setelah izin terbit dan tidak dapat dikembalikan | [UU 31/1999 jo. UU 20/2001 Pasal 12B–12C](https://peraturan.bpk.go.id/Download/33263/UU%20Nomor%2020%20Tahun%202001.pdf); [PerKPK 1/2026](https://jdih.kpk.go.id/produk-hukum/80125) | Pemberian terkait jabatan perlu ditangani melalui mekanisme pelaporan. Jangan menyatakan semua hadiah otomatis tindak pidana tanpa menilai konteks, pengecualian dan mekanisme yang berlaku. |
+| SKD26-SET01-TWK-014 | Akuntabilitas kinerja; capaian program 70% dari target tahunan | [Perpres 29/2014 tentang SAKIP](https://peraturan.bpk.go.id/Details/41515/perpres-no-29-tahun-2014) | Laporkan capaian sebenarnya, bukti, penyebab dan tindak lanjut. Jangan mengubah angka atau indikator. |
+| SKD26-SET01-TWK-015 | Bahasa negara; kaidah ejaan pada surat dinas | [UU 24/2009 Pasal 25–28](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009); [EYD V — Badan Bahasa](https://ejaan.kemendikdasmen.go.id/) | Untuk soal ejaan verifikasi bentuk kata, kapitalisasi, tanda baca dan tanggal di pedoman resmi; pisahkan kaidah dari preferensi gaya. |
+| SKD26-SET01-TWK-016 | Partisipasi publik; perubahan rute angkutan umum | [UU 25/2009](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf); [UU 22/2009](https://peraturan.bpk.go.id/Details/38654/uu-no-22-tahun-2009) | Konsultasi perlu informasi dan ruang masukan sebelum keputusan sesuai kewenangan. Konsultasi tidak berarti hak veto bagi satu kelompok. |
+| SKD26-SET01-TWK-017 | Hak berpendapat; warga mengkritik antrean layanan di media sosial | [UUD 1945 Pasal 28E(3), 28F dan 28J](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 9/1998](https://peraturan.bpk.go.id/Details/45359/uu-no-9-tahun-1998) | Kritik damai bukan otomatis ancaman, radikalisme atau pelanggaran. Respons instansi harus faktual dan menjaga privasi. |
+| SKD26-SET01-TWK-018 | Ketahanan pangan; gangguan pasokan beras karena jalur distribusi terputus | [UU 18/2012 tentang Pangan](https://peraturan.bpk.go.id/Details/39100/uu-no-18-tahun-2012) | Peraturan pangan mengalami perubahan, termasuk UU 6/2023 dan pencabutan sebagian ketentuan oleh UU 1/2023. Untuk klaim pasal, periksa naskah konsolidasi dan kewenangan sektoral. |
+| SKD26-SET01-TWK-019 | Wawasan Nusantara; penduduk pulau kecil sulit menjangkau rumah sakit rujukan | [UUD 1945 Pasal 25A](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 17/2008 tentang Pelayaran](https://peraturan.bpk.go.id/Details/39060/uu-no-17-tahun-2008) bila soal membahas angkutan laut | Laut menghubungkan wilayah negara kepulauan. UU Pelayaran telah diubah, termasuk UU 66/2024; jangan dipakai bila skenario bukan tentang pelayaran. |
+| SKD26-SET01-TWK-020 | Etika digital ASN; dokumen dengan data pribadi warga tersebar di grup publik | [UU 27/2022 tentang PDP](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022); [UU 20/2023 tentang ASN](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023) | Jangan menyebarkan ulang data. Insiden dilaporkan melalui kanal keamanan dan kewenangan pengendali data. |
+| SKD26-SET01-TWK-021 | Pelayanan publik non-diskriminatif; dua pemohon dengan syarat identik dan status sosial berbeda | [UU 25/2009 Pasal 4 huruf g](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf) | Terapkan persamaan perlakuan/tidak diskriminatif. Status sosial bukan dasar keistimewaan atau perlakuan merugikan. |
+| SKD26-SET01-TWK-022 | Profesionalisme/kompetensi; pegawai mengoperasikan aplikasi keuangan baru | [UU 20/2023 tentang ASN](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023) | Gunakan nilai dasar ASN terkait kompetensi dan pembelajaran. Jangan menerapkan sanksi disiplin PNS otomatis kepada PPPK/non-ASN. |
+| SKD26-SET01-TWK-023 | Kolaborasi; dua unit membutuhkan satu kendaraan lapangan | [UU 20/2023 tentang ASN](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023) untuk nilai kolaboratif/orientasi pelayanan | Ini terutama soal koordinasi dan prioritas kebutuhan publik. Jangan mengklaim ada formula hukum universal untuk jadwal kendaraan; penggunaan aset mengikuti aturan internal yang sah. |
+| SKD26-SET01-TWK-024 | Anti-radikalisme; unggahan ajakan menyerang kelompok tertentu | [UUD 1945 Pasal 28E(3) dan 28J](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 9/1998](https://peraturan.bpk.go.id/Details/45359/uu-no-9-tahun-1998) untuk pembedaan pendapat damai | Bedakan ancaman/ajakan kekerasan dari kritik dan pendapat damai. Jangan profiling berdasarkan agama, etnis, pakaian, identitas atau kritik politik. Tangani ancaman konkret melalui pihak berwenang, bukan main hakim sendiri. |
+| SKD26-SET01-TWK-025 | Kelompok rentan; pendaftaran bantuan hanya melalui aplikasi, sedangkan lansia tidak punya ponsel pintar | [UU 25/2009 Pasal 4 huruf j](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf); [UUD 1945 Pasal 28H(2)](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf) | Sediakan akses layak tanpa menghapus verifikasi. Jangan menyamakan lansia dengan penyandang disabilitas otomatis. |
+| SKD26-SET01-TWK-026 | Pembatasan hak; penutupan zona bahaya pasca-erupsi | [UUD 1945 Pasal 28J(2)](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 24/2007](https://peraturan.bpk.go.id/Details/39901/uu-no-24-tahun-2007); [PP 21/2008](https://peraturan.bpk.go.id/Details/4833/pp-no-21-tahun-2008) | Periksa dasar hukum, tujuan keselamatan, kewenangan, zona, durasi dan evaluasi. “Proporsional” adalah ukuran analisis editorial, bukan kutipan verbatim Pasal 28J. |
+| SKD26-SET01-TWK-027 | Transparansi; dokumen realisasi anggaran memuat nama dan NIK penerima | [UU 14/2008 Pasal 2 dan 17](https://peraturan.bpk.go.id/Details/39047/uu-no-14-tahun-2008) | Buka informasi yang dapat dibuka dan lindungi data yang dikecualikan; gunakan uji konsekuensi. Jangan menganggap semua rincian anggaran rahasia atau semua data pribadi terbuka. |
+| SKD26-SET01-TWK-028 | Lingkungan; proyek jalan melintasi kawasan lindung/sumber air | [UU 32/2009](https://peraturan.bpk.go.id/Details/38771/uu-no-32-tahun-2009) sebagaimana diubah antara lain oleh [UU 6/2023](https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023) | Periksa status kawasan, persetujuan lingkungan, AMDAL/UKL-UPL, partisipasi dan kewenangan. Jangan menyimpulkan semua proyek sekitar kawasan lindung otomatis dilarang tanpa pemeriksaan fakta. |
+| SKD26-SET01-TWK-029 | Kebijakan berbasis bukti; dua laporan resmi berbeda jumlah penerima bantuan | [UU 30/2014 tentang Administrasi Pemerintahan](https://peraturan.bpk.go.id/Details/38695/uu-no-30-tahun-2014) | Periksa definisi, periode, metode, cakupan, sumber dan konsistensi. Angka terbesar atau laporan terbaru tidak otomatis benar. |
+| SKD26-SET01-TWK-030 | Netralitas ASN; atasan meminta pegawai mengajak warga memilih calon saat pelayanan | [UU 20/2023 Pasal 9(2) dan 24(1)(d)](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023); [PP 94/2021](https://peraturan.bpk.go.id/Details/177031/pp-no-94-tahun-2021) untuk disiplin PNS | ASN wajib menjaga netralitas dan tidak menggunakan layanan/jabatan bagi kepentingan politik. PP 94/2021 khusus PNS; detail larangan kampanye dan sanksi harus dicocokkan dengan aturan pemilu/pilkada yang berlaku. |
+
+## 4. Enam kelompok tema berulang Set 02–10
+
+| Label topik | Jumlah | Sumber resmi untuk pengayaan | Batas pemeriksaan |
+|---|---:|---|---|
+| Empat Konsensus Dasar Negara | 54 | [UUD 1945](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [Putusan MK 100/PUU-XI/2013 — JDIH MPR](https://jdih.mpr.go.id/dokumen/view?id=411) | Bedakan kedudukan: Pancasila sebagai dasar/ideologi; UUD 1945 sebagai konstitusi; NKRI sebagai bentuk negara; Bhinneka Tunggal Ika sebagai semboyan. Jangan menyetarakan kedudukan hukum keempatnya. Putusan menjelaskan penggunaan “empat pilar” sebagai metode sosialisasi tidak berarti kedudukan hukumnya sama. |
+| Bahasa Indonesia – Kata baku | 18 | [KBBI VI Daring — Badan Bahasa](https://kbbi.kemendikdasmen.go.id/Beranda/Index) | Gunakan entri/makna yang berlaku pada saat soal diperiksa. KBBI dimutakhirkan dua kali setahun; jangan mengunci jawaban berdasarkan ingatan atau sumber sekunder. |
+| Bahasa Indonesia – Kaidah EYD | 36 | [EYD Edisi V — Badan Bahasa](https://ejaan.kemendikdasmen.go.id/) | Gunakan pedoman resmi tentang ejaan, kapitalisasi, imbuhan/kata depan, tanda baca dan unsur serapan. Pisahkan kaidah dari preferensi gaya. |
+| Nasionalisme | 54 | [Pembukaan UUD 1945](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 24/2009](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009) bila terkait simbol/bahasa; [UU 23/2019](https://peraturan.bpk.go.id/Details/123685/uu-no-23-tahun-2019) bila terkait bela negara | Pilih rujukan menurut fakta. Jangan menyamakan nasionalisme dengan penolakan membabi buta terhadap kerja sama luar negeri atau budaya daerah. |
+| Integritas | 54 | [UU 20/2023](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023); [UU 30/2014](https://peraturan.bpk.go.id/Details/38695/uu-no-30-tahun-2014); [PP 94/2021](https://peraturan.bpk.go.id/Details/177031/pp-no-94-tahun-2021) untuk PNS | Pilih aturan menurut konteks: konflik kepentingan, akuntabilitas, etika atau disiplin. PP 94/2021 tidak boleh digeneralisasi untuk semua pegawai. |
+| Bela Negara | 54 | [UUD 1945 Pasal 27(3), 30(1)](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf); [UU 23/2019](https://peraturan.bpk.go.id/Details/123685/uu-no-23-tahun-2019); [UU 24/2007](https://peraturan.bpk.go.id/Details/39901/uu-no-24-tahun-2007) untuk kesiapsiagaan | Kontribusi dilakukan sesuai kapasitas, hukum dan keselamatan. Jangan mengarahkan peserta bertindak sebagai aparat, melakukan konfrontasi atau menyebarkan informasi belum terverifikasi. |
+
+## 5. Referensi resmi lintas tema
+
+- [UUD 1945 — satu naskah, JDIH BPK](https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf)
+- [UU 20/2023 tentang ASN — JDIH BPK](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023)
+- [UU 25/2009 tentang Pelayanan Publik — JDIH BPK](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf)
+- [UU 27/2022 tentang Pelindungan Data Pribadi — JDIH BPK](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022)
+- [UU 14/2008 tentang Keterbukaan Informasi Publik — JDIH BPK](https://peraturan.bpk.go.id/Details/39047/uu-no-14-tahun-2008)
+- [UU 30/2014 tentang Administrasi Pemerintahan — JDIH BPK](https://peraturan.bpk.go.id/Details/38695/uu-no-30-tahun-2014)
+- [UU 32/2009 tentang PPLH — JDIH BPK](https://peraturan.bpk.go.id/Details/38771/uu-no-32-tahun-2009)
+- [UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara — JDIH BPK](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009)
+- [KepmenPANRB 674/2026 — JDIH PANRB](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf) untuk kerangka seleksi/SKD, bukan untuk menyebut soal orisinal ini sebagai soal pemerintah.
+
+## 6. Batas validasi dan versi
+
+1. Matriks mengikuti sumber kanonis v3 per 12 Desember 2026, bukan bank alternatif question-bank/batch-02.js.
+2. Perubahan pada sumber JSON harus memicu pembacaan ulang ID, stem, opsi, jawaban, dan rujukan.
+3. Untuk pasal, tanggal, tenggat atau kewenangan, periksa naskah peraturan terkini dan perubahannya pada tanggal penggunaan.
+4. Peta sumber bukan audit substansi penuh. Reviewer tetap perlu memastikan satu opsi paling tepat, distraktor tidak ambigu, alasan sesuai setiap variasi, serta tidak ada klaim terlalu absolut.
+5. Belajar SKD adalah materi latihan independen; tidak diterbitkan, disahkan atau didukung BKN/PANRB. Ketentuan seleksi peserta harus dirujuk ke pengumuman dan peraturan resmi pemerintah terbaru.
