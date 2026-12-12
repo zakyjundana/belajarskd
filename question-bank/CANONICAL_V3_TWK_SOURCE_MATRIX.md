@@ -125,6 +125,10 @@ Label yang sama tidak berarti seluruh butir menguji satu fakta hukum yang sama. 
 
 Opsi A sebelumnya mencantumkan “Senin, 12 Januari 2027”. Hari yang benar untuk tanggal 12 Januari 2027 adalah **Selasa**. Opsi A dan penjelasan terkait telah dikoreksi pada sumber kanonis v3. Pemeriksaan ini merupakan koreksi fakta kalender, bukan perubahan kaidah EYD.
 
+### Pembaruan pemeriksaan 12 Desember 2026
+
+Catatan A–E per opsi telah ditambahkan ke soal TWK kanonis Set 01–08 (240 dari 300 butir TWK). Ini adalah pembaruan editorial pada sumber v3, bukan validasi ahli independen. Tetap periksa ulang setiap alasan terhadap redaksi dan versi peraturan yang berlaku.
+
 ## 6. Batas validasi dan versi
 
 1. Matriks mengikuti sumber kanonis v3 per 12 Desember 2026, bukan bank alternatif question-bank/batch-02.js.
