@@ -1459,7 +1459,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: angka 25 melanjutkan urutan. Setiap suku bertambah 4. Setelah 21, suku berikutnya adalah 21 + 4 = 25.",
+            "B": "Tidak tepat: angka 20 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 21, suku berikutnya adalah 21 + 4 = 25. Nilai yang sesuai adalah 25.",
+            "C": "Tidak tepat: angka 38 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 21, suku berikutnya adalah 21 + 4 = 25. Nilai yang sesuai adalah 25.",
+            "D": "Tidak tepat: angka 32 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 21, suku berikutnya adalah 21 + 4 = 25. Nilai yang sesuai adalah 25.",
+            "E": "Tidak tepat: angka 13 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 21, suku berikutnya adalah 21 + 4 = 25. Nilai yang sesuai adalah 25."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-002",
@@ -1498,7 +1505,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: angka 128 melanjutkan urutan. Setiap suku dikalikan 2. Suku berikutnya adalah 64 × 2 = 128.",
+            "B": "Tidak tepat: angka 141 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 64 × 2 = 128. Nilai yang sesuai adalah 128.",
+            "C": "Tidak tepat: angka 135 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 64 × 2 = 128. Nilai yang sesuai adalah 128.",
+            "D": "Tidak tepat: angka 116 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 64 × 2 = 128. Nilai yang sesuai adalah 128.",
+            "E": "Tidak tepat: angka 123 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 64 × 2 = 128. Nilai yang sesuai adalah 128."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-003",
@@ -1537,7 +1551,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 22 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Nilai yang sesuai adalah 27.",
+            "B": "Tepat: angka 27 melanjutkan urutan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27.",
+            "C": "Tidak tepat: angka 15 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Nilai yang sesuai adalah 27.",
+            "D": "Tidak tepat: angka 34 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Nilai yang sesuai adalah 27.",
+            "E": "Tidak tepat: angka 40 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Nilai yang sesuai adalah 27."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-004",
@@ -2868,7 +2889,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+            "B": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+            "C": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+            "D": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+            "E": "Tepat: arah ↓ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-033",
@@ -2907,7 +2935,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: kelompok ○○○○○○ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○.",
+            "B": "Tidak tepat: kelompok ●●●● tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Kelompok yang sesuai adalah ○○○○○○.",
+            "C": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Kelompok yang sesuai adalah ○○○○○○.",
+            "D": "Tidak tepat: kelompok ●●●●●● tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Kelompok yang sesuai adalah ○○○○○○.",
+            "E": "Tidak tepat: kelompok ○○○○○ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Kelompok yang sesuai adalah ○○○○○○."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-034",
@@ -2946,7 +2981,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ○○●○ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ●○○○, posisi berikutnya ○●○○. Susunan yang sesuai adalah ○●○○.",
+            "B": "Tidak tepat: susunan ○○○○ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ●○○○, posisi berikutnya ○●○○. Susunan yang sesuai adalah ○●○○.",
+            "C": "Tidak tepat: susunan ○○○● tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ●○○○, posisi berikutnya ○●○○. Susunan yang sesuai adalah ○●○○.",
+            "D": "Tepat: susunan ○●○○ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ●○○○, posisi berikutnya ○●○○.",
+            "E": "Tidak tepat: susunan ●○○○ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ●○○○, posisi berikutnya ○●○○. Susunan yang sesuai adalah ○●○○."
+          }
         },
         {
           "id": "SKD26-SET01-TIU-035",
@@ -2985,7 +3027,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: simbol ○ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○.",
+            "B": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "C": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "D": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "E": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○."
+          }
         },
         {
           "id": "SKD26-SET01-TKP-001",
@@ -6471,7 +6520,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: angka 31 melanjutkan urutan. Setiap suku bertambah 5. Setelah 26, suku berikutnya adalah 26 + 5 = 31.",
+            "B": "Tidak tepat: angka 26 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 26, suku berikutnya adalah 26 + 5 = 31. Nilai yang sesuai adalah 31.",
+            "C": "Tidak tepat: angka 38 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 26, suku berikutnya adalah 26 + 5 = 31. Nilai yang sesuai adalah 31.",
+            "D": "Tidak tepat: angka 19 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 26, suku berikutnya adalah 26 + 5 = 31. Nilai yang sesuai adalah 31.",
+            "E": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 26, suku berikutnya adalah 26 + 5 = 31. Nilai yang sesuai adalah 31."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-002",
@@ -6510,7 +6566,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 1228 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 405 × 3 = 1215. Nilai yang sesuai adalah 1215.",
+            "B": "Tepat: angka 1215 melanjutkan urutan. Setiap suku dikalikan 3. Suku berikutnya adalah 405 × 3 = 1215.",
+            "C": "Tidak tepat: angka 1222 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 405 × 3 = 1215. Nilai yang sesuai adalah 1215.",
+            "D": "Tidak tepat: angka 1210 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 405 × 3 = 1215. Nilai yang sesuai adalah 1215.",
+            "E": "Tidak tepat: angka 1203 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 405 × 3 = 1215. Nilai yang sesuai adalah 1215."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-003",
@@ -6549,7 +6612,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 19 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Nilai yang sesuai adalah 31.",
+            "B": "Tepat: angka 31 melanjutkan urutan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31.",
+            "C": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Nilai yang sesuai adalah 31.",
+            "D": "Tidak tepat: angka 26 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Nilai yang sesuai adalah 31.",
+            "E": "Tidak tepat: angka 38 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Nilai yang sesuai adalah 31."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-004",
@@ -7880,7 +7950,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
+            "B": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
+            "C": "Tepat: arah ↙ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙.",
+            "D": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
+            "E": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-033",
@@ -7919,7 +7996,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok ■■■■■■ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Kelompok yang sesuai adalah □□□□□□.",
+            "B": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Kelompok yang sesuai adalah □□□□□□.",
+            "C": "Tidak tepat: kelompok ■■■■ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Kelompok yang sesuai adalah □□□□□□.",
+            "D": "Tidak tepat: kelompok □□□□□ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Kelompok yang sesuai adalah □□□□□□.",
+            "E": "Tepat: kelompok □□□□□□ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-034",
@@ -7958,7 +8042,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ■□□□ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ■□□□, posisi berikutnya □■□□. Susunan yang sesuai adalah □■□□.",
+            "B": "Tidak tepat: susunan □□□□ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ■□□□, posisi berikutnya □■□□. Susunan yang sesuai adalah □■□□.",
+            "C": "Tidak tepat: susunan □□□■ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ■□□□, posisi berikutnya □■□□. Susunan yang sesuai adalah □■□□.",
+            "D": "Tidak tepat: susunan □□■□ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ■□□□, posisi berikutnya □■□□. Susunan yang sesuai adalah □■□□.",
+            "E": "Tepat: susunan □■□□ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ■□□□, posisi berikutnya □■□□."
+          }
         },
         {
           "id": "SKD26-SET02-TIU-035",
@@ -7997,7 +8088,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: simbol ◐ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐.",
+            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "C": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "D": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "E": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐."
+          }
         },
         {
           "id": "SKD26-SET02-TKP-001",
@@ -11528,7 +11626,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: angka 37 melanjutkan urutan. Setiap suku bertambah 6. Setelah 31, suku berikutnya adalah 31 + 6 = 37.",
+            "B": "Tidak tepat: angka 50 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 31, suku berikutnya adalah 31 + 6 = 37. Nilai yang sesuai adalah 37.",
+            "C": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 31, suku berikutnya adalah 31 + 6 = 37. Nilai yang sesuai adalah 37.",
+            "D": "Tidak tepat: angka 32 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 31, suku berikutnya adalah 31 + 6 = 37. Nilai yang sesuai adalah 37.",
+            "E": "Tidak tepat: angka 25 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 31, suku berikutnya adalah 31 + 6 = 37. Nilai yang sesuai adalah 37."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-002",
@@ -11567,7 +11672,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 187 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 96 × 2 = 192. Nilai yang sesuai adalah 192.",
+            "B": "Tidak tepat: angka 180 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 96 × 2 = 192. Nilai yang sesuai adalah 192.",
+            "C": "Tepat: angka 192 melanjutkan urutan. Setiap suku dikalikan 2. Suku berikutnya adalah 96 × 2 = 192.",
+            "D": "Tidak tepat: angka 199 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 96 × 2 = 192. Nilai yang sesuai adalah 192.",
+            "E": "Tidak tepat: angka 205 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 96 × 2 = 192. Nilai yang sesuai adalah 192."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-003",
@@ -11606,7 +11718,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 14 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Nilai yang sesuai adalah 26.",
+            "B": "Tidak tepat: angka 39 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Nilai yang sesuai adalah 26.",
+            "C": "Tidak tepat: angka 21 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Nilai yang sesuai adalah 26.",
+            "D": "Tepat: angka 26 melanjutkan urutan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26.",
+            "E": "Tidak tepat: angka 33 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Nilai yang sesuai adalah 26."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-004",
@@ -12937,7 +13056,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: arah ← meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←.",
+            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+            "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+            "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+            "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-033",
@@ -12976,7 +13102,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok △△△△△ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Kelompok yang sesuai adalah △△△△△△.",
+            "B": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Kelompok yang sesuai adalah △△△△△△.",
+            "C": "Tidak tepat: kelompok ▲▲▲▲ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Kelompok yang sesuai adalah △△△△△△.",
+            "D": "Tepat: kelompok △△△△△△ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △.",
+            "E": "Tidak tepat: kelompok ▲▲▲▲▲▲ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Kelompok yang sesuai adalah △△△△△△."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-034",
@@ -13015,7 +13148,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ▲△△△ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▲△△△, posisi berikutnya △▲△△. Susunan yang sesuai adalah △▲△△.",
+            "B": "Tidak tepat: susunan △△△△ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▲△△△, posisi berikutnya △▲△△. Susunan yang sesuai adalah △▲△△.",
+            "C": "Tepat: susunan △▲△△ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▲△△△, posisi berikutnya △▲△△.",
+            "D": "Tidak tepat: susunan △△▲△ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▲△△△, posisi berikutnya △▲△△. Susunan yang sesuai adalah △▲△△.",
+            "E": "Tidak tepat: susunan △△△▲ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▲△△△, posisi berikutnya △▲△△. Susunan yang sesuai adalah △▲△△."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-035",
@@ -13054,7 +13194,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "C": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "D": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "E": "Tepat: simbol ● melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●."
+          }
         },
         {
           "id": "SKD26-SET03-TKP-001",
@@ -16585,7 +16732,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 56 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 36, suku berikutnya adalah 36 + 7 = 43. Nilai yang sesuai adalah 43.",
+            "B": "Tidak tepat: angka 31 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 36, suku berikutnya adalah 36 + 7 = 43. Nilai yang sesuai adalah 43.",
+            "C": "Tepat: angka 43 melanjutkan urutan. Setiap suku bertambah 7. Setelah 36, suku berikutnya adalah 36 + 7 = 43.",
+            "D": "Tidak tepat: angka 50 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 36, suku berikutnya adalah 36 + 7 = 43. Nilai yang sesuai adalah 43.",
+            "E": "Tidak tepat: angka 38 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 36, suku berikutnya adalah 36 + 7 = 43. Nilai yang sesuai adalah 43."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-002",
@@ -16624,7 +16778,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 493 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 162 × 3 = 486. Nilai yang sesuai adalah 486.",
+            "B": "Tepat: angka 486 melanjutkan urutan. Setiap suku dikalikan 3. Suku berikutnya adalah 162 × 3 = 486.",
+            "C": "Tidak tepat: angka 474 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 162 × 3 = 486. Nilai yang sesuai adalah 486.",
+            "D": "Tidak tepat: angka 481 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 162 × 3 = 486. Nilai yang sesuai adalah 486.",
+            "E": "Tidak tepat: angka 499 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 162 × 3 = 486. Nilai yang sesuai adalah 486."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-003",
@@ -16663,7 +16824,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 37 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Nilai yang sesuai adalah 30.",
+            "B": "Tidak tepat: angka 18 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Nilai yang sesuai adalah 30.",
+            "C": "Tidak tepat: angka 25 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Nilai yang sesuai adalah 30.",
+            "D": "Tepat: angka 30 melanjutkan urutan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30.",
+            "E": "Tidak tepat: angka 43 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Nilai yang sesuai adalah 30."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-004",
@@ -17994,7 +18162,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: arah ↖ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖.",
+            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
+            "C": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
+            "D": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
+            "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-033",
@@ -18033,7 +18208,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Kelompok yang sesuai adalah ◇◇◇◇◇◇.",
+            "B": "Tidak tepat: kelompok ◆◆◆◆ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Kelompok yang sesuai adalah ◇◇◇◇◇◇.",
+            "C": "Tidak tepat: kelompok ◆◆◆◆◆◆ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Kelompok yang sesuai adalah ◇◇◇◇◇◇.",
+            "D": "Tidak tepat: kelompok ◇◇◇◇◇ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Kelompok yang sesuai adalah ◇◇◇◇◇◇.",
+            "E": "Tepat: kelompok ◇◇◇◇◇◇ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-034",
@@ -18072,7 +18254,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ◇◇◇◇ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ◆◇◇◇, posisi berikutnya ◇◆◇◇. Susunan yang sesuai adalah ◇◆◇◇.",
+            "B": "Tidak tepat: susunan ◇◇◆◇ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ◆◇◇◇, posisi berikutnya ◇◆◇◇. Susunan yang sesuai adalah ◇◆◇◇.",
+            "C": "Tidak tepat: susunan ◇◇◇◆ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ◆◇◇◇, posisi berikutnya ◇◆◇◇. Susunan yang sesuai adalah ◇◆◇◇.",
+            "D": "Tepat: susunan ◇◆◇◇ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ◆◇◇◇, posisi berikutnya ◇◆◇◇.",
+            "E": "Tidak tepat: susunan ◆◇◇◇ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ◆◇◇◇, posisi berikutnya ◇◆◇◇. Susunan yang sesuai adalah ◇◆◇◇."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-035",
@@ -18111,7 +18300,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: simbol ◐ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐.",
+            "B": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "C": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "D": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "E": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐."
+          }
         },
         {
           "id": "SKD26-SET04-TKP-001",
@@ -21642,7 +21838,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 56 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 8. Setelah 41, suku berikutnya adalah 41 + 8 = 49. Nilai yang sesuai adalah 49.",
+            "B": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 8. Setelah 41, suku berikutnya adalah 41 + 8 = 49. Nilai yang sesuai adalah 49.",
+            "C": "Tidak tepat: angka 62 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 8. Setelah 41, suku berikutnya adalah 41 + 8 = 49. Nilai yang sesuai adalah 49.",
+            "D": "Tidak tepat: angka 37 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 8. Setelah 41, suku berikutnya adalah 41 + 8 = 49. Nilai yang sesuai adalah 49.",
+            "E": "Tepat: angka 49 melanjutkan urutan. Setiap suku bertambah 8. Setelah 41, suku berikutnya adalah 41 + 8 = 49."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-002",
@@ -21681,7 +21884,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 109 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 48 × 2 = 96. Nilai yang sesuai adalah 96.",
+            "B": "Tidak tepat: angka 91 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 48 × 2 = 96. Nilai yang sesuai adalah 96.",
+            "C": "Tidak tepat: angka 84 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 48 × 2 = 96. Nilai yang sesuai adalah 96.",
+            "D": "Tepat: angka 96 melanjutkan urutan. Setiap suku dikalikan 2. Suku berikutnya adalah 48 × 2 = 96.",
+            "E": "Tidak tepat: angka 103 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 48 × 2 = 96. Nilai yang sesuai adalah 96."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-003",
@@ -21720,7 +21930,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 41 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Nilai yang sesuai adalah 34.",
+            "B": "Tidak tepat: angka 47 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Nilai yang sesuai adalah 34.",
+            "C": "Tepat: angka 34 melanjutkan urutan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34.",
+            "D": "Tidak tepat: angka 22 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Nilai yang sesuai adalah 34.",
+            "E": "Tidak tepat: angka 29 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Nilai yang sesuai adalah 34."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-004",
@@ -23051,7 +23268,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+            "B": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+            "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+            "D": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+            "E": "Tepat: arah ↑ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-033",
@@ -23090,7 +23314,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok ★★★★ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Kelompok yang sesuai adalah ☆☆☆☆☆☆.",
+            "B": "Tepat: kelompok ☆☆☆☆☆☆ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆.",
+            "C": "Tidak tepat: kelompok ★★★★★★ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Kelompok yang sesuai adalah ☆☆☆☆☆☆.",
+            "D": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Kelompok yang sesuai adalah ☆☆☆☆☆☆.",
+            "E": "Tidak tepat: kelompok ☆☆☆☆☆ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Kelompok yang sesuai adalah ☆☆☆☆☆☆."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-034",
@@ -23129,7 +23360,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ☆☆☆★ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ★☆☆☆, posisi berikutnya ☆★☆☆. Susunan yang sesuai adalah ☆★☆☆.",
+            "B": "Tidak tepat: susunan ☆☆★☆ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ★☆☆☆, posisi berikutnya ☆★☆☆. Susunan yang sesuai adalah ☆★☆☆.",
+            "C": "Tidak tepat: susunan ★☆☆☆ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ★☆☆☆, posisi berikutnya ☆★☆☆. Susunan yang sesuai adalah ☆★☆☆.",
+            "D": "Tidak tepat: susunan ☆☆☆☆ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ★☆☆☆, posisi berikutnya ☆★☆☆. Susunan yang sesuai adalah ☆★☆☆.",
+            "E": "Tepat: susunan ☆★☆☆ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ★☆☆☆, posisi berikutnya ☆★☆☆."
+          }
         },
         {
           "id": "SKD26-SET05-TIU-035",
@@ -23168,7 +23406,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "B": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "C": "Tepat: simbol ● melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●.",
+            "D": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "E": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●."
+          }
         },
         {
           "id": "SKD26-SET05-TKP-001",
@@ -26699,7 +26944,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 13 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 3. Setelah 22, suku berikutnya adalah 22 + 3 = 25. Nilai yang sesuai adalah 25.",
+            "B": "Tidak tepat: angka 20 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 3. Setelah 22, suku berikutnya adalah 22 + 3 = 25. Nilai yang sesuai adalah 25.",
+            "C": "Tidak tepat: angka 38 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 3. Setelah 22, suku berikutnya adalah 22 + 3 = 25. Nilai yang sesuai adalah 25.",
+            "D": "Tepat: angka 25 melanjutkan urutan. Setiap suku bertambah 3. Setelah 22, suku berikutnya adalah 22 + 3 = 25.",
+            "E": "Tidak tepat: angka 32 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 3. Setelah 22, suku berikutnya adalah 22 + 3 = 25. Nilai yang sesuai adalah 25."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-002",
@@ -26738,7 +26990,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: angka 972 melanjutkan urutan. Setiap suku dikalikan 3. Suku berikutnya adalah 324 × 3 = 972.",
+            "B": "Tidak tepat: angka 979 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 324 × 3 = 972. Nilai yang sesuai adalah 972.",
+            "C": "Tidak tepat: angka 985 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 324 × 3 = 972. Nilai yang sesuai adalah 972.",
+            "D": "Tidak tepat: angka 960 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 324 × 3 = 972. Nilai yang sesuai adalah 972.",
+            "E": "Tidak tepat: angka 967 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 324 × 3 = 972. Nilai yang sesuai adalah 972."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-003",
@@ -26777,7 +27036,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 24 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Nilai yang sesuai adalah 29.",
+            "B": "Tepat: angka 29 melanjutkan urutan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29.",
+            "C": "Tidak tepat: angka 17 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Nilai yang sesuai adalah 29.",
+            "D": "Tidak tepat: angka 36 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Nilai yang sesuai adalah 29.",
+            "E": "Tidak tepat: angka 42 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Nilai yang sesuai adalah 29."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-004",
@@ -28108,7 +28374,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
+            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
+            "C": "Tepat: arah ↗ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗.",
+            "D": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
+            "E": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-033",
@@ -28147,7 +28420,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok ⬟⬟⬟⬟⬟⬟ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Kelompok yang sesuai adalah ⬡⬡⬡⬡⬡⬡.",
+            "B": "Tidak tepat: kelompok ⬟⬟⬟⬟ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Kelompok yang sesuai adalah ⬡⬡⬡⬡⬡⬡.",
+            "C": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Kelompok yang sesuai adalah ⬡⬡⬡⬡⬡⬡.",
+            "D": "Tidak tepat: kelompok ⬡⬡⬡⬡⬡ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Kelompok yang sesuai adalah ⬡⬡⬡⬡⬡⬡.",
+            "E": "Tepat: kelompok ⬡⬡⬡⬡⬡⬡ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-034",
@@ -28186,7 +28466,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ⬡⬡⬡⬟ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ⬟⬡⬡⬡, posisi berikutnya ⬡⬟⬡⬡. Susunan yang sesuai adalah ⬡⬟⬡⬡.",
+            "B": "Tidak tepat: susunan ⬡⬡⬡⬡ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ⬟⬡⬡⬡, posisi berikutnya ⬡⬟⬡⬡. Susunan yang sesuai adalah ⬡⬟⬡⬡.",
+            "C": "Tepat: susunan ⬡⬟⬡⬡ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ⬟⬡⬡⬡, posisi berikutnya ⬡⬟⬡⬡.",
+            "D": "Tidak tepat: susunan ⬟⬡⬡⬡ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ⬟⬡⬡⬡, posisi berikutnya ⬡⬟⬡⬡. Susunan yang sesuai adalah ⬡⬟⬡⬡.",
+            "E": "Tidak tepat: susunan ⬡⬡⬟⬡ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ⬟⬡⬡⬡, posisi berikutnya ⬡⬟⬡⬡. Susunan yang sesuai adalah ⬡⬟⬡⬡."
+          }
         },
         {
           "id": "SKD26-SET06-TIU-035",
@@ -28225,7 +28512,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "C": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "D": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "E": "Tepat: simbol ○ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○."
+          }
         },
         {
           "id": "SKD26-SET06-TKP-001",
@@ -31756,7 +32050,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 38 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 27, suku berikutnya adalah 27 + 4 = 31. Nilai yang sesuai adalah 31.",
+            "B": "Tidak tepat: angka 19 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 27, suku berikutnya adalah 27 + 4 = 31. Nilai yang sesuai adalah 31.",
+            "C": "Tidak tepat: angka 26 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 27, suku berikutnya adalah 27 + 4 = 31. Nilai yang sesuai adalah 31.",
+            "D": "Tepat: angka 31 melanjutkan urutan. Setiap suku bertambah 4. Setelah 27, suku berikutnya adalah 27 + 4 = 31.",
+            "E": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 4. Setelah 27, suku berikutnya adalah 27 + 4 = 31. Nilai yang sesuai adalah 31."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-002",
@@ -31795,7 +32096,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 155 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 80 × 2 = 160. Nilai yang sesuai adalah 160.",
+            "B": "Tidak tepat: angka 167 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 80 × 2 = 160. Nilai yang sesuai adalah 160.",
+            "C": "Tepat: angka 160 melanjutkan urutan. Setiap suku dikalikan 2. Suku berikutnya adalah 80 × 2 = 160.",
+            "D": "Tidak tepat: angka 173 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 80 × 2 = 160. Nilai yang sesuai adalah 160.",
+            "E": "Tidak tepat: angka 148 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 80 × 2 = 160. Nilai yang sesuai adalah 160."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-003",
@@ -31834,7 +32142,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 46 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Nilai yang sesuai adalah 33.",
+            "B": "Tidak tepat: angka 28 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Nilai yang sesuai adalah 33.",
+            "C": "Tepat: angka 33 melanjutkan urutan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33.",
+            "D": "Tidak tepat: angka 40 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Nilai yang sesuai adalah 33.",
+            "E": "Tidak tepat: angka 21 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Nilai yang sesuai adalah 33."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-004",
@@ -33165,7 +33480,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+            "C": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+            "D": "Tepat: arah → meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →.",
+            "E": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-033",
@@ -33204,7 +33526,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok ♥♥♥♥ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Kelompok yang sesuai adalah ♡♡♡♡♡♡.",
+            "B": "Tidak tepat: kelompok ♥♥♥♥♥♥ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Kelompok yang sesuai adalah ♡♡♡♡♡♡.",
+            "C": "Tidak tepat: kelompok ♡♡♡♡♡ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Kelompok yang sesuai adalah ♡♡♡♡♡♡.",
+            "D": "Tepat: kelompok ♡♡♡♡♡♡ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡.",
+            "E": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Kelompok yang sesuai adalah ♡♡♡♡♡♡."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-034",
@@ -33243,7 +33572,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ♡♡♡♥ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ♥♡♡♡, posisi berikutnya ♡♥♡♡. Susunan yang sesuai adalah ♡♥♡♡.",
+            "B": "Tidak tepat: susunan ♡♡♥♡ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ♥♡♡♡, posisi berikutnya ♡♥♡♡. Susunan yang sesuai adalah ♡♥♡♡.",
+            "C": "Tidak tepat: susunan ♥♡♡♡ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ♥♡♡♡, posisi berikutnya ♡♥♡♡. Susunan yang sesuai adalah ♡♥♡♡.",
+            "D": "Tidak tepat: susunan ♡♡♡♡ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ♥♡♡♡, posisi berikutnya ♡♥♡♡. Susunan yang sesuai adalah ♡♥♡♡.",
+            "E": "Tepat: susunan ♡♥♡♡ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ♥♡♡♡, posisi berikutnya ♡♥♡♡."
+          }
         },
         {
           "id": "SKD26-SET07-TIU-035",
@@ -33282,7 +33618,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "B": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "C": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "D": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
+            "E": "Tepat: simbol ○ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○."
+          }
         },
         {
           "id": "SKD26-SET07-TKP-001",
@@ -36813,7 +37156,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: angka 37 melanjutkan urutan. Setiap suku bertambah 5. Setelah 32, suku berikutnya adalah 32 + 5 = 37.",
+            "B": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 32, suku berikutnya adalah 32 + 5 = 37. Nilai yang sesuai adalah 37.",
+            "C": "Tidak tepat: angka 32 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 32, suku berikutnya adalah 32 + 5 = 37. Nilai yang sesuai adalah 37.",
+            "D": "Tidak tepat: angka 25 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 32, suku berikutnya adalah 32 + 5 = 37. Nilai yang sesuai adalah 37.",
+            "E": "Tidak tepat: angka 50 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 5. Setelah 32, suku berikutnya adalah 32 + 5 = 37. Nilai yang sesuai adalah 37."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-002",
@@ -36852,7 +37202,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 1453 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 486 × 3 = 1458. Nilai yang sesuai adalah 1458.",
+            "B": "Tepat: angka 1458 melanjutkan urutan. Setiap suku dikalikan 3. Suku berikutnya adalah 486 × 3 = 1458.",
+            "C": "Tidak tepat: angka 1465 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 486 × 3 = 1458. Nilai yang sesuai adalah 1458.",
+            "D": "Tidak tepat: angka 1446 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 486 × 3 = 1458. Nilai yang sesuai adalah 1458.",
+            "E": "Tidak tepat: angka 1471 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 486 × 3 = 1458. Nilai yang sesuai adalah 1458."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-003",
@@ -36891,7 +37248,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 32 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Nilai yang sesuai adalah 37.",
+            "B": "Tidak tepat: angka 50 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Nilai yang sesuai adalah 37.",
+            "C": "Tidak tepat: angka 25 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Nilai yang sesuai adalah 37.",
+            "D": "Tepat: angka 37 melanjutkan urutan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37.",
+            "E": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Nilai yang sesuai adalah 37."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-004",
@@ -38222,7 +38586,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+            "B": "Tepat: arah ↘ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘.",
+            "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+            "D": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+            "E": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-033",
@@ -38261,7 +38632,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Kelompok yang sesuai adalah ✖✖✖✖✖✖.",
+            "B": "Tidak tepat: kelompok ✚✚✚✚ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Kelompok yang sesuai adalah ✖✖✖✖✖✖.",
+            "C": "Tidak tepat: kelompok ✖✖✖✖✖ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Kelompok yang sesuai adalah ✖✖✖✖✖✖.",
+            "D": "Tidak tepat: kelompok ✚✚✚✚✚✚ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Kelompok yang sesuai adalah ✖✖✖✖✖✖.",
+            "E": "Tepat: kelompok ✖✖✖✖✖✖ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-034",
@@ -38300,7 +38678,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ✖✖✖✚ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ✚✖✖✖, posisi berikutnya ✖✚✖✖. Susunan yang sesuai adalah ✖✚✖✖.",
+            "B": "Tidak tepat: susunan ✖✖✖✖ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ✚✖✖✖, posisi berikutnya ✖✚✖✖. Susunan yang sesuai adalah ✖✚✖✖.",
+            "C": "Tidak tepat: susunan ✚✖✖✖ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ✚✖✖✖, posisi berikutnya ✖✚✖✖. Susunan yang sesuai adalah ✖✚✖✖.",
+            "D": "Tepat: susunan ✖✚✖✖ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ✚✖✖✖, posisi berikutnya ✖✚✖✖.",
+            "E": "Tidak tepat: susunan ✖✖✚✖ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ✚✖✖✖, posisi berikutnya ✖✚✖✖. Susunan yang sesuai adalah ✖✚✖✖."
+          }
         },
         {
           "id": "SKD26-SET08-TIU-035",
@@ -38339,7 +38724,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "B": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "C": "Tepat: simbol ◐ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐.",
+            "D": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "E": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐."
+          }
         },
         {
           "id": "SKD26-SET08-TKP-001",
@@ -41870,7 +42262,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 50 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 37, suku berikutnya adalah 37 + 6 = 43. Nilai yang sesuai adalah 43.",
+            "B": "Tidak tepat: angka 56 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 37, suku berikutnya adalah 37 + 6 = 43. Nilai yang sesuai adalah 43.",
+            "C": "Tidak tepat: angka 31 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 37, suku berikutnya adalah 37 + 6 = 43. Nilai yang sesuai adalah 43.",
+            "D": "Tidak tepat: angka 38 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 6. Setelah 37, suku berikutnya adalah 37 + 6 = 43. Nilai yang sesuai adalah 43.",
+            "E": "Tepat: angka 43 melanjutkan urutan. Setiap suku bertambah 6. Setelah 37, suku berikutnya adalah 37 + 6 = 43."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-002",
@@ -41909,7 +42308,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 77 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 32 × 2 = 64. Nilai yang sesuai adalah 64.",
+            "B": "Tidak tepat: angka 71 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 32 × 2 = 64. Nilai yang sesuai adalah 64.",
+            "C": "Tidak tepat: angka 59 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 32 × 2 = 64. Nilai yang sesuai adalah 64.",
+            "D": "Tepat: angka 64 melanjutkan urutan. Setiap suku dikalikan 2. Suku berikutnya adalah 32 × 2 = 64.",
+            "E": "Tidak tepat: angka 52 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 2. Suku berikutnya adalah 32 × 2 = 64. Nilai yang sesuai adalah 64."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-003",
@@ -41948,7 +42354,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 20 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Nilai yang sesuai adalah 32.",
+            "B": "Tidak tepat: angka 39 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Nilai yang sesuai adalah 32.",
+            "C": "Tidak tepat: angka 45 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Nilai yang sesuai adalah 32.",
+            "D": "Tidak tepat: angka 27 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Nilai yang sesuai adalah 32.",
+            "E": "Tepat: angka 32 melanjutkan urutan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-004",
@@ -43279,7 +43692,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+            "B": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+            "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+            "D": "Tepat: arah ↘ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘.",
+            "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-033",
@@ -43318,7 +43738,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: kelompok ▷▷▷▷▷▷ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷.",
+            "B": "Tidak tepat: kelompok ▷▷▷▷▷ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Kelompok yang sesuai adalah ▷▷▷▷▷▷.",
+            "C": "Tidak tepat: kelompok ▶▶▶▶▶▶ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Kelompok yang sesuai adalah ▷▷▷▷▷▷.",
+            "D": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Kelompok yang sesuai adalah ▷▷▷▷▷▷.",
+            "E": "Tidak tepat: kelompok ▶▶▶▶ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Kelompok yang sesuai adalah ▷▷▷▷▷▷."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-034",
@@ -43357,7 +43784,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ▷▷▷▶ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▶▷▷▷, posisi berikutnya ▷▶▷▷. Susunan yang sesuai adalah ▷▶▷▷.",
+            "B": "Tepat: susunan ▷▶▷▷ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▶▷▷▷, posisi berikutnya ▷▶▷▷.",
+            "C": "Tidak tepat: susunan ▷▷▶▷ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▶▷▷▷, posisi berikutnya ▷▶▷▷. Susunan yang sesuai adalah ▷▶▷▷.",
+            "D": "Tidak tepat: susunan ▶▷▷▷ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▶▷▷▷, posisi berikutnya ▷▶▷▷. Susunan yang sesuai adalah ▷▶▷▷.",
+            "E": "Tidak tepat: susunan ▷▷▷▷ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▶▷▷▷, posisi berikutnya ▷▶▷▷. Susunan yang sesuai adalah ▷▶▷▷."
+          }
         },
         {
           "id": "SKD26-SET09-TIU-035",
@@ -43396,7 +43830,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "C": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "D": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
+            "E": "Tepat: simbol ● melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●."
+          }
         },
         {
           "id": "SKD26-SET09-TKP-001",
@@ -46927,7 +47368,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 37 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 42, suku berikutnya adalah 42 + 7 = 49. Nilai yang sesuai adalah 49.",
+            "B": "Tidak tepat: angka 56 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 42, suku berikutnya adalah 42 + 7 = 49. Nilai yang sesuai adalah 49.",
+            "C": "Tidak tepat: angka 44 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 42, suku berikutnya adalah 42 + 7 = 49. Nilai yang sesuai adalah 49.",
+            "D": "Tidak tepat: angka 62 bukan suku berikutnya menurut pola deret. Setiap suku bertambah 7. Setelah 42, suku berikutnya adalah 42 + 7 = 49. Nilai yang sesuai adalah 49.",
+            "E": "Tepat: angka 49 melanjutkan urutan. Setiap suku bertambah 7. Setelah 42, suku berikutnya adalah 42 + 7 = 49."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-002",
@@ -46966,7 +47414,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 724 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 243 × 3 = 729. Nilai yang sesuai adalah 729.",
+            "B": "Tepat: angka 729 melanjutkan urutan. Setiap suku dikalikan 3. Suku berikutnya adalah 243 × 3 = 729.",
+            "C": "Tidak tepat: angka 717 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 243 × 3 = 729. Nilai yang sesuai adalah 729.",
+            "D": "Tidak tepat: angka 742 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 243 × 3 = 729. Nilai yang sesuai adalah 729.",
+            "E": "Tidak tepat: angka 736 bukan suku berikutnya menurut pola deret. Setiap suku dikalikan 3. Suku berikutnya adalah 243 × 3 = 729. Nilai yang sesuai adalah 729."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-003",
@@ -47005,7 +47460,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: angka 31 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Nilai yang sesuai adalah 36.",
+            "B": "Tepat: angka 36 melanjutkan urutan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36.",
+            "C": "Tidak tepat: angka 24 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Nilai yang sesuai adalah 36.",
+            "D": "Tidak tepat: angka 49 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Nilai yang sesuai adalah 36.",
+            "E": "Tidak tepat: angka 43 bukan suku berikutnya menurut pola deret. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Nilai yang sesuai adalah 36."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-004",
@@ -48336,7 +48798,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tepat: arah → meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →.",
+            "B": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+            "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+            "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+            "E": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-033",
@@ -48375,7 +48844,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: kelompok ++++++ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Kelompok yang sesuai adalah ☼☼☼☼☼☼.",
+            "B": "Tidak tepat: kelompok ☀☀☀☀ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Kelompok yang sesuai adalah ☼☼☼☼☼☼.",
+            "C": "Tidak tepat: kelompok ☀☀☀☀☀☀ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Kelompok yang sesuai adalah ☼☼☼☼☼☼.",
+            "D": "Tepat: kelompok ☼☼☼☼☼☼ meneruskan pola jumlah dan pengisian simbol. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼.",
+            "E": "Tidak tepat: kelompok ☼☼☼☼☼ tidak melanjutkan perubahan jumlah atau pola isi simbol. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Kelompok yang sesuai adalah ☼☼☼☼☼☼."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-034",
@@ -48414,7 +48890,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: susunan ☼☼☀☼ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ☀☼☼☼, posisi berikutnya ☼☀☼☼. Susunan yang sesuai adalah ☼☀☼☼.",
+            "B": "Tidak tepat: susunan ☼☼☼☀ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ☀☼☼☼, posisi berikutnya ☼☀☼☼. Susunan yang sesuai adalah ☼☀☼☼.",
+            "C": "Tepat: susunan ☼☀☼☼ menempati posisi berikutnya dalam siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ☀☼☼☼, posisi berikutnya ☼☀☼☼.",
+            "D": "Tidak tepat: susunan ☼☼☼☼ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ☀☼☼☼, posisi berikutnya ☼☀☼☼. Susunan yang sesuai adalah ☼☀☼☼.",
+            "E": "Tidak tepat: susunan ☀☼☼☼ tidak menempatkan simbol pada posisi berikutnya sesuai siklus. Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ☀☼☼☼, posisi berikutnya ☼☀☼☼. Susunan yang sesuai adalah ☼☀☼☼."
+          }
         },
         {
           "id": "SKD26-SET10-TIU-035",
@@ -48453,7 +48936,14 @@
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "option_explanations": {
+            "A": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "B": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "C": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "D": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
+            "E": "Tepat: simbol ◐ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐."
+          }
         },
         {
           "id": "SKD26-SET10-TKP-001",
