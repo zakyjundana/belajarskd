@@ -234,3 +234,29 @@ test("Set 10 separates peaceful discussion from violence and records coercive ab
   assert.equal(comcad.answer, "A");
   assert.match(comcad.explanation, /bersifat sukarela/);
 });
+
+
+test("all 280 canonical TIU items loaded in the compact website bank have five A-E explanations", () => {
+  const canonical = source.sets.flatMap((set) => set.questions)
+    .filter((question) => question.section === "TIU" && !/Deret angka|Figural/i.test(question.topic));
+  assert.equal(canonical.length, 280);
+  for (const question of canonical) {
+    assert.deepEqual(Object.keys(question.option_explanations || {}).sort(), ["A","B","C","D","E"], question.id);
+    assert.match(question.option_explanations[question.answer], /^Tepat:/, question.id);
+    for (const letter of ["A","B","C","D","E"]) {
+      assert.ok(question.option_explanations[letter].length >= 45, question.id + " " + letter);
+    }
+    const compactItem = compact.items.find((candidate) => candidate.id === question.id);
+    assert.ok(compactItem, question.id);
+    assert.deepEqual(compactItem.option_explanations, question.option_explanations, question.id);
+  }
+});
+
+test("the 70 TIU deret and figural examples remain on the separate generator path", () => {
+  const canonical = source.sets.flatMap((set) => set.questions)
+    .filter((question) => question.section === "TIU" && /Deret angka|Figural/i.test(question.topic));
+  const compactIds = new Set(compact.items.map((item) => item.id));
+  assert.equal(canonical.length, 70);
+  assert.ok(canonical.every((question) => !compactIds.has(question.id)));
+  assert.ok(canonical.every((question) => question.explanation && question.options.length === 5));
+});
