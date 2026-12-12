@@ -37,9 +37,9 @@ Sidecar editorial untuk bank alternatif melaporkan 650 soal objektif dan 3.225 p
 Akan tetapi, data/bank.json yang dimuat website berisi 580 soal objektif ringkas (TWK 300 + TIU 280). Data kanonis v3 saat ini menyimpan pembahasan utama per soal, tetapi belum menyimpan field option_explanations per opsi.
 
 Aplikasi hanya memindahkan catatan dari bank alternatif bila ID, teks soal, dan semua opsi cocok. Setelah seluruh sidecar alternatif dimuat dan aturan transfer yang sama dengan aplikasi diterapkan:
-- 120/580 soal objektif memiliki penjelasan A–E di sumber kanonis (TWK Set 01–04).
+- 150/580 soal objektif memiliki penjelasan A–E di sumber kanonis (TWK Set 01–05).
 - 93/580 mendapat catatan dari bank alternatif melalui exact-match import; catatan kanonis tidak ditimpa.
-- Total catatan yang tampil pada runtime menjadi 213/580; 367/580 masih belum memiliki penjelasan A–E.
+- Total catatan yang tampil pada runtime menjadi 243/580; 337/580 masih belum memiliki penjelasan A–E.
 - Penjelasan sumber kanonis diprioritaskan oleh aplikasi saat kedua sumber memiliki field catatan.
 
 Artinya, klaim bahwa 645 soal telah diberi penjelasan pada bank alternatif tidak boleh diartikan bahwa seluruh penjelasan itu tampil pada 580 soal objektif yang dimuat dari bank website.
