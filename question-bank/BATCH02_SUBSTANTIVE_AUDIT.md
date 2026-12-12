@@ -212,3 +212,21 @@ This section records changes made after the original audit. It supersedes any ea
 ### CI run for the Preview branch
 
 The GitHub Actions run on the current Preview head completed successfully: **126 tests passed, 0 failed**. The question-bank audit processed 1,150 records (30 Batch 01 + 1,100 Batch 02 + 20 anti-radicalism supplementary items), reported 100% A–E explanation coverage in all three groups, and found 0 structural errors. The TKP consistency audit reported 45 archetypes, 450 Batch 02 records, 19 high-priority and 26 medium-priority internal flags calibrated, and 450 aligned A–E score rationales. This verifies structural/data consistency, not independent subject-matter approval or psychometric validity.
+
+## 10. Final Preview verification — 12 December 2026
+
+This verification is tied to the current Preview branch head and must not be treated as Production release or independent content approval.
+
+- **Current tested commit:** `0535e7f764d958360a5d071de3b0c7c10fd4d996`.
+- **GitHub Actions run:** [Test run 48975162374](https://github.com/zakyjundana/belajarskd/actions/runs/48975162374) completed successfully: **127 tests passed, 0 failed**.
+- The question-bank audit processed 1,150 records across three loaded pools: 30 Batch 01, 1,100 Batch 02, and 20 supplemental anti-radicalism items. All three pools reported 100% A–E field coverage and 0 structural errors.
+- The TKP consistency audit found 450 Batch 02 questions with aligned A–E score rationales across 45 archetypes (19 high-priority and 26 medium-priority). This verifies internal mapping consistency only; it is not independent scoring approval.
+- The 450-item blind-review packet has shuffled options and excludes internal scores, rationales, difficulty labels and priority flags. The response template contains one row per item. **No independent reviewer assessment has been submitted**; status remains `pending_external_review`.
+- The canonical pilot analyzer now loads the same TKP calibration sidecars as the website. A regression test verifies the actual calibrated scores and rationale fields are included in the pilot registry.
+- The anonymous pilot mode exports a fixed 110-item sample locally (30 TWK, 35 TIU, 45 TKP) only after the participant chooses to download the CSV. It does not send responses to the server. **No real participant response file has been supplied**, so no empirical difficulty, distractor, or discrimination findings are available.
+- `TWK_PRIMARY_SOURCE_AUDIT.md` contains government primary-source links and current-branch ID reconciliation. It explicitly does not certify every legal/factual claim in all 300 TWK items; targeted source checks and the remaining expert review holds must stay visible.
+
+### Release gate after this verification
+
+The branch is structurally ready for continued Preview testing. It is **not** ready to be called final, government-endorsed, independently reviewed, or psychometrically validated. Keep the PR in Draft and keep Production unchanged until independent subject-matter review, real pilot data analysis, and authenticated Preview/browser checks have been completed.
+
