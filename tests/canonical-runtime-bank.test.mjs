@@ -30,11 +30,11 @@ test("the compact converter preserves each canonical TKP score against the sorte
   assert.equal(report.tkpItemsWithoutCanonicalRationales, 417);
 });
 
-test("runtime objective explanation coverage measures only notes that survive the app's exact-match import", () => {
+test("runtime objective explanations come from the canonical source and are not overwritten by alternative notes", () => {
   assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 580);
   assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 580);
   assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 0);
-  assert.equal(report.retainedAlternativeObjectiveExplanations, 93);
+  assert.equal(report.retainedAlternativeObjectiveExplanations, 0);
 });
 
 test("the alternative bank's TKP rationales are not attached to mismatched canonical questions", () => {
