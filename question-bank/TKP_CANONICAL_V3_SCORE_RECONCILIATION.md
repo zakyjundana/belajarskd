@@ -94,3 +94,17 @@ Jangan mengganti skor kanonis secara otomatis untuk mengikuti bank alternatif. R
 5. Jalankan ulang audit skor, converter, test, dan preview; jangan deploy Production sebelum release gate ditutup.
 
 **Peringatan:** Skor TKP A–E merupakan rubrik belajar internal. KepmenPANRB menetapkan domain kompetensi dan rentang skor TKP, bukan kunci skor resmi per opsi untuk soal orisinal ini.
+
+
+## 6. Temuan tambahan dari seluruh sumber kanonis
+
+Pemeriksaan frasa opsi pada sumber kanonis sendiri menemukan hanya 2 kelompok teks opsi yang berulang di antara 2.250 opsi (4 rekaman), dan tidak ada satu pun teks identik yang mendapat skor berbeda. Ini merupakan pemeriksaan konsistensi duplikasi, bukan validasi nilai untuk opsi unik.
+
+Pemeriksaan peta skor per keluarga:
+- 31/45 keluarga mempunyai 10 peta skor berbeda untuk 10 variasi;
+- 13/45 mempunyai 9 peta skor berbeda;
+- 1/45 mempunyai 8 peta skor berbeda.
+
+Karena itu, jangan menyalin alasan atau bobot satu item ke sembilan variasi lain berdasarkan akhiran ID. Telaah setiap skenario dan opsi secara terpisah.
+
+Daftar kandidat item yang perlu perhatian khusus disimpan pada TKP_CANONICAL_V3_PRIORITY_FLAGS.md. Dokumen itu bersifat internal dan tidak boleh diberikan kepada reviewer pada ronde blind pertama sebelum penilaian mandiri dikunci.
