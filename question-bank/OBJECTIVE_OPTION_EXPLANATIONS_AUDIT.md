@@ -62,3 +62,16 @@ Setelah seluruh sidecar editorial Batch 02 dimuat dan aturan transfer aplikasi d
 Temuan ini memperjelas cakupan dokumen: klaim 645 × 5 merupakan cakupan sidecar bank alternatif, bukan cakupan runtime website. Contoh mismatch: ID SKD26-SET01-TWK-024 di sumber kanonis menguji anti-radikalisme/penolakan kekerasan, sedangkan ID yang sama di bank alternatif menguji kesiapsiagaan bencana. Transfer berbasis ID tanpa pemeriksaan isi akan menempelkan penjelasan yang keliru; aturan exact-match aplikasi mencegah sebagian besar transfer tersebut.
 
 **Release blocker:** tulis atau kurasi penjelasan A–E yang spesifik untuk sumber kanonis v3 dan jalur generator TIU secara terpisah. Jangan mengklaim 580 soal objektif website telah lengkap sebelum audit runtime menunjukkan 100% dan pemeriksaan manusia menyatakan alasan setiap opsi tepat. Status editorial tetap draft dan bukan validasi BKN/PANRB.
+
+
+## Sinkronisasi penjelasan pada sumber kanonis — 12 Desember 2026
+
+Pass sebelumnya melengkapi penjelasan A–E pada bank editorial alternatif. Pass lanjutan kemudian menyimpan catatan yang benar-benar relevan ke sumber kanonis website:
+- Seluruh 300 TWK sudah memiliki lima alasan A–E langsung pada sumber v3.
+- Sebanyak 93 TIU yang sudah memiliki exact-match notes telah dipindahkan ke sumber kanonis setelah pemeriksaan ID, stem, dan semua opsi.
+- Sebanyak 187 TIU lainnya yang masuk bank ringkas telah memperoleh alasan per opsi yang ditulis berdasarkan rumus, premis, atau kondisi analitis soal.
+- Total yang sekarang tersedia pada sumber v3 dan data/bank.json adalah **580/580 soal objektif aktif**, dengan 2.900 catatan A–E.
+
+70 soal deret/figural tidak dihitung dalam 580 karena aplikasi memproses kategori tersebut melalui generator tersendiri. Generator memiliki logika penjelasan pada output dinamis; kesesuaian seluruh pola, opsi salah, dan pembahasan aktual tetap harus dibuktikan melalui tes/e2e tersendiri.
+
+Penjelasan 187 TIU yang baru ditambahkan merupakan draft editorial berbasis analisis item. Kebenaran setiap opsi belum mendapat persetujuan reviewer TIU independen. Kelengkapan tidak sama dengan validasi substansi.
