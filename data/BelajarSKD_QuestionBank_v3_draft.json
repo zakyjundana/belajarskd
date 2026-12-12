@@ -14588,7 +14588,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: DPR dan DPD menjalankan fungsi perwakilan, tetapi bukan rumusan lengkap pelaksanaan kedaulatan menurut Pasal 1 ayat (2).",
+            "B": "Tidak tepat: rumusan bahwa kedaulatan sepenuhnya dilakukan MPR merupakan ketentuan sebelum perubahan UUD 1945.",
+            "C": "Tidak tepat: Presiden bukan mandataris MPR dalam sistem ketatanegaraan setelah perubahan UUD 1945.",
+            "D": "Tidak tepat: partai politik berperan dalam demokrasi, tetapi bukan pemegang tunggal pelaksanaan kedaulatan rakyat.",
+            "E": "Tepat: setelah perubahan UUD 1945, kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-002",
@@ -14628,7 +14635,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: Pasal 10 UUD 1945 menyatakan Presiden memegang kekuasaan tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara.",
+            "B": "Tidak tepat: Pasal 4 ayat (1) menyatakan Presiden memegang kekuasaan pemerintahan menurut UUD, bukan rumusan khusus komando tertinggi angkatan.",
+            "C": "Tidak tepat: Pasal 30 ayat (3) mengatur TNI sebagai alat negara di bidang pertahanan, bukan rumusan kekuasaan tertinggi Presiden.",
+            "D": "Tidak tepat: Pasal 12 mengatur kewenangan Presiden menyatakan keadaan bahaya menurut syarat undang-undang.",
+            "E": "Tidak tepat: Pasal 11 mengatur kewenangan Presiden menyatakan perang, membuat perdamaian, dan perjanjian dengan persetujuan DPR."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-003",
@@ -14658,7 +14672,7 @@
             },
             {
               "key": "E",
-              "text": "Mahkamah Agung, Mahkamah Konstitusi, dan Komisi Yudisial sebagai pelaku kekuasaan kehakiman"
+              "text": "Mahkamah Agung dan Dewan Perwakilan Rakyat"
             }
           ],
           "answer": "B",
@@ -14668,7 +14682,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: Komisi Yudisial bukan pelaku kekuasaan kehakiman; kewenangannya antara lain terkait pengusulan hakim agung dan kehormatan hakim.",
+            "B": "Tepat: Pasal 24 ayat (2) menyebut Mahkamah Agung beserta badan peradilan di bawahnya dan Mahkamah Konstitusi.",
+            "C": "Tidak lengkap: kekuasaan kehakiman tidak hanya dilakukan Mahkamah Agung; Mahkamah Konstitusi juga disebut konstitusi.",
+            "D": "Tidak tepat: Kejaksaan Agung bukan pelaku kekuasaan kehakiman yang dirumuskan dalam Pasal 24 ayat (2).",
+            "E": "Tidak tepat: DPR adalah lembaga legislatif, bukan pelaku kekuasaan kehakiman menurut Pasal 24 ayat (2)."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-004",
@@ -14708,7 +14729,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: Pasal 28E ayat (3) menjamin kebebasan berserikat, berkumpul, dan mengeluarkan pendapat.",
+            "B": "Tidak tepat: Pasal 28F mengatur hak untuk berkomunikasi dan memperoleh informasi, bukan rumusan yang ditanyakan.",
+            "C": "Tidak tepat: Pasal 28C ayat (2) mengatur hak memperjuangkan hak secara kolektif untuk membangun masyarakat, bangsa, dan negara.",
+            "D": "Tidak tepat: Pasal 28I ayat (1) memuat hak-hak yang tidak dapat dikurangi dalam keadaan apa pun.",
+            "E": "Tidak tepat: Pasal 29 ayat (2) menjamin kemerdekaan tiap penduduk untuk memeluk agama dan beribadat."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-005",
@@ -14748,7 +14776,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: Pasal 34 ayat (1) tidak membebankan pemeliharaan fakir miskin dan anak terlantar kepada keluarga.",
+            "B": "Tidak tepat: bunyi pasal menempatkan kewajiban pada negara, bukan hanya pemerintah daerah.",
+            "C": "Tidak tepat: lembaga sosial dapat berperan membantu, tetapi bukan pihak yang menggantikan kewajiban negara dalam rumusan pasal.",
+            "D": "Tidak tepat: masyarakat dapat berpartisipasi, tetapi Pasal 34 ayat (1) menyatakan fakir miskin dan anak terlantar dipelihara oleh negara.",
+            "E": "Tepat: Pasal 34 ayat (1) UUD 1945 secara tegas menyatakan fakir miskin dan anak terlantar dipelihara oleh negara."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-006",
@@ -14788,7 +14823,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: padi dan kapas melambangkan sila kelima, Keadilan Sosial bagi Seluruh Rakyat Indonesia.",
+            "B": "Tidak tepat: kepala banteng melambangkan sila keempat, bukan pernyataan sila yang ditulis pada opsi ini.",
+            "C": "Tidak tepat: pohon beringin melambangkan sila ketiga, Persatuan Indonesia.",
+            "D": "Tidak tepat: bintang melambangkan sila pertama, Ketuhanan Yang Maha Esa.",
+            "E": "Tepat: rantai merupakan lambang sila kedua, Kemanusiaan yang Adil dan Beradab."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-007",
@@ -14828,7 +14870,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 'kwalitas' bukan bentuk baku; bentuk bakunya 'kualitas'.",
+            "B": "Tepat: kuitansi, ekstrem, provinsi, dan kualitas merupakan bentuk baku menurut KBBI.",
+            "C": "Tidak tepat: bentuk baku ialah 'provinsi', bukan 'propinsi'.",
+            "D": "Tidak tepat: bentuk baku ialah 'ekstrem', bukan 'ekstrim'.",
+            "E": "Tidak tepat: bentuk baku ialah 'kuitansi', bukan 'kwitansi'."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-008",
@@ -14868,7 +14917,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 'Yang' bukan bagian nama diri atau sapaan, sehingga tidak perlu kapital dalam kalimat ini.",
+            "B": "Tidak tepat: kapitalisasi berlebihan pada kata 'Gubernur', 'Yang', dan 'Baru' tidak sesuai kaidah.",
+            "C": "Tepat: nama jabatan yang dipakai secara umum tanpa nama orang/instansi/tempat ditulis dengan huruf kecil.",
+            "D": "Tidak tepat: 'Gubernur' dipakai sebagai nama jabatan umum, bukan sebagai sapaan atau pengganti nama tertentu.",
+            "E": "Tidak tepat: huruf pertama kalimat harus kapital, sehingga 'siapa' tidak boleh diawali huruf kecil."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-009",
@@ -14908,7 +14964,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: koma digunakan sebelum konjungsi pertentangan 'tetapi' yang menghubungkan dua klausa setara.",
+            "B": "Tidak tepat: koma setelah subjek 'Saya' memisahkan subjek dari predikat tanpa alasan.",
+            "C": "Tidak tepat: koma diletakkan di antara keterangan waktu dan klausa tanpa fungsi yang tepat.",
+            "D": "Tidak tepat: koma sebelum 'tetapi' seharusnya diletakkan setelah klausa pertama, bukan setelah konjungsi.",
+            "E": "Tidak tepat: titik koma dan koma setelah 'tetapi' tidak diperlukan dalam susunan kalimat ini."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-010",
@@ -14938,7 +15001,7 @@
             },
             {
               "key": "E",
-              "text": "Ia ditugaskan ke luar negeri, lalu ke luar dari ruang rapat."
+              "text": "Ia ditugaskan ke luar negeri, lalu keluar diruang rapat."
             }
           ],
           "answer": "D",
@@ -14948,7 +15011,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 'keluar negeri' pada konteks tujuan harus ditulis 'ke luar negeri' sebagai kata depan dan penunjuk arah.",
+            "B": "Tidak tepat: awalan di- pada 'ditugaskan' harus ditulis serangkai dengan kata dasarnya.",
+            "C": "Tidak tepat: tujuan penugasan harus ditulis 'ke luar negeri' dengan kata depan terpisah.",
+            "D": "Tepat: 'ke luar negeri' menunjukkan arah/tujuan, sedangkan 'keluar' pada klausa kedua merupakan kata kerja.",
+            "E": "Tidak tepat: 'di' pada keterangan tempat harus dipisah, sehingga bentuknya 'di ruang rapat'."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-011",
@@ -14966,7 +15036,7 @@
             },
             {
               "key": "B",
-              "text": "Dalam rapat itu membahas anggaran tahun depan."
+              "text": "Panitia rapat itu membahas mengenai tentang anggaran tahun depan."
             },
             {
               "key": "C",
@@ -14988,7 +15058,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: frasa pembuka 'di dalam rapat itu' tidak diikuti subjek yang melakukan pembahasan.",
+            "B": "Tidak tepat: frasa 'membahas mengenai tentang' menumpuk penanda yang fungsinya sama dan membuat kalimat tidak efektif.",
+            "C": "Tidak tepat: frasa 'pada rapat itu' bukan subjek, sehingga kalimat tidak memiliki subjek yang jelas.",
+            "D": "Tidak tepat: 'membahas tentang mengenai' menumpuk dua penanda yang fungsinya sama dan membuat kalimat tidak efektif.",
+            "E": "Tepat: subjek 'rapat itu' diikuti predikat 'membahas' dan objek 'anggaran tahun depan' secara langsung."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-012",
@@ -15028,7 +15105,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 'laporan' merupakan kata baku dan digunakan dengan tepat.",
+            "B": "Tidak tepat: 'penerima' merupakan bentuk baku dari kata dasar 'terima'.",
+            "C": "Tidak tepat: 'provinsi' adalah bentuk baku, bukan 'propinsi'.",
+            "D": "Tepat: bentuk baku yang benar ialah 'persentase'; 'prosentase' merupakan bentuk tidak baku.",
+            "E": "Tidak tepat: 'bantuan' merupakan kata baku dan digunakan dengan tepat."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-013",
@@ -15068,7 +15152,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: W.R. Supratman memperdengarkan Indonesia Raya secara instrumental pada Kongres Pemuda II tahun 1928.",
+            "B": "Tidak tepat: BPUPKI bersidang pada 1945 untuk membahas persiapan kemerdekaan, bukan momen pertama lagu diperdengarkan.",
+            "C": "Tidak tepat: Budi Utomo berdiri pada 1908; peristiwa itu tidak terkait pemutaran Indonesia Raya.",
+            "D": "Tidak tepat: lagu Indonesia Raya telah diperdengarkan sebelum proklamasi kemerdekaan 1945.",
+            "E": "Tidak tepat: Kongres Perempuan I berlangsung pada Desember 1928, bukan forum pertama lagu diperdengarkan."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-014",
@@ -15108,7 +15199,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: Dekret 5 Juli 1959 tidak mengesahkan Pancasila sebagai dasar negara; dasar negara telah dirumuskan dan disahkan sebelumnya.",
+            "B": "Tepat: salah satu isi pokok Dekret Presiden 5 Juli 1959 adalah memberlakukan kembali UUD 1945 dan menyatakan UUDS 1950 tidak berlaku.",
+            "C": "Tidak tepat: Mahkamah Konstitusi dibentuk setelah perubahan UUD 1945 pada era Reformasi.",
+            "D": "Tidak tepat: pengakuan/penyerahan kedaulatan oleh Belanda terjadi pada 27 Desember 1949.",
+            "E": "Tidak tepat: pembubaran RIS dan pembentukan negara kesatuan terjadi pada 1950, bukan isi pokok Dekret 5 Juli 1959."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-015",
@@ -15148,7 +15246,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: Hari Nusantara diperingati setiap 13 Desember untuk mengenang Deklarasi Djuanda pada 13 Desember 1957.",
+            "B": "Tidak tepat: Konferensi Meja Bundar menghasilkan penyerahan kedaulatan pada 1949, bukan peristiwa yang diperingati sebagai Hari Nusantara.",
+            "C": "Tidak tepat: UNCLOS 1982 merupakan konvensi hukum laut internasional; Hari Nusantara merujuk pada Deklarasi Djuanda 1957.",
+            "D": "Tidak tepat: Sumpah Pemuda diikrarkan pada 28 Oktober 1928 dan diperingati sebagai Hari Sumpah Pemuda.",
+            "E": "Tidak tepat: Dekret Presiden 5 Juli 1959 berkaitan dengan pemberlakuan kembali UUD 1945."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-016",
@@ -15188,7 +15293,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: menyetujui kritik yang salah agar suasana tenang membiarkan informasi keliru tanpa klarifikasi.",
+            "B": "Tepat: data resmi dan penyampaian santun meluruskan fakta serta menjaga martabat forum tanpa menyerang pribadi.",
+            "C": "Tidak tepat: meninggalkan forum tidak memperbaiki informasi keliru yang disampaikan.",
+            "D": "Tidak tepat: serangan pribadi menggantikan argumentasi dengan penghinaan dan dapat memperkeruh hubungan.",
+            "E": "Tidak cukup: bantahan setelah forum tidak memberi kesempatan klarifikasi langsung saat informasi keliru disampaikan."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-017",
@@ -15228,7 +15340,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: memadukan seni tradisional dan populer memberi ruang minat siswa sambil menjaga pengetahuan tentang budaya sendiri.",
+            "B": "Tidak tepat: kewajiban tanpa mempertimbangkan minat dan bakat dapat menimbulkan penolakan, bukan apresiasi budaya.",
+            "C": "Tidak tepat: nasionalisme tidak berarti melarang seluruh pengaruh budaya luar.",
+            "D": "Tidak tepat: menghapus seni dari sekolah menghilangkan ruang pengembangan kreativitas dan pelestarian budaya.",
+            "E": "Tidak tepat: mengganti seluruhnya dengan seni populer asing menghilangkan kesempatan siswa mengenal tradisi lokal."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-018",
@@ -15268,7 +15387,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: membiarkan prasangka terhadap produk asing tanpa memeriksa mutu mengabaikan bukti dan pilihan yang tersedia.",
+            "B": "Tidak tepat: perbedaan preferensi tidak otomatis merupakan pelanggaran yang harus dilaporkan.",
+            "C": "Tidak tepat: memaksa penggunaan produk lokal tanpa mempertimbangkan keamanan, mutu, dan ketentuan bukan pendekatan berbasis bukti.",
+            "D": "Tidak tepat: mengikuti pilihan tanpa pertimbangan kualitas hanya karena berasal dari luar negeri mengabaikan hasil uji yang setara.",
+            "E": "Tepat: ajakan mencoba berdasarkan fungsi dan hasil uji keamanan mendorong produk dalam negeri secara rasional, bukan memaksa."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-019",
@@ -15308,7 +15434,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: BerAKHLAK merupakan akronim Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif.",
+            "B": "Tidak tepat: daftar tersebut mengganti beberapa istilah resmi dan tidak membentuk akronim nilai dasar ASN.",
+            "C": "Tidak tepat: istilah 'Amanah', 'Kreatif', dan 'Aktif' bukan kepanjangan resmi BerAKHLAK.",
+            "D": "Tidak tepat: daftar ini tidak sesuai dengan tujuh nilai dasar ASN yang ditetapkan pemerintah.",
+            "E": "Tidak tepat: 'Hemat' bukan salah satu nilai BerAKHLAK; unsur yang benar adalah Harmonis."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-020",
@@ -15348,7 +15481,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: keyakinan untuk tetap objektif tidak menghapus kewajiban mengungkap dan mengelola potensi konflik.",
+            "B": "Tidak tepat: mengumumkan di media sosial bukan mekanisme formal pemberitahuan konflik kepada atasan.",
+            "C": "Tepat: Pasal 43 UU 30/2014 mewajibkan pejabat memberitahukan potensi konflik kepentingan kepada atasan.",
+            "D": "Tidak tepat: menunda tanpa batas bukan pengelolaan konflik yang sah dan dapat menghambat keputusan.",
+            "E": "Tidak tepat: persetujuan pihak berkepentingan tidak menggantikan kewajiban pengungkapan dan pengelolaan konflik."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-021",
@@ -15388,7 +15528,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: menunggu bagian keuangan menemukan kesalahan membiarkan kelebihan pembayaran yang diketahui tidak dilaporkan.",
+            "B": "Tidak tepat: membagi uang yang bukan haknya tetap merupakan pemanfaatan dana yang tidak semestinya.",
+            "C": "Tidak tepat: menyimpan sambil menunggu penemuan mengabaikan kewajiban bersikap jujur dan mengoreksi kelebihan pembayaran.",
+            "D": "Tidak tepat: menggunakan uang lebih dahulu berarti memanfaatkan dana yang bukan haknya dan menunda pengembalian.",
+            "E": "Tepat: melaporkan dan mengembalikan kelebihan pembayaran secara tertelusur menjaga kejujuran serta akuntabilitas."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-022",
@@ -15428,7 +15575,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: klarifikasi memastikan apakah pemotretan memiliki kewenangan; bila tidak, insiden dilaporkan melalui kanal keamanan resmi.",
+            "B": "Tidak tepat: menghapus foto tanpa kewenangan dapat menghilangkan bukti dan tidak menggantikan penanganan insiden.",
+            "C": "Tidak tepat: menyebarkan kejadian di media sosial dapat memperluas paparan informasi rahasia.",
+            "D": "Tidak tepat: membiarkan tanpa klarifikasi mengabaikan risiko kebocoran dokumen.",
+            "E": "Tidak tepat: ikut memotret memperbanyak salinan dan memperbesar risiko kebocoran."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-023",
@@ -15468,7 +15622,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: meminta orang lain memproses untuk menghindari teman tidak menyelesaikan ketidaklengkapan berkas dan bisa memindahkan konflik.",
+            "B": "Tidak tepat: mendahulukan berkas belum lengkap melanggar persyaratan yang berlaku bagi pemohon lain.",
+            "C": "Tepat: menjelaskan kekurangan dan memproses setelah lengkap menerapkan standar yang sama kepada seluruh pemohon.",
+            "D": "Tidak tepat: melengkapi berkas atas nama teman tanpa kewenangan dapat mengubah atau mengisi data tanpa persetujuan.",
+            "E": "Tidak tepat: catatan bahwa kekurangan menyusul tidak menggantikan persyaratan yang harus dipenuhi sebelum proses."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-024",
@@ -15498,7 +15659,7 @@
             },
             {
               "key": "E",
-              "text": "Mengancam rekan agar membatalkan rencananya tanpa perlu melibatkan pihak lain"
+              "text": "Menyimpan informasi itu untuk diri sendiri dan menunggu apakah rencana tersebut benar-benar dilakukan."
             }
           ],
           "answer": "B",
@@ -15508,7 +15669,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: menunggu sampai suap benar-benar terjadi dapat membiarkan rencana pelanggaran dan menghilangkan kesempatan pencegahan.",
+            "B": "Tepat: melaporkan fakta yang diketahui melalui kanal resmi memungkinkan pemeriksaan dan pencegahan sesuai kewenangan.",
+            "C": "Tidak tepat: menceritakan kepada pemohon lain dapat menyebarkan tuduhan dan merusak proses penanganan.",
+            "D": "Tidak tepat: ancaman pribadi bukan mekanisme penanganan yang sah dan dapat memicu konflik.",
+            "E": "Tidak tepat: menyimpan informasi tanpa melapor dapat membiarkan rencana suap berlangsung tanpa pencegahan."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-025",
@@ -15548,7 +15716,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: Satpol PP bukan kekuatan utama dalam sistem pertahanan dan keamanan rakyat semesta menurut Pasal 30 ayat (2).",
+            "B": "Tidak tepat: rakyat berkedudukan sebagai kekuatan pendukung, bukan kekuatan utama.",
+            "C": "Tepat: Pasal 30 ayat (2) menempatkan TNI dan Polri sebagai kekuatan utama, dengan rakyat sebagai kekuatan pendukung.",
+            "D": "Tidak tepat: komponen cadangan merupakan bagian pendukung, bukan kekuatan utama yang disebut pasal tersebut.",
+            "E": "Tidak tepat: organisasi kemasyarakatan bukan kekuatan utama dalam rumusan konstitusional tersebut."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-026",
@@ -15588,7 +15763,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: narkoba bukan ancaman hibrida bersenjata; skenario tidak melibatkan gabungan operasi bersenjata.",
+            "B": "Tidak tepat: masalah narkoba bukan ancaman ideologi dalam konteks pertahanan.",
+            "C": "Tidak tepat: agresi merupakan penggunaan kekuatan bersenjata terhadap negara, bukan penyalahgunaan narkoba.",
+            "D": "Tepat: penyalahgunaan narkoba merupakan ancaman nonmiliter yang merusak kesehatan, ketahanan sosial, dan kualitas sumber daya manusia.",
+            "E": "Tidak tepat: ancaman militer melibatkan kekuatan bersenjata, yang tidak disebut dalam skenario."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-027",
@@ -15598,7 +15780,7 @@
           "number": 27,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda menemukan akun media sosial yang menyebarkan ajakan memisahkan diri dari NKRI. Tindakan yang tepat adalah ...",
+          "question": "Anda menemukan akun media sosial yang mengajak melakukan kekerasan untuk memisahkan diri dari NKRI. Tindakan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -15622,13 +15804,20 @@
             }
           ],
           "answer": "D",
-          "explanation": "Separatisme adalah ancaman terhadap keutuhan NKRI; pelaporan resmi tanpa memperluas penyebaran adalah langkah tepat.",
+          "explanation": "Ajakan melakukan kekerasan untuk memisahkan diri dari NKRI merupakan ancaman konkret terhadap keselamatan dan keutuhan negara; penanganan harus melalui kanal resmi tanpa memperluas propaganda.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: membalas dengan kebencian memperbesar konflik dan tidak membantu penanganan ancaman.",
+            "B": "Tidak tepat: mengikuti akun untuk memantau secara pribadi dapat memperluas paparan konten dan bukan jalur penanganan resmi.",
+            "C": "Tidak tepat: menyebarkan tangkapan layar dapat memperluas propaganda dan memicu persekusi massal.",
+            "D": "Tepat: ajakan kekerasan merupakan ancaman konkret yang perlu diteruskan melalui kanal resmi tanpa memperluas penyebarannya.",
+            "E": "Tidak tepat: anonimitas akun tidak menghapus risiko dari konten yang berisi ancaman konkret."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-028",
@@ -15668,7 +15857,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: kritik di media sosial tidak membantu kegiatan kemanusiaan atau perlindungan penerima donor.",
+            "B": "Tidak tepat: menolak semata-mata karena bukan tugas pokok mengabaikan kontribusi sukarela yang dapat dilakukan sesuai kemampuan.",
+            "C": "Tepat: ikut serta sesuai kondisi kesehatan menunjukkan kepedulian dan kerelaan membantu tanpa mengabaikan keselamatan diri.",
+            "D": "Tidak tepat: meminta rekan menggantikan tanpa alasan tidak menunjukkan partisipasi pribadi bila kondisi memungkinkan.",
+            "E": "Tidak tepat: mengaitkan donor darah dengan imbalan uang menghilangkan semangat kemanusiaan dan kerelaan membantu."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-029",
@@ -15708,7 +15904,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: bela negara tidak mewajibkan setiap warga menjadi anggota TNI.",
+            "B": "Tidak tepat: kontribusi bela negara tidak terbatas pada komponen cadangan atau jalur militer.",
+            "C": "Tidak tepat: komponen cadangan memiliki mekanisme pendaftaran sukarela, bukan kewajiban umum bagi seluruh warga.",
+            "D": "Tidak cukup: ekspresi simbolik di media sosial saja tidak mencakup kontribusi nyata sesuai kapasitas.",
+            "E": "Tepat: riset, pendidikan, pengabdian masyarakat, dan kontribusi profesional dapat menjadi bentuk bela negara sesuai bidang keilmuan."
+          }
         },
         {
           "id": "SKD26-SET04-TWK-030",
@@ -15748,7 +15951,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: menyarankan pindah tidak menyelesaikan hambatan administrasi dan dapat menjauhkan veteran dari haknya.",
+            "B": "Tidak tepat: mengabaikan kesulitan veteran mengabaikan penghormatan serta kepedulian terhadap jasa dan haknya.",
+            "C": "Tidak tepat: mengunggah kondisi pribadi tanpa persetujuan dapat melanggar privasi dan martabat veteran.",
+            "D": "Tidak tepat: memotong tunjangan merupakan penyalahgunaan bantuan dan merugikan orang yang dibantu.",
+            "E": "Tepat: mendampingi pengurusan ke instansi terkait membantu veteran mengakses haknya dengan cara yang aman dan bertanggung jawab."
+          }
         },
         {
           "id": "SKD26-SET04-TIU-001",
