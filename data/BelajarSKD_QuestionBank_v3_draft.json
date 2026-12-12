@@ -9727,7 +9727,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: Pasal 1 ayat (3) UUD 1945 secara langsung menyatakan bahwa Indonesia adalah negara hukum.",
+            "B": "Tidak tepat: Pasal 27 ayat (1) mengatur persamaan kedudukan warga negara di dalam hukum dan pemerintahan.",
+            "C": "Tidak tepat: Pasal 1 ayat (1) menetapkan bentuk negara kesatuan berbentuk republik.",
+            "D": "Tidak tepat: Pasal 28D ayat (1) menjamin pengakuan, perlindungan, kepastian hukum yang adil, dan perlakuan sama di hadapan hukum.",
+            "E": "Tidak tepat: Pasal 1 ayat (2) mengatur kedaulatan rakyat dan pelaksanaannya menurut UUD."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-002",
@@ -9767,7 +9774,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: UUD tidak memberi Presiden kewenangan membekukan MPR.",
+            "B": "Tidak tepat: Pasal 7C melarang Presiden membubarkan DPR; keadaan darurat tidak menciptakan kewenangan tersebut dalam pasal ini.",
+            "C": "Tepat: Pasal 7C menyatakan Presiden tidak dapat membekukan dan/atau membubarkan DPR.",
+            "D": "Tidak tepat: Pasal 7C tidak memberi kewenangan kepada Presiden untuk menunda pemilu.",
+            "E": "Tidak tepat: pembubaran partai politik tidak menjadi kewenangan Presiden menurut Pasal 7C."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-003",
@@ -9807,7 +9821,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: KPK memiliki fungsi pemberantasan korupsi, bukan lembaga konstitusional pemeriksa pengelolaan keuangan negara.",
+            "B": "Tidak tepat: BPKP menjalankan pengawasan intern pemerintah, bukan lembaga pemeriksa eksternal yang disebut Pasal 23E.",
+            "C": "Tidak tepat: Inspektorat Jenderal merupakan unsur pengawasan internal kementerian/lembaga, bukan BPK.",
+            "D": "Tepat: Pasal 23E ayat (1) UUD 1945 menetapkan BPK yang bebas dan mandiri untuk memeriksa pengelolaan dan tanggung jawab keuangan negara.",
+            "E": "Tidak tepat: OJK mengatur dan mengawasi sektor jasa keuangan, bukan pemeriksa umum keuangan negara menurut Pasal 23E."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-004",
@@ -9847,7 +9868,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: Pasal 27 ayat (2) menyatakan tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan.",
+            "B": "Tidak tepat: Pasal 33 ayat (1) mengatur perekonomian disusun sebagai usaha bersama berdasarkan asas kekeluargaan.",
+            "C": "Tidak tepat: Pasal 28D ayat (2) mengatur hak untuk bekerja serta mendapat imbalan dan perlakuan yang adil dan layak dalam hubungan kerja.",
+            "D": "Tidak tepat: Pasal 34 ayat (1) mengatur pemeliharaan fakir miskin dan anak terlantar oleh negara.",
+            "E": "Tidak tepat: Pasal 27 ayat (1) mengatur persamaan kedudukan warga negara dalam hukum dan pemerintahan."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-005",
@@ -9887,7 +9915,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: Pasal 28H ayat (4) mengatur hak milik pribadi, bukan penguasaan sumber daya alam untuk kemakmuran rakyat.",
+            "B": "Tidak tepat: Pasal 33 ayat (1) memuat asas perekonomian berdasarkan usaha bersama dan asas kekeluargaan.",
+            "C": "Tidak tepat: Pasal 34 ayat (1) mengatur fakir miskin dan anak terlantar.",
+            "D": "Tepat: Pasal 33 ayat (3) menyatakan bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat.",
+            "E": "Tidak tepat: Pasal 33 ayat (2) menyebut cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai negara."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-006",
@@ -9927,7 +9962,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: bintang melambangkan sila pertama, Ketuhanan Yang Maha Esa.",
+            "B": "Tidak tepat: padi dan kapas melambangkan sila kelima, Keadilan Sosial bagi Seluruh Rakyat Indonesia.",
+            "C": "Tidak tepat: pohon beringin melambangkan sila ketiga, Persatuan Indonesia.",
+            "D": "Tepat: kepala banteng melambangkan sila keempat, Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan.",
+            "E": "Tidak tepat: rantai melambangkan sila kedua, Kemanusiaan yang Adil dan Beradab."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-007",
@@ -9967,7 +10009,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 'nahkoda' bukan ejaan baku; bentuk bakunya 'nakhoda'.",
+            "B": "Tidak tepat: 'milyar' bukan bentuk baku; gunakan 'miliar'.",
+            "C": "Tidak tepat: bentuk baku yang dipakai dalam KBBI ialah 'metode', bukan 'metoda'.",
+            "D": "Tidak tepat: 'seksama' bukan bentuk baku; gunakan 'saksama'.",
+            "E": "Tepat: saksama, nakhoda, miliar, dan metode merupakan bentuk baku."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-008",
@@ -10007,7 +10056,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: kata jenis 'gula jawa' dan 'pisang ambon' menggunakan huruf kecil; 'pasar' juga bukan nama diri dalam kalimat ini.",
+            "B": "Tidak tepat: nama jenis tidak menjadi nama diri hanya karena terdiri atas kata yang menyerupai nama geografi.",
+            "C": "Tidak tepat: kata 'Pasar' bukan nama tempat tertentu yang menjadi nama diri, sehingga tidak perlu kapital.",
+            "D": "Tidak tepat: 'Jawa' dan 'Ambon' ditulis kecil ketika menjadi bagian nama jenis, bukan nama geografi.",
+            "E": "Tepat: nama jenis gula jawa dan pisang ambon ditulis dengan huruf kecil; kata 'pasar' juga huruf kecil."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-009",
@@ -10047,7 +10103,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: koma memisahkan subjek dan predikat tanpa alasan; anak kalimat sebab berada di belakang induk kalimat.",
+            "B": "Tepat: koma diletakkan setelah anak kalimat sebab yang mendahului induk kalimat.",
+            "C": "Tidak tepat: koma tidak diperlukan sebelum anak kalimat sebab yang mengikuti induk kalimat dalam susunan ini.",
+            "D": "Tidak tepat: koma memisahkan subjek 'upacara' dari predikat 'dipindahkan'.",
+            "E": "Tidak tepat: koma tidak diletakkan di antara konjungsi subordinatif 'karena' dan anak kalimatnya."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-010",
@@ -10087,7 +10150,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: di- sebagai awalan pembentuk verba pasif harus dirangkai dengan kata dasarnya.",
+            "B": "Tepat: 'diletakkan' memakai awalan di- yang dirangkai, sedangkan kata depan 'di atas' ditulis terpisah.",
+            "C": "Tidak tepat: tanda hubung tidak diperlukan antara awalan di- dan kata kerja.",
+            "D": "Tidak tepat: kata depan 'di' pada keterangan tempat harus dipisah, sehingga bentuknya 'di atas'.",
+            "E": "Tidak tepat: bentuk ini salah pada dua bagian, yaitu awalan di- yang dipisah dan kata depan di yang dirangkai."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-011",
@@ -10127,7 +10197,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 'para' sudah menyatakan jamak, sehingga penambahan 'sekalian' menjadi berlebihan.",
+            "B": "Tidak tepat: bentuk ulang 'peserta-peserta' berlebihan setelah kata 'para'.",
+            "C": "Tepat: kalimat memiliki subjek 'para peserta' dan predikat 'diharapkan hadir tepat waktu' tanpa unsur berlebihan.",
+            "D": "Tidak tepat: frasa 'kepada para peserta' menjadi keterangan/objek, sehingga kalimat tidak memiliki subjek yang jelas.",
+            "E": "Tidak tepat: penggunaan kata depan 'bagi' menghilangkan subjek yang diperlukan dalam susunan kalimat tersebut."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-012",
@@ -10167,7 +10244,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 'khawatir' merupakan bentuk baku, sehingga bukan kata tidak baku pada kalimat tersebut.",
+            "B": "Tidak tepat: 'mengimbau' adalah bentuk baku dari kata dasar 'imbau'.",
+            "C": "Tidak tepat: 'antre' merupakan bentuk baku, bukan 'antri'.",
+            "D": "Tepat: semua kata pada kalimat—mengimbau, antre, tertib, dan khawatir—sudah baku; tidak ada kata tidak baku.",
+            "E": "Tidak tepat: 'tertib' merupakan bentuk baku dan tidak menjadi sumber kesalahan dalam kalimat."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-013",
@@ -10207,7 +10291,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: Kongres Pemuda II menghasilkan ikrar Sumpah Pemuda pada 28 Oktober 1928.",
+            "B": "Tidak tepat: 20 Mei 1908 diperingati sebagai Hari Kebangkitan Nasional, terkait berdirinya Budi Utomo.",
+            "C": "Tidak tepat: 1 Juni 1945 berkaitan dengan pidato Soekarno tentang dasar negara, bukan Sumpah Pemuda.",
+            "D": "Tidak tepat: 22 Desember 1928 berkaitan dengan Kongres Perempuan Indonesia I.",
+            "E": "Tidak tepat: 30 April 1926 bukan tanggal ikrar Sumpah Pemuda; Kongres Pemuda II berlangsung pada 1928."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-014",
@@ -10247,7 +10338,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: Konferensi Asia Afrika 1955 diselenggarakan di Bandung pada 18–24 April 1955.",
+            "B": "Tidak tepat: Bogor menjadi lokasi berbagai pertemuan diplomatik, tetapi bukan kota penyelenggaraan KAA 1955.",
+            "C": "Tidak tepat: Yogyakarta pernah menjadi ibu kota Republik, tetapi KAA 1955 diselenggarakan di Bandung.",
+            "D": "Tidak tepat: Surabaya bukan tempat pelaksanaan Konferensi Asia Afrika 1955.",
+            "E": "Tidak tepat: Jakarta bukan lokasi konferensi; pertemuan berlangsung di Bandung."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-015",
@@ -10287,7 +10385,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: 1 Maret 1949 adalah tanggal Serangan Umum 1 Maret, bukan awal Agresi Militer Belanda II.",
+            "B": "Tidak tepat: 27 Desember 1949 adalah tanggal penyerahan kedaulatan, bukan awal agresi.",
+            "C": "Tidak tepat: 21 Juli 1947 adalah awal Agresi Militer Belanda I.",
+            "D": "Tepat: Agresi Militer Belanda II dimulai pada 19 Desember 1948 dengan serangan ke Yogyakarta.",
+            "E": "Tidak tepat: 17 Januari 1948 adalah tanggal Perjanjian Renville."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-016",
@@ -10327,7 +10432,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: harga terendah tidak selalu menjadi satu-satunya pertimbangan ketika aturan pengadaan mengatur pengutamaan produk dalam negeri.",
+            "B": "Tepat: produk lokal yang memenuhi syarat diutamakan sesuai aturan penggunaan produk dalam negeri, dengan tetap memperhatikan kewajaran harga dan mutu.",
+            "C": "Tidak tepat: pembagian setengah-setengah tanpa kriteria tidak mengikuti tujuan pengadaan atau ketentuan PDN.",
+            "D": "Tidak tepat: menunda tanpa dasar menghambat kebutuhan; harga produk lokal sudah disebut masih wajar.",
+            "E": "Tidak tepat: pengutamaan produk dalam negeri bukan kewajiban membeli tanpa batas harga atau mengabaikan efisiensi."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-017",
@@ -10367,7 +10479,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: menghentikan komunikasi tidak memberi pemahaman tentang nilai bahasa daerah.",
+            "B": "Kurang proporsional sebagai langkah awal: pelaporan dapat diperlukan bila ada perundungan berlanjut, tetapi dialog tenang lebih dahulu relevan dalam skenario ini.",
+            "C": "Tepat: menjelaskan nilai bahasa daerah secara tenang menghormati identitas budaya tanpa membalas penghinaan.",
+            "D": "Tidak tepat: membalas dengan stereotip terhadap bahasa daerah lain memperluas penghinaan dan konflik.",
+            "E": "Tidak tepat: meninggalkan bahasa daerah sama sekali justru mengurangi pelestarian keragaman budaya."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-018",
@@ -10407,7 +10526,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: pungutan wajib dengan nominal tertentu dapat membebani warga dan bertentangan dengan semangat swadaya sukarela.",
+            "B": "Tidak tepat: peringatan kemerdekaan tetap dapat dilakukan secara sederhana tanpa harus dibatalkan.",
+            "C": "Tidak tepat: menggunakan kas RT tanpa persetujuan mengabaikan tata kelola dan akuntabilitas dana bersama.",
+            "D": "Tepat: kegiatan sederhana yang disepakati dan didukung swadaya sukarela mempertahankan makna kebersamaan tanpa memaksakan biaya.",
+            "E": "Tidak tepat: berutang untuk kemeriahan yang tidak mendesak menimbulkan beban yang tidak sebanding."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-019",
@@ -10447,7 +10573,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: pelaporan tidak otomatis membuat penerima wajib mengembalikan dua kali nilai pemberian.",
+            "B": "Tidak tepat: pelaporan sesuai mekanisme tidak menimbulkan pemberhentian otomatis.",
+            "C": "Tepat: Pasal 12C ayat (1) UU Tipikor menyatakan ketentuan Pasal 12B ayat (1) tidak berlaku jika penerima melaporkan gratifikasi kepada KPK.",
+            "D": "Tidak tepat: pelaporan penerima tidak otomatis membebaskan pemberi dari tanggung jawab hukum jika ada pelanggaran lain.",
+            "E": "Tidak tepat: pelaporan tidak berarti penerima otomatis boleh memiliki barang; penetapan status kepemilikan mengikuti keputusan KPK."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-020",
@@ -10487,7 +10620,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: diskresi adalah keputusan/tindakan pejabat dalam kondisi tertentu untuk mengatasi persoalan pemerintahan, bukan kepentingan pribadi.",
+            "B": "Tidak tepat: maladministrasi adalah perilaku atau tindakan melawan hukum/menyimpang dalam pelayanan atau administrasi, bukan definisi spesifik ini.",
+            "C": "Tepat: definisi dalam Pasal 1 angka 14 UU 30/2014 tersebut adalah konflik kepentingan.",
+            "D": "Tidak tepat: gratifikasi merupakan pemberian dalam arti luas, bukan kondisi kepentingan pribadi yang memengaruhi netralitas keputusan.",
+            "E": "Tidak tepat: penyalahgunaan wewenang adalah kategori tindakan/keputusan yang melampaui, mencampuradukkan, atau bertindak sewenang-wenang dalam kewenangan."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-021",
@@ -10527,7 +10667,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: memberi tahu setelah pengumuman pemenang terlambat; konflik harus diungkap sebelum proses penilaian atau keputusan.",
+            "B": "Tidak tepat: keyakinan pribadi untuk objektif tidak menghapus konflik kepentingan yang timbul karena hubungan keluarga.",
+            "C": "Tidak tepat: meminta saudara mundur mengalihkan beban konflik kepada peserta tender yang berhak ikut sesuai ketentuan.",
+            "D": "Tepat: mengungkap konflik dan tidak ikut menilai melindungi objektivitas serta integritas proses pengadaan.",
+            "E": "Tidak tepat: menyembunyikan hubungan selama saudara tidak menang tetap membiarkan proses rentan konflik."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-022",
@@ -10541,7 +10688,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Memberi nilai rata-rata agar tidak merugikan kenaikan pangkat rekan maupun penilaian unit"
+              "text": "Memberi nilai tinggi sebagai bentuk solidaritas agar rekan tidak kehilangan kesempatan naik pangkat"
             },
             {
               "key": "B",
@@ -10567,7 +10714,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: nilai tinggi demi solidaritas tidak didukung bukti kinerja dan memanipulasi penilaian.",
+            "B": "Tidak tepat: menolak menilai sama sekali tanpa dasar dapat menghambat proses; penilaian harus tetap dilakukan secara objektif.",
+            "C": "Tidak tepat: mengalihkan kepada atasan tanpa alasan tidak menyelesaikan kewajiban penilai yang ditugaskan.",
+            "D": "Tidak tepat: nilai rata-rata 'agar aman' tetap tidak menggambarkan kinerja yang dibuktikan.",
+            "E": "Tepat: nilai berdasarkan bukti disertai umpan balik menjaga objektivitas dan membantu pengembangan kinerja."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-023",
@@ -10581,7 +10735,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengusulkan sisa konsumsi dibagikan sesuai aturan kantor, misalnya kepada petugas yang bertugas"
+              "text": "Mengusulkan sisa konsumsi ditangani sesuai ketentuan dan arahan penanggung jawab kegiatan"
             },
             {
               "key": "B",
@@ -10607,7 +10761,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: sisa konsumsi yang dibeli dari anggaran kantor harus dikelola secara transparan menurut ketentuan dan arahan penanggung jawab, bukan dibawa pulang untuk kepentingan pribadi.",
+            "B": "Tidak tepat: membawa pulang makanan untuk keluarga tanpa dasar/izin menggunakan fasilitas yang dibiayai anggaran untuk kepentingan pribadi.",
+            "C": "Tidak tepat: menyimpan untuk acara pribadi memanfaatkan barang yang dibeli dari anggaran kantor di luar peruntukannya.",
+            "D": "Tidak tepat: menjual sisa konsumsi untuk keuntungan pribadi tidak sesuai pengelolaan barang/konsumsi kantor.",
+            "E": "Tidak tepat: membuang seluruh sisa tanpa memeriksa opsi penanganan yang diizinkan juga tidak bertanggung jawab."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-024",
@@ -10641,13 +10802,20 @@
             }
           ],
           "answer": "B",
-          "explanation": "Kegiatan fiktif adalah tindak pidana korupsi; anggaran yang tidak terpakai harus dikelola sesuai aturan.",
+          "explanation": "Membuat laporan kegiatan yang tidak benar melanggar akuntabilitas dan dapat menimbulkan konsekuensi administratif, disiplin, atau pidana apabila unsur pelanggaran yang relevan terpenuhi. Anggaran yang tidak terpakai harus ditangani sesuai aturan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: menyerahkan tugas tanpa menolak pemalsuan dapat membiarkan laporan fiktif tetap dibuat.",
+            "B": "Tepat: menolak laporan yang tidak benar dan menyarankan pengembalian atau revisi anggaran sesuai prosedur menjaga akuntabilitas.",
+            "C": "Tidak tepat: target serapan tidak membenarkan laporan kegiatan yang tidak pernah dilakukan.",
+            "D": "Tidak tepat: menggunakan foto kegiatan lain sebagai bukti merupakan pemalsuan dokumen pertanggungjawaban.",
+            "E": "Tidak cukup: tidak menandatangani tetapi tetap menyusun laporan palsu belum menghentikan praktik yang diminta."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-025",
@@ -10687,7 +10855,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: sistem keamanan swakarsa bukan rumusan Pasal 30 ayat (2) tentang pertahanan dan keamanan rakyat semesta.",
+            "B": "Tepat: Pasal 30 ayat (2) UUD 1945 menyebut sistem pertahanan dan keamanan rakyat semesta.",
+            "C": "Tidak tepat: pasal tersebut tidak menetapkan wajib militer bagi seluruh warga dewasa.",
+            "D": "Tidak tepat: sistem yang ditetapkan konstitusi melibatkan rakyat sebagai kekuatan pendukung, bukan hanya pertahanan terpusat.",
+            "E": "Tidak tepat: aliansi pertahanan bukan rumusan sistem pertahanan dan keamanan dalam Pasal 30 ayat (2)."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-026",
@@ -10697,7 +10872,7 @@
           "number": 26,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Serangan siber yang melumpuhkan layanan perbankan nasional termasuk contoh ancaman ...",
+          "question": "Serangan siber nonbersenjata oleh kelompok peretas nonnegara yang melumpuhkan layanan perbankan nasional termasuk contoh ancaman ...",
           "options": [
             {
               "key": "A",
@@ -10721,13 +10896,20 @@
             }
           ],
           "answer": "E",
-          "explanation": "Serangan siber tidak menggunakan kekuatan bersenjata sehingga digolongkan ancaman nonmiliter.",
+          "explanation": "Serangan siber nonbersenjata oleh kelompok peretas nonnegara digolongkan sebagai ancaman nonmiliter di bidang teknologi informasi; klasifikasi dapat berbeda jika fakta menunjukkan penggunaan kekuatan bersenjata atau operasi militer.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: objek vital yang diserang tidak otomatis menjadikannya ancaman militer bila skenario menyebut serangan nonbersenjata oleh peretas nonnegara.",
+            "B": "Tidak tepat: serangan pada layanan perbankan tidak dikategorikan sebagai ancaman ideologi.",
+            "C": "Tidak tepat: skenario menyebut serangan nonbersenjata oleh kelompok peretas, bukan operasi militer berskala kecil.",
+            "D": "Tidak tepat: keamanan swakarsa adalah bentuk partisipasi keamanan lingkungan, bukan kategori ancaman siber.",
+            "E": "Tepat: serangan siber nonbersenjata oleh kelompok peretas nonnegara termasuk ancaman nonmiliter di bidang teknologi informasi."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-027",
@@ -10767,7 +10949,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: pindah tanpa koordinasi tidak memperkuat kesiapsiagaan atau mengurangi risiko banjir bersama.",
+            "B": "Tepat: perencanaan bersama dan pemeliharaan saluran air meningkatkan kesiapan warga serta mengurangi risiko.",
+            "C": "Tidak cukup: kritik di media sosial tidak menggantikan langkah kesiapsiagaan konkret di lingkungan.",
+            "D": "Tidak cukup: koordinasi dengan pemerintah penting, tetapi warga juga dapat melakukan persiapan yang aman sebelum bencana.",
+            "E": "Tidak tepat: membuang sampah ke sungai memperbesar risiko banjir dan merugikan masyarakat."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-028",
@@ -10807,7 +10996,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: menolak pengungsi dan memindahkan beban ke kampung lain bertentangan dengan solidaritas kemanusiaan.",
+            "B": "Tepat: membantu sesuai kemampuan dan menjaga kerukunan mendukung keselamatan serta martabat pengungsi.",
+            "C": "Tidak tepat: membatasi bantuan berdasarkan suku merupakan diskriminasi terhadap warga terdampak.",
+            "D": "Tidak tepat: meminta biaya tinggal dari pengungsi yang membutuhkan perlindungan darurat mengeksploitasi keadaan mereka.",
+            "E": "Tidak cukup: pemerintah memimpin penanganan, tetapi warga dapat membantu sesuai kapasitas dan koordinasi."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-029",
@@ -10847,7 +11043,14 @@
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tidak tepat: memindahkan dana ke balai desa tanpa evaluasi dan persetujuan sesuai aturan mengabaikan tujuan awal pos siaga.",
+            "B": "Tidak tepat: menyerahkan dana kepada pihak ketiga tanpa dasar dan mekanisme akuntabilitas meningkatkan risiko penyimpangan.",
+            "C": "Tidak tepat: menunda tanpa alasan menghambat kesiapsiagaan terhadap ancaman bencana.",
+            "D": "Tepat: menjaga penggunaan dana sesuai peruntukan dan rencana kesiapsiagaan mempertahankan akuntabilitas dan fungsi mitigasi.",
+            "E": "Tidak tepat: membagikan dana kepada warga menyimpang dari tujuan pengadaan fasilitas publik."
+          }
         },
         {
           "id": "SKD26-SET03-TWK-030",
@@ -10857,7 +11060,7 @@
           "number": 30,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda mendapat tawaran memasang aplikasi pelacak dari pihak asing pada perangkat kantor dengan imbalan uang. Sikap yang tepat adalah ...",
+          "question": "Anda mendapat tawaran memasang aplikasi pelacak pada perangkat kantor yang diam-diam mengirim data internal ke server eksternal, dengan imbalan uang. Sikap yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -10881,13 +11084,20 @@
             }
           ],
           "answer": "A",
-          "explanation": "Spionase siber mengancam kedaulatan informasi negara.",
+          "explanation": "Aplikasi yang diam-diam mengirim data internal ke server eksternal berisiko menjadi sarana eksfiltrasi informasi. Pegawai harus menolak dan melaporkan melalui jalur keamanan informasi, bukan menguji atau memasangnya.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+          "option_explanations": {
+            "A": "Tepat: menolak pemasangan aplikasi yang tidak jelas dan melaporkan tawaran kepada pengelola keamanan informasi melindungi data serta sistem kantor.",
+            "B": "Tidak tepat: memasang aplikasi yang diam-diam mengirim data internal ke server eksternal berisiko membocorkan informasi organisasi.",
+            "C": "Tidak tepat: menghapus kemudian tidak menghapus kemungkinan data sudah terkirim atau jejak akses telah disalahgunakan.",
+            "D": "Tidak tepat: meminta imbalan lebih besar tetap menerima tawaran yang membahayakan keamanan informasi.",
+            "E": "Tidak tepat: memasang pada perangkat pribadi tetap dapat melanggar keamanan dan membantu pihak luar memperoleh data."
+          }
         },
         {
           "id": "SKD26-SET03-TIU-001",
