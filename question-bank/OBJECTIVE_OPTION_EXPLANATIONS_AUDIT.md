@@ -44,3 +44,20 @@ Tes regresi kini menolak placeholder generik tersebut. Perubahan ini meningkatka
 Seluruh 350 soal TIU kini memiliki penjelasan benar/salah yang dirangkai menurut tipe penalarannya. Penjelasan distraktor diperinci untuk deret, perhitungan persentase, perbandingan, laju kerja, silogisme, analitis, penalaran induktif, analogi arah, serial simbol, dan matriks. Pemeriksaan contoh khusus memperbaiki pembedaan kesalahan silogisme (kontradiksi terhadap premis, pembalikan arah relasi, dan generalisasi kuantor) serta menghindari duplikasi satuan pada soal laju kerja. Tes regresi ditambahkan untuk melindungi contoh-contoh tersebut.
 
 Ini memperbaiki kejelasan editorial, tetapi belum menggantikan pengecekan manual setiap soal dan semua distraktor oleh reviewer TIU independen. Untuk pola figural dan soal dengan beberapa kemungkinan aturan, reviewer tetap perlu memeriksa apakah satu aturan yang dimaksud memang cukup tegas dari stimulus.
+
+
+## Batas cakupan runtime website — temuan 12 Desember 2026
+
+**Penting:** cakupan 650 soal dan 3.225 catatan A–E di atas mengacu pada bank editorial alternatif **question-bank/batch-02.js**. Itu bukan bukti bahwa penjelasan yang sama sudah terpasang pada sumber kanonis website.
+
+Website mengonversi **data/BelajarSKD_QuestionBank_v3_draft.json** menjadi **data/bank.json** melalui **tools/convert_bank.py**. Dua bank menggunakan banyak ID yang sama, tetapi isi tidak identik. Perbandingan berdasarkan ID menemukan hanya **141/1.100 stem** dan **195/1.100 kumpulan teks opsi** yang sama persis. Oleh karena itu, penjelasan hanya dipindahkan saat ID, stem, dan seluruh opsi cocok persis.
+
+Setelah seluruh sidecar editorial Batch 02 dimuat dan aturan transfer aplikasi diterapkan terhadap bank ringkas aktif:
+- Bank ringkas website memiliki 580 soal objektif (300 TWK + 280 TIU) dan 450 TKP.
+- **93/580** soal objektif mempertahankan penjelasan A–E dari bank alternatif.
+- **487/580** soal objektif tidak memiliki penjelasan A–E yang tampil setelah proses transfer.
+- Sumber kanonis v3 belum memiliki field option_explanations pada 650 soal objektifnya; pembahasan utama per soal tidak sama dengan lima alasan per opsi.
+
+Temuan ini memperjelas cakupan dokumen: klaim 645 × 5 merupakan cakupan sidecar bank alternatif, bukan cakupan runtime website. Contoh mismatch: ID SKD26-SET01-TWK-024 di sumber kanonis menguji anti-radikalisme/penolakan kekerasan, sedangkan ID yang sama di bank alternatif menguji kesiapsiagaan bencana. Transfer berbasis ID tanpa pemeriksaan isi akan menempelkan penjelasan yang keliru; aturan exact-match aplikasi mencegah sebagian besar transfer tersebut.
+
+**Release blocker:** tulis atau kurasi penjelasan A–E yang spesifik untuk sumber kanonis v3 dan jalur generator TIU secara terpisah. Jangan mengklaim 580 soal objektif website telah lengkap sebelum audit runtime menunjukkan 100% dan pemeriksaan manusia menyatakan alasan setiap opsi tepat. Status editorial tetap draft dan bukan validasi BKN/PANRB.
