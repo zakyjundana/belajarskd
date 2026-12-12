@@ -188,3 +188,27 @@ test("canonical TWK service requirements, conflict-of-interest scope, and enviro
   assert.match(environment.explanation, /Pasal 34 mengatur pemenuhan standar UKL-UPL/);
   assert.equal(runtime.items.find((item) => item.id === environment.id).p, environment.explanation);
 });
+
+
+test("TWK border-currency scenario distinguishes local transactions from international-trade exceptions", () => {
+  const canonical = JSON.parse(read("data/BelajarSKD_QuestionBank_v3_draft.json"));
+  const runtime = JSON.parse(read("data/bank.json"));
+  const questions = canonical.sets.flatMap((set) => set.questions);
+  const currency = questions.find((item) => item.id === "SKD26-SET02-TWK-017");
+  const uncac = questions.find((item) => item.id === "SKD26-SET02-TWK-020");
+  const runtimeCurrency = runtime.items.find((item) => item.id === currency.id);
+  const runtimeUncac = runtime.items.find((item) => item.id === uncac.id);
+
+  assert.equal(currency.answer, "C");
+  assert.match(currency.question, /seluruh transaksi jual-belinya berlangsung di dalam wilayah Indonesia/);
+  assert.match(currency.explanation, /pengecualian.*transaksi perdagangan internasional/);
+  assert.match(currency.explanation, /PBI 17\/3\/PBI\/2015/);
+  assert.match(currency.option_explanations.C, /transaksi jual-beli lokal/);
+  assert.equal(runtimeCurrency.q, currency.question);
+  assert.equal(runtimeCurrency.p, currency.explanation);
+  assert.equal(runtimeCurrency.option_explanations.C, currency.option_explanations.C);
+
+  assert.equal(uncac.answer, "C");
+  assert.match(uncac.option_explanations.D, /dicabut dan digantikan oleh UU 20\/2023/);
+  assert.equal(runtimeUncac.option_explanations.D, uncac.option_explanations.D);
+});

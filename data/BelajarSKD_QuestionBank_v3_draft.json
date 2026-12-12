@@ -5833,7 +5833,7 @@
           "number": 17,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda bertugas di daerah perbatasan dan melihat warga lebih banyak memakai mata uang negara tetangga untuk berdagang. Langkah yang paling tepat adalah ...",
+          "question": "Anda bertugas di daerah perbatasan. Di pasar lokal yang seluruh transaksi jual-belinya berlangsung di dalam wilayah Indonesia, sebagian warga menggunakan mata uang negara tetangga. Langkah yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -5845,7 +5845,7 @@
             },
             {
               "key": "C",
-              "text": "Mendukung sosialisasi dan kemudahan akses rupiah bersama instansi terkait"
+              "text": "Mendukung sosialisasi dan kemudahan akses Rupiah untuk transaksi lokal sesuai ketentuan Bank Indonesia"
             },
             {
               "key": "D",
@@ -5857,7 +5857,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "UU 7/2011 tentang Mata Uang mewajibkan penggunaan rupiah dalam transaksi di wilayah RI; pendekatan sosialisasi dan akses lebih tepat daripada tindakan represif.",
+          "explanation": "UU 7/2011 tentang Mata Uang mewajibkan penggunaan Rupiah dalam transaksi di wilayah NKRI. Pelaksanaan teritorialnya ditegaskan dalam PBI 17/3/PBI/2015: setiap pihak wajib menggunakan Rupiah untuk transaksi tunai dan nontunai di dalam negeri, dengan pengecualian yang antara lain mencakup transaksi perdagangan internasional. Karena skenario menyebut jual-beli lokal yang berlangsung sepenuhnya di wilayah Indonesia—bukan transaksi perdagangan internasional—langkah tepat ialah mendukung sosialisasi dan akses terhadap Rupiah. Larangan berdagang lintas batas, pelaporan langsung tanpa edukasi, pembiaran, atau penyitaan mata uang tidak tepat.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5867,7 +5867,7 @@
           "option_explanations": {
             "A": "Tidak tepat: larangan total berdagang dengan negara tetangga berlebihan dan tidak menyelesaikan isu penggunaan rupiah.",
             "B": "Tidak tepat: langsung melaporkan warga sebagai pelanggar tanpa edukasi mengabaikan pendekatan pembinaan yang proporsional.",
-            "C": "Tepat: sosialisasi dan kemudahan memperoleh rupiah membantu kepatuhan tanpa menghambat kehidupan ekonomi warga perbatasan.",
+            "C": "Tepat: untuk transaksi jual-beli lokal yang berlangsung sepenuhnya di wilayah Indonesia, kewajiban penggunaan Rupiah berlaku. Sosialisasi dan akses Rupiah membantu kepatuhan tanpa menghambat kegiatan ekonomi warga perbatasan.",
             "D": "Tidak tepat: membiarkan kebiasaan tanpa edukasi mengabaikan ketentuan penggunaan rupiah yang berlaku.",
             "E": "Tidak tepat: penyitaan mata uang tanpa kewenangan dan prosedur bukan respons yang patut."
           }
@@ -6009,7 +6009,7 @@
             "A": "Tidak tepat: UU 20/2001 mengubah ketentuan Tipikor, bukan undang-undang ratifikasi UNCAC.",
             "B": "Tidak tepat: UU 30/2002 membentuk kerangka KPK, bukan mengesahkan UNCAC.",
             "C": "Tepat: Indonesia mengesahkan UNCAC 2003 melalui UU Nomor 7 Tahun 2006.",
-            "D": "Tidak tepat: UU 5/2014 mengatur ASN dan bukan dasar ratifikasi UNCAC.",
+            "D": "Tidak tepat: UU 5/2014 dahulu mengatur ASN, tetapi telah dicabut dan digantikan oleh UU 20/2023; keduanya bukan dasar ratifikasi UNCAC.",
             "E": "Tidak tepat: Perpres 54/2018 berkaitan dengan strategi nasional pencegahan korupsi, bukan ratifikasi konvensi."
           }
         },

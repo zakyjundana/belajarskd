@@ -182,3 +182,23 @@ Rujukan resmi pemerintah:
 - [JDIH BPK — UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; status mencatat perubahan oleh UU 6/2023](https://peraturan.bpk.go.id/Details/38771/uu-no-32-tahun-2009).
 
 Kunci jawaban tetap B, D, dan D. Perubahan hanya mempersempit cakupan hukum dan memperjelas mekanisme. Status seluruh butir tetap **perlu tinjauan SME**; sumber pemerintah menjadi rujukan pemeriksaan, bukan pengganti validasi ahli.
+
+
+### Audit regulasi terkini — Rupiah, Saber Pungli, TNI, ASN, UNCAC, dan Tipikor (13 Desember 2026)
+
+- **SKD26-SET02-TWK-017 — penggunaan Rupiah:** stem dipersempit menjadi transaksi jual-beli lokal yang seluruhnya berlangsung di dalam wilayah Indonesia. Ini mencegah pengecualian transaksi perdagangan internasional disalahartikan sebagai larangan umum bagi transaksi lintas negara. Bank Indonesia menyatakan kewajiban Rupiah berlaku untuk transaksi tunai dan nontunai di wilayah NKRI, dengan pengecualian antara lain transaksi perdagangan internasional. PBI 17/3/PBI/2015 tercatat berlaku pada JDIH BPK; halaman resmi BI terakhir diperbarui 16 November 2026.
+- **SKD26-SET05-TWK-020 — Saber Pungli:** pertanyaan tetap historis: Perpres 87/2016 memang membentuk Satgas Saber Pungli. Penjelasan sudah menyatakan secara eksplisit bahwa Perpres tersebut dicabut dan dinyatakan tidak berlaku oleh Perpres 49/2025 sejak 6 Mei 2025; jangan membaca butir sebagai klaim Satgas berdasarkan Perpres 87/2016 masih aktif.
+- **SKD26-SET08-TWK-026 — TNI:** jawaban UU 34/2004 tetap benar sebagai undang-undang pokok TNI, tetapi harus selalu dibaca bersama perubahan melalui UU 3/2025 yang berlaku sejak 26 Maret 2025. Penjelasan dan opsi B telah mencantumkan perubahan ini.
+- **SKD26-SET02-TWK-020 — UNCAC:** UU 7/2006 tetap berstatus berlaku pada JDIH BPK dan memang merupakan undang-undang pengesahan UNCAC 2003. Opsi UU 5/2014 kini diberi catatan bahwa undang-undang ASN tersebut telah dicabut dan digantikan UU 20/2023.
+- **SKD26-SET01-TWK-030 / SKD26-SET04-TWK-019 — netralitas dan nilai dasar ASN:** UU 20/2023 masih berlaku, mencabut UU 5/2014; Pasal 9 ayat (2) mengatur kebebasan ASN dari pengaruh/intervensi golongan atau partai politik, Pasal 24 ayat (1) huruf d mewajibkan menjaga netralitas, dan Pasal 3 ayat (2) memuat tujuh nilai dasar BerAKHLAK.
+- **SKD26-SET10-TWK-020 — pemerasan dalam jabatan:** UU 1/2023 tentang KUHP berlaku sejak 2 Januari 2026. Pada Pasal 622, daftar pencabutan sebagian atas UU Tipikor mencantumkan pasal-pasal tertentu (antara lain Pasal 2 ayat (1), Pasal 3, Pasal 5, Pasal 11, dan Pasal 13); Pasal 12 huruf e yang menjadi rujukan soal ini tidak tercantum dalam daftar pencabutan tersebut. Butir tetap memakai rumusan “dapat memenuhi unsur” dan menegaskan bahwa penetapan bergantung pada fakta serta unsur yang terbukti.
+
+Rujukan resmi pemerintah:
+- [Bank Indonesia — PBI 17/3/PBI/2015, ringkasan kewajiban Rupiah dan pengecualian transaksi internasional](https://www.bi.go.id/id/publikasi/peraturan/Pages/pbi_170315.aspx) (halaman terakhir diperbarui 16 November 2026).
+- [JDIH BPK — Perpres 49/2025, pencabutan Perpres 87/2016](https://peraturan.bpk.go.id/Details/320204/perpres-no-49-tahun-2025).
+- [JDIH BPK — UU 3/2025, perubahan UU 34/2004 tentang TNI](https://peraturan.bpk.go.id/Details/319166/uu-no-3-tahun-2025).
+- [JDIH BPK — UU 20/2023 tentang ASN](https://peraturan.bpk.go.id/Details/269470/uu-no-20-tahun-2023).
+- [JDIH BPK — UU 7/2006 pengesahan UNCAC](https://peraturan.bpk.go.id/Details/40161/uu-no-7-tahun-2006).
+- [JDIH BPK — UU 1/2023 tentang KUHP, tanggal berlaku dan daftar pencabutan sebagian](https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023).
+
+Setiap pernyataan hukum di atas dibatasi pada ruang lingkup rujukan resmi yang disebutkan. Peraturan dapat berubah; gunakan naskah dan status JDIH pemerintah yang berlaku saat materi dipakai. Semua butir tetap berstatus draf dan memerlukan review SME.
