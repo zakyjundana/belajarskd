@@ -30,3 +30,13 @@ test("same-text option comparison records the canonical-versus-alternative score
   assert.equal(report.agreementPercent, 65.5);
   assert.equal(report.disagreementBySet.SET01.disagreed, 59);
 });
+
+test("canonical repeated option text never receives conflicting internal scores", () => {
+  assert.equal(report.duplicateCanonicalOptionTextGroups, 2);
+  assert.equal(report.conflictingDuplicateCanonicalOptionTextGroups, 0);
+});
+
+test("canonical TKP score mappings vary by contextual item and cannot be copied by archetype suffix", () => {
+  assert.equal(report.archetypeCount, 45);
+  assert.deepEqual(report.scoreMapVariationByArchetype, { 8: 1, 9: 12, 10: 32 });
+});
