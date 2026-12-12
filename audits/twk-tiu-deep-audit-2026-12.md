@@ -1,0 +1,76 @@
+# Audit mendalam kunci jawaban TWK & TIU
+
+**Tanggal audit:** 12 Desember 2026  
+**Branch:** `content/bank-v3-prompt-diversity`  
+**Status bank:** `draft_requires_SME_review` — belum siap dinyatakan final.
+
+## Cakupan dan metode
+
+- Membaca ulang seluruh 300 butir TWK dan 350 butir TIU pada sumber bank v3.
+- TWK: mencocokkan huruf kunci dengan opsi, substansi pembahasan, rujukan pasal/undang-undang yang disebut, dan perkembangan peraturan resmi yang relevan.
+- TIU: menilai konsistensi premis–kesimpulan untuk soal verbal/logika, menelusuri pola deret/figural/matriks, serta menghitung ulang soal numerik.
+- Memeriksa hasil turunan website: 1.030 soal masuk ke `data/bank.json`; 70 soal deret/figural memang dikecualikan dari converter dan ditangani jalur generator website.
+
+## Hasil TIU
+
+**Tidak ditemukan ketidaksesuaian kunci pada 350 butir yang diperiksa.** Perhitungan ulang otomatis dilakukan terhadap 190 soal numerik:
+
+| Tipe hitung | Soal diperiksa | Selisih kunci vs hasil hitung |
+|---|---:|---:|
+| Persentase | 60 | 0 |
+| Perbandingan | 50 | 0 |
+| Kecepatan kerja | 40 | 0 |
+| Interpretasi data | 40 | 0 |
+| **Total** | **190** | **0** |
+
+Soal verbal/silogisme, kecukupan data, penalaran analitis, pola arah, pergeseran posisi, pertambahan simbol, dan matriks juga ditelaah. Kunci-kunci yang diperiksa konsisten dengan premis dan pola yang dijelaskan. Catatan mutu: beberapa deret numerik sederhana dapat memiliki pola alternatif jika tidak dibatasi; penjelasan sebaiknya selalu menyatakan pola yang dimaksud dan menghindari klaim bahwa hanya satu pola matematika mungkin secara mutlak.
+
+## Hasil TWK dan koreksi yang diterapkan
+
+Tidak ada kunci yang diubah pada butir-butir yang disentuh. Lima belas butir diperbaiki pada fakta, redaksi, atau ketepatan dasar hukum/pembahasan:
+
+| ID | Koreksi |
+|---|---|
+| `SKD26-SET01-TWK-006` | Dasar kewajiban pengguna layanan diarahkan ke UU 25/2009 Pasal 19, bukan mengandalkan UUD 1945 Pasal 28J(1) untuk kewajiban formulir. |
+| `SKD26-SET01-TWK-010`, `SKD26-SET03-TWK-016` | Rujukan pengadaan produk dalam negeri diperbarui dengan Perpres 46/2025, khususnya Pasal 19; tidak menyiratkan harga berapa pun boleh dibayar. |
+| `SKD26-SET01-TWK-013` | Pelaporan gratifikasi dibedakan: melalui UPG paling lambat 10 hari kerja; langsung ke KPK paling lambat 30 hari kerja. Ditambahkan PerKPK 1/2026 sebagai perubahan PerKPK 2/2019. |
+| `SKD26-SET01-TWK-015` | Hari pada opsi A diselaraskan menjadi Selasa, 12 Januari 2027; tanggal tersebut memang hari Selasa. |
+| `SKD26-SET01-TWK-027` | Redaksi keterbukaan informasi dibuat lebih presisi: lakukan uji konsekuensi, buka bagian yang terbuka, samarkan hanya informasi yang benar-benar dikecualikan; nama penerima tidak otomatis selalu rahasia. |
+| `SKD26-SET02-TWK-002` | Kata “berturut-turut” dihapus dari penjelasan Pasal 7 UUD 1945 karena tidak tercantum dalam rumusan pasalnya. |
+| `SKD26-SET02-TWK-017` | Skenario transaksi rupiah diperjelas sebagai transaksi domestik; UU 7/2011 Pasal 21(2)(c) mengecualikan perdagangan internasional. |
+| `SKD26-SET05-TWK-018` | Unsur maksud merendahkan kehormatan lambang negara dimasukkan agar selaras dengan UU 24/2009 Pasal 57(a). |
+| `SKD26-SET06-TWK-020` | Nomenklatur Unit Pengendalian Gratifikasi dan aturan terbaru PerKPK 1/2026 dicantumkan. |
+| `SKD26-SET06-TWK-025` | Pembahasan diganti: UU 23/2019 memang mengatur Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, termasuk Komponen Cadangan. |
+| `SKD26-SET07-TWK-019` | Rujukan UU KPK diperjelas sebagai UU 30/2002 yang telah diubah, antara lain, dengan UU 19/2019. |
+| `SKD26-SET08-TWK-019` | Definisi nepotisme diperbaiki; pembahasan lama justru menjelaskan kolusi. |
+| `SKD26-SET08-TWK-026` | Status UU 34/2004 diperbarui dengan perubahan melalui UU 3/2025. |
+| `SKD26-SET10-TWK-020` | Pembahasan pemerasan merujuk Pasal 12 huruf e UU Tipikor dan menambahkan catatan KUHP Nasional yang berlaku 2 Januari 2026. |
+
+### Catatan hukum yang perlu diperhatikan
+
+- **Gratifikasi:** PerKPK 1/2026 adalah perubahan atas PerKPK 2/2019. UU Tipikor Pasal 12B/12C tetap menjadi dasar penting untuk substansi gratifikasi dan batas pelaporan. Pasal 622 ayat (1) huruf l UU 1/2023 mencabut Pasal 2 ayat (1), Pasal 3, Pasal 5, Pasal 11, dan Pasal 13 UU Tipikor—bukan Pasal 12B/12C atau Pasal 12 huruf e.
+- **Pengadaan:** Perpres 46/2025 adalah perubahan kedua atas Perpres 16/2018 dan mulai berlaku 30 April 2025. Pasal 19 mengarahkan penggunaan Produk Dalam Negeri dengan penyesuaian kemampuan industri dalam negeri.
+- **TNI:** UU 34/2004 telah diubah dengan UU 3/2025.
+- **Mata uang:** UU 7/2011 Pasal 21 mewajibkan Rupiah untuk transaksi dalam wilayah NKRI, dengan pengecualian termasuk perdagangan internasional.
+- **Lambang negara:** UU 24/2009 Pasal 57(a) mensyaratkan maksud menodai, menghina, atau merendahkan kehormatan; larangan ini tidak boleh diperluas secara serampangan ke semua penggunaan kreatif atau kritik.
+- **Keterbukaan informasi:** UU 14/2008 Pasal 17 mengatur pengecualian terkait rahasia pribadi; penghitaman bagian dokumen harus mengikuti uji konsekuensi dan dasar pengecualian, bukan asumsi bahwa semua nama penerima selalu tertutup.
+
+## Referensi resmi utama
+
+1. [UU 25/2009 tentang Pelayanan Publik](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf) — Pasal 19.
+2. [PerKPK 1/2026](https://jdih.kpk.go.id/produk-hukum/80125) — perubahan aturan pelaporan gratifikasi.
+3. [UU 1/2023 tentang KUHP](https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023) dan [UU 1/2026 tentang Penyesuaian Pidana](https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026).
+4. [Perpres 46/2025](https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025) — perubahan kedua aturan pengadaan.
+5. [UU 7/2011 tentang Mata Uang](https://peraturan.bpk.go.id/Download/28597/UU%207%20Tahun%202011.pdf).
+6. [UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009).
+7. [UU 23/2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara](https://peraturan.bpk.go.id/Details/123685/uu-no-23-tahun-2019) — periksa tautan dokumen resmi melalui JDIH BPK bila URL unduhan berubah.
+8. [UU 28/1999 tentang Penyelenggara Negara yang Bersih dan Bebas KKN](https://peraturan.bpk.go.id/Download/33845/UU%20Nomor%2028%20Tahun%201999.pdf).
+9. [UU 3/2025 tentang perubahan UU TNI](https://peraturan.bpk.go.id/Details/319166/uu-no-3-tahun-2025).
+10. [UU 14/2008 tentang Keterbukaan Informasi Publik](https://peraturan.bpk.go.id/Details/39047/uu-no-14-tahun-2008).
+
+## Status dan batasan
+
+- Data sumber: 1.100 soal; distribusi TWK 300, TIU 350, TKP 450.
+- Data compact website: 1.030 soal; 70 soal deret/figural dilewati converter sesuai desain jalur generator.
+- `data/bank.json` sudah diregenerasi dari sumber setelah koreksi TWK agar importer website menerima redaksi dan pembahasan terbaru.
+- Status tetap `draft_requires_SME_review`. Audit ini bukan pengganti review akhir oleh ahli hukum tata negara/administrasi/antikorupsi, ahli materi TWK, dan reviewer psikometri. Sebelum rilis luas, reviewer tetap perlu memastikan tiap opsi tidak ambigu, seluruh pengecualian dan perubahan peraturan sudah tertangani, serta kualitas tingkat kesulitan sesuai kisi-kisi resmi.
