@@ -113,3 +113,21 @@ test("the full Batch 02 bank passes substantive structural and bias regression c
   const antiRadicalismCount = questions.filter((question) => question.k === "rad").length;
   assert.equal(antiRadicalismCount, 0, "Batch 02 coverage gap must remain visible until an approved item set is added");
 });
+
+
+test("canonical Hari Bela Negara rationale separates the commemoration date from PDRI chronology", () => {
+  const canonical = JSON.parse(read("data/BelajarSKD_QuestionBank_v3_draft.json"));
+  const question = canonical.sets.flatMap((set) => set.questions)
+    .find((item) => item.id === "SKD26-SET09-TWK-025");
+  const runtime = JSON.parse(read("data/bank.json"));
+  const compact = runtime.items.find((item) => item.id === question.id);
+
+  assert.equal(question.answer, "B");
+  assert.match(question.explanation, /19 Desember 1948/);
+  assert.match(question.explanation, /Agresi Militer Belanda II/);
+  assert.match(question.explanation, /mandat Presiden Soekarno-Hatta/);
+  assert.match(question.option_explanations.B, /tanggal proses pembentukan atau pengumuman PDRI/);
+  assert.doesNotMatch(question.option_explanations.B, /mengenang pembentukan PDRI pada 1948/);
+  assert.equal(compact.p, question.explanation);
+  assert.equal(compact.option_explanations.B, question.option_explanations.B);
+});
