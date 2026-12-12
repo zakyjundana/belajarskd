@@ -202,3 +202,15 @@ Rujukan resmi pemerintah:
 - [JDIH BPK — UU 1/2023 tentang KUHP, tanggal berlaku dan daftar pencabutan sebagian](https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023).
 
 Setiap pernyataan hukum di atas dibatasi pada ruang lingkup rujukan resmi yang disebutkan. Peraturan dapat berubah; gunakan naskah dan status JDIH pemerintah yang berlaku saat materi dipakai. Semua butir tetap berstatus draf dan memerlukan review SME.
+
+
+### Pembaruan rujukan gratifikasi — PerKPK 1/2026 dan SE KPK 2/2026
+
+**SKD26-SET02-TWK-019** kini menjelaskan batas pelaporan secara lengkap: Pasal 12C ayat (2) UU 31/1999 sebagaimana diubah UU 20/2001 menetapkan paling lambat 30 hari kerja sejak tanggal penerimaan. Rujukan teknis saat ini mencakup PerKPK 1/2026 (perubahan atas PerKPK 2/2019), sedangkan Surat Edaran KPK 2/2026 kembali menegaskan periode 30 hari kerja dan arahan pencegahan/pengendalian gratifikasi menjelang hari raya. Kunci A tidak berubah.
+
+Rujukan resmi:
+- [JDIH KPK — PerKPK 1 Tahun 2026 tentang perubahan aturan pelaporan gratifikasi](https://jdih.kpk.go.id/produk-hukum/80125).
+- [KPK — Surat Edaran KPK Nomor 2 Tahun 2026 tentang pencegahan korupsi dan pengendalian gratifikasi terkait hari raya](https://cms.kpk.go.id/storage/9387/Surat-Edaran-KPK-No.-2-Tahun-2026-Pencegahan-Korupsi-dan-Pengendalian-Gratifikasi-terkait-Hari-Raya.pdf).
+- [UU 31/1999 jo. UU 20/2001 — dasar hukum Pasal 12B dan 12C](https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999).
+
+Catatan: SE KPK merupakan pedoman/imbauan administratif; dasar tenggat 30 hari kerja dalam soal tetap berasal dari UU Tipikor Pasal 12C ayat (2). Status regulasi harus dicek kembali melalui JDIH pemerintah saat materi digunakan.

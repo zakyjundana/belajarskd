@@ -212,3 +212,19 @@ test("TWK border-currency scenario distinguishes local transactions from interna
   assert.match(uncac.option_explanations.D, /dicabut dan digantikan oleh UU 20\/2023/);
   assert.equal(runtimeUncac.option_explanations.D, uncac.option_explanations.D);
 });
+
+
+test("TWK gratification reporting deadline remains 30 working days under current KPK guidance", () => {
+  const canonical = JSON.parse(read("data/BelajarSKD_QuestionBank_v3_draft.json"));
+  const runtime = JSON.parse(read("data/bank.json"));
+  const question = canonical.sets.flatMap((set) => set.questions)
+    .find((item) => item.id === "SKD26-SET02-TWK-019");
+  const compact = runtime.items.find((item) => item.id === question.id);
+
+  assert.equal(question.answer, "A");
+  assert.match(question.explanation, /Pasal 12C ayat \(2\)/);
+  assert.match(question.explanation, /30 hari kerja/);
+  assert.match(question.explanation, /PerKPK 1\/2026/);
+  assert.match(question.explanation, /Surat Edaran KPK 2\/2026/);
+  assert.equal(compact.p, question.explanation);
+});
