@@ -1,0 +1,118 @@
+# Audit Keselarasan Sumber dan Runtime Website — Belajar SKD
+
+**Tanggal pembaruan:** 12 Desember 2026  
+**Branch:** qa/batch-01-reviewed-preview-20261212  
+**Status:** 1.100/1.100 soal kanonis masuk bank website; 650/650 soal objektif memiliki penjelasan A–E dan masuk hasil konversi. Review manusia tetap wajib.  
+**Sumber aktif:** data/BelajarSKD_QuestionBank_v3_draft.json → tools/convert_bank.py → data/bank.json → assets/app.js.
+
+> **Status rilis:** draft_requires_SME_review. Lulus struktur dan sinkronisasi tidak berarti soal, kunci, dasar hukum, atau rubrik sudah tervalidasi ahli. Bank ini bukan produk resmi BKN/PANRB.
+
+## 1. Sumber tunggal untuk website
+
+Website menggunakan data kanonis v3. question-bank/batch-02.js beserta sidecar-nya adalah bank editorial alternatif. Banyak ID yang sama tidak membuktikan kontennya sama.
+
+Pada perbandingan ID:
+- 1.100 pasangan ID tersedia pada masing-masing bank.
+- Hanya 141/1.100 stem sama persis secara literal.
+- Hanya 195/1.100 set opsi sama persis secara literal.
+
+Karena itu, catatan dari bank alternatif tidak boleh ditempel ke sumber aktif hanya berdasarkan ID. Aplikasi membatasi transfer catatan pada ID, stem, dan kelima opsi yang cocok. Sumber kanonis sekarang menyimpan catatan objektif secara langsung sehingga tidak membutuhkan transfer dari bank alternatif untuk 650 soal objektif.
+
+## 2. Jalur data dan distribusi terkini
+
+| Tahap | Lokasi | Jumlah |
+|---|---|---:|
+| Sumber kanonis v3 | data/BelajarSKD_QuestionBank_v3_draft.json | 1.100 |
+| Konversi website | tools/convert_bank.py | 1.100 |
+| Bank ringkas dimuat aplikasi | data/bank.json | 1.100 |
+| TWK | semua 10 set | 300 |
+| TIU | semua 10 set | 350 |
+| TKP | semua 10 set | 450 |
+
+Bank ringkas mempertahankan ID, stem, opsi, kunci objektif, topik, tingkat kesulitan, skor TKP, dan field penjelasan dari sumber kanonis. Semua 1.100 soal berhasil masuk; tidak ada item sumber yang sengaja dikeluarkan oleh konverter.
+
+## 3. Penjelasan opsi A–E pada sumber kanonis
+
+Seluruh **650 soal objektif** sekarang mempunyai lima alasan per opsi pada sumber kanonis dan hasil konversi:
+- TWK: **300/300**.
+- TIU: **350/350**.
+- Total: **650/650**, dengan A–E lengkap pada tiap item.
+
+Untuk TIU, 70 item deret/figural yang sebelumnya tidak masuk bank ringkas sekarang sudah ditambahkan sebagai pool tetap kanonis:
+- deret angka: 30 item → kategori der;
+- figural rotasi, pertambahan jumlah, dan pola posisi: 30 item → kategori fse;
+- figural matriks simbol: 10 item → kategori fma.
+
+Generator dinamis tetap disediakan untuk kategori yang relevan. Dengan demikian, aplikasi memakai 70 item kanonis sebagai pool tetap sambil tetap dapat menghasilkan variasi tambahan; generator bukan lagi alasan untuk mengabaikan sumber kanonis. Metadata topik dan tingkat kesulitan juga diteruskan dari sumber, bukan diwarisi dari bank alternatif.
+
+**Batas kualitas:** lengkapnya field A–E bukan sertifikasi benar. Seluruh 650 penjelasan tetap draft editorial yang memerlukan pemeriksaan manusia, khususnya hitungan, logika, ambiguitas, dan kecocokan tiap distractor.
+
+## 4. TKP — peta skor, alasan, dan konflik yang perlu review
+
+Sumber kanonis mempunyai 450 item TKP. Konverter sekarang:
+- menyimpan array skor eksplisit untuk **450/450**;
+- menyelaraskan array dengan urutan opsi yang ditampilkan;
+- memindahkan alasan skor hanya pada item yang memiliki lima alasan dengan label dan skor sumber yang cocok, yaitu **33/450**;
+- tidak membuat alasan sintetis untuk **417/450** item yang belum memiliki uraian skor per opsi.
+
+### Perbandingan diagnostik dengan bank alternatif
+
+Opsi dari bank alternatif dibandingkan hanya jika teksnya cocok persis setelah normalisasi Unicode, kapitalisasi dan spasi, serta ID item sama. Hasil:
+- teks opsi yang dapat dibandingkan: 171;
+- skor cocok: 112;
+- skor berbeda: **59**.
+
+Seluruh 59 perbedaan terdapat pada soal Set 01; tidak ada kecocokan teks opsi lintas Set 02–10 pada perbandingan ini. Temuan lengkap ada di TKP_CANONICAL_V3_SCORE_RECONCILIATION.md.
+
+Perbedaan tersebut **tidak otomatis membuktikan skor kanonis salah atau skor alternatif benar**. Kedua set adalah rubrik editorial internal, bukan kunci skor resmi per opsi dari BKN/PANRB. Jangan menyalin skor atau alasan alternatif untuk mengganti skor kanonis. Perbedaan harus ditelaah oleh reviewer independen berdasarkan konteks dan teks opsi.
+
+### Blind review yang benar
+
+Paket blind review telah dibangun ulang dari **450 soal TKP kanonis v3**, bukan dari bank alternatif:
+- 450 prompt dan set opsi cocok dengan sumber kanonis;
+- urutan opsi diacak secara deterministik;
+- skor, pembahasan, dan prioritas internal disembunyikan;
+- CSV respons dan matriks 45 arketipe × 10 variasi mengikuti teks serta ID kanonis.
+
+Paket ini bersifat blind secara prosedural; repositori publik tetap memungkinkan file internal ditemukan melalui penelusuran. Kirim hanya paket dan template blind kepada reviewer sebelum penilaian mandiri dikunci. Belum ada respons reviewer eksternal yang dikembalikan.
+
+## 5. Validasi otomatis yang tersedia
+
+Perintah:
+- npm test
+- npm run audit:questions
+- npm run audit:tkp-scores
+- npm run audit:runtime-bank
+- npm run audit:canonical-tkp
+
+Audit runtime memeriksa:
+- jumlah dan distribusi 1.100 item;
+- keselarasan ID, opsi, kunci, topik, dan difficulty;
+- kelengkapan A–E untuk 650 objektif;
+- skor eksplisit untuk 450 TKP;
+- alasan sumber TKP yang memang tersedia, 33;
+- catatan alternatif tidak menggantikan catatan kanonis;
+- 70 TIU deret/figural hadir pada kategori pool yang benar.
+
+Tes generator memeriksa keberadaan kategori der/fse/fma dan fungsi opsi dinamis. Ini merupakan tes struktur/kontrak kode; bukan pengganti pengujian browser atas output acak dari generator.
+
+## 6. Release gates yang masih terbuka
+
+| Prioritas | Pekerjaan | Kriteria selesai |
+|---|---|---|
+| P0 | Review manusia atas 650 penjelasan objektif | Setiap stem, kunci, opsi, dan alasan diperiksa; catatan ambigu direvisi atau ditahan |
+| P0 | Review 417 rubrik TKP yang belum punya lima alasan skor | Alasan per opsi ditulis berdasarkan perilaku dan konteks; jangan hanya mengulang deskripsi umum |
+| P0 | Rekonsiliasi 59 konflik skor kanonis vs alternatif | Reviewer independen menilai tanpa melihat skor internal terlebih dahulu; setiap keputusan punya alasan dan jejak revisi |
+| P0 | Review independen atas 45 arketipe TKP / 450 variasi | Minimal dua reviewer kompeten; hasil, kualifikasi, perbedaan dan keputusan direkam |
+| P0 | E2E Preview | Uji try out lintas kategori, pool tetap/dinamis, pengacakan opsi, pemetaan penjelasan, skor TKP, login, penyimpanan dan ekspor |
+| P1 | Pilot respons nyata | Persetujuan dan privasi sesuai; setelah respons terkumpul, analisis kesukaran, daya pembeda, distraktor, korelasi item-rest, reliabilitas, dan potensi bias |
+
+Tidak ada respons peserta pilot atau hasil reviewer eksternal yang boleh dikarang. Hasil tes otomatis tidak dapat digunakan sebagai bukti validasi ahli.
+
+## 7. Batas klaim
+
+- Sumber berstatus draft_requires_SME_review.
+- Semua skor TKP adalah rubrik editorial internal, bukan kunci resmi BKN/PANRB.
+- Soal dan penjelasan adalah materi latihan orisinal independen, tidak diterbitkan atau disahkan BKN/PANRB.
+- Peraturan dan fakta harus diverifikasi terhadap naskah pemerintah/JDIH terbaru yang berlaku pada tanggal penggunaan.
+- Pertahankan PR sebagai Draft sampai release gates ditutup dengan bukti yang dapat diperiksa.

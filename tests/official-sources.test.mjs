@@ -1,0 +1,115 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import vm from "node:vm";
+
+const read = (path) => readFileSync(new URL("../" + path, import.meta.url), "utf8");
+const app = read("assets/app.js");
+const home = read("index.html");
+const account = read("account.html");
+const blogIndex = read("blog/index.html");
+const blogArticle = read("blog/panduan-belajar-skd-cpns-2026-dari-nol/index.html");
+
+test("the main learning surface clearly distinguishes government references from editorial practice content", () => {
+  assert.match(home, /Rujukan resmi pemerintah/);
+  assert.match(home, /bukan naskah soal resmi BKN\/PANRB/);
+  assert.match(home, /ikuti pengumuman terbaru dari BKN/);
+  assert.match(account, /Catatan rujukan seleksi/);
+  assert.match(blogIndex, /bukan naskah resmi BKN\/PANRB/);
+  assert.match(blogArticle, /bukan naskah resmi BKN\/PANRB/);
+});
+
+test("the displayed SKD subject labels and ordering follow KepmenPANRB 674/2026", () => {
+  assert.match(app, /Empat Konsensus Kebangsaan/);
+  assert.match(app, /Adaptasi terhadap Perkembangan TIK/);
+  assert.ok(app.indexOf("{k:'sil'") < app.indexOf("{k:'ind'"));
+  assert.ok(app.indexOf("{k:'ind'") < app.indexOf("{k:'ana'"));
+  assert.ok(app.indexOf("{k:'fse'") < app.indexOf("{k:'fan'"));
+  assert.match(app, /Perbandingan kuantitatif mengukur kemampuan menarik kesimpulan berdasarkan dua atau tiga data kuantitatif/);
+  assert.doesNotMatch(app, /const KD\s*=|kd\(/);
+  assert.doesNotMatch(app.toLowerCase(), /kecukupan data/);
+});
+
+test("general and special needs thresholds are shown with the right context", () => {
+  assert.match(home, /TWK ≥65, TIU ≥80, dan TKP ≥166/);
+  assert.match(home, /Cum laude dan diaspora:<\/strong> nilai kumulatif SKD minimal 311 dan TIU minimal 85/);
+  assert.match(home, /Penyandang disabilitas dan putra\/putri Papua:<\/strong> nilai kumulatif SKD minimal 286 dan TIU minimal 60/);
+  assert.match(home, /550<\/b><span>skor maksimal<\/span>/);
+  assert.doesNotMatch(home, /311<\/b><span>total ambang/);
+});
+
+test("the app does not show an unsupported exact SKD date or imply official selection results", () => {
+  assert.doesNotMatch(home, /skd-countdown-dialog|hari ke SKD|2 Februari 2027/);
+  assert.doesNotMatch(app, /SKD_START_AT|initSkdCountdown|2027-02-02/);
+  assert.match(home, /rencana SKD\/SKB 2027/);
+  assert.match(app, /Memenuhi indikator simulasi ambang batas kebutuhan umum/);
+  assert.match(app, /Memenuhi ambang umum/);
+});
+
+test("the 1,100-question Batch 02 bank is disclosed as independent and still under substantive review", () => {
+  const context = { window: {} };
+  vm.runInNewContext(read("question-bank/batch-02.js"), context, { filename: "batch-02.js" });
+  const bank = context.window.SKD_BATCH_02;
+  assert.equal(bank.question_count, 1100);
+  assert.equal(bank.questions.length, 1100);
+  assert.equal(bank.official_question_bank, false);
+  assert.equal(bank.content_review_status, "review_required");
+  assert.match(bank.editorial_notice, /Bukan soal resmi/);
+  assert.match(app, /isi bank editorial masih ditinjau bertahap/);
+});
+
+
+test("the full Batch 02 bank passes substantive structural and bias regression checks", () => {
+  const context = { window: {} };
+  const load = (path) => vm.runInNewContext(read(path), context, { filename: path });
+  load("question-bank/batch-02.js");
+  load("question-bank/batch-02-editorial-explanations.js");
+  load("question-bank/batch-02-tkp-calibration.js");
+  load("question-bank/batch-02-tkp-calibration-rest.js");
+
+  const questions = context.window.SKD_BATCH_02.questions;
+  assert.equal(questions.length, 1100);
+  assert.equal(new Set(questions.map((question) => question.id)).size, 1100);
+
+  const normalize = (value) => String(value || "").replace(/\\s+/g, " ").trim().toLowerCase();
+  assert.equal(new Set(questions.map((question) => normalize(question.q))).size, 1100);
+
+  const twk = questions.filter((question) => question.id.includes("-TWK-"));
+  const tiu = questions.filter((question) => question.id.includes("-TIU-"));
+  const tkp = questions.filter((question) => question.id.includes("-TKP-"));
+  assert.equal(twk.length, 300);
+  assert.equal(tiu.length, 350);
+  assert.equal(tkp.length, 450);
+
+  for (const question of twk) {
+    assert.ok(Number.isInteger(question.a) && question.a >= 0 && question.a < 5, question.id + " answer key");
+    const keyedLength = question.o[question.a].length;
+    const longestDistractor = Math.max(...question.o.filter((_, index) => index !== question.a).map((option) => option.length));
+    assert.ok(keyedLength < longestDistractor, question.id + " must not expose the answer as the uniquely longest option");
+  }
+
+  for (const question of tiu) {
+    assert.ok(Number.isInteger(question.a) && question.a >= 0 && question.a < 5, question.id + " answer key");
+  }
+
+  const calibrated = questions.filter((question) => question.k === "pel" || question.k === "pro" ||
+    question.k === "jej" || question.k === "tik" || question.k === "sos");
+  assert.equal(calibrated.length, 450);
+  for (const question of calibrated) {
+    assert.deepEqual([...question.scores].sort((a,b) => a-b), [1,2,3,4,5], question.id + " score ladder");
+    for (let index = 0; index < 5; index += 1) {
+      const rationale = question.score_rationales?.["ABCDE"[index]];
+      assert.ok(typeof rationale === "string" && rationale.startsWith("Skor " + question.scores[index] + " —"),
+        question.id + " option " + "ABCDE"[index] + " rationale must match score");
+    }
+  }
+
+  const correctedAnalogy = questions.find((question) => question.id === "SKD26-SET07-TIU-032");
+  assert.ok(correctedAnalogy);
+  assert.match(correctedAnalogy.q, /↑ berubah menjadi/);
+  assert.equal(correctedAnalogy.o[correctedAnalogy.a], "↘");
+  assert.match(correctedAnalogy.p, /135° searah jarum jam/);
+
+  const antiRadicalismCount = questions.filter((question) => question.k === "rad").length;
+  assert.equal(antiRadicalismCount, 0, "Batch 02 coverage gap must remain visible until an approved item set is added");
+});

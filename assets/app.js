@@ -12,11 +12,11 @@ const L='ABCDE';
 
 /* ---------- topik ---------- */
 const TOP={
- TWK:[{k:'nas',n:'Nasionalisme'},{k:'int',n:'Integritas'},{k:'bel',n:'Bela Negara'},{k:'kon',n:'Empat Konsensus Negara',b:1},{k:'bhs',n:'Bahasa Indonesia',b:1}],
- TIU:[{k:'sil',n:'Silogisme',g:'Verbal',b:1},{k:'ana',n:'Analitis',g:'Verbal',b:1},{k:'ind',n:'Penalaran Induktif',g:'Verbal',b:1},
+ TWK:[{k:'nas',n:'Nasionalisme'},{k:'int',n:'Integritas'},{k:'bel',n:'Bela Negara'},{k:'kon',n:'Empat Konsensus Kebangsaan',b:1},{k:'bhs',n:'Bahasa Indonesia',b:1}],
+ TIU:[{k:'sil',n:'Silogisme',g:'Verbal',b:1},{k:'ind',n:'Penalaran Induktif',g:'Verbal',b:1},{k:'ana',n:'Analitis',g:'Verbal',b:1},
       {k:'hit',n:'Berhitung',g:'Numerik',b:1},{k:'der',n:'Deret Angka',g:'Numerik',b:1},{k:'kec',n:'Perbandingan Kuantitatif',g:'Numerik',b:1},{k:'cer',n:'Soal Cerita',g:'Numerik',b:1},
-      {k:'fan',n:'Analogi',g:'Figural'},{k:'fse',n:'Serial',g:'Figural'},{k:'fma',n:'Penalaran Matriks',g:'Figural',b:1}],
- TKP:[{k:'pel',n:'Pelayanan Publik'},{k:'jej',n:'Jejaring Kerja'},{k:'sos',n:'Sosial Budaya'},{k:'tik',n:'Adaptasi Perkembangan TIK',b:1},{k:'pro',n:'Profesionalisme'},{k:'rad',n:'Anti Radikalisme'}]
+      {k:'fse',n:'Serial',g:'Figural'},{k:'fan',n:'Analogi',g:'Figural'},{k:'fma',n:'Penalaran Matriks',g:'Figural',b:1}],
+ TKP:[{k:'pel',n:'Pelayanan Publik'},{k:'jej',n:'Jejaring Kerja'},{k:'sos',n:'Sosial Budaya'},{k:'tik',n:'Adaptasi terhadap Perkembangan TIK',b:1},{k:'pro',n:'Profesionalisme'},{k:'rad',n:'Anti Radikalisme'}]
 };
 const T={};for(const s in TOP)for(const t of TOP[s])T[t.k]={...t,s};
 
@@ -29,20 +29,27 @@ kon:{r:['Empat konsensus kebangsaan: Pancasila, UUD NRI 1945, NKRI, dan Bhinneka
 bhs:{r:['Bahasa Indonesia sebagai bahasa negara: UUD 1945 Pasal 36 dan UU 24/2009. Pedoman ejaan yang berlaku: EYD Edisi V (2022).','Kata baku yang sering keluar: analisis, aktivitas, apotek, praktik, jadwal, izin, risiko, kualitas, nasihat, sistem, efektif, objek.','Huruf kapital: nama geografi dipakai sebagai nama jenis ditulis kecil (gula jawa, pisang ambon). Jabatan diikuti nama orang/instansi/tempat ditulis kapital.','Koma dipakai bila anak kalimat mendahului induk kalimat ("Jika hujan, ..."), tidak dipakai bila induk kalimat di depan.','Kalimat efektif: hindari pleonasme (naik ke atas, sangat ... sekali, para hadirin-hadirin), pastikan ada subjek dan predikat.','Unsur terikat ditulis serangkai: antarkota, pascasarjana, nonaktif, subbagian.'],t:'Kalau ragu soal kata baku, cek KBBI daring. Soal Bahasa Indonesia biasanya menjebak lewat satu huruf.'},
 sil:{r:['Format baru: <b>3 premis</b>, <b>2 premis bentuk narasi</b>, dan <b>3 premis bentuk narasi</b> (2024 hanya 2 premis).','Kaidah: "Semua A adalah B; Sebagian C adalah A" → "Sebagian C adalah B". Modus ponens (p→q, p ∴ q), modus tollens (p→q, ¬q ∴ ¬p), silogisme hipotetis (p→q, q→r ∴ p→r), disjungtif (p∨q, ¬p ∴ q).','Narasi: ubah dulu kalimat panjang menjadi bentuk p→q atau "semua/sebagian" sebelum menyimpulkan.'],t:'Jangan menambah informasi di luar premis. Jawaban "mungkin benar" bukan kesimpulan yang pasti.'},
 ana:{r:['Baru: <b>memperkuat/memperlemah argumen</b>. Cari pernyataan yang menutup (atau membuka) celah antara bukti dan kesimpulan.','Tetap ada: susunan dan posisi, urutan dan peringkat, jadwal, logika pernyataan (negasi, kontraposisi, ekuivalensi), distribusi dan kategori, rute dan jalur.','Negasi "semua A adalah B" = "ada A yang bukan B". p→q setara dengan ¬q→¬p dan ¬p∨q.'],t:'Untuk memperlemah, cari faktor lain yang menjelaskan hasil yang sama (penyebab alternatif). Untuk soal posisi, gambar kotak-kotak dulu.'},
-ind:{r:['Menggantikan analogi kata. Menarik kesimpulan umum dari sejumlah pengamatan atau data.','Kesimpulan induktif yang kuat memakai bahasa hati-hati ("cenderung", "kemungkinan besar") dan tidak melebihi data.','Bentuk: generalisasi, analogi induktif, dan hubungan sebab-akibat dari pola data.'],t:'Hindari pilihan berkata "pasti", "semua", atau "selalu" jika datanya hanya sebagian. Hindari juga kesimpulan yang tidak ditopang data.'},
+ind:{r:['Penalaran induktif dimulai dari pengamatan atau data khusus untuk mengenali pola, hubungan, atau tren, lalu menyusun generalisasi yang didukung informasi tersebut.','Kesimpulan induktif menunjukkan kecenderungan berdasarkan data yang tersedia; kesimpulan tidak boleh lebih luas daripada cakupan pengamatan.','Periksa konsistensi pola, variasi data, dan kemungkinan penjelasan lain. Hubungan yang terlihat belum otomatis membuktikan sebab-akibat.'],t:'Nyatakan pola yang benar-benar terlihat, uji pada seluruh data, lalu buat prediksi atau generalisasi secara proporsional. Hindari klaim "selalu" atau sebab-akibat tanpa bukti.'},
 hit:{r:['Operasi hitung, pecahan sederhana, plus yang baru: <b>perkalian setara</b> (a×b = c×?) dan <b>pembagian setara</b> (a:b = c:?).','Trik: 25% = 1/4, 12,5% = 1/8, 75% = 3/4. Faktorkan bilangan sebelum mengalikan.'],t:'Pada perkalian setara, bagi kedua sisi dengan faktor yang sama. Contoh 36×25 = 18×? → ? = 2×25 = 50.'},
 der:{r:['1, 2, dan 3 towew (loncat), hijab, template, campuran, Fibonacci.','Baru: <b>matriks deret</b> dan <b>pola bilangan tabel</b>. Cari aturan yang sama untuk tiap baris (misalnya kolom ketiga = kolom1 × kolom2 − k).','Cek selisih tingkat 1, lalu tingkat 2. Jika tidak cocok, coba pola loncat atau perkalian.'],t:'Tulis selisih di bawah deret. Kalau selisih naik-turun, kemungkinan besar pola loncat dua atau tiga.'},
-kec:{r:['Perbandingan kuantitatif 2026 diganti menjadi <b>kecukupan data</b> (aljabar, bilangan, soal cerita).','Pilihan baku: (A) pernyataan 1 saja cukup; (B) pernyataan 2 saja cukup; (C) dua pernyataan bersama cukup; (D) masing-masing cukup; (E) keduanya tidak cukup.','Yang diuji: apakah data cukup, bukan nilai jawabannya.'],t:'Uji pernyataan (1) sendiri, lalu (2) sendiri, baru gabungkan. Ingat jebakan akar kuadrat: p² = 16 berarti p bisa 4 atau −4.'},
-cer:{r:['Soal cerita 2026 berbentuk <b>tabel pernyataan</b>: kombinasi pernyataan (mana yang benar) dan kombinasi optimal (paling murah, cepat, atau banyak).','Materi lama (JKW, VDW, rata-rata, aritmetika sosial) dihapus dari daftar, tetapi perhitungannya sering dipakai di dalam tabel.'],t:'Hitung satu angka kunci per baris tabel (harga per unit, laju per menit) sebelum membaca pernyataan.'},
+kec:{r:['Perbandingan kuantitatif mengukur kemampuan menarik kesimpulan berdasarkan dua atau tiga data kuantitatif.','Dalam latihan ini, peserta membandingkan informasi kuantitatif yang diberikan, menentukan hubungan antarangka, lalu memilih kesimpulan yang didukung data.','Format latihan pada situs ini merupakan contoh buatan pengelola; bentuk dan tingkat kesulitan soal resmi mengikuti ketentuan serta pelaksanaan CAT BKN.'],t:'Pisahkan data yang diketahui, tentukan hubungan kuantitatifnya, lalu uji apakah kesimpulan benar-benar didukung oleh seluruh data yang diberikan.'},
+cer:{r:['Soal cerita mengukur kemampuan melakukan analisis kuantitatif dari informasi yang diberikan.','Latihan pada situs ini dapat memakai tabel, narasi, atau data ringkas sebagai media latihan; format tersebut adalah rancangan editorial situs, bukan klaim tentang naskah soal resmi.'],t:'Tandai informasi yang relevan, tentukan operasi yang dibutuhkan, hitung dengan satuan yang konsisten, lalu periksa apakah jawaban menjawab pertanyaan.'},
 fan:{r:['Analogi gambar: temukan perubahan dari gambar 1 ke gambar 2 (rotasi, isi, jumlah titik), lalu terapkan ke gambar 3.'],t:'Periksa tiap atribut terpisah: bentuk, arah, isi warna, jumlah elemen.'},
 fse:{r:['Serial gambar: urutan gambar dengan pola tetap. Cari gambar berikutnya.','Pola umum: rotasi tetap (45°, 90°), jumlah elemen bertambah, warna bergantian.'],t:'Tentukan dulu besar putaran per langkah, lalu cek atribut kedua.'},
-fma:{r:['Baru, menggantikan ketidaksamaan gambar. Matriks 3×3 dengan satu kotak kosong.','Aturan dibaca per baris dan per kolom: tiap bentuk muncul sekali per baris (pola Latin), warna ditentukan kolom, jumlah titik ditentukan baris, dan sejenisnya.'],t:'Baca baris lengkap dulu untuk menemukan aturan, lalu cek ke arah kolom.'},
+fma:{r:['Matriks figural 3×3 memiliki satu sel kosong. Pola dapat dibaca melalui perubahan bentuk, arah, jumlah unsur, pengisian, atau hubungan antarbaris dan antarkolom.','Satu matriks dapat memakai siklus bentuk, rotasi arah, pertambahan jumlah, atau gabungan aturan baris dan kolom. Jangan memilih jawaban hanya karena mirip secara visual; uji aturan pada seluruh sel yang tersedia.'],t:'Temukan aturan pada satu baris, lalu pastikan aturan yang sama juga cocok pada kolom atau baris lainnya sebelum memilih simbol.'},
 pel:{r:['Sikap terbaik: ramah, cepat, tepat, adil tanpa diskriminasi, dan sesuai prosedur.','Hadapi keluhan dengan mendengar, mencari solusi, dan menindaklanjuti.'],t:'Skor 5 biasanya tindakan aktif yang menyelesaikan masalah warga tetapi tetap sesuai aturan.'},
 jej:{r:['Membangun dan memelihara relasi kerja, berbagi informasi, kolaborasi lintas unit.'],t:'Pilih yang proaktif membangun kerja sama dan saling menguntungkan, bukan sekadar menunggu.'},
 sos:{r:['Menghargai keberagaman, mudah beradaptasi dengan lingkungan baru, tidak diskriminatif.'],t:'Skor tertinggi: aktif berbaur dan menghormati perbedaan, bukan sekadar toleran pasif.'},
 tik:{r:['Fokus 2026: <b>adaptasi terhadap perkembangan</b> TIK, misalnya aplikasi baru, layanan digital, AI, keamanan data.','Sikap ideal: mau belajar cepat, menjaga kerahasiaan data, memakai teknologi untuk meningkatkan layanan.'],t:'Pilih respons yang antusias belajar dan juga memperhatikan keamanan data dan aturan.'},
 pro:{r:['Bekerja sesuai standar, tanggung jawab, tuntas, terus mengembangkan diri, memisahkan urusan pribadi dan pekerjaan.'],t:'Skor 5: menyelesaikan tugas dengan kualitas terbaik tanpa melanggar aturan atau mengorbankan tim.'},
-rad:{r:['Menolak paham kekerasan dan intoleransi, setia pada Pancasila, menangkal hoaks dan ujaran kebencian.'],t:'Pilih tindakan yang tegas menolak radikalisme tapi tetap persuasif dan lewat jalur resmi.'}
+rad:{r:[
+ 'Kerangka kompetensi resmi SKD (KepmenPANRB Nomor 674 Tahun 2026, Lampiran II) menempatkan Anti Radikalisme sebagai kemampuan berpikir dan bertindak bijak, menolak kekerasan atau pemaksaan kehendak, serta menghormati perbedaan yang tidak bertentangan dengan ideologi bangsa.',
+ 'Fokus pada perilaku dan tindakan: ajakan kekerasan, intimidasi, pengucilan, diskriminasi, perekrutan untuk melakukan kekerasan, atau fasilitasi serangan. Periksa bukti dan konteks sebelum menyimpulkan adanya ancaman.',
+ 'Kritik terhadap kebijakan, perbedaan pendapat, aksi damai, keyakinan agama, etnis, pakaian, atau identitas pribadi bukan indikator otomatis radikalisme. Hindari profiling dan jangan memberi label berdasarkan identitas atau pendapat semata.',
+ 'Respons yang aman: hentikan atau jangan perluas penyebaran konten berbahaya, simpan bukti seperlunya, verifikasi informasi melalui sumber tepercaya, dukung pihak terdampak, dan laporkan ancaman konkret melalui kanal yang berwenang.',
+ 'Jangan melakukan main hakim sendiri, ancaman balasan, penyebaran ulang materi kebencian, doxing, pengawasan tanpa dasar, atau konfrontasi berisiko. Utamakan keselamatan, privasi, dialog setara, dan tindakan sesuai kewenangan.',
+ 'Untuk soal TKP, tindakan paling kuat biasanya aktif mencegah bahaya, berbasis fakta, menghormati hak semua pihak, proporsional, dan memastikan tindak lanjut. Skor 1–5 pada soal latihan ini adalah rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.'
+ ],t:'Bedakan kritik damai dari ajakan kekerasan. Pilih tindakan yang melindungi keselamatan dan hak, berbasis bukti, tidak diskriminatif, serta melalui jalur yang berwenang. Rujukan kompetensi: KepmenPANRB No. 674/2026; bukan kunci resmi per opsi.'}
 };
 const OLD={kon:'Pilar Negara',bhs:'Bahasa Negara',ind:'Analogi: 2 Kata, Kalimat',fma:'Ketidaksamaan',tik:'Teknologi Informasi dan Komunikasi'};
 
@@ -107,19 +114,8 @@ q('ind','Logam besi, tembaga, aluminium, dan perak yang diuji semuanya memuai ke
 q('ind','Kota P dan kota Q memiliki jumlah penduduk, iklim, dan pola transportasi yang mirip. Setelah membangun jalur sepeda terproteksi, polusi udara di kota P turun. Simpulan analogi induktif yang paling wajar adalah ...',['Kota Q kemungkinan juga mengalami penurunan polusi jika membangun jalur serupa','Kota Q pasti bebas polusi','Kota Q tidak perlu membangun jalur sepeda','Polusi kota P turun karena iklimnya','Semua kota di dunia akan bebas polusi'],0,'Analogi induktif menghasilkan kesimpulan berupa kemungkinan, berdasarkan kesamaan yang relevan.');
 q('ind','Data lima tahun menunjukkan pengajuan izin usaha selalu meningkat pada bulan setelah sosialisasi daring dilakukan. Pernyataan yang paling tepat adalah ...',['Sosialisasi daring kemungkinan berkaitan dengan kenaikan pengajuan izin','Sosialisasi daring adalah satu-satunya penyebab kenaikan','Pengajuan izin tidak akan naik tanpa sosialisasi','Sosialisasi tatap muka tidak ada gunanya','Kenaikan pengajuan terjadi secara kebetulan setiap tahun'],0,'Pola berulang menunjukkan hubungan, tetapi tidak membuktikan penyebab tunggal.');
 
-// TIU numerik: kecukupan data
-const KD=['Pernyataan (1) SAJA cukup, pernyataan (2) SAJA tidak cukup','Pernyataan (2) SAJA cukup, pernyataan (1) SAJA tidak cukup','DUA pernyataan BERSAMA-SAMA cukup, satu pernyataan saja tidak cukup','Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA juga cukup','Pernyataan (1) dan (2) TIDAK cukup'];
-const kd=(text,a,p)=>q('kec',text+'<br><br>Data manakah yang cukup untuk menjawab?',KD,a,p,1);
-kd('Berapakah nilai x?<br>(1) 2x + y = 10<br>(2) x − y = 2',2,'Dua persamaan dengan dua variabel: x = 4. Masing-masing saja tidak cukup.');
-kd('Berapakah nilai x?<br>(1) 3x − 7 = 11<br>(2) x > 2',0,'(1) memberi x = 6. (2) hanya batas.');
-kd('Apakah n (bilangan bulat) genap?<br>(1) n² genap<br>(2) n + 3 ganjil',3,'(1) kuadrat genap hanya dari bilangan genap; (2) n + 3 ganjil → n genap. Masing-masing cukup.');
-kd('Berapakah umur ayah sekarang?<br>(1) Umur ayah 3 kali umur anaknya.<br>(2) Lima tahun lalu umur ayah 4 kali umur anaknya.',2,'3a − 5 = 4(a − 5) → a = 15, ayah 45 tahun. Perlu keduanya.');
-kd('Berapakah harga satu buku?<br>(1) Harga 3 buku dan 2 pena adalah Rp24.000.<br>(2) Harga satu pena Rp3.000.',2,'3b + 6.000 = 24.000 → b = Rp6.000.');
-kd('Berapakah nilai p?<br>(1) p² = 16<br>(2) p > 0',2,'(1) p = 4 atau −4; dengan (2), p = 4.');
-kd('Apakah y > 5?<br>(1) y > 3<br>(2) y² = 49 dan y positif',1,'(2) y = 7, pasti > 5. (1) belum pasti.');
-kd('Berapa kecepatan rata-rata mobil itu?<br>(1) Mobil menempuh jarak 120 km.<br>(2) Mobil berangkat pukul 08.00.',4,'Tidak ada informasi waktu tempuh, sehingga data tidak cukup.');
-kd('Berapakah jumlah pegawai perempuan di kantor itu?<br>(1) Jumlah seluruh pegawai 120 orang.<br>(2) Perbandingan pegawai laki-laki dan perempuan 3 : 5.',2,'120 × 5/8 = 75 orang.');
-kd('Berapakah luas persegi panjang itu?<br>(1) Kelilingnya 30 cm.<br>(2) Panjangnya 2 kali lebarnya.',2,'2(2l + l) = 30 → l = 5, p = 10, luas 50 cm².');
+// TIU numerik: perbandingan kuantitatif mengikuti deskripsi KepmenPANRB 674/2026.
+// Soal kuantitatif editorial berada pada bank latihan; dipetakan ke kompetensi perbandingan kuantitatif.
 
 // TIU numerik: soal cerita tabel pernyataan
 const tb=(h,rows)=>'<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table>';
@@ -234,6 +230,9 @@ if (Array.isArray(window.SKD_BATCH_01?.questions)) {
 if (Array.isArray(window.SKD_BATCH_02?.questions)) {
  window.SKD_BATCH_02.questions.forEach(item=>Q.push({...item}));
 }
+if (Array.isArray(window.SKD_ANTI_RAD_PRACTICE?.questions)) {
+ window.SKD_ANTI_RAD_PRACTICE.questions.forEach(item=>Q.push({...item}));
+}
 const rationaleApplied=[],rationaleUnmatched=[];
 for(const spec of (window.SKD_LEGACY_RATIONALES||[])){
  const item=Q.find(x=>x.k===spec.k&&x.q.includes(spec.needle)&&!x[spec.field]);
@@ -249,8 +248,10 @@ const BANK=[];
 const pool=k=>Q.concat(BANK).filter(x=>x.k==k);
 window.SKD_BANK_V3_STATUS={loaded:false,status:'loading',count:0,replaced:0};
 function transferBankNotes(oldItem,newItem,field){
+ const existing=newItem&&newItem[field];
+ if(existing&&L.every(letter=>typeof existing[letter]==='string'&&existing[letter].trim()))return;
  const notes=oldItem&&oldItem[field];
- if(!notes||oldItem.q!==newItem.q||!Array.isArray(oldItem.o)||!Array.isArray(newItem.o))return;
+ if(!notes||newItem[field]||oldItem.q!==newItem.q||!Array.isArray(oldItem.o)||!Array.isArray(newItem.o))return;
  const used=new Set(),mapped={};
  for(let i=0;i<newItem.o.length;i++){
   const j=oldItem.o.findIndex((option,n)=>!used.has(n)&&option===newItem.o[i]);
@@ -267,7 +268,7 @@ fetch('/data/bank.json',{cache:'no-cache'})
   if(!d||!Array.isArray(d.items))throw new Error('Format bank soal tidak valid');
   const ids=new Set(),items=[];
   for(const x of d.items){
-   if(!x||!T[x.k]||GEN[x.k]||!Array.isArray(x.o)||x.o.length!==5||typeof x.id!=='string'||ids.has(x.id))continue;
+   if(!x||!T[x.k]||!Array.isArray(x.o)||x.o.length!==5||typeof x.id!=='string'||ids.has(x.id))continue;
    if(x.tkp!==1&&(!Number.isInteger(x.a)||x.a<0||x.a>4))continue;
    ids.add(x.id);items.push(x);
   }
@@ -628,7 +629,7 @@ const PG=[['TWK',65,150],['TIU',80,175],['TKP',166,225]];
 const NEW='<span class="new">baru 2026</span>';
 const ico=(n,c='')=>`<svg class="ico ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const acc=k=>{const s=ST[k];return s&&s.n?s.c/s.n:null};
-function home(){if(accessState.checking||accessState.error){setProgressSyncStatus('Memeriksa akun…',false);$('#reco').innerHTML='';$('#pgmeters').innerHTML=PG.map(([s,p,m])=>'<div class="pgrow"><div class="top"><span>'+s+' <span class="mut">· ambang '+p+'</span></span><span>maks '+m+'</span></div><div class="bar"><i style="width:0%"></i><s style="left:'+p/m*100+'%"></s></div></div>').join('');$('#board').innerHTML=Array.from({length:110},(_,i)=>'<span class="'+(i<30?'t':i<65?'i':'k')+'">'+(i+1)+'</span>').join('');$('#legend').innerHTML='<span><i style="background:light-dark(#f7dde1,#3d2226)"></i>TWK 1–30</span><span><i style="background:light-dark(#f6e7cc,#3a3020)"></i>TIU 31–65</span><span><i style="background:light-dark(#dfe5ec,#232a33)"></i>TKP 66–110</span>';$('#prog').innerHTML='<p class="sec">Memeriksa progres akun…</p>';$('#practice-hist').innerHTML='<p class="sec">Memeriksa riwayat latihan…</p>';$('#hist').innerHTML='<p class="sec">Memeriksa riwayat tryout…</p>';return}const days=Math.max(0,Math.ceil((new Date('2027-02-02T00:00:00+07:00')-new Date())/864e5));$('#cd').textContent=days;
+function home(){if(accessState.checking||accessState.error){setProgressSyncStatus('Memeriksa akun…',false);$('#reco').innerHTML='';$('#pgmeters').innerHTML=PG.map(([s,p,m])=>'<div class="pgrow"><div class="top"><span>'+s+' <span class="mut">· ambang umum '+p+'</span></span><span>maks '+m+'</span></div><div class="bar"><i style="width:0%"></i><s style="left:'+p/m*100+'%"></s></div></div>').join('');$('#board').innerHTML=Array.from({length:110},(_,i)=>'<span class="'+(i<30?'t':i<65?'i':'k')+'">'+(i+1)+'</span>').join('');$('#legend').innerHTML='<span><i style="background:light-dark(#f7dde1,#3d2226)"></i>TWK 1–30</span><span><i style="background:light-dark(#f6e7cc,#3a3020)"></i>TIU 31–65</span><span><i style="background:light-dark(#dfe5ec,#232a33)"></i>TKP 66–110</span>';$('#prog').innerHTML='<p class="sec">Memeriksa progres akun…</p>';$('#practice-hist').innerHTML='<p class="sec">Memeriksa riwayat latihan…</p>';$('#hist').innerHTML='<p class="sec">Memeriksa riwayat tryout…</p>';return}$('#cd').textContent='Jan–Mar';
  const hist=LS.get('skd26.hist',[]),last=hist[0];
  $('#pgmeters').innerHTML=PG.map(([s,p,m])=>{const v=last?last[s]:0;return `<div class="pgrow"><div class="top"><span>${s} <span class="mut">· ambang ${p}</span></span><span>${last?v+' / '+m:'maks '+m}</span></div><div class="bar"><i style="width:${v/m*100}%"></i><s style="left:${p/m*100}%"></s></div></div>`}).join('');
  const r=last&&last.r;
@@ -640,7 +641,7 @@ function home(){if(accessState.checking||accessState.error){setProgressSyncStatu
  $('#prog').innerHTML=Object.keys(TOP).map(s=>`<div><h3>${s}</h3>${TOP[s].map(t=>{const a=acc(t.k),pc=a==null?0:Math.round(a*100);return `<div class="prow"><span>${t.n} ${t.b?NEW:''}</span><div class="bar"><i style="width:${pc}%"></i></div><span class="pc">${a==null?'–':pc+'%'}</span></div>`}).join('')}</div>`).join('');
  const practiceHist=LS.get('skd26.practiceHist',[]);
  $('#practice-hist').innerHTML=practiceHist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th>Topik</th><th class="n">Hasil</th><th class="n">Capaian</th></tr>${practiceHist.slice(0,8).map(h=>`<tr><td>${esc(h.d)}</td><td>${esc(h.subtest+' · '+h.title)}</td><td class="n">${h.tkp?h.bestScores+' skor 5':h.correct+' benar / '+h.total}</td><td class="n">${h.pct}%</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada sesi latihan. Pilih topik dan mulai latihan untuk membangun progres di sini.</p>';
- $('#hist').innerHTML=hist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th class="n">TWK</th><th class="n">TIU</th><th class="n">TKP</th><th class="n">Total</th><th>Status</th></tr>${hist.map(h=>`<tr><td>${esc(h.d)}</td><td class="n">${h.TWK}</td><td class="n">${h.TIU}</td><td class="n">${h.TKP}</td><td class="n">${h.TWK+h.TIU+h.TKP}</td><td class="${h.ok?'pass':'fail'}">${h.ok?'Lolos ambang':'Belum lolos'}</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada tryout. Hasil tryout pertamamu akan tercatat di sini dan ditampilkan per nomor di papan soal.</p>'}
+ $('#hist').innerHTML=hist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th class="n">TWK</th><th class="n">TIU</th><th class="n">TKP</th><th class="n">Total</th><th>Status</th></tr>${hist.map(h=>`<tr><td>${esc(h.d)}</td><td class="n">${h.TWK}</td><td class="n">${h.TIU}</td><td class="n">${h.TKP}</td><td class="n">${h.TWK+h.TIU+h.TKP}</td><td class="${h.ok?'pass':'fail'}">${h.ok?'Memenuhi ambang umum':'Belum memenuhi ambang umum'}</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada tryout. Hasil tryout pertamamu akan tercatat di sini dan ditampilkan per nomor di papan soal.</p>'}
 $('#reco').onclick=e=>{const b=e.target.closest('[data-go]');if(b){lk=b.dataset.go;LSess=null;location.hash='latihan'}};
 
 /* ---------- materi ---------- */
@@ -663,7 +664,7 @@ function savePracticeSession(S,key){
  LS.set('skd26.practiceHist',history.slice(0,30));S.saved=true;scheduleProgressSync();
 }
 function latihan(anim){tlist();const t=T[lk];
- if(!LSess){const n=GEN[lk]?10:Math.min(10,pool(lk).length);$('#lbody').innerHTML='<div class="qcard intro enter"><div class="qhead"><span>'+t.s+(t.g?' · '+t.g:'')+'</span>'+(t.b?NEW:'')+'</div><h2>'+t.n+'</h2><ul>'+M[lk].r.slice(0,3).map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="tip">'+M[lk].t+'</p><p class="sm mut">Setelah menjawab, pembahasan langsung muncul. Progres sesi ini tersimpan terpisah dari tryout.</p><div class="row"><button class="pri" id="lstart">Mulai '+n+' soal</button><span class="sm mut">'+(GEN[lk]?'Soal dibuat otomatis, berbeda setiap sesi':'Urutan soal dan pilihan diacak')+'</span></div></div>';
+ if(!LSess){const n=GEN[lk]?10:Math.min(10,pool(lk).length);$('#lbody').innerHTML='<div class="qcard intro enter"><div class="qhead"><span>'+t.s+(t.g?' · '+t.g:'')+'</span>'+(t.b?NEW:'')+'</div><h2>'+t.n+'</h2><ul>'+M[lk].r.slice(0,3).map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="tip">'+M[lk].t+'</p><p class="sm mut">Setelah menjawab, pembahasan langsung muncul. Progres sesi ini tersimpan terpisah dari tryout. Soal dan pembahasan disusun mandiri oleh pengelola, bukan soal resmi BKN/PANRB; isi bank editorial masih ditinjau bertahap.</p><div class="row"><button class="pri" id="lstart">Mulai '+n+' soal</button><span class="sm mut">'+(GEN[lk]?'Soal dibuat otomatis, berbeda setiap sesi':'Urutan soal dan pilihan diacak')+'</span></div></div>';
   $('#lstart').onclick=()=>{LSess={items:draw(lk,n),i:0,sel:null,score:0,max:0,correct:0,incorrect:0,bestScores:0,saved:false};latihan(1)};return}
  const S=LSess;
  if(S.i>=S.items.length){
@@ -689,10 +690,19 @@ function build(){const tw=shuf(TOP.TWK.flatMap(t=>pool(t.k))).slice(0,30).map(in
  const ti=[];for(const [k,n] of Object.entries(COMP.TIU))ti.push(...draw(k,n));
  const tp=shuf(TOP.TKP.flatMap(t=>pool(t.k))).slice(0,45).map(inst);
  return[...tw.map(x=>({...x,s:'TWK'})),...ti.map(x=>({...x,s:'TIU'})),...tp.map(x=>({...x,s:'TKP'}))]}
+function buildPilot(){
+ const take=(items,n,s)=>shuf(window.SKD_PILOT_CAPTURE.selectUniqueItems(items,n)).map(item=>({...inst(item),s}));
+ const tw=take(TOP.TWK.flatMap(t=>pool(t.k)),30,'TWK');
+ const ti=[];for(const [k,n] of Object.entries(COMP.TIU))ti.push(...take(pool(k),n,'TIU'));
+ const tp=take(TOP.TKP.flatMap(t=>pool(t.k)),45,'TKP');
+ if(tw.length!==30||ti.length!==35||tp.length!==45)return null;
+ return shuf([...tw,...ti,...tp]);
+}
 function tryout(anim){const B=$('#tbody');
  if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi penuh 110 soal. Setiap percobaan mengambil kombinasi acak dari bank soal yang lebih luas, sehingga soal dapat berbeda saat kamu mengulang tryout. Timer berjalan sejak tombol mulai ditekan dan tryout selesai otomatis saat waktu habis.</p></div></div>
-  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang batas</dt><dd>TWK 65, TIU 80, TKP 166, ketiganya wajib terpenuhi</dd><dt>Bank soal</dt><dd>1.100 soal editorial baru ditambah bank lama dan generator soal; kombinasi diacak setiap tryout</dd></dl><button class="pri" id="tstart">Mulai tryout</button></div>`;
-  $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false};startTick();tryout(1)};return}
+  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang simulasi</dt><dd>Kebutuhan umum: TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Ketiganya merupakan syarat terpisah.</dd><dt>Durasi khusus</dt><dd>130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus penyandang disabilitas. Simulasi situs memakai 100 menit sebagai pengaturan standar.</dd><dt>Bank latihan</dt><dd>Bank editorial mandiri, soal lama, dan generator. Sebagian materi masih dalam review substansi; bukan bank soal resmi pemerintah.</dd></dl><div class="row"><button class="pri" id="tstart">Mulai tryout biasa</button><button id="tpilot">Mode pilot anonim</button></div><p class="sm mut">Mode pilot memilih 110 soal dari bank dengan ID tetap (tanpa soal generator), agar respons bisa dianalisis per soal. Tidak meminta nama atau email dan tidak mengirim jawaban otomatis. Setelah selesai, peserta dapat memilih mengunduh CSV anonim secara lokal.</p></div>`;
+  $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:false};startTick();tryout(1)};
+  $('#tpilot').onclick=()=>{const items=buildPilot();if(!items){alert('Bank dengan ID tetap belum cukup untuk membentuk paket pilot 110 soal.');return}TO={items,ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:true,pilotSessionId:progressId('pilot')};startTick();tryout(1)};return}
  if(TO.done)return result();
  const it=TO.items[TO.i],sec=(a,b)=>TO.items.slice(a,b).map((_,j)=>{const i=a+j;return `<button data-n="${i}" class="${TO.flag[i]?'f':TO.ans[i]!=null?'a':''}${i==TO.i?' c':''}" aria-label="Soal ${i+1}">${i+1}</button>`}).join('');
  B.innerHTML=`<div class="tbar"><span class="timer" id="timer" role="timer"></span><span class="sm mut" id="tcount"></span><span style="margin-left:auto"></span><button class="pri" id="tfin">Selesai</button></div>
@@ -762,67 +772,29 @@ function evaluationDashboard(){
  </section>`;
 }
 function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166;
- $('#tbody').innerHTML=`<div class="head"><div><h1>Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Lolos semua ambang batas formasi umum':'Belum lolos, ada subtes di bawah ambang batas'}</p></div></div>
+ $('#tbody').innerHTML=`<div class="head"><div><h1>Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Memenuhi indikator simulasi ambang batas kebutuhan umum':'Belum memenuhi indikator simulasi kebutuhan umum; periksa nilai tiap subtes'}</p></div></div>
  <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button></div>
+ ${TO.pilot?'<section class="qcard" style="margin-top:18px"><h3>Ekspor respons untuk uji kualitas soal</h3><p class="sm mut">Opsional. File CSV berisi ID peserta acak, ID sesi, ID soal, dan indeks opsi asli (0–4); tidak berisi nama, email, atau teks jawaban. File dibuat di perangkat ini dan tidak dikirim ke server. Respons kosong tetap dicatat sebagai kolom kosong.</p><div class="row"><button class="pri" id="tpilot-export">Unduh CSV respons</button><button id="tpilot-reset">Ganti ID peserta anonim</button></div><p id="tpilot-export-status" class="sm mut" aria-live="polite"></p><p class="sm mut">ID peserta berupa kode acak yang disimpan lokal agar beberapa sesi dari browser yang sama dapat dihubungkan. Pada perangkat bersama, buat ID baru sebelum peserta berikutnya. Tidak ada nama/email dan tidak ada unggahan otomatis. Skor TKP memakai rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.</p></section>':''}
  ${evaluationDashboard()}<h2 style="margin:48px 0 8px">Pembahasan</h2>${TO.items.map((it,i)=>{const a=TO.ans[i],st=a==null?'kosong':it.tkp?'skor '+it.w[a]:a===it.a?'benar':'salah',c=a==null?'mut':it.tkp?(it.w[a]>=4?'pass':'fail'):a===it.a?'pass':'fail';return `<details><summary><span class="num mut" style="width:32px">${i+1}</span><span>${it.s} · ${T[it.k]?T[it.k].n:''}</span><span class="st ${c}">${st}</span></summary><div class="qcard">${qHTML(it,a??null,true)}</div></details>`}).join('')}`;
  $('#tryout-evaluation').onclick=e=>{const b=e.target.closest('[data-eval-materi]');if(b){const key=b.dataset.evalMateri;mSel=T[key]?.s||'TWK';location.hash='materi'}};
+ if(TO.pilot){const exportButton=$('#tpilot-export'),resetButton=$('#tpilot-reset');if(exportButton)exportButton.onclick=()=>{const status=$('#tpilot-export-status');try{const result=window.SKD_PILOT_CAPTURE.download({items:TO.items,answers:TO.ans,session:TO.pilotSessionId});if(status)status.textContent='Berhasil membuat '+result.filename+' dengan '+result.rowCount+' baris respons. File tidak dikirim otomatis; serahkan secara sukarela kepada pengelola pilot.'}catch(error){if(status)status.textContent='Ekspor belum berhasil: '+error.message}};if(resetButton)resetButton.onclick=()=>{const status=$('#tpilot-export-status');const id=window.SKD_PILOT_CAPTURE.resetParticipantId();if(status)status.textContent='ID peserta baru siap digunakan: '+id}}
  $('#tnew').onclick=()=>{TO=null;tryout(1)};$('#thome').onclick=()=>location.hash='beranda'}
 function ask(t,x,fn){const d=$('#modal');$('#mtitle').textContent=t;$('#mtext').textContent=x;$('#myes').onclick=()=>{d.close();fn()};$('#mno').onclick=()=>d.close();try{d.showModal()}catch(e){d.setAttribute('open','')}}
 
 /* ---------- sumber ---------- */
 const SRC=[
- ['JDIH KemenPANRB','https://jdih.menpan.go.id','Sumber resmi KepmenPANRB Nomor 674 Tahun 2026 (mekanisme seleksi dan nilai ambang batas SKD)'],
- ['SSCASN BKN','https://sscasn.bkn.go.id','Portal pendaftaran dan pengumuman resmi seleksi CASN'],
- ['UUD 1945 di Wikisource','https://id.wikisource.org/wiki/Undang-Undang_Dasar_Negara_Republik_Indonesia_Tahun_1945','Teks UUD 1945 untuk materi Empat Konsensus. Undang-undang tidak dilindungi hak cipta'],
- ['EYD Edisi V (Badan Bahasa)','https://ejaan.kemendikdasmen.go.id','Pedoman ejaan resmi untuk materi Bahasa Indonesia. Versi teks juga tersedia di Wikisource'],
- ['EYD Edisi V di Wikisource','https://id.wikisource.org/wiki/Ejaan_Bahasa_Indonesia_yang_Disempurnakan_(2022)','Teks lengkap EYD V yang bebas disalin'],
- ['KBBI Daring','https://kbbi.kemdikbud.go.id','Cek kata baku. Dimutakhirkan secara berkala'],
- ['Peraturan.go.id','https://peraturan.go.id','UU 23/2019 (bela negara), UU 24/2009 (bahasa dan lambang negara), UU 20/2001 (tipikor)'],
- ['Liputan6: kisi-kisi TIU 2026','https://www.liputan6.com/hot/read/8348299/kisi-kisi-tiu-cpns-2027','Rincian TIU per KepmenPANRB 674/2026'],
- ['detikFinance: kisi-kisi SKD 2026','https://finance.detik.com/cpns/d-8775516/simak-ini-bocoran-skd-cpns-2026','Rincian subtopik TWK, TIU, TKP 2026'],
- ['CNBC Indonesia: passing grade 2026','https://cnbcindonesia.com/news/20261128091856-4-789277/passing-grade-cpns-2026-resmi-ditetapkan-ini-rinciannya','Komposisi 30/35/45 dan ambang batas']];
+ ['KepmenPANRB Nomor 674 Tahun 2026 — dokumen resmi (PDF)','https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf','Dasar resmi mekanisme seleksi, materi SKD, jumlah soal, durasi, pembobotan, serta ambang batas kebutuhan umum dan khusus.'],
+ ['JDIH Kementerian PANRB — halaman dokumen','https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-674-tahun-2026-tentang-2140','Status dan metadata dokumen hukum KepmenPANRB Nomor 674 Tahun 2026.'],
+ ['BKN — informasi rangkaian CASN 2026–2027','https://www.bkn.go.id/dimulai-27-november-bkn-siapkan-proses-pendaftaran-casn-2026-2027-yang-lebih-sederhana-mudah-dan-transparan/','BKN menyebut SKD dan SKB direncanakan pada Januari–Maret 2027; bukan tanggal sesi ujian individual.'],
+ ['Kementerian PANRB — siaran pers CPNS 2026','https://menpan.go.id/posts/seleksi-cpns-2026-segera-dibuka-total-kebutuhan-sebesar-154052','Informasi pemerintah tentang pembukaan seleksi dan rencana jadwal SKD/SKB Januari–Maret 2027.'],
+ ['SSCASN — portal resmi seleksi CASN','https://sscasn.bkn.go.id/','Portal pemerintah untuk informasi formasi, persyaratan, dan tahapan seleksi sesuai pengumuman yang berlaku.'],
+ ['JDIH BPK RI — basis data peraturan','https://peraturan.bpk.go.id/','Penelusuran peraturan perundang-undangan untuk materi konstitusi dan hukum yang menjadi konteks belajar.']]
 $('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<small>${d}</small></span>${ico('ext')}</a>`).join('');
 $('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<small>${d}</small></span>${ico('ext')}</a>`).join('');
 
-/* ---------- pengingat hitung mundur SKD ---------- */
-const SKD_START_AT=new Date('2027-02-02T00:00:00+07:00').getTime();
-const SKD_PERIOD_END=new Date('2027-02-22T00:00:00+07:00').getTime();
-const SKD_DISMISS_KEY='skd26.countdownDismissedUntil';
-function renderSkdCountdown(){
- const remaining=Math.max(0,SKD_START_AT-Date.now());
- const days=Math.floor(remaining/864e5);
- const hours=Math.floor(remaining%864e5/36e5);
- const minutes=Math.floor(remaining%36e5/6e4);
- const seconds=Math.floor(remaining%6e4/1000);
- $('#skd-cd-days').textContent=String(days).padStart(2,'0');
- $('#skd-cd-hours').textContent=String(hours).padStart(2,'0');
- $('#skd-cd-minutes').textContent=String(minutes).padStart(2,'0');
- $('#skd-cd-seconds').textContent=String(seconds).padStart(2,'0');
- if(Date.now()>=SKD_START_AT){
-  $('#skd-countdown-title').textContent='Periode SKD sudah dimulai';
-  $('#skd-countdown-copy').textContent='Periode nasional SKD dijadwalkan berlangsung 2–21 Februari 2027. Pastikan kamu mengikuti jadwal sesi dari instansimu.';
-  $('#skd-countdown-status').innerHTML='<b>Sudah masuk periode SKD</b>Waktu dan tempat ujian tiap peserta mengikuti pengumuman instansi masing-masing.';
- }
-}
-function initSkdCountdown(){
- const dialog=$('#skd-countdown-dialog');
- if(!dialog)return;
- renderSkdCountdown();
- setInterval(renderSkdCountdown,1000);
- const dismiss=()=>{LS.set(SKD_DISMISS_KEY,Date.now()+24*60*60*1000);if(dialog.open)dialog.close()};
- $('#skd-countdown-close').onclick=dismiss;
- $('#skd-countdown-later').onclick=dismiss;
- $('#skd-countdown-start').onclick=()=>{dismiss();location.hash='latihan'};
- dialog.addEventListener('click',event=>{if(event.target===dialog)dismiss()});
- dialog.addEventListener('cancel',event=>{event.preventDefault();dismiss()});
- const dismissedUntil=Number(LS.get(SKD_DISMISS_KEY,0))||0;
- const isHome=!location.hash||location.hash==='#beranda';
- if(isHome&&Date.now()<SKD_PERIOD_END&&dismissedUntil<=Date.now()){
-  setTimeout(()=>{if(!dialog.open)dialog.showModal()},700);
- }
-}
+/* Jadwal SKD/SKB ditampilkan sebagai rentang rencana resmi BKN; tidak ada countdown tanggal pasti. */
 
 /* ---------- router + permanent donation access ---------- */
 const V=['beranda','materi','latihan','tryout','sumber'];
@@ -877,7 +849,7 @@ async function refreshDonationAccess(){
  }
  route();
 }
-addEventListener('hashchange',route);route();refreshDonationAccess();initSkdCountdown();
+addEventListener('hashchange',route);route();refreshDonationAccess();
 }
 
 

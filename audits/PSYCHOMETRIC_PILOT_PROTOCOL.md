@@ -1,0 +1,77 @@
+# Protokol pilot psikometrik bank soal Belajar SKD
+
+**Status: alat dan Mode Pilot Anonim sudah tersedia; belum ada respons peserta yang diserahkan untuk dianalisis.** Karena belum ada data nyata, belum boleh ada klaim empiris tentang tingkat kesulitan, fungsi distraktor, atau daya pembeda.
+
+## Tujuan
+
+Mengumpulkan respons tryout secara sukarela untuk menilai:
+- tingkat kesulitan/fasilitas soal objektif;
+- daya pembeda soal;
+- frekuensi pemilihan setiap distraktor;
+- rerata dan variasi skor editorial TKP 1–5;
+- sinyal item yang perlu ditinjau ulang.
+
+## Pengumpulan data melalui website
+
+Halaman Tryout menyediakan **Mode Pilot Anonim**. Mode ini memilih 110 soal ber-ID stabil (TWK 30, TIU 35, TKP 45), mengacak pilihan seperti tryout biasa, dan mengekspor indeks opsi asli bank (0–4) setelah peserta menyelesaikan sesi.
+
+Ekspor:
+- terjadi hanya setelah peserta secara sadar menekan tombol **Unduh CSV respons**;
+- dibuat lokal pada browser dan tidak mengirim jawaban ke server;
+- memakai ID peserta pseudonim dan ID sesi;
+- tidak memuat nama, email, nomor identitas, atau isi jawaban;
+- tetap menyertakan butir yang dilewati dengan \`option_index\` kosong agar omission masuk denominator dan dihitung nol.
+
+Pada perangkat bersama, peserta berikutnya perlu memakai tombol **Ganti ID peserta anonim**. File yang berasal dari browser bersama harus ditinjau agar beberapa orang tidak tercampur dalam satu ID peserta.
+
+## Format CSV kanonis
+
+Gunakan satu baris per respons soal dengan kolom:
+
+\`participant_id,session_id,question_id,option_index\`
+
+- \`participant_id\`: kode pseudonim acak, bukan nama/email/NIK.
+- \`session_id\`: pengenal satu sesi tryout.
+- \`question_id\`: ID stabil soal.
+- \`option_index\`: indeks opsi asli bank 0–4, bukan huruf A–E yang terlihat setelah pengacakan.
+- Nilai kosong untuk \`option_index\` berarti soal dilewati. Jangan menghapus baris tersebut.
+
+Template: \`data/pilot-response-template.csv\`.
+
+## Menjalankan analisis
+
+Setelah file CSV pilot nyata dikumpulkan, jalankan:
+
+\`\`\`bash
+npm run audit:psychometrics -- --input data/pilot-responses.csv --output data/pilot-analysis.json --min-sample 100
+\`\`\`
+
+Analyzer kanonis: \`scripts/analyze-pilot-responses.mjs\`. Hasilnya memuat jumlah peserta unik/sesi, validasi baris, laporan per soal, ringkasan subtes, serta peringatan untuk sampel kecil dan ID peserta yang berulang.
+
+## Statistik yang dihitung
+
+Untuk TWK/TIU:
+- proporsi benar sebagai indeks kesulitan empiris; semakin tinggi nilai, semakin mudah soal;
+- distribusi pemilihan A–E dan distraktor yang dipilih kurang dari 5%;
+- selisih proporsi benar kelompok atas 27% dan bawah 27% berdasarkan skor subtes tanpa soal yang sedang dihitung;
+- korelasi Pearson antara skor soal dan skor sisa subtes (*item-rest correlation*);
+- sinyal distraktor salah yang dipilih lebih sering oleh kelompok berkemampuan lebih tinggi.
+
+Untuk TKP:
+- distribusi pilihan dan skor editorial 1–5;
+- rerata dan simpangan baku skor yang dipilih;
+- selisih rerata kelompok atas/bawah dan korelasi item-rest.
+
+Skor TKP dalam analisis adalah rubrik editorial internal. Statistik pilihan tidak menjadikannya kunci resmi dan tidak membuktikan kebenaran rubrik tersebut.
+
+## Sampel dan kehati-hatian
+
+- Respons di bawah 30 peserta unik per item sangat tidak stabil; di bawah 100 diberi flag untuk pemeriksaan awal. Sampel 200–300 peserta yang beragam lebih membantu, tetapi bukan standar universal.
+- Satu peserta yang mengirim beberapa sesi tidak boleh dihitung sebagai beberapa peserta independen. Analyzer memberi peringatan atas ID peserta yang berulang; analisis utama sebaiknya menggunakan satu sesi per peserta pada satu gelombang pilot.
+- Opsi yang jarang dipilih, nilai p ekstrem, korelasi item-rest rendah/negatif, atau distraktor berkorelasi positif dengan kemampuan adalah sinyal telaah, bukan aturan otomatis untuk menghapus soal.
+- Pastikan peserta memahami tujuan, penggunaan, retensi, serta akses terhadap data sebelum meminta mereka menyerahkan CSV.
+- Jangan mengumpulkan identitas sensitif. Simpan file mentah dengan akses terbatas dan tetapkan masa retensi yang wajar.
+
+## Batas klaim
+
+Analisis ini bersifat eksploratif dan tidak menggantikan review materi, ahli asesmen, reliabilitas tes, atau proses validasi yang lebih luas. Data sintetis untuk menguji kode tidak boleh dilaporkan sebagai hasil peserta. Sampai CSV respons nyata dikumpulkan dan dianalisis, status psikometrik bank tetap **belum diuji melalui pilot peserta**.

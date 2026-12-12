@@ -3,7 +3,8 @@ import vm from "node:vm";
 
 const BANK_FILES = [
   "question-bank/batch-01.js",
-  "question-bank/batch-02.js"
+  "question-bank/batch-02.js",
+  "question-bank/anti-radicalism-practice.js"
 ];
 
 const SUBTEST_BY_CODE = {
@@ -15,13 +16,16 @@ const SUBTEST_BY_CODE = {
 
 const REQUIRED_OPTIONS = ["A", "B", "C", "D", "E"];
 
-function loadBank(path) {
+export function loadBank(path) {
   const context = { window: {} };
   const source = readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
   vm.runInNewContext(source, context, { filename: path });
-  const bank = path.endsWith("batch-01.js")
-    ? context.window.SKD_BATCH_01
-    : context.window.SKD_BATCH_02;
+  const globalName = path.endsWith("batch-01.js")
+    ? "SKD_BATCH_01"
+    : path.endsWith("anti-radicalism-practice.js")
+      ? "SKD_ANTI_RAD_PRACTICE"
+      : "SKD_BATCH_02";
+  const bank = context.window[globalName];
 
   if (!bank || !Array.isArray(bank.questions)) {
     throw new Error(`Question bank did not expose a valid payload: ${path}`);
@@ -35,12 +39,26 @@ function loadBank(path) {
     vm.runInNewContext(editorialSource, context, {
       filename: "question-bank/batch-02-editorial-explanations.js"
     });
+    const objectiveExplanationSource = readFileSync(
+      new URL("../question-bank/batch-02-objective-option-explanations.js", import.meta.url),
+      "utf8"
+    );
+    vm.runInNewContext(objectiveExplanationSource, context, {
+      filename: "question-bank/batch-02-objective-option-explanations.js"
+    });
     const calibrationSource = readFileSync(
       new URL("../question-bank/batch-02-tkp-calibration.js", import.meta.url),
       "utf8"
     );
     vm.runInNewContext(calibrationSource, context, {
       filename: "question-bank/batch-02-tkp-calibration.js"
+    });
+    const remainingCalibrationSource = readFileSync(
+      new URL("../question-bank/batch-02-tkp-calibration-rest.js", import.meta.url),
+      "utf8"
+    );
+    vm.runInNewContext(remainingCalibrationSource, context, {
+      filename: "question-bank/batch-02-tkp-calibration-rest.js"
     });
   }
 

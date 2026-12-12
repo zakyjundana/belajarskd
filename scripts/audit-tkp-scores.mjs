@@ -14,7 +14,8 @@ function loadBank(path, globalName) {
   if (path.endsWith("batch-02.js")) {
     for (const editorialPath of [
       "question-bank/batch-02-editorial-explanations.js",
-      "question-bank/batch-02-tkp-calibration.js"
+      "question-bank/batch-02-tkp-calibration.js",
+      "question-bank/batch-02-tkp-calibration-rest.js"
     ]) {
       vm.runInNewContext(readFileSync(new URL("../" + editorialPath, import.meta.url), "utf8"), context, {
         filename: editorialPath
@@ -194,17 +195,17 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
   if (Object.values(scoreDistribution).some((count) => count !== 450)) {
     errors.push("Expected exactly 450 occurrences of each score 1–5 across Batch 02 TKP options");
   }
-  if (reviewManifest.status !== "all_flagged_archetypes_calibrated") {
-    errors.push("Review manifest must report all flagged archetypes as calibrated");
+  if (reviewManifest.status !== "all_45_archetypes_editorially_calibrated") {
+    errors.push("Review manifest must report all 45 archetypes as editorially calibrated");
   }
   if (calibratedHighItems.length !== 19) {
     errors.push(`Expected 19 calibrated high-priority archetypes, found ${calibratedHighItems.length}`);
   }
-  if (calibratedMediumItems.length !== 8 || pendingMediumItems.length !== 0) {
-    errors.push(`Expected 8 calibrated and 0 pending medium-priority archetypes, found ${calibratedMediumItems.length} calibrated and ${pendingMediumItems.length} pending`);
+  if (calibratedMediumItems.length !== 26 || pendingMediumItems.length !== 0) {
+    errors.push(`Expected 26 calibrated and 0 pending medium-priority archetypes, found ${calibratedMediumItems.length} calibrated and ${pendingMediumItems.length} pending`);
   }
-  if (calibratedPatterns.size !== 27 || calibratedQuestionCount !== 270) {
-    errors.push(`Expected 27 calibrated archetypes / 270 contextual items, found ${calibratedPatterns.size} / ${calibratedQuestionCount}`);
+  if (calibratedPatterns.size !== 45 || calibratedQuestionCount !== 450) {
+    errors.push(`Expected 45 calibrated archetypes / 450 contextual items, found ${calibratedPatterns.size} / ${calibratedQuestionCount}`);
   }
   if (calibrationRationaleErrors !== 0) {
     errors.push(`Expected all A–E calibrated rationales to align; found ${calibrationRationaleErrors} errors`);
@@ -236,5 +237,5 @@ console.log(`Calibrated medium-priority patterns: ${report.calibratedMediumPrior
 console.log(`Calibrated questions with A–E rationales: ${report.calibratedQuestionCount}`);
 console.log(`Medium-priority patterns still pending: ${report.pendingMediumPriorityPatterns}`);
 for (const error of report.errors) console.error(`ERROR: ${error}`);
-console.log("Calibration is applied by the editorial sidecar; this audit verifies all 27 flagged patterns and their score/rationale alignment.");
+console.log("Calibration is applied by editorial sidecars; this audit verifies all 45 archetypes (450 variants) and their score/rationale alignment.");
 if (report.errors.length) process.exitCode = 1;

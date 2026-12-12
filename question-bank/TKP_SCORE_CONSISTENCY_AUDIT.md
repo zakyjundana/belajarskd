@@ -1,8 +1,8 @@
-# TKP score consistency audit — 11 December 2026
+# TKP score consistency audit — Alternative Batch 02 bank
 
 ## Scope and standard
 
-This audit covers the 450 explicit-score TKP items in Batch 02 and the 10 legacy TKP items in Batch 01.
+This document audits only the alternative editorial bank in `question-bank/batch-02.js` (450 explicit-score items) and the 10 legacy items in `question-bank/batch-01.js`. It does **not** audit the canonical website source `data/BelajarSKD_QuestionBank_v3_draft.json`. Use `TKP_CANONICAL_V3_SCORE_RECONCILIATION.md` and the canonical blind-review packet for website-bank decisions.
 
 The official 2026 SKD framework defines six TKP competency domains: public service, work networking, socio-cultural relations, adaptation to information and communication technology, professionalism, and anti-radicalism. It states that a TKP answer is weighted from 1 to 5, while a blank response receives 0. The decree does not publish an answer-level scoring key for these original practice options. Therefore, the findings below are editorial calibration concerns, not claims about an official BKN score.
 
@@ -22,19 +22,19 @@ The balanced score distribution is structurally valid, but does not prove that e
 
 ## Candidate review flags
 
-The attached `tkp-score-review.json` records 27 candidate archetypes for a second editorial pass: 19 high-priority and 8 medium-priority. Each flagged archetype is repeated across 10 contextual variants, so 270 records are in scope for review.
+The attached `tkp-score-review.json` now records all 45 TKP archetypes: 19 high-priority and 26 medium-priority. Each archetype has 10 contextual variants, so all 450 TKP records are covered by the internal editorial calibration.
 
 The original flags identified cases where an option with score 4 appeared to normalize or reward conduct that may conflict with the intended competency. favoritism, unsupported exceptions, mishandling personal data, undocumented corrections, ignoring risk controls, coercive decisions, unsafe workarounds, deliberate data selection, or overpromising.
 
-All 27 flagged patterns (19 high-priority and 8 medium-priority) have now been recalibrated across all 10 contextual variants each. Scores and A–E explanations are aligned as a complete five-option ladder for 270 questions. The revised weights are internal editorial judgments, not official BKN per-option keys.
+All 45 patterns (19 high-priority and 26 medium-priority) have now been calibrated across all 10 contextual variants each. Scores and A–E explanations are aligned as a complete five-option ladder for 450 questions, with 2,250 option explanations in total. The revised weights are internal editorial judgments, not official BKN per-option keys. The remaining 18 patterns and their rationales are documented in `TKP_SCORE_CALIBRATION_REST_18.md`.
 
 ## Decision and safeguards
 
-- No TKP score, answer option, prompt, or answer key has been modified by this audit.
+- The Batch 02 TKP score mappings and some incomplete option phrasings were revised through sidecar-based editorial calibration. These changes are recorded in `batch-02-tkp-calibration.js` and `batch-02-tkp-calibration-rest.js`.
 - No question is marked as expert-validated or final.
-- The CI audit checks score permutations, topic variant consistency, duplicate-option score consistency, legacy rationale ordering, all 270 calibrated items, and the review manifest showing no flagged archetypes pending.
+- The CI audit checks score permutations, topic variant consistency, duplicate-option score consistency, legacy rationale ordering, all 450 calibrated items and the review manifest showing all 45 archetypes covered.
 - Score changes are applied through an editorial sidecar that verifies original option text; each score change must update the explanation text and be recorded separately from prompt edits.
 
 ## Recommended next pass
 
-Run a risk-based editorial pass over the 18 unflagged TKP archetypes to identify any additional score/wording inconsistencies. The 27 flagged patterns are internally calibrated, but ambiguous items should remain open for review and the bank should not be described as expert-validated or final until subject-matter review is completed.
+Obtain independent subject-matter review of the 45 editorial score ladders and inspect psychometric quality, option plausibility and difficulty. The 45 patterns are internally calibrated, but ambiguous items should remain open and the bank must not be described as officially validated or final.
