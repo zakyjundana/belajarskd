@@ -13,14 +13,16 @@ const compact = JSON.parse(
 const editorialQuestions = loadEditorialBatch02();
 const report = auditRuntimeBank(source, compact, editorialQuestions);
 
-test("compact website records align with the canonical v3 source", () => {
+test("all 1,100 website records align with the canonical v3 source", () => {
   assert.equal(report.sourceQuestionCount, 1100);
-  assert.equal(report.compactQuestionCount, 1030);
+  assert.equal(report.compactQuestionCount, 1100);
   assert.deepEqual(report.sourceDistribution, { TWK: 300, TIU: 350, TKP: 450 });
-  assert.deepEqual(report.compactDistribution, { TWK: 300, TIU: 280, TKP: 450 });
-  assert.equal(report.alignedObjectiveItems, 580);
+  assert.deepEqual(report.compactDistribution, { TWK: 300, TIU: 350, TKP: 450 });
+  assert.equal(report.alignedObjectiveItems, 650);
   assert.equal(report.alignedTkpItems, 450);
-  assert.equal(report.missingFromCompactCount, 70);
+  assert.equal(report.missingFromCompactCount, 0);
+  assert.equal(report.topicMetadataMatches, 1100);
+  assert.equal(report.difficultyMetadataMatches, 1100);
   assert.deepEqual(report.errors, []);
 });
 
@@ -30,9 +32,10 @@ test("the compact converter preserves each canonical TKP score against the sorte
   assert.equal(report.tkpItemsWithoutCanonicalRationales, 417);
 });
 
-test("runtime objective explanations come from the canonical source and are not overwritten by alternative notes", () => {
-  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 580);
-  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 580);
+test("all canonical objective A-E explanations are retained and not overwritten by alternative notes", () => {
+  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 650);
+  assert.equal(report.allObjectiveExplanationsComplete, 650);
+  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 650);
   assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 0);
   assert.equal(report.retainedAlternativeObjectiveExplanations, 0);
 });
@@ -41,17 +44,43 @@ test("the alternative bank's TKP rationales are not attached to mismatched canon
   assert.equal(report.retainedAlternativeTkpRationales, 0);
 });
 
-test("compact omissions are the separate TIU generator-path items, not missing TWK or TKP", () => {
+test("all 70 canonical TIU deret and figural items are included as fixed records in generator pools", () => {
+  const canonical = source.sets.flatMap((set) => set.questions)
+    .filter((question) => question.section === "TIU" &&
+      /Deret angka|Figural/i.test(question.topic));
   const compactIds = new Set(compact.items.map((item) => item.id));
-  const missing = source.sets.flatMap((set) => set.questions)
-    .filter((question) => !compactIds.has(question.id));
-  assert.equal(missing.length, 70);
-  assert.ok(missing.every((question) =>
-    question.section === "TIU" &&
-    (/Deret angka|Figural/i.test(question.topic))
-  ));
+  const counts = { der: 0, fse: 0, fma: 0 };
+  const expected = (topic) => {
+    if (/Deret angka/i.test(topic)) return "der";
+    if (/Figural – Matriks simbol/i.test(topic)) return "fma";
+    return "fse";
+  };
+  assert.equal(canonical.length, 70);
+  for (const question of canonical) {
+    const item = compact.items.find((candidate) => candidate.id === question.id);
+    assert.ok(compactIds.has(question.id), question.id);
+    assert.ok(item, question.id);
+    const code = expected(question.topic);
+    assert.equal(item.k, code, question.id);
+    counts[code] += 1;
+    assert.deepEqual(Object.keys(item.option_explanations || {}).sort(), ["A","B","C","D","E"]);
+    assert.deepEqual(item.o, question.options.map((option) =>
+      option.text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#x27;").replace(/\n/g, "<br>")
+    ));
+  }
+  assert.deepEqual(counts, { der: 30, fse: 30, fma: 10 });
 });
 
+test("the live app retains dynamic generation alongside the canonical fixed TIU pools", () => {
+  const app = readFileSync(new URL("../assets/app.js", import.meta.url), "utf8");
+  assert.match(app, /const GEN=\{hit:gHit,der:gDer,fan:gAna,fse:gSer,fma:gMat\}/);
+  assert.doesNotMatch(app, /if\(!x\|\|!T\[x\.k\]\|\|GEN\[x\.k\]\|\|/);
+  assert.match(app, /const fixed=shuf\(pool\(k\)\)/);
+  assert.match(app, /while\(out\.length<n\)out\.push\(inst\(\{gen:GEN\[k\],k\}\)\)/);
+  assert.match(app, /const option_explanations=Object\.fromEntries\(states\.map/);
+});
+ 
 test("canonical TWK sets 01–10 carry five item-specific explanations in the compact bank", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
@@ -236,10 +265,10 @@ test("Set 10 separates peaceful discussion from violence and records coercive ab
 });
 
 
-test("all 280 canonical TIU items loaded in the compact website bank have five A-E explanations", () => {
+test("all 350 canonical TIU items loaded in the compact website bank have five A-E explanations", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
-    .filter((question) => question.section === "TIU" && !/Deret angka|Figural/i.test(question.topic));
-  assert.equal(canonical.length, 280);
+    .filter((question) => question.section === "TIU");
+  assert.equal(canonical.length, 350);
   for (const question of canonical) {
     assert.deepEqual(Object.keys(question.option_explanations || {}).sort(), ["A","B","C","D","E"], question.id);
     assert.match(question.option_explanations[question.answer], /^Tepat:/, question.id);
@@ -252,11 +281,3 @@ test("all 280 canonical TIU items loaded in the compact website bank have five A
   }
 });
 
-test("the 70 TIU deret and figural examples remain on the separate generator path", () => {
-  const canonical = source.sets.flatMap((set) => set.questions)
-    .filter((question) => question.section === "TIU" && /Deret angka|Figural/i.test(question.topic));
-  const compactIds = new Set(compact.items.map((item) => item.id));
-  assert.equal(canonical.length, 70);
-  assert.ok(canonical.every((question) => !compactIds.has(question.id)));
-  assert.ok(canonical.every((question) => question.explanation && question.options.length === 5));
-});
