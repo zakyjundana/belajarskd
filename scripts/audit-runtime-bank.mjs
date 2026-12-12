@@ -39,6 +39,7 @@ function transferNotes(oldItem, newItem, field) {
   const notes = oldItem?.[field];
   if (
     !notes ||
+    newItem?.[field] ||
     oldItem.q !== newItem.q ||
     !Array.isArray(oldItem.o) ||
     !Array.isArray(newItem.o)
