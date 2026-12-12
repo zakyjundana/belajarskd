@@ -304,7 +304,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "UU 25/2009 Pasal 4 huruf d menetapkan asas keseimbangan hak dan kewajiban, dan Pasal 28J ayat (1) UUD 1945 mewajibkan setiap orang menghormati tatanan yang berlaku. Petugas memenuhi hak warga dengan membantu memenuhi syarat. Melayani tanpa syarat atau dengan surat pernyataan mengabaikan kewajiban, mengisi data perkiraan merusak keabsahan, dan menolak mentah-mentah mengabaikan hak warga.",
+          "explanation": "UU 25/2009 Pasal 4 huruf d menetapkan asas keseimbangan hak dan kewajiban dalam pelayanan publik. Pasal 19 angka 1 mewajibkan masyarakat memenuhi ketentuan yang dipersyaratkan dalam standar pelayanan, sedangkan Pasal 21 angka 2 menyebut persyaratan sebagai salah satu komponen standar tersebut. Jika formulir itu memang tercantum sebagai persyaratan yang sah, petugas perlu menjelaskan dasarnya dan membantu warga memenuhinya. Memproses tanpa syarat atau memakai data perkiraan mengabaikan ketentuan dan keakuratan, sementara menolak tanpa penjelasan mengabaikan kewajiban membantu pemohon.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -312,7 +312,7 @@
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Tidak tepat: surat penolakan prosedur tidak menggantikan persyaratan sah yang perlu dipenuhi.",
-            "B": "Tepat: petugas menjelaskan dasar syarat sekaligus membantu warga agar hak layanan tetap dapat diakses.",
+            "B": "Tepat: petugas menjelaskan persyaratan yang tercantum dalam standar pelayanan dan membantu warga memenuhinya, sehingga hak layanan dan kewajiban pemohon tetap seimbang.",
             "C": "Tidak tepat: data perkiraan tanpa konfirmasi merusak keakuratan dan keabsahan permohonan.",
             "D": "Tidak tepat: hak atas layanan tetap mengikuti persyaratan sah yang berlaku.",
             "E": "Tidak tepat: penolakan langsung mengabaikan kewajiban petugas untuk menjelaskan dan membantu pemohon."
@@ -556,7 +556,7 @@
           "number": 12,
           "topic": "Integritas – Konflik kepentingan",
           "difficulty": "Sedang",
-          "question": "Seorang pegawai ditugaskan menilai proposal hibah yang diajukan kerabat dekatnya. Tindakan yang paling tepat menurut ketentuan konflik kepentingan adalah ...",
+          "question": "Seorang Pejabat Pemerintahan menjadi anggota tim penilai proposal hibah yang diajukan kerabat dekatnya. Tindakan yang paling tepat menurut ketentuan konflik kepentingan adalah ...",
           "options": [
             {
               "key": "A",
@@ -572,7 +572,7 @@
             },
             {
               "key": "D",
-              "text": "Memberitahukan hubungan tersebut kepada atasan dan tidak ikut menilai proposal itu"
+              "text": "Memberitahukan hubungan tersebut kepada atasan dan meminta penilaian dialihkan kepada atasan atau pejabat lain sesuai mekanisme"
             },
             {
               "key": "E",
@@ -580,7 +580,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "UU 30/2014 Pasal 42 melarang pejabat yang berpotensi memiliki konflik kepentingan menetapkan keputusan, dan Pasal 43 mewajibkannya memberitahukan kepada atasan. Keyakinan pribadi tidak menghapus konflik kepentingan, sengaja menurunkan skor juga keputusan yang bias, menyembunyikan nama menutupi konflik, dan meminta kerabat mundur merugikan hak kerabat untuk mengajukan proposal secara sah.",
+          "explanation": "UU 30/2014 tentang Administrasi Pemerintahan Pasal 42 ayat (1) melarang Pejabat Pemerintahan yang berpotensi memiliki konflik kepentingan menetapkan dan/atau melakukan Keputusan atau Tindakan. Ayat (2) mengatur agar Keputusan atau Tindakan tersebut ditetapkan atau dilakukan oleh atasan pejabat atau pejabat lain. Pasal 43 ayat (1) huruf b memasukkan hubungan dengan kerabat dan keluarga sebagai keadaan yang dapat menimbulkan konflik kepentingan, dan ayat (2) mewajibkan pejabat yang bersangkutan memberitahukan konflik tersebut kepada atasannya. Karena itu, hubungan keluarga harus diungkapkan dan penilaian dialihkan melalui mekanisme yang berwenang; keyakinan pribadi untuk objektif atau menyembunyikan nama tidak menghilangkan konflik.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -590,7 +590,7 @@
             "A": "Tidak tepat: sengaja menurunkan skor tetap merupakan intervensi bias dalam proses penilaian.",
             "B": "Tidak tepat: menyembunyikan nama tidak menghilangkan hubungan yang menimbulkan konflik kepentingan.",
             "C": "Tidak tepat: keyakinan pribadi untuk objektif tidak menghapus potensi konflik dan kewajiban mengungkapkannya.",
-            "D": "Tepat: mengungkap hubungan kepada atasan dan tidak ikut menilai melindungi proses dari konflik kepentingan.",
+            "D": "Tepat: hubungan dengan kerabat dapat menimbulkan konflik kepentingan; pejabat wajib mengungkapkannya kepada atasan dan keputusan atau tindakan dialihkan kepada atasan atau pejabat lain sesuai ketentuan.",
             "E": "Tidak tepat: meminta kerabat mundur memindahkan beban konflik kepada pemohon yang berhak mengikuti proses."
           }
         },
@@ -1308,7 +1308,7 @@
             },
             {
               "key": "D",
-              "text": "Memastikan proyek melalui amdal yang melibatkan masyarakat terdampak sebelum diputuskan"
+              "text": "Melakukan penapisan dampak, menyusun AMDAL jika diwajibkan, dan melibatkan masyarakat terdampak langsung sebelum persetujuan lingkungan"
             },
             {
               "key": "E",
@@ -1316,7 +1316,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "UU 32/2009 Pasal 22 mewajibkan AMDAL bagi usaha/kegiatan yang berdampak penting terhadap lingkungan hidup. Pasal 26 sebagaimana diubah dengan UU 6/2023 menetapkan bahwa dokumen AMDAL disusun dengan melibatkan masyarakat, dan pelibatan tersebut dilakukan terhadap masyarakat yang terkena dampak langsung. Karena itu, kajian lingkungan dan pelibatan pihak yang terdampak langsung dilakukan sebelum keputusan kelayakan lingkungan ditetapkan. Mengutamakan manfaat ekonomi tanpa kajian, memindahkan dampak ke kelompok lemah, atau menolak tanpa memeriksa dampak tidak menggantikan proses AMDAL yang diwajibkan.",
+          "explanation": "UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup sebagaimana diubah dengan UU 6/2023 mengatur AMDAL sebagai kajian dampak penting dan prasyarat pengambilan keputusan terkait kegiatan (Pasal 1 angka 11); kegiatan yang berdampak penting wajib mengikuti ketentuan AMDAL (Pasal 22). Dokumen AMDAL menjadi dasar uji kelayakan lingkungan (Pasal 24), dan Pasal 26 sebagaimana diubah UU 6/2023 mewajibkan pelibatan masyarakat yang terkena dampak langsung. Untuk kegiatan yang tidak berdampak penting, Pasal 34 mengatur pemenuhan standar UKL-UPL. Karena instrumen ditentukan menurut jenis dan tingkat dampak, langkah yang tepat ialah melakukan penapisan, menyusun AMDAL bila diwajibkan, lalu melibatkan masyarakat terdampak langsung dalam prosesnya sebelum persetujuan lingkungan diterbitkan. Memulai pembangunan lebih dahulu, mengabaikan kajian demi manfaat ekonomi, memindahkan dampak ke kelompok rentan, atau menolak tanpa penilaian tidak menggantikan proses berbasis bukti.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -1326,7 +1326,7 @@
             "A": "Tidak tepat: memindahkan dampak ke permukiman miskin tidak adil dan tidak menggantikan kajian lingkungan.",
             "B": "Tidak tepat: kajian penting harus dilakukan sebelum keputusan yang relevan, bukan sekadar setelah pembangunan dimulai.",
             "C": "Tidak tepat: manfaat ekonomi tidak menghapus kewajiban menilai dampak dan melibatkan masyarakat sesuai ketentuan.",
-            "D": "Tepat: AMDAL dan pelibatan masyarakat, jika dipersyaratkan berdasarkan karakter kegiatan, memberi dasar penilaian sebelum keputusan.",
+            "D": "Tepat: jenis instrumen lingkungan ditentukan melalui penapisan sesuai karakter kegiatan; bila AMDAL diwajibkan, masyarakat yang terkena dampak langsung harus dilibatkan dalam penyusunan dokumennya sebelum proses persetujuan lingkungan selesai.",
             "E": "Tidak tepat: penolakan tanpa kajian juga tidak menunjukkan penilaian berbasis bukti terhadap dampak dan alternatif."
           }
         },

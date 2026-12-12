@@ -165,3 +165,20 @@ Rujukan pemerintah:
 - [Kemdikbud — Modul Sejarah Indonesia, Tema 7](https://emodul.kemdikbud.go.id/C-Sejarah-7/C-Sejarah-7.pdf): mengaitkan pendirian Budi Utomo pada 20 Mei 1908 dengan peringatan Hari Kebangkitan Nasional.
 
 Perubahan hanya memperjelas fakta dan mempersempit redaksi. Kunci jawaban tetap B pada kedua soal. Keduanya tetap berstatus draft dan memerlukan review SME.
+
+
+### Audit dasar hukum tambahan — layanan publik, konflik kepentingan, dan AMDAL (13 Desember 2026)
+
+Tiga butir TWK diperjelas setelah pencocokan dengan naskah dan basis data peraturan pemerintah:
+
+- **SKD26-SET01-TWK-006 (keseimbangan hak dan kewajiban layanan):** penjelasan tidak lagi mengaitkan persyaratan formulir secara longgar dengan Pasal 28J UUD 1945. Dasar yang lebih langsung ialah UU 25/2009 Pasal 4 huruf d (keseimbangan hak dan kewajiban), Pasal 19 angka 1 (kewajiban masyarakat memenuhi persyaratan standar pelayanan), dan Pasal 21 angka 2 (persyaratan sebagai komponen standar pelayanan). Rumusan menegaskan bahwa persyaratan harus benar-benar tercantum dalam standar pelayanan yang sah.
+- **SKD26-SET01-TWK-012 (konflik kepentingan):** subjek soal diubah dari “pegawai” menjadi **Pejabat Pemerintahan** agar sesuai cakupan UU 30/2014 Pasal 42–43. Opsi kunci tetap D tetapi sekarang meminta hubungan keluarga diungkapkan kepada atasan dan penilaian dialihkan kepada atasan/pejabat lain sesuai mekanisme. Pasal 43 ayat (1) huruf b memasukkan hubungan kerabat/keluarga; ayat (2) mewajibkan pemberitahuan kepada atasan.
+- **SKD26-SET01-TWK-028 (AMDAL):** opsi kunci tidak lagi menyiratkan seluruh proyek jalan otomatis wajib AMDAL. Pilihan D menyebut penapisan dampak dan AMDAL **jika diwajibkan**; penjelasan membedakan AMDAL untuk dampak penting dari standar UKL-UPL bagi kegiatan yang tidak berdampak penting. Pelibatan masyarakat yang terkena dampak langsung diatur dalam UU 32/2009 Pasal 26 sebagaimana diubah UU 6/2023.
+
+Rujukan resmi pemerintah:
+- [JDIH Kementerian Komunikasi dan Digital — UU 25/2009 tentang Pelayanan Publik](https://jdih.komdigi.go.id/produk_hukum/view/id/147/t/undangundang%20nomor%2025%20tahun%202009%20tanggal%2018%20juli%202009).
+- [JDIH Kementerian Keuangan — UU 30/2014 tentang Administrasi Pemerintahan](https://jdih.kemenkeu.go.id/api/download/fulltext/2014/30TAHUN2014UU.htm).
+- [JDIH Sekretariat Negara — UU 6/2023, perubahan ketentuan lingkungan hidup](https://jdih.setneg.go.id/api/hukumproduk/pdf?f=Salinan+UU+Nomor+6+Tahun+2023.pdf&fl=P19630&l=uploads).
+- [JDIH BPK — UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup; status mencatat perubahan oleh UU 6/2023](https://peraturan.bpk.go.id/Details/38771/uu-no-32-tahun-2009).
+
+Kunci jawaban tetap B, D, dan D. Perubahan hanya mempersempit cakupan hukum dan memperjelas mekanisme. Status seluruh butir tetap **perlu tinjauan SME**; sumber pemerintah menjadi rujukan pemeriksaan, bukan pengganti validasi ahli.

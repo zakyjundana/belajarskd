@@ -158,3 +158,33 @@ test("canonical TWK PDRI and Harkitnas wording preserves chronology and a narrow
   assert.equal(runtimeHarkitnas.q, harkitnas.question);
   assert.equal(runtimeHarkitnas.p, harkitnas.explanation);
 });
+
+
+test("canonical TWK service requirements, conflict-of-interest scope, and environmental screening match legal text", () => {
+  const canonical = JSON.parse(read("data/BelajarSKD_QuestionBank_v3_draft.json"));
+  const runtime = JSON.parse(read("data/bank.json"));
+  const questions = canonical.sets.flatMap((set) => set.questions);
+  const service = questions.find((item) => item.id === "SKD26-SET01-TWK-006");
+  const conflict = questions.find((item) => item.id === "SKD26-SET01-TWK-012");
+  const environment = questions.find((item) => item.id === "SKD26-SET01-TWK-028");
+
+  assert.equal(service.answer, "B");
+  assert.match(service.explanation, /UU 25\/2009 Pasal 4 huruf d/);
+  assert.match(service.explanation, /Pasal 19 angka 1/);
+  assert.match(service.explanation, /Pasal 21 angka 2/);
+  assert.equal(runtime.items.find((item) => item.id === service.id).p, service.explanation);
+
+  assert.equal(conflict.answer, "D");
+  assert.match(conflict.question, /^Seorang Pejabat Pemerintahan/);
+  assert.match(conflict.explanation, /Pasal 42 ayat \(2\)/);
+  assert.match(conflict.explanation, /Pasal 43 ayat \(1\) huruf b/);
+  assert.match(conflict.options.find((option) => option.key === "D").text, /dialihkan kepada atasan atau pejabat lain/);
+  assert.equal(runtime.items.find((item) => item.id === conflict.id).q, conflict.question);
+  assert.equal(runtime.items.find((item) => item.id === conflict.id).p, conflict.explanation);
+
+  assert.equal(environment.answer, "D");
+  assert.match(environment.options.find((option) => option.key === "D").text, /AMDAL jika diwajibkan/);
+  assert.match(environment.explanation, /Pasal 26 sebagaimana diubah UU 6\/2023/);
+  assert.match(environment.explanation, /Pasal 34 mengatur pemenuhan standar UKL-UPL/);
+  assert.equal(runtime.items.find((item) => item.id === environment.id).p, environment.explanation);
+});
