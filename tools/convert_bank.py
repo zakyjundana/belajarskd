@@ -41,7 +41,13 @@ def tiu(topic):
         return "kec"
     if any(word in topic for word in ("persentase", "kecepatan", "interpretasi")):
         return "cer"
-    return None  # Deret and figural remain in the website's generator path.
+    if "deret angka" in topic:
+        return "der"
+    if any(word in topic for word in ("rotasi arah", "pertambahan jumlah", "pola posisi")):
+        return "fse"
+    if "matriks simbol" in topic:
+        return "fma"
+    return None
 
 
 def tkp(topic):
@@ -125,6 +131,8 @@ for question_set in source["sets"]:
             "k": code,
             "q": txt(question["question"]),
             "id": question["id"],
+            "topic": question.get("topic", ""),
+            "difficulty": question.get("difficulty", ""),
         }
 
         if section == "TKP":
@@ -172,5 +180,5 @@ with open(DST, "w", encoding="utf-8") as destination:
 
 print(
     f"{len(output)} soal ditulis ke {DST}, {skipped} dilewati "
-    "(deret/figural memakai generator website)"
+    "(soal deret/figural kanonis masuk sebagai pool tetap; generator dinamis tetap tersedia)"
 )
