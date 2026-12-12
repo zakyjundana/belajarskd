@@ -31,9 +31,9 @@ test("the compact converter preserves each canonical TKP score against the sorte
 });
 
 test("runtime objective explanation coverage measures only notes that survive the app's exact-match import", () => {
-  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 90);
-  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 183);
-  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 397);
+  assert.equal(report.objectiveItemsWithCanonicalOptionExplanations, 120);
+  assert.equal(report.objectiveItemsWithRuntimeOptionExplanations, 213);
+  assert.equal(report.objectiveItemsWithoutRuntimeOptionExplanations, 367);
   assert.equal(report.retainedAlternativeObjectiveExplanations, 93);
 });
 
@@ -55,7 +55,7 @@ test("compact omissions are the separate TIU generator-path items, not missing T
 test("canonical TWK sets 01–03 carry five item-specific explanations in the compact bank", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
-  assert.equal(canonical.length, 90);
+  assert.equal(canonical.length, 120);
   for (const question of canonical) {
     assert.deepEqual(Object.keys(question.option_explanations).sort(), ["A","B","C","D","E"]);
     assert.match(question.option_explanations[question.answer], /^Tepat/);
@@ -83,7 +83,7 @@ test("the revised TWK correlation distractor has only one intended correct answe
   assert.match(question.option_explanations.E, /mencampur dua penghubung/);
 });
 
-test("all 90 canonical TWK Set 01–03 items have five mapped explanations in compact data", () => {
+test("all 120 canonical TWK Set 01–04 items have five mapped explanations in compact data", () => {
   const canonical = source.sets.flatMap((set) => set.questions)
     .filter((question) => question.section === "TWK" && question.option_explanations);
   assert.equal(canonical.length, 90);
@@ -110,4 +110,25 @@ test("Set 03 TWK revisions remove duplicate rating distractors and clarify nonmi
   const tracking = questions.get("SKD26-SET03-TWK-030");
   assert.match(tracking.question, /diam-diam mengirim data internal ke server eksternal/);
   assert.equal(tracking.answer, "A");
+});
+
+test("Set 04 TWK keeps political speech distinct from a concrete violent secession call", () => {
+  const question = source.sets.flatMap((set) => set.questions)
+    .find((item) => item.id === "SKD26-SET04-TWK-027");
+  assert.match(question.question, /mengajak melakukan kekerasan untuk memisahkan diri/);
+  assert.equal(question.answer, "D");
+  assert.match(question.option_explanations.D, /ajakan kekerasan merupakan ancaman konkret/);
+});
+
+test("Set 04 constitutional and EYD distractors are distinct from the keyed answers", () => {
+  const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
+  const judiciary = questions.get("SKD26-SET04-TWK-003");
+  assert.equal(judiciary.answer, "B");
+  assert.notEqual(
+    judiciary.options.find((option) => option.key === "A").text,
+    judiciary.options.find((option) => option.key === "E").text
+  );
+  const preposition = questions.get("SKD26-SET04-TWK-010");
+  assert.equal(preposition.answer, "D");
+  assert.match(preposition.options.find((option) => option.key === "E").text, /keluar diruang/);
 });
