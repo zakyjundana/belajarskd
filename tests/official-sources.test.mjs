@@ -253,6 +253,13 @@ test("TWK official-language and national-emblem rationales reflect current legal
   assert.match(emblem.explanation, /Pasal 622 ayat \(13\) huruf c UU 1\/2023/);
   assert.match(emblem.explanation, /Pasal 236 KUHP/);
   assert.match(emblem.option_explanations.C, /tidak otomatis membuktikan tindak pidana/);
-  assert.equal(runtimeEmblem.p, emblem.explanation);
+  const escapeForRuntime = (value) => String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#x27;")
+    .replaceAll("\\n", "<br>");
+  assert.equal(runtimeEmblem.p, escapeForRuntime(emblem.explanation));
   assert.equal(runtimeEmblem.option_explanations.D, emblem.option_explanations.D);
 });
