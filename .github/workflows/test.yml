@@ -37,3 +37,6 @@ jobs:
 
       - name: Audit canonical runtime bank alignment
         run: npm run audit:runtime-bank
+
+      - name: Audit canonical TKP score mapping
+        run: npm run audit:canonical-tkp
