@@ -5373,11 +5373,11 @@
             },
             {
               "key": "E",
-              "text": "Ia bukan hanya rajin, tetapi teliti juga."
+              "text": "Ia bukan hanya rajin, melainkan tetapi juga teliti."
             }
           ],
           "answer": "D",
-          "explanation": "Pasangan korelatif yang baku adalah 'tidak hanya ... tetapi juga'; 'melainkan' berpasangan dengan 'bukan'.",
+          "explanation": "Pasangan korelatif yang baku adalah 'tidak hanya ... tetapi juga' atau 'bukan hanya ... melainkan juga'. Opsi yang mencampur 'melainkan' dan 'tetapi' sekaligus tidak tepat.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5389,7 +5389,7 @@
             "B": "Tidak tepat: konstruksi mengulang 'juga' dan memakai penghubung yang tidak sesuai dengan pasangan korelatif.",
             "C": "Tidak tepat: 'melainkan' lazim berpasangan dengan 'bukan', bukan konstruksi 'tidak hanya ...'.",
             "D": "Tepat: pasangan korelatif yang tepat ialah 'tidak hanya ... tetapi juga'.",
-            "E": "Tidak tepat: konstruksi ini menghilangkan 'bukan hanya ... melainkan juga' atau pasangan 'tidak hanya ... tetapi juga' secara utuh."
+            "E": "Tidak tepat: konstruksi ini mencampur dua penghubung korelatif ('melainkan' dan 'tetapi') sehingga strukturnya tidak padu."
           }
         },
         {
@@ -5471,7 +5471,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "KMB di Den Haag (Agustus–November 1949) menghasilkan penyerahan kedaulatan pada 27 Desember 1949.",
+          "explanation": "KMB di Den Haag (Agustus–November 1949) menghasilkan penyerahan kedaulatan oleh Belanda kepada Republik Indonesia Serikat pada 27 Desember 1949.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
