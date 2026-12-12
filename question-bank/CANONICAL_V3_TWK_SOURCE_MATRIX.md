@@ -149,3 +149,19 @@ Rujukan pemerintah:
 - [Kementerian Pertahanan — Majalah WIRA, “Kontribusi Syafruddin Prawiranegara dan Momen Hari Bela Negara”](https://www.kemhan.go.id/wp-content/uploads/2020/01/WIRA-MASTER-NOV-DES2019komplit.pdf): menguraikan proses pembentukan dan pengumuman PDRI setelah serangan 19 Desember.
 
 Perubahan dibatasi pada ketepatan kronologi di penjelasan utama dan alasan opsi B. Kunci jawaban tetap B (19 Desember). Butir tetap berstatus draft dan wajib melalui review SME.
+
+
+### Pemeriksaan fakta sejarah tambahan — PDRI dan Hari Kebangkitan Nasional
+
+Dua redaksi pada sumber kanonis v3 diperjelas:
+
+- `SKD26-SET05-TWK-014`: stem kini menanyakan pemimpin PDRI selama Agresi Militer Belanda II tanpa menyiratkan satu tanggal pembentukan. Penjelasan membedakan mandat Soekarno-Hatta pada 19 Desember 1948, rapat pembentukan di Halaban, dan proklamasi PDRI pada 22 Desember yang dicatat dalam artikel JDIH ANRI. Sebagian bahan pemerintah memakai 19 Desember sebagai tanggal simbolik/awal berdirinya PDRI dalam konteks Hari Bela Negara; untuk menghindari percampuran mandat, proses pembentukan, dan proklamasi, bank tidak menyederhanakan ketiganya menjadi satu peristiwa bertanggal sama.
+- `SKD26-SET02-TWK-013`: stem diubah menjadi pertanyaan yang lebih sempit, yaitu organisasi yang tanggal berdirinya diperingati sebagai Hari Kebangkitan Nasional. Kunci tetap Budi Utomo dan tanggal 20 Mei 1908; klaim “organisasi modern pertama” tidak diperlukan untuk menjawab pertanyaan ini dan dihapus agar butir tidak bergantung pada generalisasi sejarah yang lebih luas.
+
+Rujukan pemerintah:
+- [ANRI/JDIH — artikel sejarah Syafruddin Prawiranegara dan PDRI](https://jdih.anri.go.id/storage/artikel-hukums/February2024/JaDuUNmhOZ8suTzsIh0r.pdf): menjelaskan mandat 19 Desember dan menyebut PDRI diproklamasikan di Halaban pada 22 Desember 1948.
+- [ANRI — Pameran Arsip Pindah Menuju Ibu Kota Nusantara](https://pemanfaatan.anri.go.id/pameran/detail/pameran-arsip-pindah-menuju-ibu-kota-nusantara): mencatat mandat 19 Desember 1948 dan rapat pembentukan PDRI di Halaban.
+- [Kemhan — Peringatan Hari Bela Negara 2017](https://www.kemhan.go.id/itjen/2017/12/22/kemenhan-ri-peringatan-hari-bela-negara-2017.html) dan [Kemhan — bahan peringatan 2016](https://www.kemhan.go.id/wp-content/uploads/2016/12/peringatan-bela-negara-2016.pdf): menjelaskan hubungan tanggal 19 Desember dengan mandat/keberadaan PDRI dan Hari Bela Negara.
+- [Kemdikbud — Modul Sejarah Indonesia, Tema 7](https://emodul.kemdikbud.go.id/C-Sejarah-7/C-Sejarah-7.pdf): mengaitkan pendirian Budi Utomo pada 20 Mei 1908 dengan peringatan Hari Kebangkitan Nasional.
+
+Perubahan hanya memperjelas fakta dan mempersempit redaksi. Kunci jawaban tetap B pada kedua soal. Keduanya tetap berstatus draft dan memerlukan review SME.
