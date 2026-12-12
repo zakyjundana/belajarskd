@@ -78,6 +78,8 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
   let tkpItemsWithExplicitScores = 0;
   let tkpItemsWithCanonicalRationales = 0;
   let objectiveItemsWithCanonicalOptionExplanations = 0;
+  let objectiveItemsWithRuntimeOptionExplanations = 0;
+  let tkpItemsWithRuntimeScoreRationales = 0;
   let retainedAlternativeObjectiveExplanations = 0;
   let retainedAlternativeTkpRationales = 0;
   const alternativeById = new Map(editorialQuestions.map((question) => [question.id, question]));
@@ -118,7 +120,10 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
         objectiveItemsWithCanonicalOptionExplanations += 1;
       }
       if (oldItem) transferNotes(oldItem, imported, "option_explanations");
-      if (imported.option_explanations) retainedAlternativeObjectiveExplanations += 1;
+      if (imported.option_explanations) {
+        retainedAlternativeObjectiveExplanations += 1;
+        objectiveItemsWithRuntimeOptionExplanations += 1;
+      }
     } else {
       const order = getExpectedOptionOrder(sourceQuestion);
       const expectedOptions = order.map((key) => {
@@ -154,7 +159,10 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
         errors.push(item.id + ": main TKP explanation still uses original source option letters");
       }
       if (oldItem) transferNotes(oldItem, imported, "score_rationales");
-      if (imported.score_rationales) retainedAlternativeTkpRationales += 1;
+      if (imported.score_rationales) {
+        retainedAlternativeTkpRationales += 1;
+        tkpItemsWithRuntimeScoreRationales += 1;
+      }
     }
   }
 
@@ -181,6 +189,9 @@ export function auditRuntimeBank(source, compactBank, editorialQuestions = []) {
     alignedObjectiveItems,
     alignedTkpItems,
     objectiveItemsWithCanonicalOptionExplanations,
+    objectiveItemsWithRuntimeOptionExplanations,
+    objectiveItemsWithoutRuntimeOptionExplanations: objectiveCompactCount - objectiveItemsWithRuntimeOptionExplanations,
+    tkpItemsWithRuntimeScoreRationales,
     objectiveItemsWithoutCanonicalOptionExplanations:
       objectiveCompactCount - objectiveItemsWithCanonicalOptionExplanations,
     retainedAlternativeObjectiveExplanations,
@@ -211,6 +222,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   console.log("TKP explicit score arrays: " + report.tkpItemsWithExplicitScores + "/" + report.tkpCompactCount);
   console.log("Canonical TKP A-E score rationales: " + report.tkpItemsWithCanonicalRationales + "/" + report.tkpCompactCount);
   console.log("Canonical objective A-E explanations: " + report.objectiveItemsWithCanonicalOptionExplanations + "/" + objectiveTotal);
+  console.log("Runtime objective A-E explanations after exact-match transfer: " + report.objectiveItemsWithRuntimeOptionExplanations + "/" + objectiveTotal);
+  console.log("Runtime TKP A-E score rationales: " + report.tkpItemsWithRuntimeScoreRationales + "/" + report.tkpCompactCount);
   console.log("Alternative-bank objective notes retained by exact-match import: " + report.retainedAlternativeObjectiveExplanations + "/" + objectiveTotal + " (" + objectiveCoverage.toFixed(1) + "%)");
   console.log("Alternative-bank TKP rationales retained by exact-match import: " + report.retainedAlternativeTkpRationales + "/" + report.tkpCompactCount);
   console.log("Canonical source items omitted from compact bank (separate TIU generator path): " + report.missingFromCompactCount);
