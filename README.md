@@ -33,6 +33,12 @@ Push ke `main` memicu Production deployment. Push ke branch lain membuat Preview
 
 Website Production: https://belajarskd.pages.dev
 
+## Licensing
+
+- Software code: [MIT License](LICENSE).
+- Educational question bank, answer keys, explanations, editorial content, and media assets: see [CONTENT-LICENSE.md](CONTENT-LICENSE.md) before reuse.
+- Third-party materials remain under their respective licenses and terms.
+
 ## Menjalankan pemeriksaan lokal
 
 Gunakan Node.js 22 atau lebih baru. Repository tidak membutuhkan paket npm tambahan untuk test runner bawaan.
