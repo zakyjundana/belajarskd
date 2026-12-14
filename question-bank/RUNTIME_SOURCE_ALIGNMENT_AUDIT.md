@@ -188,3 +188,8 @@ Sumber kanonis dan runtime kini memuat **302/450** TKP dengan lima alasan spesif
 ## Pembaruan batch Set 07 item 033–040 — 14 Desember 2026
 
 Sumber kanonis dan runtime kini **310/450** TKP lengkap. Set 07 item 001–040 telah memiliki lima alasan A–E. Sisa 140 item berada pada Set 07 item 041–045 dan seluruh Set 08–10.
+
+
+## Pembaruan batch Set 07 item 041–045 — 14 Desember 2026
+
+Set 07 telah lengkap 45/45 dengan alasan A–E spesifik. Cakupan kanonis/runtime **315/450**, sisa 135 item berada pada Set 08–10. Tidak ada skor yang diubah.

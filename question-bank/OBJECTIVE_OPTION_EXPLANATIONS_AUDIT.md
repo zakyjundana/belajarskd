@@ -304,3 +304,19 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET07-TKP-037 opsi B (skor 2):** memberi tahu unit yang diaudit sebelum proses/otorisasi ketua tim berisiko mengganggu independensi; nilai perlu ditinjau terhadap bobot 2.
 - **SET07-TKP-039 opsi E (skor 4):** menasihati langsung remaja dapat efektif dalam relasi aman, tetapi tidak selalu setara dengan pendampingan wali; konteks hubungan dan keselamatan perlu diperjelas.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 041–045 — 14 Desember 2026
+
+- Ditambahkan lima soal TKP Anti Radikalisme dengan 25 alasan A–E.
+- Cakupan total menjadi **315/450**; sisa **135/450**.
+- Set 07 kini lengkap (45/45). Pembahasan menjaga netralitas politik, menghindari stigmatisasi, dan menekankan bukti konkret sebelum eskalasi.
+- Skor tidak diubah.
+
+
+## Catatan kalibrasi terbuka — batch Set 07 item 041–045
+
+- **SET07-TKP-042 opsi B/D (skor 5/4):** stem belum menjelaskan apakah kelompok tersebut memiliki izin, tujuan pelatihan, ancaman, atau indikator aktivitas ilegal. Pelaporan kepada aparat harus ditopang informasi konkret dan proporsional; penolakan saja mungkin cukup bila tidak ada indikator ancaman.
+- **SET07-TKP-043 opsi A (skor 5):** berbagi konten penyeimbang perlu bersumber kredibel dan tidak menjadi debat atau serangan terhadap anggota; uji apakah kualitas sumber disebutkan cukup jelas di stem.
+- **SET07-TKP-041 opsi C (skor 5):** pesan damai harus netral/nonpartisan menjelang pemilihan; perlu pastikan soal tidak mendorong ASN berkampanye.
+- Tidak ada skor yang diubah.

@@ -121,3 +121,11 @@
 - Cakupan naik dari 302 menjadi **310/450**; sisa **140/450**.
 - Fokus: menerima umpan balik pimpinan, adaptasi budaya kerja, mewakili atasan dalam rapat, berbagi praktik baik, independensi audit, diskusi klaim Pancasila dan agama dengan rujukan kredibel, pendampingan remaja yang mengunggah konten pro-teror, dan koreksi konten yang menggeneralisasi pemeluk agama sebagai teroris.
 - Tidak ada skor diubah. Catatan kalibrasi terbuka pada SET07-TKP-033 A, SET07-TKP-037 B, SET07-TKP-039 E.
+
+
+## Batch akhir Set 07 item 041–045 — Anti Radikalisme
+
+- Ditambahkan 25 alasan A–E pada SET07-TKP-041–045.
+- Cakupan meningkat dari 310 menjadi **315/450**; sisa **135/450**.
+- Set 07 kini lengkap. Fokus: pencegahan isu SARA secara nonpartisan, kehati-hatian menilai ajakan pelatihan kelompok tak resmi, penanganan grup penyebar kebencian, penolakan aturan diskriminatif di lingkungan warga, dan partisipasi dalam forum lintas agama.
+- Tidak ada skor diubah. Catatan kalibrasi terbuka pada SET07-TKP-041 C, SET07-TKP-042 B/D, dan SET07-TKP-043 A.
