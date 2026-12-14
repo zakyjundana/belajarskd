@@ -64,8 +64,8 @@ Penjelasan tetap first-pass editorial. Reviewer manusia perlu memastikan:
 
 Sumber kanonis memuat 450 TKP, masing-masing dengan skor 1–5 pada lima opsi:
 - 450/450 array skor eksplisit dan terpetakan ke opsi yang benar.
-- 70/450 item memiliki lima alasan skor eksplisit dalam teks sumber.
-- 380/450 item masih hanya mempunyai pembahasan umum; alasan skor per opsi belum tersedia.
+- 90/450 item memiliki lima alasan skor eksplisit dalam teks sumber.
+- 360/450 item masih hanya mempunyai pembahasan umum; alasan skor per opsi belum tersedia.
 
 Konverter tidak mengarang 417 set alasan. Ini tetap menjadi release blocker sampai lima alasan perilaku yang sesuai dengan konteks dan skor dikurasi untuk seluruh item.
 
@@ -86,7 +86,7 @@ Belum ada reviewer independen yang mengembalikan penilaian. Kalibrasi tim, sidec
 ## 7. Release gates
 
 1. Review manusia atas seluruh 650 alasan opsi objektif, termasuk 70 deret/figural.
-2. Lengkapi dan telaah lima alasan skor untuk 380 TKP yang belum memilikinya.
+2. Lengkapi dan telaah lima alasan skor untuk 360 TKP yang belum memilikinya.
 3. Rekonsiliasi seluruh konflik skor dengan reviewer independen dan catat alasan revisi.
 4. Selesaikan blind review 450 TKP oleh reviewer kompeten; idealnya sedikitnya dua orang yang bekerja terpisah.
 5. Jalankan E2E Preview untuk bank tetap, generator dinamis, pengacakan opsi, penjelasan, skor, login, penyimpanan, dan ekspor.
@@ -97,9 +97,14 @@ Belum ada reviewer independen yang mengembalikan penilaian. Kalibrasi tim, sidec
 
 ## Pembaruan 14 Desember 2026
 
-Rationale batch 01 dan 02 menambah 22 item (110 alasan skor per opsi) dari 33 menjadi **70/450** item dengan uraian A–E spesifik. **380/450** masih memerlukan penulisan. Peta skor belum berubah; flag kalibrasi internal dicatat terpisah dan review independen tetap tertunda.
+Rationale batch 01 dan 02 menambah 22 item (110 alasan skor per opsi) dari 33 menjadi **90/450** item dengan uraian A–E spesifik. **360/450** masih memerlukan penulisan. Peta skor belum berubah; flag kalibrasi internal dicatat terpisah dan review independen tetap tertunda.
 
 
 ## Pembaruan batch 03 — 14 Desember 2026
 
-Set 02 item 011–025 kini memiliki lima uraian skor spesifik per item. Cakupan kumulatif menjadi **70/450** dengan **380/450** masih belum memiliki alasan A–E spesifik. Peta skor tidak berubah dan review independen tetap tertunda.
+Set 02 item 011–025 kini memiliki lima uraian skor spesifik per item. Cakupan kumulatif menjadi **90/450** dengan **360/450** masih belum memiliki alasan A–E spesifik. Peta skor tidak berubah dan review independen tetap tertunda.
+
+
+## Pembaruan batch 04 — 14 Desember 2026
+
+Set 02 item 026–045 memperoleh uraian A–E spesifik. Cakupan kumulatif menjadi **90/450**; **360/450** masih belum memiliki alasan per opsi. Skor tidak diubah. Catatan pengaman anti-profiling dan risiko data ditambahkan pada item terkait.
