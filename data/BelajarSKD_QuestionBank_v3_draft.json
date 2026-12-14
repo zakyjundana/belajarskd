@@ -3383,7 +3383,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Keputusan yang baik berbasis kriteria, bukti relevan, pertimbangan risiko, dan akuntabilitas. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Skor 5 (D): Menetapkan kriteria, memeriksa data yang paling menentukan, meminta masukan ahli, lalu mencatat risiko dan alasan pilihan. Langkah ini memungkinkan keputusan yang terukur meski informasi belum sempurna. Skor 4 (B): Keputusan tetap dibuat dan arah pimpinan diperhatikan, tetapi preferensi pimpinan dijadikan dasar tanpa menguji bukti atau dampak. Bobot 4 tampak terlalu tinggi untuk respons tanpa analisis dan wajib diuji reviewer. Skor 3 (A): Menahan keputusan ketika data belum lengkap mengurangi risiko bertindak gegabah, tetapi menunggu semua data sempurna tanpa batas menghambat respons dan tidak mencari informasi minimum yang dibutuhkan. Skor 2 (C): Melibatkan suara mayoritas memberi masukan kolektif, tetapi tanpa kriteria yang disepakati hasilnya dapat mengikuti popularitas, bukan dampak, kebutuhan warga, atau bukti. Skor 1 (E): Memilih secara acak tidak memakai kriteria, bukti, atau pertimbangan risiko sehingga keputusan tidak dapat dipertanggungjawabkan, terutama dalam penanganan bencana.",
           "scoring": {
             "A": 3,
             "B": 4,
@@ -3394,7 +3394,8 @@
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: skor 4 pada pilihan B (memilih preferensi pimpinan tanpa analisis) lebih tinggi daripada skor 3 pada A (menunda tanpa batas). Reviewer blind perlu menilai ulang perbandingan ini; skor kanonis belum diubah."
         },
         {
           "id": "SKD26-SET01-TKP-009",
@@ -3608,7 +3609,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Empati berarti memahami kebutuhan tanpa merendahkan dan tetap menjaga kepastian layanan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Skor 5 (A): Memberi waktu, mengajukan klarifikasi dengan sopan, memastikan kebutuhan dipahami, lalu menjelaskan pilihan bantuan. Respons berangkat dari kebutuhan pemohon, bukan asumsi petugas. Skor 4 (E): Menyelesaikan kalimat dapat dimaksudkan membantu, tetapi langsung menyimpulkan sebelum pemohon selesai berbicara berisiko salah memahami kebutuhan. Nilai 4 perlu ditinjau karena klarifikasi aktif belum dilakukan. Skor 3 (C): Menawarkan pendamping dapat menjadi salah satu bentuk dukungan, tetapi langsung meminta pemohon kembali tanpa menilai kebutuhan memindahkan beban kepada pemohon dan menunda layanan. Skor 2 (D): Mempercepat percakapan demi mengurangi antrean mengutamakan kecepatan petugas daripada pemahaman kebutuhan pemohon. Informasi penting berisiko tidak tergali. Skor 1 (B): Mengalihkan pemohon tanpa penjelasan tidak memberi alasan, petunjuk, atau kepastian bahwa loket tujuan dapat memenuhi kebutuhannya. Akibatnya pemohon berisiko dipingpong.",
           "scoring": {
             "A": 5,
             "B": 1,
@@ -3619,7 +3620,8 @@
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: opsi B, C, dan D termasuk 3 konflik skor lintas bank. Reviewer perlu membandingkan dampak pengalihan tanpa penjelasan, meminta pendamping tanpa asesmen, dan mempercepat percakapan; jangan mengikuti bank alternatif secara otomatis."
         },
         {
           "id": "SKD26-SET01-TKP-014",
@@ -4103,7 +4105,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Pelayanan inklusif menghilangkan hambatan akses tanpa mengurangi kemandirian dan hak pengguna. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Skor 5 (E): Memberi bantuan langsung dan alternatif akses yang setara menjaga hak pengguna saat itu, sementara pelaporan kebutuhan aksesibilitas mendorong perbaikan sistem agar hambatan tidak berulang. Skor 4 (C): Pendamping dapat membantu pada situasi tertentu, tetapi mewajibkan pengguna membawa pendamping setiap kali membebankan solusi kepada pengguna dan mengurangi kemandirian. Bobot 4 perlu diuji terhadap prinsip akses setara. Skor 3 (B): Perangkat pribadi mungkin dimaksudkan untuk membantu segera, tetapi penggunaan tanpa izin dan prosedur dapat menimbulkan risiko privasi, keamanan, dan ketidakseragaman layanan. Skor 2 (D): Meminta pengguna menunggu pembaruan tanpa menyediakan alternatif membuat akses terhenti dan tidak memenuhi kebutuhan layanan saat ini. Skor 1 (A): Mengarahkan pengguna ke layanan lain yang tidak setara tidak menghilangkan hambatan dan berisiko menolak akses yang semestinya dapat difasilitasi.",
           "scoring": {
             "A": 1,
             "B": 3,
@@ -4114,7 +4116,8 @@
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: skor 4 pada kewajiban membawa pendamping setiap kali perlu ditinjau karena dapat mengurangi kemandirian pengguna tunanetra. Konflik skor B dan D juga harus dinilai dengan memperhatikan privasi serta keberlanjutan akses."
         },
         {
           "id": "SKD26-SET01-TKP-025",
@@ -4148,7 +4151,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Manajemen risiko menilai kemungkinan dan dampak serta menyiapkan kontrol sebelum penerapan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Skor 5 (A): Mengidentifikasi kemungkinan dan dampak risiko sebelum perubahan diterapkan, menguji secara terbatas, menetapkan kontrol, serta menyiapkan pemantauan dan pemulihan. Ini mengelola manfaat dan risiko secara seimbang. Skor 4 (C): Kecepatan yang terlihat belum membuktikan perubahan aman. Penerapan penuh tanpa uji atau mitigasi mengabaikan risiko kesalahan data; penetapan skor 4 sangat perlu ditinjau. Skor 3 (D): Menolak perubahan tanpa menilai apakah risiko dapat dikurangi memang menghindari paparan langsung, tetapi tidak mencari opsi uji, kontrol, atau perbaikan yang lebih proporsional. Skor 2 (E): Menyerahkan risiko kepada masing-masing petugas tanpa kontrol dan koordinasi bersama membuat penanganan tidak konsisten serta menyulitkan pemantauan dan eskalasi. Skor 1 (B): Menunggu kesalahan terjadi sebelum menyiapkan kontrol bersifat reaktif dan membiarkan risiko yang sudah diketahui menjadi kerugian nyata.",
           "scoring": {
             "A": 5,
             "B": 1,
@@ -4159,7 +4162,8 @@
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: skor 4 untuk penerapan penuh meskipun risiko kesalahan data sudah diketahui tampak tidak selaras dengan prinsip pengendalian risiko. Jangan mengubah skor sebelum blind review dan rekonsiliasi tertulis."
         },
         {
           "id": "SKD26-SET01-TKP-026",
@@ -4283,7 +4287,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Orientasi masyarakat dimulai dengan mendengar kebutuhan dan menguji rancangan bersama warga. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Skor 5 (A): Mendengar kelompok terdampak, menggali kebutuhan dan kekhawatiran, lalu menyesuaikan rancangan berdasarkan bukti membuat program lebih relevan dan meningkatkan peluang pelaksanaan yang dapat diterima. Skor 4 (C): Persetujuan pimpinan memberi mandat organisasi, tetapi memaksakan pelaksanaan sebelum kebutuhan warga dipahami mengabaikan tujuan pelayanan. Bobot 4 perlu ditinjau karena legitimasi internal tidak menggantikan pemahaman penerima layanan. Skor 3 (D): Menghentikan program tanpa menggali penyebab penolakan menghindari pemaksaan, tetapi tidak menghasilkan pemahaman atau rancangan alternatif. Skor 2 (B): Berdialog hanya dengan warga yang mendukung menghasilkan masukan yang bias dan mengabaikan kelompok yang mengalami dampak atau memiliki keberatan. Skor 1 (E): Menganggap penolakan sebagai ketidakpatuhan menutup ruang dialog dan mengabaikan kemungkinan bahwa keberatan berasal dari kebutuhan yang belum dipahami.",
           "scoring": {
             "A": 5,
             "B": 2,
@@ -4294,7 +4298,8 @@
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: skor 4 pada pemaksaan program karena persetujuan pimpinan berpotensi terlalu tinggi ketika kebutuhan warga belum dipahami. Reviewer perlu membedakan mandat internal dari responsivitas kepada masyarakat."
         },
         {
           "id": "SKD26-SET01-TKP-029",
@@ -4958,7 +4963,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Keberlanjutan memerlukan kapasitas, sumber daya, dan tata kelola jangka panjang. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Skor 5 (D): Menyusun rencana setelah pendanaan proyek berakhir, memperkuat kapasitas pelaksana, mencari sumber daya berkelanjutan, dan menetapkan indikator jangka panjang mengurangi risiko program berhenti. Skor 4 (B): Memperluas kegiatan dapat menambah manfaat jangka pendek, tetapi menghabiskan anggaran tanpa rencana pendanaan atau kapasitas lanjutan justru meningkatkan risiko program terhenti. Bobot 4 wajib dikaji. Skor 3 (C): Mengakui bahwa keberlanjutan perlu dipikirkan tetapi menyerahkannya kepada periode berikutnya tidak menyiapkan transisi, sumber daya, atau penanggung jawab. Skor 2 (E): Mengurangi dokumentasi mungkin tampak memudahkan perubahan, tetapi melemahkan kesinambungan pengetahuan, pelacakan keputusan, evaluasi, dan serah terima. Skor 1 (A): Menghentikan program tanpa menilai manfaat, kebutuhan penerima, atau pilihan transisi mengabaikan hasil yang mungkin masih dibutuhkan masyarakat.",
           "scoring": {
             "A": 1,
             "B": 4,
@@ -4969,7 +4974,8 @@
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
-          "review_status": "perlu_tinjauan_SME"
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: skor 4 pada menghabiskan anggaran untuk ekspansi tanpa rencana lanjutan tampak terlalu tinggi pada skenario risiko berhentinya pendanaan. Reviewer perlu menguji apakah manfaat jangka pendek cukup untuk mengatasi risiko keberlanjutan."
         },
         {
           "id": "SKD26-SET01-TKP-044",

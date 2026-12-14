@@ -10,7 +10,7 @@ const explicit = (q) => (String(q.explanation).match(/Skor\s+[1-5]\s*\([A-E]\)\s
 
 // Release gate, not a pass/fail on quality: a 1-5 score map is not a rationale.
 // Update EXPECTED_EXPLICIT only when new per-option rationales are actually written.
-const EXPECTED_EXPLICIT = 33;
+const EXPECTED_EXPLICIT = 39;
 
 test("canonical TKP rationale coverage is tracked honestly", () => {
   assert.equal(tkp.length, 450);
@@ -20,6 +20,28 @@ test("canonical TKP rationale coverage is tracked honestly", () => {
   const runtime = compact.items.filter((item) => item.tkp && item.score_rationales);
   assert.equal(runtime.length, covered, "every explicit canonical rationale reaches the runtime bank");
   assert.equal(source.release_status, "draft_requires_SME_review");
+});
+
+const FIRST_RATIONALE_BATCH = [
+  "SKD26-SET01-TKP-008",
+  "SKD26-SET01-TKP-013",
+  "SKD26-SET01-TKP-024",
+  "SKD26-SET01-TKP-025",
+  "SKD26-SET01-TKP-028",
+  "SKD26-SET01-TKP-043"
+];
+
+test("first Set 01 conflict-priority batch has five item-specific rationales in source and runtime", () => {
+  const selected = tkp.filter((q) => FIRST_RATIONALE_BATCH.includes(q.id));
+  assert.equal(selected.length, FIRST_RATIONALE_BATCH.length);
+  const runtimeById = new Map(compact.items.map((item) => [item.id, item]));
+  for (const q of selected) {
+    const labels = [...String(q.explanation).matchAll(/Skor\\s+[1-5]\\s*\\(([A-E])\\)\\s*:/g)].map((m) => m[1]);
+    assert.equal(labels.length, 5, q.id + " source rationale count");
+    assert.equal(new Set(labels).size, 5, q.id + " source rationale labels");
+    assert.ok(q.review_note.includes("KALIBRASI SKOR WAJIB"), q.id + " review flag");
+    assert.equal(Object.keys(runtimeById.get(q.id).score_rationales || {}).length, 5, q.id + " runtime rationale count");
+  }
 });
 
 test("the UI labels generic score bands instead of presenting them as item-specific rationales", () => {
