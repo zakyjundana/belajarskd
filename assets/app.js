@@ -691,18 +691,29 @@ function build(){const tw=shuf(TOP.TWK.flatMap(t=>pool(t.k))).slice(0,30).map(in
  const tp=shuf(TOP.TKP.flatMap(t=>pool(t.k))).slice(0,45).map(inst);
  return[...tw.map(x=>({...x,s:'TWK'})),...ti.map(x=>({...x,s:'TIU'})),...tp.map(x=>({...x,s:'TKP'}))]}
 function buildPilot(){
- const take=(items,n,s)=>shuf(window.SKD_PILOT_CAPTURE.selectUniqueItems(items,n)).map(item=>({...inst(item),s}));
- const tw=take(TOP.TWK.flatMap(t=>pool(t.k)),30,'TWK');
- const ti=[];for(const [k,n] of Object.entries(COMP.TIU))ti.push(...take(pool(k),n,'TIU'));
- const tp=take(TOP.TKP.flatMap(t=>pool(t.k)),45,'TKP');
- if(tw.length!==30||ti.length!==35||tp.length!==45)return null;
- return shuf([...tw,...ti,...tp]);
+ // Pilot forms are the ten canonical bank sets (TWK 30, TIU 35, TKP 45, all with stable IDs).
+ // A participant always gets the same form, so each item collects enough responses for item analysis.
+ const forms=new Map();
+ for(const item of BANK){
+  if(!item||typeof item.id!=='string')continue;
+  const m=/^SKD26-SET(\d{2})-(TWK|TIU|TKP)-\d{3}$/.exec(item.id);if(!m)continue;
+  const form=forms.get(m[1])||{TWK:[],TIU:[],TKP:[]};
+  if(!form[m[2]].some(x=>x.id===item.id))form[m[2]].push(item);
+  forms.set(m[1],form);
+ }
+ const complete=[...forms.keys()].sort().filter(key=>{const f=forms.get(key);return f.TWK.length===30&&f.TIU.length===35&&f.TKP.length===45});
+ if(!complete.length)return null;
+ const key=complete[window.SKD_PILOT_CAPTURE.assignForm(complete.length)],form=forms.get(key);
+ const take=(items,s)=>shuf(items).map(item=>({...inst(item),s}));
+ const items=[...take(form.TWK,'TWK'),...take(form.TIU,'TIU'),...take(form.TKP,'TKP')];
+ items.form='SET'+key;
+ return items;
 }
 function tryout(anim){const B=$('#tbody');
  if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi penuh 110 soal. Setiap percobaan mengambil kombinasi acak dari bank soal yang lebih luas, sehingga soal dapat berbeda saat kamu mengulang tryout. Timer berjalan sejak tombol mulai ditekan dan tryout selesai otomatis saat waktu habis.</p></div></div>
-  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang simulasi</dt><dd>Kebutuhan umum: TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Ketiganya merupakan syarat terpisah.</dd><dt>Durasi khusus</dt><dd>130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus penyandang disabilitas. Simulasi situs memakai 100 menit sebagai pengaturan standar.</dd><dt>Bank latihan</dt><dd>Bank editorial mandiri, soal lama, dan generator. Sebagian materi masih dalam review substansi; bukan bank soal resmi pemerintah.</dd></dl><div class="row"><button class="pri" id="tstart">Mulai tryout biasa</button><button id="tpilot">Mode pilot anonim</button></div><p class="sm mut">Mode pilot memilih 110 soal dari bank dengan ID tetap (tanpa soal generator), agar respons bisa dianalisis per soal. Tidak meminta nama atau email dan tidak mengirim jawaban otomatis. Setelah selesai, peserta dapat memilih mengunduh CSV anonim secara lokal.</p></div>`;
+  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang simulasi</dt><dd>Kebutuhan umum: TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Ketiganya merupakan syarat terpisah.</dd><dt>Durasi khusus</dt><dd>130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus penyandang disabilitas. Simulasi situs memakai 100 menit sebagai pengaturan standar.</dd><dt>Bank latihan</dt><dd>Bank editorial mandiri, soal lama, dan generator. Sebagian materi masih dalam review substansi; bukan bank soal resmi pemerintah.</dd></dl><div class="row"><button class="pri" id="tstart">Mulai tryout biasa</button><button id="tpilot">Mode pilot anonim</button></div><p class="sm mut">Mode pilot memakai satu dari 10 paket tetap bank soal (110 soal ber-ID stabil, tanpa soal generator); peserta yang sama selalu mendapat paket yang sama agar respons bisa dianalisis per soal. Tidak meminta nama atau email dan tidak mengirim jawaban otomatis. Setelah selesai, peserta dapat memilih mengunduh CSV anonim secara lokal.</p></div>`;
   $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:false};startTick();tryout(1)};
-  $('#tpilot').onclick=()=>{const items=buildPilot();if(!items){alert('Bank dengan ID tetap belum cukup untuk membentuk paket pilot 110 soal.');return}TO={items,ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:true,pilotSessionId:progressId('pilot')};startTick();tryout(1)};return}
+  $('#tpilot').onclick=()=>{const items=buildPilot();if(!items){alert('Paket pilot memerlukan bank soal v3 yang sudah termuat lengkap. Muat ulang halaman lalu coba lagi.');return}TO={items,ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:true,pilotForm:items.form,pilotSessionId:progressId('pilot')+'-'+items.form};startTick();tryout(1)};return}
  if(TO.done)return result();
  const it=TO.items[TO.i],sec=(a,b)=>TO.items.slice(a,b).map((_,j)=>{const i=a+j;return `<button data-n="${i}" class="${TO.flag[i]?'f':TO.ans[i]!=null?'a':''}${i==TO.i?' c':''}" aria-label="Soal ${i+1}">${i+1}</button>`}).join('');
  B.innerHTML=`<div class="tbar"><span class="timer" id="timer" role="timer"></span><span class="sm mut" id="tcount"></span><span style="margin-left:auto"></span><button class="pri" id="tfin">Selesai</button></div>

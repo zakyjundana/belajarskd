@@ -87,5 +87,19 @@
     return { rowCount: payload.rowCount, filename: payload.filename };
   }
 
-  window.SKD_PILOT_CAPTURE = { createCsv, download, resetParticipantId, selectUniqueItems };
+  // Deterministic form assignment: the same anonymous participant always receives the same form,
+  // and a new participant ID may receive a different one.
+  function assignForm(formCount) {
+    const count = Math.floor(Number(formCount) || 0);
+    if (count < 1) throw new Error("At least one pilot form is required.");
+    const id = participantId();
+    let hash = 2166136261;
+    for (let index = 0; index < id.length; index += 1) {
+      hash ^= id.charCodeAt(index);
+      hash = Math.imul(hash, 16777619) >>> 0;
+    }
+    return hash % count;
+  }
+
+  window.SKD_PILOT_CAPTURE = { assignForm, createCsv, download, resetParticipantId, selectUniqueItems };
 })();
