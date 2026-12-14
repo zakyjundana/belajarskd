@@ -10,7 +10,7 @@ const explicit = (q) => (String(q.explanation).match(/Skor\s+[1-5]\s*\([A-E]\)\s
 
 // Release gate, not a pass/fail on quality: a 1-5 score map is not a rationale.
 // Update EXPECTED_EXPLICIT only when new per-option rationales are actually written.
-const EXPECTED_EXPLICIT = 165;
+const EXPECTED_EXPLICIT = 180;
 
 test("canonical TKP rationale coverage is tracked honestly", () => {
   assert.equal(tkp.length, 450);
@@ -154,7 +154,22 @@ const FIRST_RATIONALE_BATCH = [
   "SKD26-SET04-TKP-027",
   "SKD26-SET04-TKP-028",
   "SKD26-SET04-TKP-029",
-  "SKD26-SET04-TKP-030"
+  "SKD26-SET04-TKP-030",
+  "SKD26-SET04-TKP-031",
+  "SKD26-SET04-TKP-032",
+  "SKD26-SET04-TKP-033",
+  "SKD26-SET04-TKP-034",
+  "SKD26-SET04-TKP-035",
+  "SKD26-SET04-TKP-036",
+  "SKD26-SET04-TKP-037",
+  "SKD26-SET04-TKP-038",
+  "SKD26-SET04-TKP-039",
+  "SKD26-SET04-TKP-040",
+  "SKD26-SET04-TKP-041",
+  "SKD26-SET04-TKP-042",
+  "SKD26-SET04-TKP-043",
+  "SKD26-SET04-TKP-044",
+  "SKD26-SET04-TKP-045"
 ];
 
 test("first Set 01 conflict-priority batch has five item-specific rationales in source and runtime", () => {
