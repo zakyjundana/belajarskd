@@ -65,3 +65,11 @@
 - Cakupan meningkat dari 249 menjadi **257/450**; sisa **193/450**.
 - Fokus: pengembangan kompetensi analisis data, penggunaan AI yang menjaga kerahasiaan dan akurasi, pembelajaran perangkat statistik, pemulihan notifikasi layanan, pengamanan rekaman rahasia, adaptasi pada otomatisasi, pemanfaatan waktu setelah tugas selesai, dan klarifikasi teguran secara profesional.
 - Skor tidak diubah. Catatan kalibrasi dibuka untuk SET06-TKP-026 A, SET06-TKP-030 E, dan SET06-TKP-028 E.
+
+
+## Batch Set 06 item 033–040 — Profesionalisme dan Anti Radikalisme
+
+- Ditambahkan 40 alasan spesifik A–E pada SET06-TKP-033–040.
+- Cakupan meningkat dari 257 menjadi **265/450**; sisa **185/450**.
+- Fokus: persiapan presentasi, pelaporan bukti perjalanan dinas palsu, respons terhadap kritik warga, klarifikasi instruksi, tugas lapangan, konflik kepentingan dalam penilaian hibah, ajakan grup daring yang mengajarkan kebencian, dan ajakan penyegelan rumah ibadah secara sepihak.
+- Skor tidak diubah. Catatan kalibrasi: SET06-TKP-034 A, SET06-TKP-037 B, SET06-TKP-039 A.

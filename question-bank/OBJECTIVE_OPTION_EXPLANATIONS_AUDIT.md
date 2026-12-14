@@ -197,3 +197,18 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET06-TKP-030 opsi E (skor 4):** tetap bekerja seperti biasa tanpa mengubah proses belum memanfaatkan efisiensi otomatisasi; bobot 4 perlu diuji dibanding pilihan menunggu atau mengalihkan waktu ke pekerjaan bernilai tambah.
 - **SET06-TKP-028 opsi E (skor 2):** menyatakan notifikasi bukan tanggung jawab sendiri merupakan pengabaian layanan; periksa apakah skornya terlalu tinggi dibanding opsi yang lebih aktif memberi langkah awal.
 - Seluruh skor pada batch ini dipertahankan; catatan ini bukan putusan revisi.
+
+
+## Pembaruan batch Set 06 item 033–040 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP Profesionalisme dan Anti Radikalisme, masing-masing dengan lima alasan A–E: **40 alasan tambahan**.
+- Cakupan TKP kini **265/450**; tersisa **185/450**.
+- Skor tetap mengikuti sumber kanonis dan memerlukan review SME.
+
+
+## Catatan kalibrasi terbuka — batch Set 06 item 033–040
+
+- **SET06-TKP-034 opsi A (skor 3):** membiarkan dugaan pemalsuan bukti perjalanan dinas sebagai urusan pribadi mungkin terlalu lunak; perlu dinilai apakah pelanggaran integritas memerlukan skor lebih rendah.
+- **SET06-TKP-037 opsi B (skor 3):** meminta pengurangan durasi lapangan dapat menjadi penyesuaian yang sah jika ada alasan keselamatan atau operasional; stem belum menjelaskan konteks permintaan tersebut.
+- **SET06-TKP-039 opsi A (skor 3):** mengabaikan ajakan akun yang mengajarkan kebencian menghindari keterlibatan, namun belum melapor; perlu diuji terhadap opsi menolak saja atau menolak plus melaporkan.
+- Tidak ada skor yang diubah pada batch ini.
