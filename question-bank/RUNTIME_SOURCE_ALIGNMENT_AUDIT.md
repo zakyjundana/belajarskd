@@ -168,3 +168,8 @@ Set 06 item 001–045 kini memiliki lima alasan spesifik A–E. Total cakupan ka
 ## Pembaruan batch Set 07 item 001–008 — 14 Desember 2026
 
 Sumber kanonis dan runtime kini memuat **278/450** item TKP dengan lima alasan A–E. Set 06 lengkap dan Set 07 item 001–008 sudah lengkap; sisa 172 item. Mapping runtime mengikuti skor opsi yang ditampilkan. Tidak ada bobot skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 009–016 — 14 Desember 2026
+
+Sumber dan runtime kini **286/450** item TKP lengkap. Set 07 item 001–016 sudah memiliki alasan spesifik A–E; sisa 164 item. Tidak ada skor yang diubah.

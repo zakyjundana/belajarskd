@@ -242,3 +242,18 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET07-TKP-003 opsi D (skor 4):** penerimaan berkas tanpa tanda tangan dengan catatan untuk kunjungan berikutnya dapat melanggar persyaratan jika tanda tangan wajib ada sebelum berkas diterima. Perlu merujuk prosedur layanan spesifik.
 - **SET07-TKP-007 opsi D (skor 3):** menerima lalu membagikan makanan kepada seluruh rekan tetap merupakan penerimaan; skor 3 mungkin terlalu lunak, bergantung aturan gratifikasi dan nilai/jenis pemberian.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 009–016 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP Jejaring Kerja dan Sosial Budaya dengan lima alasan A–E: **40 alasan tambahan**.
+- Cakupan meningkat menjadi **286/450**; tersisa **164/450**.
+- Skor tetap sesuai sumber kanonis; semua alasan memerlukan review SME.
+
+
+## Catatan kalibrasi terbuka — batch Set 07 item 009–016
+
+- **SET07-TKP-012 opsi B (skor 4):** menghadiri acara perusahaan peserta tender tanpa menerima pemberian tetap dapat menimbulkan persepsi kedekatan; skor 4 mungkin terlalu tinggi dibanding menolak undangan.
+- **SET07-TKP-014 opsi B (skor 3):** membiarkan mitra menyampaikan keluhan sampai selesai menghormati hak bicara, sehingga perlu dipastikan skornya tidak terlalu rendah bila rapat masih menyediakan waktu merumuskan solusi.
+- **SET07-TKP-016 opsi B (skor 3):** mengarahkan ke petugas bisa membantu saat itu, tetapi belum memastikan penyesuaian akses yang permanen; pertimbangkan kecukupan skor.
+- Tidak ada skor yang diubah.

@@ -89,3 +89,11 @@
 - Cakupan naik dari 270 menjadi **278/450**; sisa **172/450**.
 - Fokus: keluhan publik di media sosial, adaptasi aplikasi loket, kelengkapan formulir, transparansi kategori layanan tanpa membuka data orang lain, pengelolaan legalisasi dalam jumlah besar, pungutan parkir di luar tarif, penolakan pemberian pascalayanan, dan koordinasi lintas dinas untuk data.
 - Skor tidak diubah. Catatan kalibrasi: SET07-TKP-003 D dan SET07-TKP-007 D.
+
+
+## Batch Set 07 item 009–016 — Jejaring Kerja dan Sosial Budaya
+
+- Ditambahkan 40 alasan A–E pada SET07-TKP-009–016.
+- Cakupan naik dari 278 menjadi **286/450**; sisa **164/450**.
+- Fokus: bantuan lintas unit sesuai kapasitas, pendampingan mitra luar negeri, kerahasiaan tender, undangan dari peserta tender, koordinasi relawan bencana, pengelolaan keluhan mitra dalam rapat, fasilitasi keputusan rapat antarinstansi, serta aksesibilitas bagi rekan penyandang disabilitas.
+- Skor tidak diubah. Catatan kalibrasi dibuka pada SET07-TKP-012 B, SET07-TKP-014 B, dan SET07-TKP-016 B.

@@ -10,7 +10,7 @@ const explicit = (q) => (String(q.explanation).match(/Skor\s+[1-5]\s*\([A-E]\)\s
 
 // Release gate, not a pass/fail on quality: a 1-5 score map is not a rationale.
 // Update EXPECTED_EXPLICIT only when new per-option rationales are actually written.
-const EXPECTED_EXPLICIT = 278;
+const EXPECTED_EXPLICIT = 286;
 
 test("canonical TKP rationale coverage is tracked honestly", () => {
   assert.equal(tkp.length, 450);
@@ -413,6 +413,32 @@ const EIGHTH_RATIONALE_BATCH = [
 test("Set 07 first rationale batch has five item-specific rationales in source and runtime", () => {
   const selected = tkp.filter((q) => EIGHTH_RATIONALE_BATCH.includes(q.id));
   assert.equal(selected.length, EIGHTH_RATIONALE_BATCH.length);
+  const runtimeById = new Map(compact.items.map((item) => [item.id, item]));
+  for (const q of selected) {
+    const matches = [...String(q.explanation).matchAll(/Skor\s+([1-5])\s*\(([A-E])\)\s*:\s*([^\n]+)/g)];
+    assert.equal(matches.length, 5, q.id + " source rationale count");
+    assert.equal(new Set(matches.map((m) => m[2])).size, 5, q.id + " unique rationale letters");
+    assert.ok(matches.every((m) => m[3].trim().length >= 40), q.id + " rationale specificity");
+    assert.equal(Object.keys(runtimeById.get(q.id).score_rationales || {}).length, 5, q.id + " runtime rationale count");
+  }
+});
+
+
+
+const NINTH_RATIONALE_BATCH = [
+  "SKD26-SET07-TKP-009",
+  "SKD26-SET07-TKP-010",
+  "SKD26-SET07-TKP-011",
+  "SKD26-SET07-TKP-012",
+  "SKD26-SET07-TKP-013",
+  "SKD26-SET07-TKP-014",
+  "SKD26-SET07-TKP-015",
+  "SKD26-SET07-TKP-016"
+];
+
+test("Set 07 second rationale batch has five item-specific rationales in source and runtime", () => {
+  const selected = tkp.filter((q) => NINTH_RATIONALE_BATCH.includes(q.id));
+  assert.equal(selected.length, NINTH_RATIONALE_BATCH.length);
   const runtimeById = new Map(compact.items.map((item) => [item.id, item]));
   for (const q of selected) {
     const matches = [...String(q.explanation).matchAll(/Skor\s+([1-5])\s*\(([A-E])\)\s*:\s*([^\n]+)/g)];

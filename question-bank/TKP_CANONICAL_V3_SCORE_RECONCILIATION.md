@@ -148,3 +148,8 @@ Lima item terakhir Set 06 menerima 25 alasan tambahan. Cakupan menjadi 270/450; 
 ## Pembaruan alasan TKP — Set 07 item 001–008
 
 Delapan item memperoleh 40 alasan spesifik. Total cakupan 278/450, sisa 172/450. Statistik 59 konflik skor Set 01 tidak berubah.
+
+
+## Pembaruan alasan TKP — Set 07 item 009–016
+
+Delapan item mendapat 40 alasan baru; cakupan menjadi 286/450 dan sisa 164/450. Konflik skor yang telah terdaftar tetap tidak diubah.
