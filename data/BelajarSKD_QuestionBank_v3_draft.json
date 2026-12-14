@@ -14633,7 +14633,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menyusun prioritas dan mengonfirmasinya kepada atasan. Skor 4: Mengerjakan tugas yang paling mudah lebih dulu agar cepat ada hasil. Skor 3: Mengerjakan keduanya bergantian tanpa menyelesaikan salah satunya. Skor 2: Meminta rekan mengerjakan salah satu tugas tanpa izin atasan. Skor 1: Menunda keduanya sampai ada tenggat yang lebih jelas dari atasan.",
+          "explanation": "Skor 5 (B): Menyusun prioritas dan mengonfirmasi kepada atasan memperjelas urutan berdasarkan dampak, urgensi, dan kapasitas serta memungkinkan penyesuaian kewenangan. Skor 4 (C): Mengerjakan yang paling mudah memberi hasil cepat, tetapi kemudahan belum tentu sejalan dengan urgensi atau dampak kedua tugas. Skor 3 (A): Mengerjakan bergantian tanpa menyelesaikan satu pun dapat membagi perhatian dan membuat kedua tenggat sama-sama terancam. Skor 2 (D): Meminta rekan mengambil tugas tanpa persetujuan dapat mengalihkan tanggung jawab tanpa memastikan kapasitas, kewenangan, dan prioritasnya. Skor 1 (E): Menunda keduanya sampai tenggat diperjelas mengabaikan informasi tenggat yang sudah tersedia dan memperbesar risiko terlambat.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14679,12 +14679,12 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menyampaikan beban kerja kepada atasan dan mengatur prioritas. Skor 4: Tetap lembur sampai pekerjaan selesai walaupun sangat kelelahan. Skor 3: Mengurangi ketelitian agar pekerjaan dapat selesai lebih cepat. Skor 2: Mengambil cuti mendadak tanpa menyerahkan pekerjaan kepada rekan. Skor 1: Meninggalkan pekerjaan begitu saja karena sudah terlalu lelah.",
+          "explanation": "Skor 5 (E): Menyampaikan beban kerja kepada atasan dan mengatur prioritas membuka penyesuaian target, dukungan, dan pembagian tugas yang aman. Skor 4 (D): Terus lembur saat sangat kelelahan berisiko menurunkan keselamatan dan mutu; beban perlu dibicarakan dan diprioritaskan. Skor 3 (C): Mengurangi ketelitian untuk mengejar selesai dapat menghasilkan kesalahan dan risiko yang justru menambah pekerjaan ulang. Skor 2 (B): Mengambil cuti tanpa serah terima tidak memberi tim informasi atau pembagian pekerjaan yang diperlukan untuk menjaga kesinambungan. Skor 1 (A): Meninggalkan pekerjaan tanpa serah terima dapat mengganggu layanan dan membuat tim tidak mengetahui status tugas yang tertunda.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKALIBRASI KESELAMATAN KERJA: skor 4 untuk terus lembur walau sangat kelelahan perlu ditinjau. Skenario sebaiknya tidak memberi kesan bahwa bekerja saat kondisi tidak aman lebih baik daripada melapor dan mengatur prioritas."
         },
         {
           "id": "SKD26-SET03-TKP-033",
@@ -14725,7 +14725,7 @@
             "D": 5,
             "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memberi tahu atasan lebih awal beserta rencana penyelesaian. Skor 4: Bekerja lembur untuk mengejar tenggat tanpa memberi tahu atasan. Skor 3: Meminta tambahan waktu tepat pada hari tenggat. Skor 2: Menyerahkan pekerjaan yang belum selesai pada hari tenggat. Skor 1: Menyalahkan tugas lain yang menumpuk sebagai penyebab.",
+          "explanation": "Skor 5 (D): Memberi tahu lebih awal beserta rencana penyelesaian memungkinkan atasan menilai dampak, mengatur ulang prioritas, dan memberi dukungan. Skor 4 (B): Lembur tanpa memberi tahu atasan mungkin mengejar tenggat, tetapi membuat risiko dan kebutuhan dukungan tidak terlihat hingga terlambat. Skor 3 (C): Meminta tambahan waktu pada hari tenggat terlambat memberi tahu dan menyulitkan pihak lain menyesuaikan rencana. Skor 2 (E): Menyerahkan pekerjaan belum selesai pada hari tenggat tanpa pemberitahuan sebelumnya mengganggu proses lanjutan dan akuntabilitas. Skor 1 (A): Menyalahkan tugas menumpuk tidak memberi informasi lebih awal atau rencana untuk menyelesaikan pekerjaan yang terlambat.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14771,7 +14771,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengerjakannya teliti dan mencari cara yang lebih efisien. Skor 4: Mengerjakan tugas tersebut sesuai prosedur yang berlaku. Skor 3: Mengerjakannya seadanya karena tugas itu dianggap tidak penting. Skor 2: Menunda tugas tersebut sampai menjelang batas waktunya. Skor 1: Meminta rekan mengerjakannya karena Anda merasa bosan.",
+          "explanation": "Skor 5 (B): Mengerjakan dengan teliti sambil mencari cara efisien menjaga mutu sekaligus meningkatkan proses tanpa mengabaikan tugas rutin. Skor 4 (C): Mengerjakan sesuai prosedur menjaga standar minimum, tetapi belum memanfaatkan kesempatan memperbaiki efisiensi secara aman. Skor 3 (E): Mengerjakan seadanya karena dianggap tidak penting mengabaikan dampak tugas rutin pada mutu layanan atau proses kerja. Skor 2 (A): Menunda hingga dekat tenggat menambah risiko keterlambatan dan mempersempit waktu untuk memeriksa mutu. Skor 1 (D): Meminta rekan mengerjakan hanya karena bosan mengalihkan tanggung jawab dan membebani orang lain tanpa alasan kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14817,12 +14817,12 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengerjakannya bila mampu sambil mengonfirmasi atasan. Skor 4: Mengerjakan tugas tersebut tanpa bertanya apa pun. Skor 3: Mengerjakan tugas itu seadanya karena bukan tugas utama. Skor 2: Menolak tugas karena tidak tercantum dalam uraian jabatan. Skor 1: Mengabaikan tugas itu dan berharap atasan melupakannya.",
+          "explanation": "Skor 5 (C): Mengerjakan sesuai kemampuan sambil mengonfirmasi atasan memastikan tugas dipahami, kewenangan jelas, dan pekerjaan tidak melampaui kompetensi atau aturan. Skor 4 (D): Langsung mengerjakan tanpa klarifikasi dapat salah memahami tujuan, prioritas, atau batas kewenangan tugas tambahan. Skor 3 (B): Mengerjakan seadanya karena bukan tugas utama berisiko menghasilkan keluaran buruk dan tidak mengklarifikasi ekspektasi atau kewenangan. Skor 2 (E): Menolak semata-mata karena tidak tercantum dalam uraian jabatan terlalu kaku bila tugas masih sah, relevan, dan diperintahkan sesuai kewenangan. Skor 1 (A): Mengabaikan tugas dan berharap dilupakan menghindari komunikasi serta membuat pemberi tugas tidak dapat mengatur ulang pekerjaan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKALIBRASI KEWENANGAN: tugas di luar uraian jabatan belum otomatis sah atau tidak sah. Perlu konteks apakah perintah sesuai kewenangan, kompetensi, dan aturan; klarifikasi kepada atasan bukan pengganti pemeriksaan kewenangan."
         },
         {
           "id": "SKD26-SET03-TKP-036",
@@ -14863,7 +14863,7 @@
             "D": 1,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menyampaikannya jujur beserta rencana alternatif. Skor 4: Menyampaikan kabar tersebut apa adanya tanpa rencana lanjutan. Skor 3: Menunda penyampaian sampai suasana tim dianggap tepat. Skor 2: Menyampaikannya melalui pesan singkat agar tidak perlu bertatap muka. Skor 1: Menyalahkan unit lain sebagai penyebab penolakan anggaran.",
+          "explanation": "Skor 5 (B): Menyampaikan dengan jujur beserta alternatif memberi tim informasi yang diperlukan dan mengarahkan perhatian pada langkah berikutnya. Skor 4 (E): Menyampaikan kabar apa adanya memberi transparansi, tetapi tanpa alternatif membuat tim belum memiliki rencana menghadapi penolakan. Skor 3 (A): Menunda kabar sampai suasana dianggap tepat dapat membuat tim terlambat menyesuaikan rencana setelah anggaran ditolak. Skor 2 (C): Pesan singkat menghindari dialog yang diperlukan untuk menjelaskan dampak, menjawab pertanyaan, dan menyepakati tindak lanjut. Skor 1 (D): Menyalahkan unit lain mengalihkan tanggung jawab tanpa memeriksa proses atau menjelaskan jalan keluar.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14909,12 +14909,12 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menilai urgensinya dan menindaklanjuti seperlunya. Skor 4: Membalas surel tersebut keesokan harinya saat jam kerja. Skor 3: Mengabaikan surel itu sampai ada yang menanyakannya. Skor 2: Membalas singkat tanpa menindaklanjuti isinya. Skor 1: Menghapus surel itu karena diterima di luar jam kerja.",
+          "explanation": "Skor 5 (E): Menilai urgensi lalu menindaklanjuti seperlunya membedakan hal mendesak dari yang dapat menunggu, sambil menjaga batas kerja yang wajar. Skor 4 (D): Membalas pada jam kerja berikutnya menjaga batas waktu kerja dan tepat untuk surel yang tidak mendesak, tetapi perlu penilaian urgensi terlebih dahulu. Skor 3 (C): Menunggu sampai ada yang bertanya membuat tindak lanjut reaktif dan berisiko melewatkan tenggat atau kebutuhan mendesak. Skor 2 (B): Membalas singkat tanpa menindaklanjuti tidak memenuhi kebutuhan pengirim dan dapat memberi kesan tugas sudah ditangani padahal belum. Skor 1 (A): Menghapus surel hanya karena datang di luar jam kerja dapat menghilangkan informasi penting tanpa menilai urgensi atau tenggatnya.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKALIBRASI BATAS KERJA: menilai urgensi surel di luar jam kerja harus mempertimbangkan aturan piket/on-call, risiko layanan, dan batas waktu kerja; tidak semua surel perlu dijawab saat itu juga."
         },
         {
           "id": "SKD26-SET03-TKP-038",
@@ -14955,7 +14955,7 @@
             "D": 3,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengatur ruang dan jadwal kerja agar tetap produktif. Skor 4: Bekerja sebisanya sesuai kondisi di rumah. Skor 3: Bekerja hanya ketika ada tugas yang diberikan atasan. Skor 2: Mengabaikan sebagian tugas karena kondisi rumah tidak mendukung. Skor 1: Mengaku sedang bekerja padahal tidak mengerjakan apa pun.",
+          "explanation": "Skor 5 (B): Mengatur ruang dan jadwal menciptakan kondisi kerja lebih terarah dan membantu menjaga produktivitas di rumah. Skor 4 (E): Bekerja sesuai kondisi menunjukkan usaha, tetapi tanpa menata lingkungan dan jadwal produktivitas dapat tetap tidak konsisten. Skor 3 (D): Bekerja hanya ketika ada instruksi langsung menunjukkan inisiatif rendah dan dapat membuat pekerjaan rutin terabaikan. Skor 2 (C): Mengabaikan sebagian tugas tanpa komunikasi mengganggu layanan dan tidak mencari penyesuaian yang dapat dilakukan. Skor 1 (A): Mengaku bekerja padahal tidak melakukan pekerjaan merupakan ketidakjujuran dan merusak kepercayaan serta akuntabilitas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -15001,12 +15001,12 @@
             "D": 2,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melaporkannya kepada aparat tanpa menyebarkannya. Skor 4: Membuang selebaran itu agar tidak dibaca oleh orang lain di sekitar Anda. Skor 3: Menyimpan selebaran itu di laci untuk berjaga-jaga jika suatu saat diperlukan. Skor 2: Membagikannya kepada rekan untuk didiskusikan bersama di kantor. Skor 1: Menyebarkan selebaran itu karena isinya dianggap layak dipertimbangkan.",
+          "explanation": "Skor 5 (C): Melapor tanpa menyebarkan dapat menjadi langkah tepat bila terdapat ancaman konkret atau ajakan kekerasan yang dapat diverifikasi, tetapi isi ideologi saja perlu dinilai dalam konteks hukum dan kebebasan berekspresi. Skor 4 (E): Membuang selebaran mengurangi penyebaran langsung, tetapi menghilangkan kesempatan menilai apakah ada ancaman nyata atau kebutuhan pelaporan yang sah. Skor 3 (A): Menyimpan selebaran tanpa menilai konteks atau melapor tidak menangani potensi risiko dan dapat membuat materi beredar tanpa pemahaman. Skor 2 (D): Membagikan selebaran untuk diskusi kantor memperluas materi yang belum diverifikasi dan mengubahnya menjadi isu internal tanpa prosedur penanganan. Skor 1 (B): Menyebarkan selebaran memperluas ajakan tanpa verifikasi atau penilaian dampaknya dan dapat memperbesar konflik.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nPENGAMANAN KEBEBASAN BEREKSPRESI/ANTI-PROFILING: ajakan mengganti ideologi atau kritik politik tidak otomatis membuktikan tindak pidana atau ancaman. Pelaporan aparat harus berdasarkan ancaman konkret, ajakan kekerasan, atau tindakan yang melanggar hukum, bukan semata-mata pandangan."
         },
         {
           "id": "SKD26-SET03-TKP-040",
@@ -15047,12 +15047,12 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melaporkan video itu ke platform dan ke aparat. Skor 4: Melaporkan video tersebut kepada platform tanpa memberi tahu aparat. Skor 3: Mengabaikan video itu karena kemungkinan besar hanya konten palsu. Skor 2: Menyimpan video itu di ponsel untuk dijadikan bukti di kemudian hari. Skor 1: Membagikan video itu ke grup keluarga sebagai bahan peringatan.",
+          "explanation": "Skor 5 (E): Melapor ke platform dan aparat melalui kanal yang tepat menangani ketersediaan konten serta potensi ancaman tanpa menyebarkan materinya. Skor 4 (D): Melaporkan ke platform membantu menurunkan ketersediaan konten, tetapi bila ada indikasi ancaman nyata jalur otoritas terkait juga perlu dipertimbangkan. Skor 3 (C): Mengabaikan dengan asumsi konten palsu tanpa penilaian atau pelaporan dapat membiarkan instruksi berbahaya tetap tersedia. Skor 2 (B): Menyimpan salinan video pada ponsel pribadi dapat memperluas penyimpanan materi berbahaya dan menimbulkan risiko akses atau distribusi tidak sengaja. Skor 1 (A): Membagikan video ke keluarga sebagai peringatan tetap menyebarkan materi instruksional berbahaya dan meningkatkan akses orang lain terhadapnya.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKEAMANAN KONTEN: jangan menyimpan atau meneruskan instruksi pembuatan bahan berbahaya. Laporkan melalui kanal platform/otoritas yang tepat dan jangan mencoba memverifikasi secara teknis."
         },
         {
           "id": "SKD26-SET03-TKP-041",
@@ -15093,7 +15093,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Meluruskan dengan informasi resmi dan mengingatkannya. Skor 4: Membagikan informasi resmi tentang vaksinasi di grup tanpa menegur rekan. Skor 3: Membiarkannya karena setiap orang bebas berpendapat tentang vaksinasi. Skor 2: Mempercayai pesan itu karena disampaikan oleh rekan yang Anda kenal. Skor 1: Ikut menyebarkan pesan itu agar keluarga Anda berhati-hati.",
+          "explanation": "Skor 5 (E): Meluruskan dengan informasi resmi dan mengingatkan rekan mengoreksi klaim serta menahan penyebaran lebih lanjut dengan cara langsung. Skor 4 (C): Membagikan informasi resmi membantu memberi rujukan korektif, tetapi tidak mengingatkan pengirim secara langsung bahwa penyebaran klaim perlu dihentikan. Skor 3 (D): Membiarkan atas nama kebebasan berpendapat mengabaikan dampak disinformasi yang menyudutkan kelompok tertentu dan tidak mengoreksi fakta. Skor 2 (B): Mempercayai klaim hanya karena pengirim dikenal mengganti pemeriksaan bukti dengan kepercayaan pribadi. Skor 1 (A): Meneruskan pesan ke keluarga memperluas klaim konspirasi yang belum diverifikasi dan dapat menimbulkan ketakutan atau prasangka.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -15139,7 +15139,7 @@
             "D": 4,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menolak dan tetap bertransaksi secara wajar. Skor 4: Menolak ajakan rekan dengan sopan tanpa memberikan penjelasan. Skor 3: Mengikuti ajakannya agar tidak berselisih dengan rekan tersebut. Skor 2: Mendukung ajakannya karena ingin membantu pedagang seiman. Skor 1: Mengajak orang lain ikut memboikot pedagang tersebut.",
+          "explanation": "Skor 5 (A): Menolak boikot dan tetap bertransaksi wajar menolak diskriminasi berbasis keyakinan serta memperlakukan pedagang berdasarkan layanan dan perilaku yang relevan. Skor 4 (D): Menolak dengan sopan mencegah keterlibatan pribadi dalam boikot, tetapi belum menyatakan prinsip perlakuan setara atau membantu menghentikan ajakan. Skor 3 (E): Mengikuti ajakan untuk menghindari konflik menuruti tekanan kelompok dan tetap berpartisipasi dalam tindakan diskriminatif. Skor 2 (C): Mendukung boikot demi pedagang seiman menggunakan kesamaan keyakinan sebagai dasar perlakuan ekonomi dan mengucilkan pihak lain. Skor 1 (B): Mengajak orang lain memboikot memperluas diskriminasi ke lebih banyak pembeli dan merugikan pedagang karena keyakinannya.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -15185,12 +15185,12 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menolak dan melaporkan video tersebut. Skor 4: Menolak menyebarkan video tanpa melaporkannya. Skor 3: Mengabaikan permintaannya dan tidak menonton video tersebut. Skor 2: Menonton dan menyimpan video itu untuk berjaga-jaga. Skor 1: Menyebarkan video itu karena isinya dianggap kritik terhadap aparat.",
+          "explanation": "Skor 5 (E): Menolak penyebaran dan melaporkan melalui kanal yang sesuai dapat membantu peninjauan konten yang diduga hasil manipulasi tanpa menekan kritik yang sah. Skor 4 (B): Menolak menyebarkan mencegah amplifikasi, tetapi belum menilai apakah konten palsu perlu dilaporkan melalui mekanisme yang tersedia. Skor 3 (C): Mengabaikan tanpa menonton menghindari amplifikasi, tetapi belum melakukan pemeriksaan atau pelaporan jika ada indikasi pemalsuan yang berdampak. Skor 2 (D): Menonton dan menyimpan salinan pribadi tanpa tujuan pelaporan dapat memperluas penyimpanan konten yang menyesatkan dan tidak memastikan keasliannya. Skor 1 (A): Menyebarkan video hasil suntingan karena dianggap kritik mencampuradukkan kritik yang sah dengan materi yang sengaja difabrikasi atau menyesatkan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKALIBRASI ANTI-PROFILING: kritik terhadap aparat adalah ekspresi yang dapat sah; yang dinilai di sini adalah dugaan fabrikasi/manipulasi, bukan kritiknya. Perlu sumber verifikasi sebelum pelaporan."
         },
         {
           "id": "SKD26-SET03-TKP-044",
@@ -15231,7 +15231,7 @@
             "D": 3,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menjelaskan bahwa taat hukum negara sejalan dengan nilai agama. Skor 4: Mengajaknya berdiskusi tentang dasar pandangannya. Skor 3: Diam saja karena tidak ingin membahas masalah agama. Skor 2: Mengiyakan agar ia tidak merasa disalahkan. Skor 1: Mengikuti ajarannya karena terdengar meyakinkan.",
+          "explanation": "Skor 5 (C): Menjelaskan kewajiban mematuhi hukum dengan hormat tanpa merendahkan agama menjaga percakapan tetap pada aturan bersama dan mencegah generalisasi tentang keyakinan. Skor 4 (B): Mengajak berdiskusi tentang dasar pandangan membuka ruang klarifikasi dan dialog yang hormat, meski belum menyampaikan informasi atau posisi yang jelas. Skor 3 (D): Diam dapat menghindari konflik, tetapi tidak membantu klarifikasi ketika diminta menanggapi klaim yang memengaruhi kepatuhan hukum. Skor 2 (A): Mengiyakan demi menjaga perasaan membiarkan klaim yang dapat menimbulkan salah paham tentang hubungan kewajiban hukum dan keyakinan. Skor 1 (E): Mengikuti ajaran hanya karena terdengar meyakinkan mengabaikan pemeriksaan aturan dan tanggung jawab sebagai warga/pegawai.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -15277,12 +15277,12 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melaporkan konten dan membagikan informasi yang benar. Skor 4: Tidak menyebarkan artikel tersebut kepada siapa pun. Skor 3: Mengabaikan artikel itu karena hanya pendapat pribadi. Skor 2: Menyimpan artikel itu untuk dibaca lagi nanti. Skor 1: Membagikan artikel itu untuk memancing diskusi.",
+          "explanation": "Skor 5 (D): Melaporkan dan membagikan informasi yang dapat diperiksa mungkin relevan jika konten memuat ancaman atau ajakan kekerasan; pandangan politik damai yang kritis tidak boleh otomatis diperlakukan sebagai pelanggaran. Skor 4 (E): Tidak menyebarkan mencegah amplifikasi, tetapi tidak menjawab kebutuhan klarifikasi jika ada klaim faktual keliru atau ancaman konkret. Skor 3 (B): Mengabaikan sebagai pendapat pribadi dapat menghindari amplifikasi, tetapi tidak memeriksa apakah ada ancaman konkret atau klaim faktual yang perlu dikoreksi. Skor 2 (A): Menyimpan artikel untuk dibaca kembali tidak menyebarkan, tetapi belum memeriksa konteks atau membedakan pendapat politik dari ajakan kekerasan. Skor 1 (C): Membagikan untuk memancing diskusi memperluas materi tanpa konteks dan dapat menyebarkan klaim yang belum diverifikasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKALIBRASI KEBEBASAN BEREKSPRESI WAJIB: menyatakan NKRI tidak sah atau mengusulkan perubahan politik tidak otomatis tindak pidana. Bedakan kritik/pandangan politik damai dari hasutan kekerasan atau tindakan konkret yang dilarang; skor opsi pelaporan perlu ditinjau dengan konteks hukum yang jelas."
         }
       ]
     },
