@@ -257,7 +257,7 @@ test("the access endpoint scopes payment and subscription entitlement to the cur
   const entitlementQuery = database.calls.find((call) =>
     call.sql.includes("SELECT EXISTS(SELECT 1 FROM payments")
   );
-  assert.deepEqual(entitlementQuery.params, ["user-a", "user-a"]);
+  assert.deepEqual(entitlementQuery.params, ["user-a", "user-a", "user-a", "user-a"]);
 });
 
 test("checkout ignores a client-supplied user_id and never reuses another user's idempotency key", async () => {
