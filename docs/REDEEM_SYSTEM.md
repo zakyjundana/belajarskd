@@ -75,6 +75,12 @@ The existing `DB` and `SESSION_SECRET` bindings are also required. No KlikQRIS c
 - Rejects unknown, revoked, previously redeemed, or expired codes.
 - Creates the entitlement with the original purchase timestamp and calculated expiry.
 
+### `POST /api/admin/redeem/revoke`
+
+- Requires a verified authenticated session, same-origin request, and admin allowlist membership.
+- Revokes only unused codes and records the action in `redeem_events`.
+- A redeemed code cannot be revoked through this endpoint because that would require an explicit entitlement-reversal/support workflow.
+
 ### `GET /api/entitlements`
 
 Returns only the authenticated account's currently active entitlements.
@@ -89,7 +95,7 @@ Now includes active redeemed entitlements in the existing `fullAccess` calculati
 - Keep `REDEEM_ADMIN_USER_IDS` server-side and restrict it to trusted maintainers.
 - Do not put customer names, email addresses, phone numbers, or addresses in `orderReference`.
 - The external order reference is unique to prevent duplicate code issuance for one order.
-- If a code is accidentally disclosed, a revocation workflow should be added before production sales begin; the current first release does not expose a revoke endpoint or admin dashboard.
+- Unused codes can be revoked through the admin API if accidentally disclosed. A redeemed entitlement cannot yet be reversed through the API.
 - The current code issuer is an API foundation, not a finished admin UI or automated Shopee integration.
 - Do not activate production sales until the migration is applied, admin allowlist is configured, the test suite passes, and manual fulfillment has been verified in Preview.
 
