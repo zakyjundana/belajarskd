@@ -14,6 +14,7 @@ import {
 import { onRequestPost as generateCode } from "../functions/api/admin/redeem/generate.js";
 import { onRequestPost as redeemCode } from "../functions/api/redeem.js";
 import { onRequestPost as revokeCode } from "../functions/api/admin/redeem/revoke.js";
+import { onRequestGet as listCodes } from "../functions/api/admin/redeem/list.js";
 
 const SESSION_SECRET = "redeem-test-session-secret-".repeat(2);
 const PURCHASED_AT = "2026-12-13T10:00:00.000Z";
@@ -333,4 +334,30 @@ test("admin can revoke an unused code before it is delivered", async () => {
   });
   assert.equal(attempted.status, 410);
   assert.equal(db.entitlements.length, 0);
+});
+
+test("admin listing is protected and returns no plaintext token", async () => {
+  const db = new RedeemD1();
+  const env = { DB: db, SESSION_SECRET, REDEEM_ADMIN_USER_IDS: "admin-1" };
+  const adminCookie = await sessionCookie(db, "admin-1");
+  const buyerCookie = await sessionCookie(db, "buyer-1");
+
+  const request = (cookie) => new Request("https://belajarskd.pages.dev/api/admin/redeem/list?limit=50", {
+    method: "GET",
+    headers: {
+      Cookie: cookie,
+      Origin: "https://belajarskd.pages.dev",
+      "CF-Connecting-IP": "203.0.113.20"
+    }
+  });
+
+  const denied = await listCodes({ request: request(buyerCookie), env });
+  assert.equal(denied.status, 403);
+
+  const allowed = await listCodes({ request: request(adminCookie), env });
+  assert.equal(allowed.status, 200);
+  const body = await allowed.json();
+  assert.equal(body.ok, true);
+  assert.deepEqual(body.items, []);
+  assert.equal(JSON.stringify(body).includes("token_hash"), false);
 });
