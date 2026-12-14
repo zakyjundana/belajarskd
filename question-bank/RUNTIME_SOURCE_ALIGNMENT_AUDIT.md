@@ -148,3 +148,8 @@ Sumber kanonis dan runtime kini memuat **241/450** item TKP dengan lima alasan s
 ## Pembaruan batch Set 06 item 017–024 — 14 Desember 2026
 
 Cakupan sumber dan runtime kini **249/450** TKP dengan lima alasan A–E; Set 06 item 001–024 lengkap. Sisa **201 item** berada pada Set 06 item 025–045 serta seluruh Set 07–10. Peta skor tidak diubah; 8 item baru disinkronkan ke runtime.
+
+
+## Pembaruan batch Set 06 item 025–032 — 14 Desember 2026
+
+Sumber kanonis dan runtime kini memuat **257/450** item TKP dengan lima alasan per opsi. Set 06 item 001–032 lengkap; sisa 193 item berada pada Set 06 item 033–045 serta seluruh Set 07–10. Mapping runtime mengikuti skor opsi tampil dan urutan serialisasi converter; tidak ada skor yang diubah.

@@ -182,3 +182,18 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - Cakupan TKP kini **249/450**; sisa **201/450** belum lengkap.
 - Skor lama dipertahankan; seluruh alasan baru tetap memerlukan review SME.
 - Catatan kalibrasi: SET06-TKP-020 opsi C, SET06-TKP-021 opsi B, dan SET06-TKP-024 opsi D/C perlu diperiksa kembali agar skor mencerminkan dampak dan konteks, bukan asumsi atau penalti berlebihan.
+
+
+## Pembaruan batch Set 06 item 025–032 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP (TIK dan Profesionalisme) dengan lima alasan A–E per soal: **40 alasan tambahan**.
+- Cakupan alasan spesifik meningkat menjadi **257/450**; tersisa **193/450**.
+- Skor kanonis dipertahankan. Alasan baru ditandai perlu review SME.
+
+
+## Catatan kalibrasi terbuka — batch Set 06 item 025–032
+
+- **SET06-TKP-026 opsi A (skor 4):** menyerahkan draf AI tanpa pemeriksaan dapat memasukkan kesalahan atau informasi rekaan ke laporan. Skor 4 mungkin terlalu tinggi dan perlu dinilai bersama risiko serta tuntutan akurasi laporan.
+- **SET06-TKP-030 opsi E (skor 4):** tetap bekerja seperti biasa tanpa mengubah proses belum memanfaatkan efisiensi otomatisasi; bobot 4 perlu diuji dibanding pilihan menunggu atau mengalihkan waktu ke pekerjaan bernilai tambah.
+- **SET06-TKP-028 opsi E (skor 2):** menyatakan notifikasi bukan tanggung jawab sendiri merupakan pengabaian layanan; periksa apakah skornya terlalu tinggi dibanding opsi yang lebih aktif memberi langkah awal.
+- Seluruh skor pada batch ini dipertahankan; catatan ini bukan putusan revisi.

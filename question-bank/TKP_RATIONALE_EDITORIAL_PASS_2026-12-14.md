@@ -57,3 +57,11 @@
 - Cakupan meningkat dari 241 menjadi **249/450**; sisa **201/450**.
 - Fokus: memulihkan kepercayaan warga, menanggapi penghinaan di grup kerja, membantu adaptasi rekan baru, inklusi keberagaman agama dan daerah, empati pada rekan dengan tanggung jawab pengasuhan, transparansi penilaian, dan aksesibilitas layanan digital bagi lansia.
 - Tidak ada skor diubah. Catatan kalibrasi terbuka: SET06-TKP-020 opsi C, SET06-TKP-021 opsi B, SET06-TKP-024 opsi C/D.
+
+
+## Batch Set 06 item 025–032 — TIK dan Profesionalisme
+
+- Ditambahkan 40 alasan spesifik A–E pada delapan soal SET06-TKP-025–032.
+- Cakupan meningkat dari 249 menjadi **257/450**; sisa **193/450**.
+- Fokus: pengembangan kompetensi analisis data, penggunaan AI yang menjaga kerahasiaan dan akurasi, pembelajaran perangkat statistik, pemulihan notifikasi layanan, pengamanan rekaman rahasia, adaptasi pada otomatisasi, pemanfaatan waktu setelah tugas selesai, dan klarifikasi teguran secara profesional.
+- Skor tidak diubah. Catatan kalibrasi dibuka untuk SET06-TKP-026 A, SET06-TKP-030 E, dan SET06-TKP-028 E.
