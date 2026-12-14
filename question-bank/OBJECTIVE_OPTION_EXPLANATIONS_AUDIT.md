@@ -166,3 +166,11 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - Cakupan kanonis meningkat dari 225 menjadi **233/450**; sisa **217/450** belum memiliki lima alasan spesifik.
 - Skor sumber dipertahankan. Alasan baru berstatus draf editorial dan memerlukan telaah manusia serta review independen.
 - Catatan kalibrasi: SET06-TKP-002 opsi B, SET06-TKP-003 opsi A, serta SET06-TKP-006 opsi B/C/D perlu dikaji ulang sebelum rubrik disahkan.
+
+
+## Pembaruan batch Set 06 item 009–016 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP Jejaring Kerja dan Sosial Budaya dengan lima alasan A–E yang spesifik (40 alasan).
+- Cakupan total TKP kini **241/450**; sisa **209/450** belum lengkap.
+- Skor lama dipertahankan. Alasan baru masih draf editorial dan perlu review SME.
+- Catatan kalibrasi terbuka: SET06-TKP-010 opsi E (informasi kendala tidak akurat), SET06-TKP-013 opsi C (delegasi perwakilan), SET06-TKP-016 opsi A/D (mengalihkan agenda vs diam tidak menegur) perlu dipastikan bobotnya proporsional.

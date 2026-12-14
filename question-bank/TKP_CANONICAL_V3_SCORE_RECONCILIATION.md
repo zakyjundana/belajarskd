@@ -118,3 +118,8 @@ Ekstraksi ulang tabel per opsi yang sama persis menghasilkan 59 konflik di 30 so
 ## Pembaruan cakupan alasan — 14 Desember 2026
 
 Penulisan batch Set 06 item 001–008 menambah 40 alasan spesifik A–E. Cakupan kanonis kini 233/450; sisa 217/450. Statistik perbandingan tetap **59 konflik pada 171 opsi identik**, tersebar di 30 item Set 01. Tidak ada skor yang diubah pada batch alasan ini.
+
+
+## Pembaruan alasan TKP — batch Set 06 item 009–016
+
+Delapan item tambahan mendapat 40 alasan spesifik A–E; total cakupan menjadi 241/450 dan sisa 209/450. Statistik 59 konflik di Set 01 tidak berubah, dan tidak ada skor dalam konflik yang diubah.

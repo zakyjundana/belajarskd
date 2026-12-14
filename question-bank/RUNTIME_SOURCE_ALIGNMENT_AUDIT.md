@@ -138,3 +138,8 @@ Peta skor TKP juga diperiksa per kelompok suffix: dari 45 keluarga dengan 10 var
 - Set 01–05 lengkap (225 item); Set 06 item 001–008 ditambahkan pada batch ini. Sisa **217 item** berada pada Set 06 item 009–045 serta seluruh Set 07–10.
 - Delapan item baru sudah dipetakan ke `data/bank.json` berdasarkan urutan skor opsi yang ditampilkan, sehingga mapping alasan tetap sesuai ketika opsi diacak.
 - Tidak ada skor diubah. Automated tests hanya mengukur kelengkapan dan pemetaan, bukan mengesahkan substansi.
+
+
+## Pembaruan batch Set 06 item 009–016 — 14 Desember 2026
+
+Sumber kanonis dan runtime kini memuat **241/450** item TKP dengan lima alasan spesifik A–E. Set 06 item 001–016 sudah lengkap; sisa **209** item berada pada Set 06 item 017–045 serta seluruh Set 07–10. Delapan tambahan disinkronkan dengan skor opsi tampil tanpa mengubah peta skor. Status review substantif tetap SME pending.

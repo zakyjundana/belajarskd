@@ -40,3 +40,12 @@
 5. Rubrik tetap editorial. KepmenPANRB No. 674 Tahun 2026 menetapkan domain kompetensi dan rentang skor TKP, tetapi tidak menerbitkan kunci skor A–E untuk soal orisinal ini.
 
 **Rujukan pemerintah:** KepmenPANRB No. 674 Tahun 2026, Lampiran I F.1.c dan F.4.b — https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf
+
+
+## Batch Set 06 item 009–016 — Jejaring Kerja dan Sosial Budaya
+
+- Delapan soal menerima lima alasan spesifik (40 alasan A–E): SET06-TKP-009–016.
+- Fokus: mencari kontak melalui jalur resmi, komunikasi keterlambatan lintas unit, memetakan pemangku kepentingan, menyelesaikan perbedaan metode, kemitraan dengan komunitas adat, daftar kontak berbasis peran, panduan prosedur mitra, dan respons terhadap lelucon etnis yang merendahkan.
+- Cakupan meningkat dari 233 menjadi **241/450**; sisa **209/450**.
+- Tidak ada skor diubah. Status seluruh alasan tetap perlu review SME.
+- Perlu telaah khusus pada SET06-TKP-010 opsi E, SET06-TKP-013 opsi C, dan SET06-TKP-016 opsi A/D sebelum bobot dianggap final.
