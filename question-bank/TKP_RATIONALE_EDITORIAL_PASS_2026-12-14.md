@@ -105,3 +105,11 @@
 - Cakupan naik dari 286 menjadi **294/450**; sisa **156/450**.
 - Fokus: tidak bergabung dengan grup penyebar konten SARA, penghormatan pada perbedaan keyakinan, representasi budaya, mediasi sengketa lahan, empati dan privasi rekan, respons kantor saat pegawai berduka akibat bencana, pelindungan situs yang dihormati komunitas adat, dan larangan memakai platform awan yang belum disetujui untuk data warga.
 - Skor tidak diubah. Catatan kalibrasi terbuka pada SET07-TKP-022 E serta SET07-TKP-024 A/C.
+
+
+## Batch Set 07 item 025–032 — TIK dan Profesionalisme
+
+- Ditambahkan 40 alasan A–E pada SET07-TKP-025–032.
+- Cakupan meningkat dari 294 menjadi **302/450**; sisa **148/450**.
+- Fokus: aksesibilitas situs layanan, tata arsip digital, data pribadi pada DM media sosial, rencana cadangan siaran langsung, verifikasi instruksi transfer, format berkas, instruksi atasan yang bertentangan dengan peraturan, serta penyeimbangan beban kerja tim.
+- Tidak ada skor diubah. Catatan kalibrasi terbuka pada SET07-TKP-025 B/D, SET07-TKP-027 A, dan SET07-TKP-031 D.

@@ -273,3 +273,18 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET07-TKP-024 opsi A (skor 4):** persetujuan atasan belum tentu cukup untuk penggunaan platform awan yang belum disetujui instansi; kontrol keamanan dan kewenangan pengelola data harus menjadi pertimbangan.
 - **SET07-TKP-024 opsi C (skor 3):** mengunggah sebagian data yang dianggap tidak sensitif tetap belum memverifikasi dasar pemrosesan dan platform; skor perlu dikalibrasi.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 025–032 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP TIK dan Profesionalisme dengan 40 alasan A–E spesifik.
+- Cakupan meningkat menjadi **302/450**; sisa **148/450**.
+- Skor sumber dipertahankan; review SME tetap dibutuhkan.
+
+
+## Catatan kalibrasi terbuka — batch Set 07 item 025–032
+
+- **SET07-TKP-025 opsi B (skor 4) dan D (skor 3):** mengirim keluhan ke tim TI vs menyarankan akses komputer merupakan respons berbeda. Perlu cek kemampuan unit dan apakah akses alternatif tersedia bagi semua warga.
+- **SET07-TKP-027 opsi A (skor 4):** memproses data pribadi yang masuk melalui DM sambil memperingatkan risiko tetap menggunakan kanal yang mungkin tidak disetujui; bobot ini perlu ditinjau terhadap kebijakan privasi instansi.
+- **SET07-TKP-031 opsi D (skor 4):** meminta instruksi tertulis dapat melindungi akuntabilitas, tetapi tidak boleh menggantikan keberatan terhadap instruksi yang jelas bertentangan dengan peraturan.
+- Tidak ada skor yang diubah.

@@ -178,3 +178,8 @@ Sumber dan runtime kini **286/450** item TKP lengkap. Set 07 item 001–016 suda
 ## Pembaruan batch Set 07 item 017–024 — 14 Desember 2026
 
 Sumber kanonis dan runtime kini memuat **294/450** TKP dengan lima alasan spesifik. Set 07 item 001–024 lengkap; sisa 156 item. Tidak ada nilai skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 025–032 — 14 Desember 2026
+
+Sumber kanonis dan runtime kini memuat **302/450** TKP dengan lima alasan spesifik. Set 07 item 001–032 sudah lengkap; sisa 148 item. Pemetaan alasan runtime sinkron dan skor tidak diubah.
