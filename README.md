@@ -39,6 +39,10 @@ Website Production: https://belajarskd.pages.dev
 - Educational question bank, answer keys, explanations, editorial content, and media assets: see [CONTENT-LICENSE.md](CONTENT-LICENSE.md) before reuse.
 - Third-party materials remain under their respective licenses and terms.
 
+## Redeem access
+
+The purchase-based manual redeem foundation is documented in [docs/REDEEM_SYSTEM.md](docs/REDEEM_SYSTEM.md). It is separate from voluntary donations and requires the server-side `REDEEM_ADMIN_USER_IDS` allowlist before an admin can issue codes. Do not enable sales until the migration and Preview verification are complete.
+
 ## Menjalankan pemeriksaan lokal
 
 Gunakan Node.js 22 atau lebih baru. Repository tidak membutuhkan paket npm tambahan untuk test runner bawaan.
