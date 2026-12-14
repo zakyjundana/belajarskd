@@ -7,8 +7,6 @@
 - Apply to Preview first, verify the schema, then apply to Production.
 - The repository test suite checks that migration filenames are unique and sequential.
 
-8. `migrations/0008_redeem_system.sql`
-
 Current sequence:
 1. `0001_payment_foundation.sql`
 2. `0002_email_password_auth.sql`
@@ -17,3 +15,4 @@ Current sequence:
 5. `0005_revocable_sessions.sql`
 6. `0006_incident_events.sql`
 7. `0007_user_learning_progress.sql`
+8. `0008_redeem_system.sql`
