@@ -64,8 +64,8 @@ Penjelasan tetap first-pass editorial. Reviewer manusia perlu memastikan:
 
 Sumber kanonis memuat 450 TKP, masing-masing dengan skor 1–5 pada lima opsi:
 - 450/450 array skor eksplisit dan terpetakan ke opsi yang benar.
-- 33/450 item memiliki lima alasan skor eksplisit dalam teks sumber.
-- 417/450 item masih hanya mempunyai pembahasan umum; alasan skor per opsi belum tersedia.
+- 55/450 item memiliki lima alasan skor eksplisit dalam teks sumber.
+- 395/450 item masih hanya mempunyai pembahasan umum; alasan skor per opsi belum tersedia.
 
 Konverter tidak mengarang 417 set alasan. Ini tetap menjadi release blocker sampai lima alasan perilaku yang sesuai dengan konteks dan skor dikurasi untuk seluruh item.
 
@@ -86,10 +86,15 @@ Belum ada reviewer independen yang mengembalikan penilaian. Kalibrasi tim, sidec
 ## 7. Release gates
 
 1. Review manusia atas seluruh 650 alasan opsi objektif, termasuk 70 deret/figural.
-2. Lengkapi dan telaah lima alasan skor untuk 417 TKP yang belum memilikinya.
+2. Lengkapi dan telaah lima alasan skor untuk 395 TKP yang belum memilikinya.
 3. Rekonsiliasi seluruh konflik skor dengan reviewer independen dan catat alasan revisi.
 4. Selesaikan blind review 450 TKP oleh reviewer kompeten; idealnya sedikitnya dua orang yang bekerja terpisah.
 5. Jalankan E2E Preview untuk bank tetap, generator dinamis, pengacakan opsi, penjelasan, skor, login, penyimpanan, dan ekspor.
 6. Kumpulkan respons pilot nyata dengan persetujuan dan perlindungan privasi, lalu lakukan analisis psikometrik.
 
 **Disclaimer:** Soal dan penjelasan merupakan materi latihan orisinal Belajar SKD, bukan soal resmi BKN/PANRB. Skor per opsi TKP adalah rubrik internal, bukan kunci resmi pemerintah. Status sumber tetap draft_requires_SME_review.
+
+
+## Pembaruan 14 Desember 2026
+
+Rationale batch 01 dan 02 menambah 22 item (110 alasan skor per opsi) dari 33 menjadi **55/450** item dengan uraian A–E spesifik. **395/450** masih memerlukan penulisan. Peta skor belum berubah; flag kalibrasi internal dicatat terpisah dan review independen tetap tertunda.
