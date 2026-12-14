@@ -181,9 +181,9 @@ function postRequest(path, cookie, body) {
 
 test("redeem tokens are high-entropy formatted values and normalize case", async () => {
   const token = generateRedeemToken();
-  assert.match(token, /^BSKD-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/);
+  assert.match(token, /^BSKD-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/);
   assert.equal(normalizeRedeemToken(token.toLowerCase()), token);
-  assert.equal(normalizeRedeemToken("BSKD-0000-0000-0000"), null);
+  assert.equal(normalizeRedeemToken("BSKD-0000-0000-0000-0000-0000-0000"), null);
   assert.equal((await hashRedeemToken(token)).length, 64);
 });
 
