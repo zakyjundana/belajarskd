@@ -262,7 +262,7 @@ test("Set 06 first rationale batch has five item-specific rationales in source a
   assert.equal(selected.length, SECOND_RATIONALE_BATCH.length);
   const runtimeById = new Map(compact.items.map((item) => [item.id, item]));
   for (const q of selected) {
-    const matches = [...String(q.explanation).matchAll(/Skor\\s+([1-5])\\s*\\(([A-E])\\)\\s*:\\s*([^\\n]+)/g)];
+    const matches = [...String(q.explanation).matchAll(/Skor\s+([1-5])\s*\(([A-E])\)\s*:\s*([^\n]+)/g)];
     assert.equal(matches.length, 5, q.id + " source rationale count");
     assert.equal(new Set(matches.map((m) => m[2])).size, 5, q.id + " unique rationale letters");
     assert.ok(matches.every((m) => m[3].trim().length >= 40), q.id + " rationale specificity");
