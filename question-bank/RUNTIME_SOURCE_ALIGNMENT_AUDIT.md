@@ -193,3 +193,8 @@ Sumber kanonis dan runtime kini **310/450** TKP lengkap. Set 07 item 001–040 t
 ## Pembaruan batch Set 07 item 041–045 — 14 Desember 2026
 
 Set 07 telah lengkap 45/45 dengan alasan A–E spesifik. Cakupan kanonis/runtime **315/450**, sisa 135 item berada pada Set 08–10. Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 08 item 001–008 — 14 Desember 2026
+
+Sumber kanonis/runtime kini **323/450** TKP lengkap. Set 07 lengkap; Set 08 item 001–008 juga lengkap. Sisa 127 item. Tidak ada perubahan peta skor.

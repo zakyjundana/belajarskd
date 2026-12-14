@@ -173,3 +173,8 @@ Delapan item memperoleh 40 alasan. Total menjadi 310/450; sisa 140/450. Tidak ad
 ## Pembaruan alasan TKP — batch akhir Set 07 item 041–045
 
 Lima item terakhir Set 07 mendapat 25 alasan. Total menjadi 315/450, sisa 135/450. Skor register konflik Set 01 tidak berubah.
+
+
+## Pembaruan alasan TKP — Set 08 item 001–008
+
+Delapan item mendapat 40 alasan A–E spesifik. Cakupan menjadi 323/450; sisa 127/450. Register skor konflik Set 01 tidak berubah.

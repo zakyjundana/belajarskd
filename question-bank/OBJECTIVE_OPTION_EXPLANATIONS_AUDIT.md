@@ -320,3 +320,18 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET07-TKP-043 opsi A (skor 5):** berbagi konten penyeimbang perlu bersumber kredibel dan tidak menjadi debat atau serangan terhadap anggota; uji apakah kualitas sumber disebutkan cukup jelas di stem.
 - **SET07-TKP-041 opsi C (skor 5):** pesan damai harus netral/nonpartisan menjelang pemilihan; perlu pastikan soal tidak mendorong ASN berkampanye.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 08 item 001–008 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP Pelayanan Publik dan Jejaring Kerja dengan 40 alasan A–E spesifik.
+- Cakupan total **323/450**; sisa **127/450**.
+- Skor kanonis dipertahankan; seluruh alasan baru masih perlu review SME.
+
+
+## Catatan kalibrasi terbuka — batch Set 08 item 001–008
+
+- **SET08-TKP-002 opsi D (skor 2):** diam tanpa menolak atau menerima tetapi memproses sesuai antrean perlu diuji apakah cukup buruk untuk skor 2, atau merupakan respons aman yang belum tegas.
+- **SET08-TKP-003 opsi D (skor 5):** pencatatan manual saat listrik padam hanya benar bila prosedur, keamanan data, dan otorisasi memang mengizinkan; stem perlu memperjelas ketentuan tersebut.
+- **SET08-TKP-007 opsi A (skor 3):** mengarahkan pasien ke BPJS mungkin tepat untuk aspek pembiayaan, tetapi keluhan tentang perlakuan fasilitas kesehatan perlu ditangani fasilitas juga.
+- Tidak ada skor yang diubah.

@@ -129,3 +129,11 @@
 - Cakupan meningkat dari 310 menjadi **315/450**; sisa **135/450**.
 - Set 07 kini lengkap. Fokus: pencegahan isu SARA secara nonpartisan, kehati-hatian menilai ajakan pelatihan kelompok tak resmi, penanganan grup penyebar kebencian, penolakan aturan diskriminatif di lingkungan warga, dan partisipasi dalam forum lintas agama.
 - Tidak ada skor diubah. Catatan kalibrasi terbuka pada SET07-TKP-041 C, SET07-TKP-042 B/D, dan SET07-TKP-043 A.
+
+
+## Batch Set 08 item 001–008 — Pelayanan Publik dan Jejaring Kerja
+
+- Ditambahkan 40 alasan A–E pada SET08-TKP-001–008.
+- Cakupan meningkat dari 315 menjadi **323/450**; sisa **127/450**.
+- Fokus: penjelasan prosedur berulang, penolakan uang rokok, gangguan listrik, dokumen buram, pengaturan petugas loket, pertanyaan teknis, kesetaraan pasien BPJS, dan membangun jejaring profesional lintas instansi.
+- Skor tidak diubah. Catatan kalibrasi terbuka pada SET08-TKP-002 D, SET08-TKP-003 D, SET08-TKP-007 A.
