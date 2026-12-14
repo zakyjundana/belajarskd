@@ -53,7 +53,8 @@ def tiu(topic):
 def tkp(topic):
     topic = topic.lower()
     mappings = [
-        ("rad", ["radikal"]),
+        # Word-boundary matching: list the full word too, or "Anti Radikalisme" falls through to "pro".
+        ("rad", ["radikal", "radikalisme"]),
         ("tik", ["teknologi", "informasi", "ai", "data", "digital"]),
         ("sos", ["sosial", "empati", "inklusif", "perspektif", "keadilan"]),
         ("jej", ["jejaring", "kerja sama", "lintas unit", "komunikasi", "negosiasi", "konflik"]),
