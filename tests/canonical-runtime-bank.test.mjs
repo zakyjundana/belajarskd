@@ -28,8 +28,8 @@ test("all 1,100 website records align with the canonical v3 source", () => {
 
 test("the compact converter preserves each canonical TKP score against the sorted option", () => {
   assert.equal(report.tkpItemsWithExplicitScores, 450);
-  assert.equal(report.tkpItemsWithRuntimeScoreRationales, 225);
-  assert.equal(report.tkpItemsWithoutCanonicalRationales, 225);
+  assert.equal(report.tkpItemsWithRuntimeScoreRationales, 233);
+  assert.equal(report.tkpItemsWithoutCanonicalRationales, 217);
 });
 
 test("all canonical objective A-E explanations are retained and not overwritten by alternative notes", () => {
