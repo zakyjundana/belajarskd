@@ -143,3 +143,8 @@ Peta skor TKP juga diperiksa per kelompok suffix: dari 45 keluarga dengan 10 var
 ## Pembaruan batch Set 06 item 009–016 — 14 Desember 2026
 
 Sumber kanonis dan runtime kini memuat **241/450** item TKP dengan lima alasan spesifik A–E. Set 06 item 001–016 sudah lengkap; sisa **209** item berada pada Set 06 item 017–045 serta seluruh Set 07–10. Delapan tambahan disinkronkan dengan skor opsi tampil tanpa mengubah peta skor. Status review substantif tetap SME pending.
+
+
+## Pembaruan batch Set 06 item 017–024 — 14 Desember 2026
+
+Cakupan sumber dan runtime kini **249/450** TKP dengan lima alasan A–E; Set 06 item 001–024 lengkap. Sisa **201 item** berada pada Set 06 item 025–045 serta seluruh Set 07–10. Peta skor tidak diubah; 8 item baru disinkronkan ke runtime.

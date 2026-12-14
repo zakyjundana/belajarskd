@@ -123,3 +123,8 @@ Penulisan batch Set 06 item 001–008 menambah 40 alasan spesifik A–E. Cakupan
 ## Pembaruan alasan TKP — batch Set 06 item 009–016
 
 Delapan item tambahan mendapat 40 alasan spesifik A–E; total cakupan menjadi 241/450 dan sisa 209/450. Statistik 59 konflik di Set 01 tidak berubah, dan tidak ada skor dalam konflik yang diubah.
+
+
+## Pembaruan alasan TKP — batch Set 06 item 017–024
+
+Penambahan 8 item menghasilkan 40 alasan A–E baru. Cakupan kini 249/450 dan sisa 201/450. Statistik konflik 59 opsi pada Set 01 tidak berubah; tidak ada bobot yang diubah dalam batch ini.

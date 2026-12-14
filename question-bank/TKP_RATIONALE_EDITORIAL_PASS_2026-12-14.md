@@ -49,3 +49,11 @@
 - Cakupan meningkat dari 233 menjadi **241/450**; sisa **209/450**.
 - Tidak ada skor diubah. Status seluruh alasan tetap perlu review SME.
 - Perlu telaah khusus pada SET06-TKP-010 opsi E, SET06-TKP-013 opsi C, dan SET06-TKP-016 opsi A/D sebelum bobot dianggap final.
+
+
+## Batch Set 06 item 017–024 — Sosial Budaya dan TIK
+
+- Ditambahkan lima alasan spesifik untuk SET06-TKP-017–024 (40 alasan A–E).
+- Cakupan meningkat dari 241 menjadi **249/450**; sisa **201/450**.
+- Fokus: memulihkan kepercayaan warga, menanggapi penghinaan di grup kerja, membantu adaptasi rekan baru, inklusi keberagaman agama dan daerah, empati pada rekan dengan tanggung jawab pengasuhan, transparansi penilaian, dan aksesibilitas layanan digital bagi lansia.
+- Tidak ada skor diubah. Catatan kalibrasi terbuka: SET06-TKP-020 opsi C, SET06-TKP-021 opsi B, SET06-TKP-024 opsi C/D.
