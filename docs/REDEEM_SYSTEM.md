@@ -52,7 +52,7 @@ The existing `DB` and `SESSION_SECRET` bindings are also required. No KlikQRIS c
 4. Save the returned plaintext code and send it to the buyer through a marketplace-approved delivery channel. The plaintext is returned once only; D1 stores only its SHA-256 hash.
 5. The buyer signs in to Belajar SKD and sends the code to `POST /api/redeem`:
    ```json
-   { "code": "BSKD-XXXX-XXXX-XXXX" }
+   { "code": "BSKD-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX" }
    ```
 6. The buyer can inspect active access through `GET /api/entitlements`.
 
