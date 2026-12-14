@@ -288,3 +288,19 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET07-TKP-027 opsi A (skor 4):** memproses data pribadi yang masuk melalui DM sambil memperingatkan risiko tetap menggunakan kanal yang mungkin tidak disetujui; bobot ini perlu ditinjau terhadap kebijakan privasi instansi.
 - **SET07-TKP-031 opsi D (skor 4):** meminta instruksi tertulis dapat melindungi akuntabilitas, tetapi tidak boleh menggantikan keberatan terhadap instruksi yang jelas bertentangan dengan peraturan.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 033–040 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP Profesionalisme dan Anti Radikalisme dengan 40 alasan A–E spesifik.
+- Cakupan menjadi **310/450**; tersisa **140/450**.
+- Pembahasan anti-radikalisme menekankan pemeriksaan klaim, dialog damai, dan perlindungan remaja tanpa mempermalukan atau menstigma keluarga.
+- Skor tidak diubah; catatan kalibrasi terbuka.
+
+
+## Catatan kalibrasi terbuka — batch Set 07 item 033–040
+
+- **SET07-TKP-033 opsi A (skor 4):** menerima keputusan tanpa bertanya dapat menghormati kewenangan, tetapi belum mencari pemahaman; bandingkan skor 4 dengan opsi bertanya dan memperbaiki.
+- **SET07-TKP-037 opsi B (skor 2):** memberi tahu unit yang diaudit sebelum proses/otorisasi ketua tim berisiko mengganggu independensi; nilai perlu ditinjau terhadap bobot 2.
+- **SET07-TKP-039 opsi E (skor 4):** menasihati langsung remaja dapat efektif dalam relasi aman, tetapi tidak selalu setara dengan pendampingan wali; konteks hubungan dan keselamatan perlu diperjelas.
+- Tidak ada skor yang diubah.

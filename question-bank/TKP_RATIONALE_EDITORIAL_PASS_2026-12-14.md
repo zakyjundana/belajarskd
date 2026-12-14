@@ -113,3 +113,11 @@
 - Cakupan meningkat dari 294 menjadi **302/450**; sisa **148/450**.
 - Fokus: aksesibilitas situs layanan, tata arsip digital, data pribadi pada DM media sosial, rencana cadangan siaran langsung, verifikasi instruksi transfer, format berkas, instruksi atasan yang bertentangan dengan peraturan, serta penyeimbangan beban kerja tim.
 - Tidak ada skor diubah. Catatan kalibrasi terbuka pada SET07-TKP-025 B/D, SET07-TKP-027 A, dan SET07-TKP-031 D.
+
+
+## Batch Set 07 item 033–040 — Profesionalisme dan Anti Radikalisme
+
+- Ditambahkan 40 alasan A–E spesifik pada SET07-TKP-033–040.
+- Cakupan naik dari 302 menjadi **310/450**; sisa **140/450**.
+- Fokus: menerima umpan balik pimpinan, adaptasi budaya kerja, mewakili atasan dalam rapat, berbagi praktik baik, independensi audit, diskusi klaim Pancasila dan agama dengan rujukan kredibel, pendampingan remaja yang mengunggah konten pro-teror, dan koreksi konten yang menggeneralisasi pemeluk agama sebagai teroris.
+- Tidak ada skor diubah. Catatan kalibrasi terbuka pada SET07-TKP-033 A, SET07-TKP-037 B, SET07-TKP-039 E.

@@ -163,3 +163,8 @@ Delapan item mendapat 40 alasan A–E. Total menjadi 294/450, sisa 156/450. Tida
 ## Pembaruan alasan TKP — Set 07 item 025–032
 
 Delapan soal memperoleh 40 alasan spesifik A–E; cakupan 302/450 dan sisa 148/450. Register konflik skor Set 01 tidak diubah.
+
+
+## Pembaruan alasan TKP — Set 07 item 033–040
+
+Delapan item memperoleh 40 alasan. Total menjadi 310/450; sisa 140/450. Tidak ada peta skor diubah.
