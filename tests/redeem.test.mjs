@@ -41,6 +41,8 @@ class RedeemD1 {
     const db = this;
     let params = [];
     return {
+      get sql() { return sql; },
+      get params() { return params; },
       bind(...values) { params = values; return this; },
       async run() {
         if (sql.includes("DELETE FROM auth_sessions")) return { meta: { changes: 0 } };
