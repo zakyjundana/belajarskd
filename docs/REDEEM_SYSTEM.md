@@ -56,6 +56,24 @@ The existing `DB` and `SESSION_SECRET` bindings are also required. No KlikQRIS c
    ```
 6. The buyer can inspect active access through `GET /api/entitlements`.
 
+## Step 03 — Buyer activation page
+
+- Public page: `/redeem.html`.
+- Requires a signed-in, email-verified account before showing the activation form.
+- Sends the code to `POST /api/redeem`; does not store the code in browser storage.
+- Shows the purchase-based start and expiry timestamps returned by the server.
+- Displays the account's currently active entitlement through `GET /api/entitlements`.
+- The account page links to the activation page.
+
+## Step 04 — Admin fulfillment dashboard
+
+- Admin page: `/admin/redeem.html`. The URL is not an authorization boundary.
+- The page checks the signed-in account and verifies admin access through the protected list endpoint before showing controls.
+- Admins can issue a code from a confirmed order, choose the 30- or 90-day SKU, and enter the purchase date/time in WIB.
+- The plaintext code appears only in the immediate successful issuance response. The dashboard does not persist it in local storage or list history.
+- Admins can revoke unused codes and inspect the latest 50 issuance records. History shows only the last four characters as a hint, never the complete code.
+- Manual delivery remains the operator's responsibility through a marketplace-approved channel.
+
 ## API behavior
 
 ### `POST /api/admin/redeem/generate`
@@ -80,6 +98,10 @@ The existing `DB` and `SESSION_SECRET` bindings are also required. No KlikQRIS c
 - Requires a verified authenticated session, same-origin request, and admin allowlist membership.
 - Revokes only unused codes and records the action in `redeem_events`.
 - A redeemed code cannot be revoked through this endpoint because that would require an explicit entitlement-reversal/support workflow.
+
+### `GET /api/admin/redeem/list?limit=50`
+
+Returns the latest issuance records for an allowlisted admin. The limit is capped at 50. Plaintext codes and customer PII are not returned.
 
 ### `GET /api/entitlements`
 
@@ -109,4 +131,4 @@ npm run audit:questions
 npm run audit:tkp-scores
 ```
 
-The redeem-specific tests cover token format and hashing, purchase-based expiry, admin allowlisting, single-use redemption, and concurrent redemption attempts.
+The redeem-specific tests cover token format and hashing, purchase-based expiry, admin allowlisting, single-use redemption, and concurrent redemption attempts. Step 03 and Step 04 browser flows still require Preview end-to-end verification after applying the migration and configuring the admin allowlist.
