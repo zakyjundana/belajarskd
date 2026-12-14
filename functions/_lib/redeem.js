@@ -3,7 +3,7 @@ const TOKEN_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 export function normalizeRedeemToken(value) {
   if (typeof value !== "string") return null;
   const normalized = value.trim().toUpperCase();
-  return /^BSKD-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/.test(normalized)
+  return /^BSKD-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/.test(normalized)
     ? normalized
     : null;
 }
@@ -19,7 +19,7 @@ export async function hashRedeemToken(token) {
 }
 
 export function generateRedeemToken() {
-  const bytes = new Uint8Array(12);
+  const bytes = new Uint8Array(24);
   crypto.getRandomValues(bytes);
   const groups = [];
 
