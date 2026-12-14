@@ -536,11 +536,11 @@
   },
   "SKD26-SET01-TIU-035": {
     "option_explanations": {
-      "A": "Tepat. Bentuk bergerak satu posisi dalam siklus ● → ▲ → ■ pada setiap baris. Karena baris ketiga dimulai ■ lalu ●, sel terakhir adalah ▲.",
-      "B": "Opsi ini memakai simbol ■, sedangkan pola baris mengharuskan ▲. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ■ akan memutus siklus tersebut.",
-      "C": "Opsi ini memakai simbol ●, sedangkan pola baris mengharuskan ▲. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ● akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ○, sedangkan pola baris mengharuskan ▲. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ○ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol △, sedangkan pola baris mengharuskan ▲. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih △ akan memutus siklus tersebut."
+      "A": "Tepat: ▲ melengkapi pola karena setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+      "B": "Tidak tepat: ■ sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲.",
+      "C": "Tidak tepat: ● sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲.",
+      "D": "Tidak tepat: ○ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲.",
+      "E": "Tidak tepat: △ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲."
     }
   },
   "SKD26-SET02-TWK-001": {
@@ -1121,11 +1121,11 @@
   },
   "SKD26-SET02-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ←, sedangkan pola baris mengharuskan ↑. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ← akan memutus siklus tersebut.",
-      "B": "Tepat. Arah panah berputar 90° searah jarum jam saat bergerak ke kanan maupun ke bawah. Setelah ↓ lalu ←, arah berikutnya kembali ↑.",
-      "C": "Opsi ini memakai simbol ↗, sedangkan pola baris mengharuskan ↑. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ↗ akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ↓, sedangkan pola baris mengharuskan ↑. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ↓ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol →, sedangkan pola baris mengharuskan ↑. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih → akan memutus siklus tersebut."
+      "A": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑.",
+      "B": "Tepat: ↑ melengkapi pola karena arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
+      "C": "Tidak tepat: ↗ menunjuk arah yang salah (↗, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑.",
+      "D": "Tidak tepat: ↓ menunjuk arah yang salah (↓, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑.",
+      "E": "Tidak tepat: → menunjuk arah yang salah (→, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑."
     }
   },
   "SKD26-SET03-TWK-001": {
@@ -1706,11 +1706,11 @@
   },
   "SKD26-SET03-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ■■, sedangkan pola baris mengharuskan ■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ■■ akan memutus siklus tersebut.",
-      "B": "Tepat. Pada setiap baris, jumlah simbol bertambah satu dari kolom pertama ke kolom ketiga. Baris ketiga berisi satu, dua, lalu tiga persegi.",
-      "C": "Opsi ini memakai simbol ■■■■, sedangkan pola baris mengharuskan ■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ■■■■ akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ▲▲▲, sedangkan pola baris mengharuskan ■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ▲▲▲ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol ●●●, sedangkan pola baris mengharuskan ■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ●●● akan memutus siklus tersebut."
+      "A": "Tidak tepat: ■■ berisi 2 simbol, padahal yang dibutuhkan 3; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■.",
+      "B": "Tepat: ■■■ melengkapi pola karena jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk.",
+      "C": "Tidak tepat: ■■■■ berisi 4 simbol, padahal yang dibutuhkan 3; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■.",
+      "D": "Tidak tepat: ▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■.",
+      "E": "Tidak tepat: ●●● memakai bentuk/isian ●, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■."
     }
   },
   "SKD26-SET04-TWK-001": {
@@ -2291,11 +2291,11 @@
   },
   "SKD26-SET04-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ○, sedangkan pola baris mengharuskan △. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ○ akan memutus siklus tersebut.",
-      "B": "Opsi ini memakai simbol □, sedangkan pola baris mengharuskan △. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih □ akan memutus siklus tersebut.",
-      "C": "Tepat. Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △.",
-      "D": "Opsi ini memakai simbol ◇, sedangkan pola baris mengharuskan △. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ◇ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol ●, sedangkan pola baris mengharuskan △. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ● akan memutus siklus tersebut."
+      "A": "Tidak tepat: ○ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+      "B": "Tidak tepat: □ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+      "C": "Tepat: △ melengkapi pola karena setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+      "D": "Tidak tepat: ◇ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+      "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △."
     }
   },
   "SKD26-SET05-TWK-001": {
@@ -2876,11 +2876,11 @@
   },
   "SKD26-SET05-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ↙, sedangkan pola baris mengharuskan ↓. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ↙ akan memutus siklus tersebut.",
-      "B": "Tepat. Arah panah bertambah 45° searah jarum jam pada setiap langkah. Setelah → dan ↘, arah berikutnya adalah ↓.",
-      "C": "Opsi ini memakai simbol →, sedangkan pola baris mengharuskan ↓. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih → akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ↘, sedangkan pola baris mengharuskan ↓. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ↘ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol ←, sedangkan pola baris mengharuskan ↓. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ← akan memutus siklus tersebut."
+      "A": "Tidak tepat: ↙ menunjuk arah yang salah (↙, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓.",
+      "B": "Tepat: ↓ melengkapi pola karena arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
+      "C": "Tidak tepat: → menunjuk arah yang salah (→, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓.",
+      "D": "Tidak tepat: ↘ menunjuk arah yang salah (↘, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓.",
+      "E": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓."
     }
   },
   "SKD26-SET06-TWK-001": {
@@ -3461,11 +3461,11 @@
   },
   "SKD26-SET06-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ■, sedangkan pola baris mengharuskan ●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ■ akan memutus siklus tersebut.",
-      "B": "Tepat. Ketiga bentuk berputar dengan urutan yang sama pada setiap baris. Baris ketiga berisi ▲, ■, sehingga sel terakhir harus ●.",
-      "C": "Opsi ini memakai simbol ▲, sedangkan pola baris mengharuskan ●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ▲ akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ○, sedangkan pola baris mengharuskan ●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ○ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol △, sedangkan pola baris mengharuskan ●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih △ akan memutus siklus tersebut."
+      "A": "Tidak tepat: ■ sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●.",
+      "B": "Tepat: ● melengkapi pola karena setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya.",
+      "C": "Tidak tepat: ▲ sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●.",
+      "D": "Tidak tepat: ○ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●.",
+      "E": "Tidak tepat: △ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●."
     }
   },
   "SKD26-SET07-TWK-001": {
@@ -4046,11 +4046,11 @@
   },
   "SKD26-SET07-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ■■■■■, sedangkan pola baris mengharuskan ■■■■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ■■■■■ akan memutus siklus tersebut.",
-      "B": "Tepat. Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi.",
-      "C": "Opsi ini memakai simbol ■■■■■■■, sedangkan pola baris mengharuskan ■■■■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ■■■■■■■ akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ▲▲▲▲▲▲, sedangkan pola baris mengharuskan ■■■■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ▲▲▲▲▲▲ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol ●●●●●●, sedangkan pola baris mengharuskan ■■■■■■. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ●●●●●● akan memutus siklus tersebut."
+      "A": "Tidak tepat: ■■■■■ berisi 5 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
+      "B": "Tepat: ■■■■■■ melengkapi pola karena jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk.",
+      "C": "Tidak tepat: ■■■■■■■ berisi 7 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
+      "D": "Tidak tepat: ▲▲▲▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
+      "E": "Tidak tepat: ●●●●●● memakai bentuk/isian ●, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■."
     }
   },
   "SKD26-SET08-TWK-001": {
@@ -4631,11 +4631,11 @@
   },
   "SKD26-SET08-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ↙, sedangkan pola baris mengharuskan ↘. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ↙ akan memutus siklus tersebut.",
-      "B": "Tepat. Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘.",
-      "C": "Opsi ini memakai simbol ↓, sedangkan pola baris mengharuskan ↘. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ↓ akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ←, sedangkan pola baris mengharuskan ↘. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ← akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol ↗, sedangkan pola baris mengharuskan ↘. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ↗ akan memutus siklus tersebut."
+      "A": "Tidak tepat: ↙ menunjuk arah yang salah (↙, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
+      "B": "Tepat: ↘ melengkapi pola karena arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
+      "C": "Tidak tepat: ↓ menunjuk arah yang salah (↓, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
+      "D": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
+      "E": "Tidak tepat: ↗ menunjuk arah yang salah (↗, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘."
     }
   },
   "SKD26-SET09-TWK-001": {
@@ -5216,11 +5216,11 @@
   },
   "SKD26-SET09-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol △, sedangkan pola baris mengharuskan ○. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih △ akan memutus siklus tersebut.",
-      "B": "Opsi ini memakai simbol ◇, sedangkan pola baris mengharuskan ○. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ◇ akan memutus siklus tersebut.",
-      "C": "Tepat. Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○.",
-      "D": "Opsi ini memakai simbol □, sedangkan pola baris mengharuskan ○. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih □ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol ●, sedangkan pola baris mengharuskan ○. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ● akan memutus siklus tersebut."
+      "A": "Tidak tepat: △ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+      "B": "Tidak tepat: ◇ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+      "C": "Tepat: ○ melengkapi pola karena setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+      "D": "Tidak tepat: □ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+      "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○."
     }
   },
   "SKD26-SET10-TWK-001": {
@@ -5801,11 +5801,11 @@
   },
   "SKD26-SET10-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini memakai simbol ○○○○○, sedangkan pola baris mengharuskan ●●●●●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ○○○○○ akan memutus siklus tersebut.",
-      "B": "Tepat. Jumlah simbol meningkat satu pada setiap langkah dan isian berganti ●, ○ seperti pola papan; baris ketiga menjadi tiga ●, empat ○, lalu lima ●.",
-      "C": "Opsi ini memakai simbol ●●●●, sedangkan pola baris mengharuskan ●●●●●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ●●●● akan memutus siklus tersebut.",
-      "D": "Opsi ini memakai simbol ○○○○○○, sedangkan pola baris mengharuskan ●●●●●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ○○○○○○ akan memutus siklus tersebut.",
-      "E": "Opsi ini memakai simbol ▲▲▲▲▲, sedangkan pola baris mengharuskan ●●●●●. Siklus simbolnya adalah ● → ▲ → ■; setelah ■ lalu ●, simbol berikutnya harus ▲. Memilih ▲▲▲▲▲ akan memutus siklus tersebut."
+      "A": "Tidak tepat: ○○○○○ memakai bentuk/isian ○, padahal yang dibutuhkan ●; jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●.",
+      "B": "Tepat: ●●●●● melengkapi pola karena jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur.",
+      "C": "Tidak tepat: ●●●● berisi 4 simbol, padahal yang dibutuhkan 5; jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●.",
+      "D": "Tidak tepat: ○○○○○○ salah pada bentuk dan jumlah (6 ○, bukan 5 ●); jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●.",
+      "E": "Tidak tepat: ▲▲▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ●; jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●."
     }
   }
 };

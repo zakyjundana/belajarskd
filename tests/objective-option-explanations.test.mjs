@@ -70,7 +70,12 @@ test("TIU option notes distinguish syllogism errors and avoid unit duplication",
   assert.doesNotMatch(JSON.stringify(workRate.option_explanations), /hari hari/);
 
   const matrix = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-035");
-  assert.match(matrix.option_explanations.B, /siklus simbolnya adalah/i);
+  // Matrix notes now come from the canonical source and name each item's own rule
+  // (the old shared "siklus ● → ▲ → ■" template was attached to unrelated matrices too).
+  assert.match(matrix.option_explanations.B, /bergeser satu posisi/);
+  assert.match(matrix.option_explanations.B, /sel kosong harus ▲/);
+  const rotation = bank.questions.find((q) => q.id === "SKD26-SET02-TIU-035");
+  assert.doesNotMatch(JSON.stringify(rotation.option_explanations), /siklus simbolnya/i);
 });
 
 test("a negative universal conclusion rejects positive claims about the same relation", () => {

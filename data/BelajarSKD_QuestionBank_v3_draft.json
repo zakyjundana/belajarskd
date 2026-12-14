@@ -2998,15 +2998,15 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ○  ◐\n○  ◐  ●\n◐  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Lengkapi pola matriks:\n●  ▲  ■\n▲  ■  ●\n■  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "○"
+              "text": "▲"
             },
             {
               "key": "B",
-              "text": "◐"
+              "text": "■"
             },
             {
               "key": "C",
@@ -3014,26 +3014,26 @@
             },
             {
               "key": "D",
-              "text": "◑"
+              "text": "○"
             },
             {
               "key": "E",
-              "text": "◒"
+              "text": "△"
             }
           ],
           "answer": "A",
-          "explanation": "Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○.",
+          "explanation": "Bentuk bergerak satu posisi dalam siklus ● → ▲ → ■ pada setiap baris. Karena baris ketiga dimulai ■ lalu ●, sel terakhir adalah ▲.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: simbol ○ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○.",
-            "B": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "C": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "D": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "E": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○."
+            "A": "Tepat: ▲ melengkapi pola karena setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+            "B": "Tidak tepat: ■ sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲.",
+            "C": "Tidak tepat: ● sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲.",
+            "D": "Tidak tepat: ○ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲.",
+            "E": "Tidak tepat: △ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ▲."
           }
         },
         {
@@ -8059,42 +8059,42 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n○  ◐  ●\n◐  ●  ○\n●  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Lengkapi pola matriks:\n↑  →  ↓\n→  ↓  ←\n↓  ←  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "◐"
+              "text": "←"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "↑"
             },
             {
               "key": "C",
-              "text": "◒"
+              "text": "↗"
             },
             {
               "key": "D",
-              "text": "○"
+              "text": "↓"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "→"
             }
           ],
-          "answer": "A",
-          "explanation": "Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐.",
+          "answer": "B",
+          "explanation": "Arah panah berputar 90° searah jarum jam saat bergerak ke kanan maupun ke bawah. Setelah ↓ lalu ←, arah berikutnya kembali ↑.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: simbol ◐ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐.",
-            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
-            "C": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
-            "D": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
-            "E": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐."
+            "A": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑.",
+            "B": "Tepat: ↑ melengkapi pola karena arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
+            "C": "Tidak tepat: ↗ menunjuk arah yang salah (↗, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑.",
+            "D": "Tidak tepat: ↓ menunjuk arah yang salah (↓, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑.",
+            "E": "Tidak tepat: → menunjuk arah yang salah (→, bukan ↑); arah panah berputar 90° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↑."
           }
         },
         {
@@ -13165,42 +13165,42 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n◐  ●  ○\n●  ○  ◐\n○  ◐  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Lengkapi pola matriks:\n●  ●●  ●●●\n▲  ▲▲  ▲▲▲\n■  ■■  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "◐"
+              "text": "■■"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "■■■"
             },
             {
               "key": "C",
-              "text": "◒"
+              "text": "■■■■"
             },
             {
               "key": "D",
-              "text": "○"
+              "text": "▲▲▲"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "●●●"
             }
           ],
-          "answer": "E",
-          "explanation": "Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●.",
+          "answer": "B",
+          "explanation": "Pada setiap baris, jumlah simbol bertambah satu dari kolom pertama ke kolom ketiga. Baris ketiga berisi satu, dua, lalu tiga persegi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
-            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
-            "C": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
-            "D": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
-            "E": "Tepat: simbol ● melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●."
+            "A": "Tidak tepat: ■■ berisi 2 simbol, padahal yang dibutuhkan 3; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■.",
+            "B": "Tepat: ■■■ melengkapi pola karena jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk.",
+            "C": "Tidak tepat: ■■■■ berisi 4 simbol, padahal yang dibutuhkan 3; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■.",
+            "D": "Tidak tepat: ▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■.",
+            "E": "Tidak tepat: ●●● memakai bentuk/isian ●, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 dari kiri ke kanan pada setiap baris, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■."
           }
         },
         {
@@ -18271,42 +18271,42 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ◐  ○\n◐  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Lengkapi pola matriks:\n○  △  □\n△  □  ○\n□  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "◐"
-            },
-            {
-              "key": "B",
               "text": "○"
             },
             {
+              "key": "B",
+              "text": "□"
+            },
+            {
               "key": "C",
-              "text": "◑"
+              "text": "△"
             },
             {
               "key": "D",
-              "text": "◒"
+              "text": "◇"
             },
             {
               "key": "E",
               "text": "●"
             }
           ],
-          "answer": "A",
-          "explanation": "Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐.",
+          "answer": "C",
+          "explanation": "Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: simbol ◐ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐.",
-            "B": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
-            "C": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
-            "D": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐.",
-            "E": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐. Simbol yang melengkapi matriks adalah ◐."
+            "A": "Tidak tepat: ○ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+            "B": "Tidak tepat: □ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+            "C": "Tepat: △ melengkapi pola karena setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+            "D": "Tidak tepat: ◇ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+            "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △."
           }
         },
         {
@@ -23376,43 +23376,43 @@
           "section": "TIU",
           "number": 35,
           "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n○  ●  ◐\n●  ◐  ○\n◐  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "difficulty": "Sulit",
+          "question": "Lengkapi pola matriks:\n↑  ↗  →\n↗  →  ↘\n→  ↘  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "◑"
+              "text": "↙"
             },
             {
               "key": "B",
-              "text": "○"
+              "text": "↓"
             },
             {
               "key": "C",
-              "text": "●"
+              "text": "→"
             },
             {
               "key": "D",
-              "text": "◒"
+              "text": "↘"
             },
             {
               "key": "E",
-              "text": "◐"
+              "text": "←"
             }
           ],
-          "answer": "C",
-          "explanation": "Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●.",
+          "answer": "B",
+          "explanation": "Arah panah bertambah 45° searah jarum jam pada setiap langkah. Setelah → dan ↘, arah berikutnya adalah ↓.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
-            "B": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
-            "C": "Tepat: simbol ● melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●.",
-            "D": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●.",
-            "E": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●. Simbol yang melengkapi matriks adalah ●."
+            "A": "Tidak tepat: ↙ menunjuk arah yang salah (↙, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓.",
+            "B": "Tepat: ↓ melengkapi pola karena arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
+            "C": "Tidak tepat: → menunjuk arah yang salah (→, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓.",
+            "D": "Tidak tepat: ↘ menunjuk arah yang salah (↘, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓.",
+            "E": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↓); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↓."
           }
         },
         {
@@ -28482,43 +28482,43 @@
           "section": "TIU",
           "number": 35,
           "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n◐  ○  ●\n○  ●  ◐\n●  ◐  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "difficulty": "Sulit",
+          "question": "Lengkapi pola matriks:\n●  ▲  ■\n■  ●  ▲\n▲  ■  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "●"
+              "text": "■"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "●"
             },
             {
               "key": "C",
-              "text": "◒"
+              "text": "▲"
             },
             {
               "key": "D",
-              "text": "◐"
+              "text": "○"
             },
             {
               "key": "E",
-              "text": "○"
+              "text": "△"
             }
           ],
-          "answer": "E",
-          "explanation": "Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○.",
+          "answer": "B",
+          "explanation": "Ketiga bentuk berputar dengan urutan yang sama pada setiap baris. Baris ketiga berisi ▲, ■, sehingga sel terakhir harus ●.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "C": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "D": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "E": "Tepat: simbol ○ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○."
+            "A": "Tidak tepat: ■ sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●.",
+            "B": "Tepat: ● melengkapi pola karena setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya.",
+            "C": "Tidak tepat: ▲ sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●.",
+            "D": "Tidak tepat: ○ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●.",
+            "E": "Tidak tepat: △ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●."
           }
         },
         {
@@ -33588,43 +33588,43 @@
           "section": "TIU",
           "number": 35,
           "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ◑  ○\n◑  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "difficulty": "Sulit",
+          "question": "Lengkapi pola matriks:\n●●  ●●●  ●●●●\n▲▲▲  ▲▲▲▲  ▲▲▲▲▲\n■■■■  ■■■■■  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "○"
+              "text": "■■■■■"
             },
             {
               "key": "B",
-              "text": "◒"
+              "text": "■■■■■■"
             },
             {
               "key": "C",
-              "text": "◑"
+              "text": "■■■■■■■"
             },
             {
               "key": "D",
-              "text": "◐"
+              "text": "▲▲▲▲▲▲"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "●●●●●●"
             }
           ],
-          "answer": "C",
-          "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ◑.",
+          "answer": "B",
+          "explanation": "Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◑, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◑. Simbol yang melengkapi matriks adalah ◑.",
-            "B": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◑, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◑. Simbol yang melengkapi matriks adalah ◑.",
-            "C": "Tepat: simbol ◑ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◑, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◑.",
-            "D": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◑, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◑. Simbol yang melengkapi matriks adalah ◑.",
-            "E": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◑, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◑. Simbol yang melengkapi matriks adalah ◑."
+            "A": "Tidak tepat: ■■■■■ berisi 5 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
+            "B": "Tepat: ■■■■■■ melengkapi pola karena jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk.",
+            "C": "Tidak tepat: ■■■■■■■ berisi 7 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
+            "D": "Tidak tepat: ▲▲▲▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
+            "E": "Tidak tepat: ●●●●●● memakai bentuk/isian ●, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■."
           }
         },
         {
@@ -38694,43 +38694,43 @@
           "section": "TIU",
           "number": 35,
           "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n○  ◒  ●\n◒  ●  ○\n●  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "difficulty": "Sulit",
+          "question": "Lengkapi pola matriks:\n↖  ↑  ↗\n↑  ↗  →\n↗  →  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "◐"
+              "text": "↙"
             },
             {
               "key": "B",
-              "text": "○"
+              "text": "↘"
             },
             {
               "key": "C",
-              "text": "◒"
+              "text": "↓"
             },
             {
               "key": "D",
-              "text": "◑"
+              "text": "←"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "↗"
             }
           ],
-          "answer": "C",
-          "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ◒.",
+          "answer": "B",
+          "explanation": "Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◒, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒.",
-            "B": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◒, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒.",
-            "C": "Tepat: simbol ◒ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◒, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◒.",
-            "D": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◒, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒.",
-            "E": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ○, ◒, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒."
+            "A": "Tidak tepat: ↙ menunjuk arah yang salah (↙, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
+            "B": "Tepat: ↘ melengkapi pola karena arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
+            "C": "Tidak tepat: ↓ menunjuk arah yang salah (↓, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
+            "D": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
+            "E": "Tidak tepat: ↗ menunjuk arah yang salah (↗, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘."
           }
         },
         {
@@ -43800,16 +43800,16 @@
           "section": "TIU",
           "number": 35,
           "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n◑  ○  ●\n○  ●  ◑\n●  ◑  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "difficulty": "Sulit",
+          "question": "Lengkapi pola matriks:\n◇  ○  △\n○  △  ◇\n△  ◇  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "◒"
+              "text": "△"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "◇"
             },
             {
               "key": "C",
@@ -43817,7 +43817,7 @@
             },
             {
               "key": "D",
-              "text": "◐"
+              "text": "□"
             },
             {
               "key": "E",
@@ -43825,18 +43825,18 @@
             }
           ],
           "answer": "C",
-          "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ○.",
+          "explanation": "Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: simbol ◒ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◑, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◑, kolom ketiga sudah memuat ● dan ◑, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "B": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◑, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◑, kolom ketiga sudah memuat ● dan ◑, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "C": "Tepat: simbol ○ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ◑, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◑, kolom ketiga sudah memuat ● dan ◑, sehingga sel kosong adalah ○.",
-            "D": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◑, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◑, kolom ketiga sudah memuat ● dan ◑, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○.",
-            "E": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ◑, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◑, kolom ketiga sudah memuat ● dan ◑, sehingga sel kosong adalah ○. Simbol yang melengkapi matriks adalah ○."
+            "A": "Tidak tepat: △ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+            "B": "Tidak tepat: ◇ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+            "C": "Tepat: ○ melengkapi pola karena setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+            "D": "Tidak tepat: □ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+            "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○."
           }
         },
         {
@@ -48906,43 +48906,43 @@
           "section": "TIU",
           "number": 35,
           "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ◒  ○\n◒  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "difficulty": "Sulit",
+          "question": "Lengkapi pola matriks:\n●  ○○  ●●●\n○○  ●●●  ○○○○\n●●●  ○○○○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
           "options": [
             {
               "key": "A",
-              "text": "●"
+              "text": "○○○○○"
             },
             {
               "key": "B",
-              "text": "○"
+              "text": "●●●●●"
             },
             {
               "key": "C",
-              "text": "◑"
+              "text": "●●●●"
             },
             {
               "key": "D",
-              "text": "◒"
+              "text": "○○○○○○"
             },
             {
               "key": "E",
-              "text": "◐"
+              "text": "▲▲▲▲▲"
             }
           ],
-          "answer": "D",
-          "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ◒.",
+          "answer": "B",
+          "explanation": "Jumlah simbol meningkat satu pada setiap langkah dan isian berganti ●, ○ seperti pola papan; baris ketiga menjadi tiga ●, empat ○, lalu lima ●.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
+          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: simbol ● tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◒, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒.",
-            "B": "Tidak tepat: simbol ○ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◒, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒.",
-            "C": "Tidak tepat: simbol ◑ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◒, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒.",
-            "D": "Tepat: simbol ◒ melengkapi hubungan pola pada baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◒, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◒.",
-            "E": "Tidak tepat: simbol ◐ tidak memenuhi hubungan pola baris dan kolom. Setiap baris dan setiap kolom memuat ●, ◒, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◒. Simbol yang melengkapi matriks adalah ◒."
+            "A": "Tidak tepat: ○○○○○ memakai bentuk/isian ○, padahal yang dibutuhkan ●; jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●.",
+            "B": "Tepat: ●●●●● melengkapi pola karena jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur.",
+            "C": "Tidak tepat: ●●●● berisi 4 simbol, padahal yang dibutuhkan 5; jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●.",
+            "D": "Tidak tepat: ○○○○○○ salah pada bentuk dan jumlah (6 ○, bukan 5 ●); jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●.",
+            "E": "Tidak tepat: ▲▲▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ●; jumlah simbol bertambah 1 pada setiap langkah dan isian berganti ●/○ seperti papan catur, sehingga sel kosong harus ●●●●●."
           }
         },
         {

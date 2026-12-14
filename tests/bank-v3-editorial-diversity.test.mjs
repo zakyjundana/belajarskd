@@ -67,45 +67,49 @@ test("revised percentage questions have correct recalculated answer keys", async
   }
 });
 
-test("all ten canonical figural matrices are distinct, valid, single-solution and mirrored in the runtime bank", async () => {
+test("canonical, Batch 02 and runtime figural matrices are one source with matching keys and A-E notes", async () => {
   const source = await readJson("data/BelajarSKD_QuestionBank_v3_draft.json");
   const bank = await readJson("data/bank.json");
+  const batch = await loadBatch02();
+  const context = { window: { SKD_BATCH_02: batch } };
+  vm.runInNewContext(await readText("question-bank/batch-02-objective-option-explanations.js"), context);
   const sourceMatrices = source.sets.flatMap((set) => set.questions)
     .filter((q) => q.section === "TIU" && q.topic === "Figural – Matriks simbol");
   const compactById = new Map(bank.items.map((item) => [item.id, item]));
+  const batchById = new Map(batch.questions.map((q) => [q.id, q]));
+  // Independently solved: cyclic rows, 90°/45° arrow rotation, growing counts, count + checkerboard fill.
+  const expected = {
+    "SKD26-SET01-TIU-035": "▲", "SKD26-SET02-TIU-035": "↑", "SKD26-SET03-TIU-035": "■■■",
+    "SKD26-SET04-TIU-035": "△", "SKD26-SET05-TIU-035": "↓", "SKD26-SET06-TIU-035": "●",
+    "SKD26-SET07-TIU-035": "■■■■■■", "SKD26-SET08-TIU-035": "↘", "SKD26-SET09-TIU-035": "○",
+    "SKD26-SET10-TIU-035": "●●●●●"
+  };
 
   assert.equal(sourceMatrices.length, 10);
   assert.equal(new Set(sourceMatrices.map((q) => q.question)).size, 10, "matrix grids must not repeat");
+  assert.equal(new Set(sourceMatrices.map((q) => q.explanation)).size, 10, "each matrix needs its own rationale");
 
   for (const question of sourceMatrices) {
-    const rows = question.question.split("\n").slice(1, 4)
-      .map((line) => line.trim().split(/\s+/));
-    assert.equal(rows.length, 3, question.id);
-    assert.ok(rows.every((row) => row.length === 3), question.id);
-    assert.equal(new Set(rows[0]).size, 3, question.id);
-    assert.equal(new Set(rows[1]).size, 3, question.id);
-    assert.equal(new Set(rows[2].filter((symbol) => symbol !== "?")).size, 2, question.id);
+    const keyed = question.options.find((option) => option.key === question.answer)?.text;
+    assert.equal(keyed, expected[question.id], question.id);
+    assert.equal(question.options.filter((option) => option.text === keyed).length, 1, question.id);
 
-    // The second and third rows each shift the first row one position to the left.
-    assert.deepEqual(rows[1], [rows[0][1], rows[0][2], rows[0][0]], question.id);
-    assert.equal(rows[2][0], rows[0][2], question.id);
-    assert.equal(rows[2][1], rows[0][0], question.id);
-    assert.equal(rows[2][2], "?", question.id);
+    const rows = question.question.split("\n").slice(1, 4).map((line) => line.trim().split(/\s+/));
+    const batchItem = batchById.get(question.id);
+    assert.ok(batchItem, question.id);
+    const batchRows = [...batchItem.q.matchAll(/<tr>(.*?)<\/tr>/g)]
+      .map((row) => [...row[1].matchAll(/<td>(.*?)<\/td>/g)].map((cell) => cell[1]));
+    assert.equal(JSON.stringify(batchRows), JSON.stringify(rows), question.id + " grid");
+    assert.equal(JSON.stringify(Array.from(batchItem.o)), JSON.stringify(question.options.map((o) => o.text)), question.id);
+    assert.equal(batchItem.a, "ABCDE".indexOf(question.answer), question.id);
+    assert.equal(batchItem.p, question.explanation, question.id);
+    assert.equal(JSON.stringify(batchItem.option_explanations), JSON.stringify(question.option_explanations), question.id + " fallback notes");
 
-    // Exactly one symbol is absent from both the last row and the last column.
-    const used = new Set([rows[2][0], rows[2][1], rows[0][2], rows[1][2]]);
-    const candidates = rows[0].filter((symbol) => !used.has(symbol));
-    assert.deepEqual(candidates, [rows[0][1]], question.id);
-    const correctOption = question.options.find((option) => option.key === question.answer)?.text;
-    assert.equal(correctOption, candidates[0], question.id);
-    assert.equal(question.options.filter((option) => option.text === candidates[0]).length, 1, question.id);
-
-    // A-E notes must describe the final grid and key.
     const notes = question.option_explanations;
-    assert.ok(notes, question.id);
-    assert.ok(notes[question.answer].startsWith("Tepat: simbol " + candidates[0]), question.id);
+    assert.ok(notes[question.answer].startsWith("Tepat: " + keyed), question.id);
     for (const option of question.options) {
-      assert.ok(notes[option.key].includes("simbol " + option.text), question.id + " " + option.key);
+      assert.ok(notes[option.key].includes(option.text), question.id + " " + option.key);
+      if (option.key !== question.answer) assert.ok(notes[option.key].startsWith("Tidak tepat"), question.id);
     }
 
     const item = compactById.get(question.id);

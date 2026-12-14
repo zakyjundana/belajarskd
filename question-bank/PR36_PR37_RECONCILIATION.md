@@ -22,7 +22,7 @@ Tidak ada butir hanya-#36 yang tidak tersentuh #37. Ada 44 rekaman yang diubah o
 |---|---|---|
 | 22 rumusan ulang stem TWK | SET03-TWK-007; SET04-TWK-008/009/010/011; SET05-TWK-007/008/009/011; SET06-TWK-007/008/011; SET07-TWK-007/008/011; SET08-TWK-007/008/011; SET09-TWK-007/011; SET10-TWK-007/011 | Opsi, kunci, dan catatan A–E #37 tetap; semuanya diperiksa masih cocok dengan stem baru. |
 | 3 soal persentase TIU | SET04-TIU-004 (15% × 420 = 63), SET08-TIU-008 (35% × 520 = 182), SET10-TIU-004 (15% × 440 = 66) | Stem, opsi, kunci, dan pembahasan dari #36; catatan A–E ditulis ulang untuk angka baru. |
-| 4 matriks figural | SET07/08/09/10-TIU-035 | Pola dari #36; kesepuluh matriks diverifikasi ulang (lihat di bawah); catatan A–E dibangun ulang dari grid akhir. |
+| 4 matriks figural | SET07/08/09/10-TIU-035 | Sempat dipindahkan dari #36, lalu **digantikan** oleh keputusan akhir matriks (lihat bagian Matriks figural). |
 | Pembahasan TWK | SET01-TWK-027 (opsi C + pembahasan), SET02-TWK-002, SET03-TWK-016, SET06-TWK-020 | Catatan A–E opsi C SET01-TWK-027 diselaraskan dengan rumusan uji konsekuensi. |
 | Pemetaan topik TKP (#35) | 67 soal Anti Radikalisme | `tools/convert_bank.py` kembali mencocokkan `radikalisme` dengan batas kata; semua 67 masuk `rad`, soal fasilitas tetap `pro`. |
 
@@ -41,13 +41,21 @@ Catatan penting:
 - **SET04-TWK-011:** stem #36 hanya meminta kalimat "tanpa pleonasme". Opsi A dan C tidak berpleonasme tetapi tidak bersubjek, sehingga stem itu bisa memunculkan dua jawaban. Stem diubah menjadi "efektif: bersubjek jelas, ringkas, dan tanpa pleonasme".
 - **SET08-TWK-008:** tanda titik di akhir pertanyaan diganti tanda tanya.
 
-## Matriks figural
+## Matriks figural — keputusan akhir (14 Des 2026)
 
-Kesepuluh matriks kanonis berbeda satu sama lain. Pengecekan independen terhadap baris dan kolom menghasilkan tepat satu simbol yang memenuhi syarat, dan simbol itu sama dengan kunci serta muncul tepat sekali di opsi.
+Sumber kanonis untuk kesepuluh `SKD26-SETxx-TIU-035` kini adalah **sepuluh matriks Batch 02 dari #37**. Matriks hasil #36 tidak dipakai lagi.
 
-`batch-02.js` **tidak** disamakan dengan matriks kanonis. #37 sengaja memakai sepuluh matriks dengan pola penalaran berbeda sebagai pool editorial terpisah, yang dijaga oleh `tests/question-bank-domain-audit.test.mjs`. Saat runtime, `data/bank.json` mengganti butir Batch 02 berdasarkan ID, sehingga yang tampil adalah matriks kanonis.
+Alasannya, semua matriks #36 memakai satu aturan yang sama (baris bergeser). Sepuluh matriks #37 memuat beberapa jenis penalaran:
+- siklus baris (SET01, 04, 06, 09);
+- rotasi panah 90° atau 45° (SET02, 05, 08);
+- jumlah simbol bertambah (SET03, 07);
+- jumlah bertambah ditambah isian berselang-seling (SET10).
 
-**Keputusan untuk pemilik produk:** apakah matriks #37 yang lebih beragam perlu dipromosikan ke sumber kanonis.
+Setiap matriks dipecahkan ulang oleh skrip dengan aturan eksplisit sebelum ditulis. Hasilnya: tepat satu opsi sesuai, dan opsi itu sama dengan kunci.
+
+Sumber kanonis, `batch-02.js`, catatan A–E cadangan di `batch-02-objective-option-explanations.js`, dan `data/bank.json` kini identik untuk grid, opsi, kunci, pembahasan, dan catatan A–E. Kesamaan ini dijaga oleh `tests/bank-v3-editorial-diversity.test.mjs`.
+
+Catatan A–E cadangan lama untuk matriks memakai satu templat ("siklus ● → ▲ → ■") yang juga ditempel pada matriks yang tidak relevan. Templat itu sudah diganti dengan catatan per butir yang menyebut kesalahan spesifik tiap opsi: arah, jumlah, bentuk, atau simbol yang sudah muncul.
 
 ## Tes yang dipindahkan dan disesuaikan
 
@@ -82,7 +90,7 @@ Konflik di `blog/index.html` diselesaikan dengan aturan berikut:
    - Akibatnya impor batal, dan situs diam-diam memakai pool Batch 02 lama: tanpa catatan A–E kanonis dan tanpa pool `rad` dari bank.
    - Perbaikan dan tes regresi ada di `tests/bank-v3-import-notes.test.mjs`.
    - `main` tidak terdampak.
-2. **Paket pilot 110 soal tidak dapat dibentuk setelah bank termuat (belum diperbaiki — perlu keputusan).**
+2. **Paket pilot 110 soal tidak dapat dibentuk setelah bank termuat** — *sudah diperbaiki*: pilot kini memakai paket tetap per set kanonis (lihat `audits/PSYCHOMETRIC_PILOT_PROTOCOL.md`). Uraian masalah awal:
    - Komposisi tryout meminta 5 butir `hit` dan 2 butir `fan`. Bank kanonis tidak memiliki butir ber-ID untuk kedua kategori itu, karena converter memetakannya ke `cer`/`ana`/`fse`/`fma`.
    - Akibatnya tombol pilot menampilkan peringatan "Bank dengan ID tetap belum cukup…".
    - Di head #37 sebelumnya tombol ini tampak berfungsi hanya karena bank v3 gagal dimuat.
@@ -90,3 +98,4 @@ Konflik di `blog/index.html` diselesaikan dengan aturan berikut:
      - Komposisi khusus pilot yang hanya memakai kategori ber-ID.
      - Memetakan butir kanonis tertentu ke `hit`/`fan`.
    - Ini keputusan desain psikometri, jadi tidak diubah di sini.
+3. **Halaman hasil tryout crash** (`L.map` dipanggil pada string) — *sudah diperbaiki*. Bug yang sama ada di `main` sejak `f691ab3`, sehingga perlu hotfix terpisah. E2E menyelesaikan 110 soal (98 dijawab, 12 kosong); skor per subtes yang tampil sama dengan hitungan independen dari `data/bank.json`, baik untuk tryout biasa maupun pilot.
