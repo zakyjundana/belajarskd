@@ -64,10 +64,10 @@ Penjelasan tetap first-pass editorial. Reviewer manusia perlu memastikan:
 
 Sumber kanonis memuat 450 TKP, masing-masing dengan skor 1–5 pada lima opsi:
 - 450/450 array skor eksplisit dan terpetakan ke opsi yang benar.
-- 225/450 item memiliki lima alasan skor eksplisit dalam teks sumber.
-- 225/450 item masih hanya mempunyai pembahasan umum; alasan skor per opsi belum tersedia.
+- 233/450 item memiliki lima alasan skor eksplisit dalam teks sumber.
+- 217/450 item masih hanya mempunyai pembahasan umum; alasan skor per opsi belum tersedia.
 
-Konverter tidak mengarang 417 set alasan. Ini tetap menjadi release blocker sampai lima alasan perilaku yang sesuai dengan konteks dan skor dikurasi untuk seluruh item.
+Konverter tidak mengarang alasan; field yang belum tersedia tetap ditandai. Ini tetap menjadi release blocker sampai lima alasan perilaku yang sesuai dengan konteks dan skor dikurasi untuk seluruh item.
 
 ## 5. Temuan konflik skor dengan bank alternatif
 
@@ -86,7 +86,7 @@ Belum ada reviewer independen yang mengembalikan penilaian. Kalibrasi tim, sidec
 ## 7. Release gates
 
 1. Review manusia atas seluruh 650 alasan opsi objektif, termasuk 70 deret/figural.
-2. Lengkapi dan telaah lima alasan skor untuk 225 TKP yang belum memilikinya.
+2. Lengkapi dan telaah lima alasan skor untuk 217 TKP yang belum memilikinya.
 3. Rekonsiliasi seluruh konflik skor dengan reviewer independen dan catat alasan revisi.
 4. Selesaikan blind review 450 TKP oleh reviewer kompeten; idealnya sedikitnya dua orang yang bekerja terpisah.
 5. Jalankan E2E Preview untuk bank tetap, generator dinamis, pengacakan opsi, penjelasan, skor, login, penyimpanan, dan ekspor.
@@ -158,3 +158,11 @@ Set 05 item 016–030 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 ## Pembaruan batch 13 — 14 Desember 2026
 
 Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/450**; **225/450** masih perlu dilengkapi. Catatan kebebasan berpendapat, proses pendaftaran ormas, reintegrasi, dan respons insiden ditambahkan.
+
+
+## Pembaruan batch Set 06 — 14 Desember 2026
+
+- Set 06 item 001–008 kini memiliki lima alasan skor spesifik berdasarkan tindakan dan konteks: **8 item / 40 alasan A–E**.
+- Cakupan kanonis meningkat dari 225 menjadi **233/450**; sisa **217/450** belum memiliki lima alasan spesifik.
+- Skor sumber dipertahankan. Alasan baru berstatus draf editorial dan memerlukan telaah manusia serta review independen.
+- Catatan kalibrasi: SET06-TKP-002 opsi B, SET06-TKP-003 opsi A, serta SET06-TKP-006 opsi B/C/D perlu dikaji ulang sebelum rubrik disahkan.

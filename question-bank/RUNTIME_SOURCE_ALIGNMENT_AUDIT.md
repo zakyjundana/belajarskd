@@ -52,8 +52,8 @@ Generator dinamis tetap disediakan untuk kategori yang relevan. Dengan demikian,
 Sumber kanonis mempunyai 450 item TKP. Konverter sekarang:
 - menyimpan array skor eksplisit untuk **450/450**;
 - menyelaraskan array dengan urutan opsi yang ditampilkan;
-- memindahkan alasan skor hanya pada item yang memiliki lima alasan dengan label dan skor sumber yang cocok, yaitu **33/450**;
-- tidak membuat alasan sintetis untuk **417/450** item yang belum memiliki uraian skor per opsi.
+- memindahkan alasan skor hanya pada item yang memiliki lima alasan dengan label dan skor sumber yang cocok, yaitu **233/450**;
+- tidak membuat alasan sintetis untuk **217/450** item yang belum memiliki uraian skor per opsi.
 
 ### Perbandingan diagnostik dengan bank alternatif
 
@@ -130,3 +130,11 @@ Run GitHub Actions #271 pada branch QA:
 
 Peta skor TKP juga diperiksa per kelompok suffix: dari 45 keluarga dengan 10 variasi, 31 keluarga mempunyai 10 peta skor berbeda, 13 keluarga mempunyai 9, dan 1 keluarga mempunyai 8. Artinya, alasan tidak dapat dipindahkan hanya berdasarkan suffix/archetype. Setiap variasi perlu diperiksa menurut stem dan opsi yang sebenarnya.
 
+
+
+## Pembaruan penjelasan TKP — 14 Desember 2026
+
+- Sumber kanonis dan runtime sekarang memuat **233/450** item TKP dengan lima alasan spesifik A–E.
+- Set 01–05 lengkap (225 item); Set 06 item 001–008 ditambahkan pada batch ini. Sisa **217 item** berada pada Set 06 item 009–045 serta seluruh Set 07–10.
+- Delapan item baru sudah dipetakan ke `data/bank.json` berdasarkan urutan skor opsi yang ditampilkan, sehingga mapping alasan tetap sesuai ketika opsi diacak.
+- Tidak ada skor diubah. Automated tests hanya mengukur kelengkapan dan pemetaan, bukan mengesahkan substansi.

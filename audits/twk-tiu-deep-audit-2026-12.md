@@ -76,3 +76,12 @@ Tidak ada kunci yang diubah pada butir-butir yang disentuh. Lima belas butir dip
 - Data compact website: 1.030 soal; 70 soal deret/figural dilewati converter sesuai desain jalur generator.
 - `data/bank.json` sudah diregenerasi dari sumber setelah koreksi TWK agar importer website menerima redaksi dan pembahasan terbaru.
 - Status tetap `draft_requires_SME_review`. Audit ini bukan pengganti review akhir oleh ahli hukum tata negara/administrasi/antikorupsi, ahli materi TWK, dan reviewer psikometri. Sebelum rilis luas, reviewer tetap perlu memastikan tiap opsi tidak ambigu, seluruh pengecualian dan perubahan peraturan sudah tertangani, serta kualitas tingkat kesulitan sesuai kisi-kisi resmi.
+
+
+## Status pemeriksaan penjelasan — 14 Desember 2026
+
+- Penjelasan opsi A–E tersedia untuk seluruh 650 item objektif (TWK 300, TIU 350), tetapi masih membutuhkan editorial review per item atas kecocokan jawaban benar, logika distraktor, fakta/hukum, hitungan, dan ambiguitas.
+- Audit terdahulu mencatat 350 TIU ditelaah, termasuk 190 item numerik yang dihitung ulang tanpa selisih kunci pada saat itu. Temuan ini adalah hasil audit sebelumnya, bukan bukti bahwa seluruh redaksi pembahasan terbaru telah melewati review manusia final.
+- Urutan kerja editorial berikutnya: TWK (dasar hukum dan ketepatan klaim), TIU numerik (hitung ulang independen), TIU verbal/analitis/figural (premis dan pola), lalu uji satu-kunci dan kualitas setiap distraktor.
+- Jangan mengubah kunci hanya untuk membuat penjelasan lebih sederhana. Catat ID, klaim bermasalah, sumber resmi yang mendukung, perubahan, dan tes regresi.
+- Status review manusia independen tetap belum selesai. Soal dan pembahasan tetap draf latihan Belajar SKD, bukan materi resmi BKN/PANRB.

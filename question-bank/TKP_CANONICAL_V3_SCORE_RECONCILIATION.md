@@ -113,3 +113,8 @@ Daftar kandidat item yang perlu perhatian khusus disimpan pada TKP_CANONICAL_V3_
 ## Statistik konflik skor — pembaruan 14 Desember 2026
 
 Ekstraksi ulang tabel per opsi yang sama persis menghasilkan 59 konflik di 30 soal Set 01. Skor kanonis lebih tinggi pada 35 kasus dan lebih rendah pada 24 kasus. Distribusi delta (kanonis dikurangi pembanding): +1 = 24; +2 = 9; +3 = 2; −1 = 23; −2 = 1. Lima konflik kanonis 4 vs pembanding 1/2 dimasukkan dalam prioritas tinggi. Register review buta: `question-bank/TKP_59_SCORE_CONFLICT_FIRST_PASS_REVIEW_2026-12-14.md`. Tidak ada skor yang diubah.
+
+
+## Pembaruan cakupan alasan — 14 Desember 2026
+
+Penulisan batch Set 06 item 001–008 menambah 40 alasan spesifik A–E. Cakupan kanonis kini 233/450; sisa 217/450. Statistik perbandingan tetap **59 konflik pada 171 opsi identik**, tersebar di 30 item Set 01. Tidak ada skor yang diubah pada batch alasan ini.

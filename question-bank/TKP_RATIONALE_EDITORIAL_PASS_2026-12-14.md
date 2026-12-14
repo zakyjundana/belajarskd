@@ -1,0 +1,42 @@
+# Log Editorial Alasan Skor TKP — Batch Set 06 (14 Desember 2026)
+
+**Sumber kanonis:** `data/BelajarSKD_QuestionBank_v3_draft.json`  
+**Cakupan batch:** SET06 item 001–008  
+**Status:** draf editorial pertama; belum divalidasi SME atau reviewer independen.
+
+## Ringkasan
+
+- Ditambahkan 8 × 5 = **40 alasan A–E spesifik**.
+- Cakupan kanonis meningkat dari 225 menjadi **233/450** item.
+- Sisa **217/450** masih memerlukan alasan spesifik untuk kelima opsi.
+- Set 01–05 telah lengkap; Set 06 baru item 001–008 yang lengkap.
+- Peta skor lama dipertahankan pada seluruh delapan item. Tidak ada skor yang diubah untuk mengejar urutan ideal.
+
+## Cakupan dan fokus
+
+| ID | Fokus penilaian |
+|---|---|
+| SET06-TKP-001 | Akses warga menjelang akhir jam layanan dan penyelesaian urusan |
+| SET06-TKP-002 | Verifikasi dokumen berdasarkan prosedur, tanpa mempermalukan atau meminta imbalan |
+| SET06-TKP-003 | Kewenangan akses data pribadi, surat kuasa, dan batas pengungkapan |
+| SET06-TKP-004 | Pemulihan kesalahan dokumen yang berasal dari unit layanan |
+| SET06-TKP-005 | Kerahasiaan pengadu dan konflik kepentingan ketika atasan diadukan |
+| SET06-TKP-006 | Bahasa layanan yang jelas tanpa menghalangi akses |
+| SET06-TKP-007 | Pemulihan kanal pengaduan yang tidak berfungsi |
+| SET06-TKP-008 | Kepatuhan piket dan antisipasi lonjakan antrean |
+
+## Catatan kalibrasi terbuka
+
+- **SET06-TKP-002 opsi B (skor 3):** memproses dokumen yang dicurigai palsu tanpa mengarahkan verifikasi kepada fungsi berwenang berpotensi terlalu permisif. Perlu diperiksa apakah tindakan ini seharusnya ditahan sampai verifikasi.
+- **SET06-TKP-003 opsi A (skor 3):** memberikan sebagian data berdasarkan penilaian pribadi bahwa data tidak sensitif tetap merupakan pengungkapan tanpa dasar kewenangan yang jelas.
+- **SET06-TKP-006 opsi B/C/D (skor 2/4/3):** perlu ditelaah bersama ketentuan penggunaan Bahasa Indonesia dan kebutuhan akses komunikasi. Bantuan bahasa tambahan tidak boleh otomatis dianggap sebagai pelanggaran atau perilaku buruk.
+
+## Standar penulisan
+
+1. Menjelaskan perilaku spesifik dan konsekuensi pada konteks soal, bukan mengulang label kompetensi.
+2. Skor 5 menjelaskan mengapa tindakan paling efektif sekaligus menjaga prosedur dan hak warga.
+3. Skor 3–4 mengakui bagian yang membantu dan menjelaskan kekurangan yang tersisa.
+4. Skor 1–2 menjelaskan risiko, pengabaian tugas, penyalahgunaan kewenangan, atau beban yang dialihkan.
+5. Rubrik tetap editorial. KepmenPANRB No. 674 Tahun 2026 menetapkan domain kompetensi dan rentang skor TKP, tetapi tidak menerbitkan kunci skor A–E untuk soal orisinal ini.
+
+**Rujukan pemerintah:** KepmenPANRB No. 674 Tahun 2026, Lampiran I F.1.c dan F.4.b — https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf
