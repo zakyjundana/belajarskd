@@ -228,3 +228,17 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET06-TKP-042 opsi C (skor 4):** menanyakan maksud simbol secara pribadi bisa menjadi langkah awal, tetapi tingkat kecukupannya perlu dibandingkan dengan kewajiban menindaklanjuti penggunaan simbol yang dinyatakan terlarang.
 - **SET06-TKP-043 opsi C (skor 4):** ceramah satu arah dapat efektif untuk sebagian konteks, tetapi perbedaan dengan membacakan materi perlu dibuktikan melalui isi dan rancangan kegiatan.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 001–008 — 14 Desember 2026
+
+- Ditambahkan 8 soal TKP Pelayanan Publik/Jejaring Kerja dengan lima alasan A–E: **40 alasan tambahan**.
+- Cakupan meningkat menjadi **278/450**; tersisa **172/450**.
+- Skor sumber dipertahankan; status review SME tetap terbuka.
+
+
+## Catatan kalibrasi terbuka — batch Set 07 item 001–008
+
+- **SET07-TKP-003 opsi D (skor 4):** penerimaan berkas tanpa tanda tangan dengan catatan untuk kunjungan berikutnya dapat melanggar persyaratan jika tanda tangan wajib ada sebelum berkas diterima. Perlu merujuk prosedur layanan spesifik.
+- **SET07-TKP-007 opsi D (skor 3):** menerima lalu membagikan makanan kepada seluruh rekan tetap merupakan penerimaan; skor 3 mungkin terlalu lunak, bergantung aturan gratifikasi dan nilai/jenis pemberian.
+- Tidak ada skor yang diubah.

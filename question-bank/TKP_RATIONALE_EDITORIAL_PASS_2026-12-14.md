@@ -81,3 +81,11 @@
 - Cakupan bertambah dari 265 menjadi **270/450**; sisa **180/450**.
 - Set 06 kini lengkap (45/45). Fokus: menilai kekaguman terhadap kelompok teror secara proporsional tanpa menyamakan pendapat dengan keterlibatan, penanganan simbol organisasi terlarang, pendidikan wawasan kebangsaan yang dialogis, penggunaan kendaraan dinas, dan seleksi kerja yang bebas diskriminasi identitas.
 - Tidak ada skor diubah. Catatan kalibrasi terbuka untuk SET06-TKP-041–043.
+
+
+## Batch Set 07 item 001–008 — Pelayanan Publik dan Jejaring Kerja
+
+- Ditambahkan 40 alasan spesifik A–E pada SET07-TKP-001–008.
+- Cakupan naik dari 270 menjadi **278/450**; sisa **172/450**.
+- Fokus: keluhan publik di media sosial, adaptasi aplikasi loket, kelengkapan formulir, transparansi kategori layanan tanpa membuka data orang lain, pengelolaan legalisasi dalam jumlah besar, pungutan parkir di luar tarif, penolakan pemberian pascalayanan, dan koordinasi lintas dinas untuk data.
+- Skor tidak diubah. Catatan kalibrasi: SET07-TKP-003 D dan SET07-TKP-007 D.
