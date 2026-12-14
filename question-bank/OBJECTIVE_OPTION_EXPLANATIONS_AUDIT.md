@@ -355,3 +355,8 @@ Kelengkapan alasan skor A–E spesifik pada sumber kanonis dan runtime mencapai 
 ## Pembaruan TKP — Set 08 item 033–040
 
 Cakupan rationale kanonis dan runtime mencapai **355/450**; 95 item masih belum lengkap. Set 08-038/039 diperjelas agar fokus pada tindakan kekerasan atau konten kebencian yang dapat diverifikasi, bukan kritik politik atau reputasi. Set 08-040 menghindari pelabelan keyakinan sebagai radikalisme serta menuntut ketentuan penugasan resmi instansi yang spesifik. Seluruh bobot tetap tidak berubah; flag kalibrasi belum menjadi keputusan reviewer.
+
+
+## Pembaruan TKP — penutupan Set 08
+
+Kelengkapan alasan skor A–E kini **360/450**; 90/450 masih terbuka. Set 08 lengkap secara field, tetapi seluruh alasan tetap perlu validasi manusia/SME. Empat item anti-radikalisme terakhir di Set 08 kini membedakan advokasi damai, keyakinan, dan kritik dari ajakan kekerasan/diskriminasi yang eksplisit.

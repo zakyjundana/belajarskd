@@ -10,7 +10,7 @@ const explicit = (q) => (String(q.explanation).match(/Skor\s+[1-5]\s*\([A-E]\)\s
 
 // Release gate, not a pass/fail on quality: a 1-5 score map is not a rationale.
 // Update EXPECTED_EXPLICIT only when new per-option rationales are actually written.
-const EXPECTED_EXPLICIT = 355;
+const EXPECTED_EXPLICIT = 360;
 
 test("canonical TKP rationale coverage is tracked honestly", () => {
   assert.equal(tkp.length, 450);
@@ -673,4 +673,34 @@ test("Set 08 anti-radicalism items distinguish explicit violence from peaceful d
   assert.match(hateSpeech.question, /materi publik.*dapat diverifikasi/i);
   assert.doesNotMatch(belief.question, /syirik|radikal/i);
   assert.match(belief.question, /ketentuan penugasan resmi instansi/i);
+});
+
+
+const NINETEENTH_RATIONALE_BATCH = [
+  "SKD26-SET08-TKP-041", "SKD26-SET08-TKP-042",
+  "SKD26-SET08-TKP-043", "SKD26-SET08-TKP-044",
+  "SKD26-SET08-TKP-045"
+];
+
+test("Set 08 sixth rationale batch has five item-specific rationales in source and runtime", () => {
+  const selected = tkp.filter((q) => NINETEENTH_RATIONALE_BATCH.includes(q.id));
+  assert.equal(selected.length, NINETEENTH_RATIONALE_BATCH.length);
+  const runtimeById = new Map(compact.items.map((item) => [item.id, item]));
+  for (const q of selected) {
+    const matches = [...String(q.explanation).matchAll(/Skor\s+([1-5])\s*\(([A-E])\)\s*:/g)];
+    assert.equal(matches.length, 5, q.id + " source rationale count");
+    assert.equal(new Set(matches.map((m) => m[2])).size, 5, q.id + " unique rationale labels");
+    assert.equal(Object.keys(runtimeById.get(q.id).score_rationales || {}).length, 5, q.id + " runtime mapping");
+  }
+});
+
+test("Set 08 final anti-radicalism questions target concrete violence, threats, or discriminatory incitement", () => {
+  const violencePetition = tkp.find((q) => q.id === "SKD26-SET08-TKP-041");
+  const sermon = tkp.find((q) => q.id === "SKD26-SET08-TKP-042");
+  const recruitment = tkp.find((q) => q.id === "SKD26-SET08-TKP-043");
+  const speech = tkp.find((q) => q.id === "SKD26-SET08-TKP-044");
+  assert.match(violencePetition.question, /penggunaan kekerasan/i);
+  assert.match(sermon.question, /mengajak jamaah menyerang warga/i);
+  assert.match(recruitment.question, /bukti pesan.*mengajak perekrutan anggota.*kekerasan/i);
+  assert.match(speech.question, /melakukan kekerasan atau diskriminasi/i);
 });

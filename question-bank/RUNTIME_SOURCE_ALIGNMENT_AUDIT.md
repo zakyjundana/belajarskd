@@ -218,3 +218,8 @@ Cakupan kanonis/runtime kini **347/450**; **103/450** masih tanpa lima alasan sp
 ## Pembaruan cakupan TKP — Set 08 item 033–040
 
 Head setelah batch memuat **355/450** item TKP lengkap A–E; **95/450** masih terbuka. Set 08 item 001–040 lengkap secara field. Skor tidak berubah. Dua stem anti-radikalisme disesuaikan untuk membedakan ajakan kekerasan yang konkret dari kritik damai/keyakinan pribadi. Set 08-040 tetap membutuhkan rujukan SOP instansi sebelum klaim kewajiban kehadiran dapat dipertahankan. Flag skor/opsi lainnya tercatat pada review_note di sumber kanonis.
+
+
+## Pembaruan cakupan TKP — akhir Set 08
+
+Cakupan kanonis/runtime mencapai **360/450**; **90/450** belum memiliki lima alasan spesifik. Set 08 item 001–045 kini lengkap secara field. Butir 041–044 diperjelas untuk fokus pada ajakan kekerasan atau diskriminasi yang konkret, dan butir 045 menambahkan pelestarian bukti. Semua perubahan tetap draf editorial internal.

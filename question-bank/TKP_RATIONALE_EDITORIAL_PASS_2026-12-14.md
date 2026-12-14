@@ -177,3 +177,13 @@
 - SET08-TKP-040 direvisi agar membahas penghormatan pada keyakinan pribadi sekaligus klarifikasi ketentuan penugasan resmi instansi. Opsi B dan D diperjelas untuk menghindari pemaksaan tafsir agama dan klaim kewajiban universal yang belum dibuktikan oleh SOP instansi tertentu.
 - Flag kalibrasi: SET08-TKP-036 D (pelaporan langsung tidak otomatis perilaku terburuk); SET08-TKP-037 E (perbaikan diam-diam diberi 4, tampak terlalu tinggi); SET08-TKP-034 B dan SET08-TKP-035 C (jangan menghukum pemenuhan target minimum atau kritik kebijakan yang damai tanpa konteks).
 - Semua alasan dan penyesuaian masih draft editorial internal dan belum disetujui reviewer independen/SME.
+
+
+## Batch Set 08 item 041–045 — penutupan Set 08
+
+- Ditambahkan 25 alasan A–E untuk lima item terakhir Set 08.
+- Cakupan kumulatif meningkat dari 355 menjadi **360/450**; sisa **90/450**.
+- Empat stem anti-radikalisme diperjelas agar yang dinilai adalah ajakan kekerasan konkret, rekrutmen untuk kekerasan, atau pidato yang secara eksplisit menyerukan kekerasan/diskriminasi; petisi damai, perbedaan keyakinan, dan kritik damai tidak otomatis dikategorikan radikal.
+- Opsi penanganan ancaman online diperbaiki agar bukti diamankan dan pelaporan dilakukan melalui kanal resmi.
+- Tidak ada skor yang diubah.
+- Semua alasan tetap draf editorial internal; Set 08 selesai secara kelengkapan field, belum final secara substansi atau independen.
