@@ -23,12 +23,16 @@ export async function onRequestGet({ request, env }) {
   const entitlement = await env.DB.prepare(
     "SELECT " +
     "EXISTS(SELECT 1 FROM payments WHERE user_id = ? AND plan_code = 'donation_once' AND status = 'PAID') AS donated, " +
-    "(SELECT MAX(ends_at) FROM subscriptions WHERE user_id = ? AND ends_at > strftime('%Y-%m-%dT%H:%M:%fZ', 'now')) AS premium_until"
-  ).bind(user.id, user.id).first();
+    "(SELECT MAX(ends_at) FROM subscriptions WHERE user_id = ? AND ends_at > strftime('%Y-%m-%dT%H:%M:%fZ', 'now')) AS premium_until, " +
+    "EXISTS(SELECT 1 FROM user_entitlements WHERE user_id = ? AND starts_at <= strftime('%Y-%m-%dT%H:%M:%fZ', 'now') AND ends_at > strftime('%Y-%m-%dT%H:%M:%fZ', 'now')) AS redeemed_premium, " +
+    "(SELECT MAX(ends_at) FROM user_entitlements WHERE user_id = ? AND starts_at <= strftime('%Y-%m-%dT%H:%M:%fZ', 'now') AND ends_at > strftime('%Y-%m-%dT%H:%M:%fZ', 'now')) AS redeemed_premium_until"
+  ).bind(user.id, user.id, user.id, user.id).first();
 
   const donated = Boolean(entitlement && entitlement.donated);
   const premiumUntil = entitlement && entitlement.premium_until ? entitlement.premium_until : null;
   const legacyPremium = Boolean(premiumUntil);
+  const redeemedPremium = Boolean(entitlement && entitlement.redeemed_premium);
+  const redeemedPremiumUntil = entitlement && entitlement.redeemed_premium_until ? entitlement.redeemed_premium_until : null;
 
   return json({
     ok: true,
@@ -38,7 +42,9 @@ export async function onRequestGet({ request, env }) {
     donated,
     legacyPremium,
     premiumUntil,
-    fullAccess: !requiresDonation || donated || legacyPremium,
+    redeemedPremium,
+    redeemedPremiumUntil,
+    fullAccess: !requiresDonation || donated || legacyPremium || redeemedPremium,
     paymentEnabled: env.PAYMENTS_ENABLED === "true",
     paymentMode: env.KLIKQRIS_MODE === "live" ? "live" : "sandbox"
   });
