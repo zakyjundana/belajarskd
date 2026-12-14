@@ -225,8 +225,23 @@ test("first Set 01 conflict-priority batch has five item-specific rationales in 
     const labels = [...String(q.explanation).matchAll(/Skor\\s+[1-5]\\s*\\(([A-E])\\)\\s*:/g)].map((m) => m[1]);
     assert.equal(labels.length, 5, q.id + " source rationale count");
     assert.equal(new Set(labels).size, 5, q.id + " source rationale labels");
-    assert.ok(q.review_note.includes("KALIBRASI SKOR WAJIB"), q.id + " review flag");
     assert.equal(Object.keys(runtimeById.get(q.id).score_rationales || {}).length, 5, q.id + " runtime rationale count");
+  }
+});
+
+
+test("the six first-pass score-calibration candidates retain explicit review flags", () => {
+  const flaggedIds = [
+    "SKD26-SET01-TKP-008",
+    "SKD26-SET01-TKP-013",
+    "SKD26-SET01-TKP-024",
+    "SKD26-SET01-TKP-025",
+    "SKD26-SET01-TKP-028",
+    "SKD26-SET01-TKP-043"
+  ];
+  const byId = new Map(tkp.map((q) => [q.id, q]));
+  for (const id of flaggedIds) {
+    assert.ok(byId.get(id)?.review_note?.includes("KALIBRASI SKOR WAJIB"), id + " review flag");
   }
 });
 

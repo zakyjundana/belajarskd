@@ -17,9 +17,9 @@ test("canonical v3 TKP has 450 valid five-option score maps", () => {
   assert.deepEqual(report.errors, []);
 });
 
-test("canonical v3 has only 33 five-level source explanations; remaining 417 stay explicitly pending", () => {
-  assert.equal(report.completeFiveLevelBreakdowns, 33);
-  assert.equal(report.missingFiveLevelBreakdowns, 417);
+test("canonical v3 has 225 five-level source explanations; remaining 225 stay explicitly pending", () => {
+  assert.equal(report.completeFiveLevelBreakdowns, 225);
+  assert.equal(report.missingFiveLevelBreakdowns, 225);
 });
 
 test("same-text option comparison records the canonical-versus-alternative score disagreements", () => {
