@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Admin redeem — Belajar SKD</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:light;--ink:#172536;--muted:#65758a;--line:#e4e9f0;--blue:#24466b;--blue2:#1b3654;--bg:#f4f6fa;--card:#fff;--good:#166534;--bad:#b42318;--soft:#eef3f8;--warn:#854d0e}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-decoration:none}.top{height:66px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center}
+    .wrap{width:min(1120px,calc(100% - 36px));margin:auto}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:750;color:var(--ink)}.flag{width:20px;height:14px;border:1px solid #d6dce5;border-radius:3px;background:linear-gradient(#e3323b 50%,#fff 50%)}
+    main{padding:34px 0 70px}h1{font-size:30px;letter-spacing:-.035em;margin:0 0 6px}.lead{color:var(--muted);margin:0 0 24px}
+    .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:18px;align-items:start}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 12px 36px rgba(31,50,75,.045)}
+    h2{font-size:18px;margin:0 0 5px}.sub{font-size:13px;color:var(--muted);margin:0 0 18px}
+    label{display:block;font-size:12px;font-weight:750;margin:14px 0 6px}
+    input,select{width:100%;height:44px;border:1px solid #d8e0e9;border-radius:8px;padding:0 11px;font:inherit;color:var(--ink);background:#fff}
+    input:focus,select:focus{outline:2px solid rgba(61,112,165,.2);border-color:#577da8}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    button{min-height:42px;border:1px solid var(--line);border-radius:8px;padding:8px 13px;background:#fff;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+    button.primary{background:var(--blue);border-color:var(--blue);color:#fff}button.danger{color:var(--bad);border-color:#f1c8c4}
+    button:disabled{opacity:.55;cursor:wait}
+    .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .message{display:none;padding:10px 12px;border-radius:8px;background:var(--soft);font-size:13px;margin:0 0 14px}.message.show{display:block}.message.error{background:#fff1f0;color:var(--bad)}.message.success{background:#ecfdf3;color:var(--good)}
+    .hidden{display:none!important}.tokenbox{margin-top:16px;padding:14px;border:1px solid #d5e5d8;border-radius:10px;background:#f3fbf5}
+    .token{font:750 18px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere;letter-spacing:.04em}
+    .hint{font-size:12px;color:var(--muted);margin-top:8px}
+    .tablewrap{overflow:auto;margin-top:14px}table{border-collapse:collapse;width:100%;min-width:690px;font-size:12px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:700;background:#f8fafc}
+    .status{display:inline-block;padding:3px 7px;border-radius:99px;font-weight:750;font-size:11px}.available{background:#eef3f8;color:#334155}.redeemed{background:#ecfdf3;color:var(--good)}.revoked{background:#fff1f0;color:var(--bad)}
+    .notice{padding:12px 14px;border-radius:9px;background:#fff8e8;color:var(--warn);font-size:12px;margin-top:16px}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}.toolbar button{min-height:36px}
+    @media(max-width:800px){.grid{grid-template-columns:1fr}.row{grid-template-columns:1fr 1fr}}
+    @media(max-width:460px){.row{grid-template-columns:1fr}.card{padding:17px}.wrap{width:calc(100% - 26px)}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="/"><span class="flag" aria-hidden="true"></span>Belajar SKD · Admin</a>
+    <a href="/">← Kembali ke situs</a>
+  </div></header>
+  <main class="wrap">
+    <h1>Pengelolaan kode redeem</h1>
+    <p class="lead">Penerbitan manual setelah pesanan marketplace terkonfirmasi. Kode hanya ditampilkan satu kali.</p>
+    <div id="accessMessage" class="message show">Memeriksa sesi admin…</div>
+    <div id="adminPanel" class="hidden">
+      <div class="grid">
+        <section class="card">
+          <h2>Terbitkan kode</h2>
+          <p class="sub">Satu referensi pesanan hanya dapat diterbitkan satu kode.</p>
+          <div id="generateMessage" class="message" role="status"></div>
+          <form id="generateForm">
+            <label for="sku">Paket akses</label>
+            <select id="sku" name="sku" required>
+              <option value="premium_30d">Premium 30 hari</option>
+              <option value="premium_90d">Premium 90 hari</option>
+            </select>
+            <label for="orderReference">Referensi pesanan</label>
+            <input id="orderReference" name="orderReference" maxlength="100" autocomplete="off" placeholder="Contoh: SHP-ORDER-12345" required>
+            <div class="hint">Gunakan ID pesanan marketplace. Jangan masukkan nama, email, nomor telepon, atau alamat pembeli.</div>
+            <label for="purchasedAt">Tanggal dan waktu pembelian terkonfirmasi</label>
+            <input id="purchasedAt" name="purchasedAt" type="datetime-local" required>
+            <div class="hint">Masa aktif dihitung dari waktu ini. Pastikan sesuai waktu transaksi dan zona WIB.</div>
+            <button class="primary" id="generateButton" type="submit" style="width:100%;margin-top:18px">Terbitkan kode</button>
+          </form>
+          <div id="generatedToken" class="tokenbox hidden" aria-live="polite">
+            <strong>Kode berhasil diterbitkan</strong>
+            <div id="tokenValue" class="token"></div>
+            <div id="tokenDetails" class="hint"></div>
+            <div class="actions"><button id="copyToken" type="button">Salin kode</button><button id="dismissToken" type="button">Sembunyikan</button></div>
+            <div class="notice">Kode plaintext tidak disimpan dan tidak dapat ditampilkan kembali. Salin dan kirim secara manual melalui kanal resmi marketplace. Jangan tutup halaman sebelum kode tersalin.</div>
+          </div>
+        </section>
+        <section class="card">
+          <h2>Batalkan kode yang belum digunakan</h2>
+          <p class="sub">Hanya kode berstatus AVAILABLE yang dapat dibatalkan. Kode yang sudah diredeem tidak dapat dibatalkan dari panel ini.</p>
+          <div id="revokeMessage" class="message" role="status"></div>
+          <form id="revokeForm">
+            <label for="revokeCode">Kode redeem</label>
+            <input id="revokeCode" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="BSKD-XXXX-…" required>
+            <button class="danger" id="revokeButton" type="submit" style="width:100%;margin-top:14px">Batalkan kode</button>
+          </form>
+          <div class="notice">Pembatalan bersifat permanen. Periksa kembali kode sebelum mengonfirmasi.</div>
+        </section>
+      </div>
+      <section class="card" style="margin-top:18px">
+        <div class="toolbar"><div><h2>Riwayat penerbitan</h2><p class="sub" style="margin:3px 0 0">Menampilkan maksimal 50 pesanan terbaru. Kode lengkap tidak pernah ditampilkan.</p></div><button id="refreshList" type="button">Muat ulang</button></div>
+        <div id="listMessage" class="message" role="status"></div>
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>Pesanan</th><th>Paket</th><th>Pembelian</th><th>Berlaku sampai</th><th>Petunjuk kode</th><th>Status</th></tr></thead>
+            <tbody id="historyBody"><tr><td colspan="6">Memuat riwayat…</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="/assets/admin-redeem.js"></script>
+</body>
+</html>
