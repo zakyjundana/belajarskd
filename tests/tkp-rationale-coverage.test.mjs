@@ -597,7 +597,7 @@ test("Set 08 second rationale batch has five item-specific rationales in source 
   assert.equal(selected.length, FIFTEENTH_RATIONALE_BATCH.length);
   const runtimeById = new Map(compact.items.map((item) => [item.id, item]));
   for (const q of selected) {
-    const matches = [...String(q.explanation).matchAll(/Skor\\s+([1-5])\\s*\\(([A-E])\\)\\s*:/g)];
+    const matches = [...String(q.explanation).matchAll(/Skor\s+([1-5])\s*\(([A-E])\)\s*:/g)];
     assert.equal(matches.length, 5, q.id + " source rationale count");
     assert.equal(new Set(matches.map((m) => m[2])).size, 5, q.id + " unique rationale labels");
     assert.equal(Object.keys(runtimeById.get(q.id).score_rationales || {}).length, 5, q.id + " runtime mapping");
