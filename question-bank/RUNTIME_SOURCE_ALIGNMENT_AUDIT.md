@@ -203,3 +203,8 @@ Sumber kanonis/runtime kini **323/450** TKP lengkap. Set 07 lengkap; Set 08 item
 ## Pembaruan cakupan TKP — 14 Desember 2026
 
 Head PR #37 `774b6c9` memuat 331/450 item TKP dengan lima alasan spesifik yang terkonversi ke runtime bank; 119/450 masih memerlukan alasan. Set 01–07 lengkap, Set 08 item 001–016 lengkap, dan Set 08 item 017–045 serta Set 09–10 masih terbuka. Angka ini adalah kelengkapan field/editorial, bukan validasi substansi. Belum ada respons reviewer independen yang diterima.
+
+
+## Pembaruan cakupan TKP — Set 08 item 017–024
+
+Head PR #37 berikutnya memuat 339/450 item TKP dengan lima alasan spesifik yang terkonversi ke runtime; 111/450 masih terbuka. Set 01–07 lengkap dan Set 08 item 001–024 lengkap. Flag kalibrasi baru: SET08-TKP-018 D, SET08-TKP-022 A/E/B, dan SET08-TKP-023 D. Tidak ada skor diubah. Kelengkapan ini tidak berarti validasi substansi.

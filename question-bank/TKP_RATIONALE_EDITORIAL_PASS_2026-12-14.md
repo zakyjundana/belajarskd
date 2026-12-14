@@ -147,3 +147,13 @@
 - Tidak ada peta skor yang diubah.
 - Catatan kalibrasi wajib: **SET08-TKP-014 opsi B (skor 4)** memakai usia sebagai dasar pembagian tugas; nilai ini tampak terlalu tinggi dan berisiko stereotip. **SET08-TKP-016 opsi A (skor 3)** menyarankan warga tidak membahas politik; bedakan netralitas ASN dari pembatasan diskusi politik warga yang sah.
 - Semua alasan baru adalah draf editorial internal, bukan validasi ahli atau kunci skor resmi.
+
+
+## Batch Set 08 item 017–024 — Sosial Budaya dan TIK
+
+- Ditambahkan delapan item dengan 40 alasan A–E spesifik.
+- Cakupan kumulatif meningkat dari 331 menjadi **339/450**; sisa **111/450**.
+- Fokus: pembagian tugas berbasis kompetensi tanpa bias gender, kepanitiaan terbuka lintas suku, respons perundungan, penyesuaian jadwal dengan penghormatan adat, dialog kesehatan berbasis tenaga kompeten, layanan administrasi tanpa diskriminasi, adaptasi persuratan elektronik, dan pemulihan/cadangan dokumen.
+- Tidak ada skor yang diubah.
+- Flag kalibrasi: **SET08-TKP-018 opsi D (skor 4)** belum memperbaiki kepanitiaan eksklusif; **SET08-TKP-022 opsi A/E** hampir setara sementara opsi B berisiko diskriminasi; **SET08-TKP-023 opsi D (skor 4)** harus tunduk pada SOP arsip dan keamanan informasi.
+- Semua alasan adalah draf editorial internal dan belum divalidasi SME atau reviewer independen.

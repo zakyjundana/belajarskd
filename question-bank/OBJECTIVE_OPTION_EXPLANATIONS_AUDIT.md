@@ -340,3 +340,8 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 ## Pembaruan TKP — 14 Desember 2026
 
 Pemeriksaan sumber kanonis dan bank runtime pada head PR #37 `774b6c9` menunjukkan **331/450** soal TKP mempunyai lima uraian skor spesifik; **119/450** masih memerlukan uraian. Set 01–07 lengkap, Set 08 item 001–016 lengkap, dan Set 08 item 017–045 serta Set 09–10 belum lengkap. Semua uraian tetap draf editorial yang perlu review SME; kelengkapan A–E tidak membuktikan ketepatan bobot skor. Audit 59 perbedaan skor Set 01 tetap terpisah dan belum diputuskan reviewer independen.
+
+
+## Pembaruan TKP — Set 08 item 017–024
+
+Kelengkapan alasan skor spesifik pada sumber kanonis dan runtime bertambah menjadi **339/450**; **111/450** masih memerlukan uraian A–E. Set 01–07 dan Set 08 item 001–024 kini lengkap secara field, dengan 111 item lain masih tertunda. Flag kalibrasi mencakup potensi diskriminasi, opsi hampir duplikat, dan kepatuhan SOP arsip. Semua alasan baru tetap draft editorial, bukan validasi ahli.
