@@ -222,7 +222,7 @@ test("first Set 01 conflict-priority batch has five item-specific rationales in 
   assert.equal(selected.length, FIRST_RATIONALE_BATCH.length);
   const runtimeById = new Map(compact.items.map((item) => [item.id, item]));
   for (const q of selected) {
-    const labels = [...String(q.explanation).matchAll(/Skor\\s+[1-5]\\s*\\(([A-E])\\)\\s*:/g)].map((m) => m[1]);
+    const labels = [...String(q.explanation).matchAll(/Skor\s+[1-5]\s*\(([A-E])\)\s*:/g)].map((m) => m[1]);
     assert.equal(labels.length, 5, q.id + " source rationale count");
     assert.equal(new Set(labels).size, 5, q.id + " source rationale labels");
     assert.equal(Object.keys(runtimeById.get(q.id).score_rationales || {}).length, 5, q.id + " runtime rationale count");
