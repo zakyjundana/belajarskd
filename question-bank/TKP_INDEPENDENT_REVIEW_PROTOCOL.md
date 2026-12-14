@@ -33,3 +33,16 @@ Minta sedikitnya dua reviewer bekerja secara independen sebelum diskusi bersama.
 ## Catatan status wajib
 
 Sampai hasil penilaian independen diterima dan direkam, status harus tetap `independent_review_pending`. Jangan menulis “divalidasi ahli”, “disetujui BKN”, atau “kunci resmi”.
+
+
+## Pengaman blinding ketika repositori bersifat publik
+
+Repositori Belajar SKD berstatus publik. Karena itu, register perbedaan skor dan sumber kanonis dapat dibaca siapa pun yang membuka repositori; kerahasiaan daftar prioritas tidak dapat dijamin secara teknis hanya dengan memberi label "internal". Untuk menjaga blind review secara prosedural:
+
+1. Kirim kepada reviewer hanya blind packet dan template respons, melalui kanal terpisah. Jangan mengarahkan reviewer ke repositori atau PR.
+2. Minta reviewer menyatakan bahwa mereka belum melihat kunci, skor kanonis, skor pembanding, register konflik, atau priority flags sebelum mengunci respons.
+3. Simpan waktu penerimaan dan hash/versi packet serta respons yang dikunci.
+4. Jika reviewer sudah membuka repositori atau mengetahui skor, tandai penilaian sebagai tidak blind dan jangan masukkan ke perhitungan agreement blind.
+5. Setelah dua respons terkunci, baru lakukan rekonsiliasi terhadap register skor internal.
+
+Dengan kondisi repositori publik, klaim yang dapat dibuat adalah "prosedur review buta dengan pengendalian akses reviewer", bukan jaminan bahwa materi internal tersembunyi dari publik.
