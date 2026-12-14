@@ -208,3 +208,8 @@ Head PR #37 `774b6c9` memuat 331/450 item TKP dengan lima alasan spesifik yang t
 ## Pembaruan cakupan TKP — Set 08 item 017–024
 
 Head PR #37 berikutnya memuat 339/450 item TKP dengan lima alasan spesifik yang terkonversi ke runtime; 111/450 masih terbuka. Set 01–07 lengkap dan Set 08 item 001–024 lengkap. Flag kalibrasi baru: SET08-TKP-018 D, SET08-TKP-022 A/E/B, dan SET08-TKP-023 D. Tidak ada skor diubah. Kelengkapan ini tidak berarti validasi substansi.
+
+
+## Pembaruan cakupan TKP — Set 08 item 025–032
+
+Cakupan kanonis/runtime kini **347/450**; **103/450** masih tanpa lima alasan spesifik. Set 08 item 001–032 lengkap secara field. Flag kalibrasi tambahan: SET08-TKP-028 A dan SET08-TKP-030 E. Tidak ada peta skor diubah. CI dan Preview untuk commit ini masih menunggu.

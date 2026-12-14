@@ -345,3 +345,8 @@ Pemeriksaan sumber kanonis dan bank runtime pada head PR #37 `774b6c9` menunjukk
 ## Pembaruan TKP — Set 08 item 017–024
 
 Kelengkapan alasan skor spesifik pada sumber kanonis dan runtime bertambah menjadi **339/450**; **111/450** masih memerlukan uraian A–E. Set 01–07 dan Set 08 item 001–024 kini lengkap secara field, dengan 111 item lain masih tertunda. Flag kalibrasi mencakup potensi diskriminasi, opsi hampir duplikat, dan kepatuhan SOP arsip. Semua alasan baru tetap draft editorial, bukan validasi ahli.
+
+
+## Pembaruan TKP — Set 08 item 025–032
+
+Kelengkapan alasan skor A–E spesifik pada sumber kanonis dan runtime mencapai **347/450**; sisa **103/450**. Set 08 item 001–032 kini lengkap secara field. Dua opsi (SET08-028 A dan SET08-030 E) ditandai untuk telaah bobot. Seluruh alasan masih memerlukan review manusia/SME.

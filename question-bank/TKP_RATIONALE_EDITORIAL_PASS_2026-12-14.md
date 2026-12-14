@@ -157,3 +157,13 @@
 - Tidak ada skor yang diubah.
 - Flag kalibrasi: **SET08-TKP-018 opsi D (skor 4)** belum memperbaiki kepanitiaan eksklusif; **SET08-TKP-022 opsi A/E** hampir setara sementara opsi B berisiko diskriminasi; **SET08-TKP-023 opsi D (skor 4)** harus tunduk pada SOP arsip dan keamanan informasi.
 - Semua alasan adalah draf editorial internal dan belum divalidasi SME atau reviewer independen.
+
+
+## Batch Set 08 item 025–032 — TIK dan Profesionalisme
+
+- Ditambahkan 40 alasan A–E untuk delapan soal.
+- Cakupan naik dari 339 menjadi **347/450**; sisa **103/450**.
+- Fokus: kebocoran percakapan internal, galat aplikasi pelaporan, kesiapan petugas antrean daring, penggunaan aset kantor, migrasi perangkat lunak, keamanan dokumen keuangan, penugasan lintas latar pendidikan, serta usulan perbaikan prosedur.
+- Tidak ada skor diubah.
+- Flag kalibrasi: **SET08-TKP-028 A (skor 4)** tergantung apakah penggunaan pribadi komputer kantor diizinkan; **SET08-TKP-030 E (skor 4)** terlalu tinggi bila hanya mengandalkan kata sandi per berkas tanpa kontrol akses dan backup.
+- Semua alasan tetap draft editorial dan perlu review SME.
