@@ -64,3 +64,29 @@ Kesepuluh matriks kanonis berbeda satu sama lain. Pengecekan independen terhadap
 ## Yang belum diverifikasi
 
 Tes otomatis tidak memvalidasi substansi hukum, sejarah, maupun kebahasaan. Seluruh pembahasan tetap draf editorial yang wajib ditelaah ahli. Skor TKP adalah skor editorial, bukan kunci resmi BKN per opsi.
+
+## Sinkronisasi dengan `main`
+
+Commit yang digabung: `34d6543`/`51fde5a` (net nol), `801f122`, `3b8c232`. Isinya artikel terjadwal "Mengenal TWK, TIU, dan TKP", indeks blog, RSS, dan sitemap.
+
+Konflik di `blog/index.html` diselesaikan dengan aturan berikut:
+- Daftar artikel dan tanggal "Diperbarui" mengikuti `main`.
+- Footer memakai disclaimer sumber resmi dari #37.
+- Footer yang sama dipasang di artikel baru dan di templat `scripts/publish-scheduled.mjs`, supaya publikasi terjadwal tidak lagi menghapusnya.
+- Dry-run publisher pada salinan sementara menghasilkan footer yang benar.
+
+## Temuan saat uji browser lokal
+
+1. **Bank v3 gagal dimuat di #37 (sudah diperbaiki).**
+   - Di `transferBankNotes`, kode memanggil `L.every(...)`, padahal `L` adalah string `"ABCDE"`.
+   - Akibatnya impor batal, dan situs diam-diam memakai pool Batch 02 lama: tanpa catatan A–E kanonis dan tanpa pool `rad` dari bank.
+   - Perbaikan dan tes regresi ada di `tests/bank-v3-import-notes.test.mjs`.
+   - `main` tidak terdampak.
+2. **Paket pilot 110 soal tidak dapat dibentuk setelah bank termuat (belum diperbaiki — perlu keputusan).**
+   - Komposisi tryout meminta 5 butir `hit` dan 2 butir `fan`. Bank kanonis tidak memiliki butir ber-ID untuk kedua kategori itu, karena converter memetakannya ke `cer`/`ana`/`fse`/`fma`.
+   - Akibatnya tombol pilot menampilkan peringatan "Bank dengan ID tetap belum cukup…".
+   - Di head #37 sebelumnya tombol ini tampak berfungsi hanya karena bank v3 gagal dimuat.
+   - Pilihan perbaikan:
+     - Komposisi khusus pilot yang hanya memakai kategori ber-ID.
+     - Memetakan butir kanonis tertentu ke `hit`/`fan`.
+   - Ini keputusan desain psikometri, jadi tidak diubah di sini.
