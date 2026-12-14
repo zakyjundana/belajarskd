@@ -13713,7 +13713,7 @@
             "D": 1,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menyepakati pembagian tugas dan jadwal pemantauan bersama. Skor 4: Mengumpulkan masukan dari setiap unit menjelang tenggat waktu. Skor 3: Menyusun laporan sendiri, lalu meminta unit lain memeriksanya. Skor 2: Menunggu unit lain mengirimkan bagiannya masing-masing. Skor 1: Menyerahkan seluruh penyusunan kepada unit yang paling senior.",
+          "explanation": "Skor 5 (E): Menyepakati pembagian tugas dan jadwal pemantauan membuat kontribusi, tenggat antara, dan tindak lanjut jelas untuk semua unit. Skor 4 (B): Mengumpulkan masukan menjelang tenggat membuka ruang kontribusi, tetapi terlambat mengidentifikasi hambatan dan menyatukan format laporan. Skor 3 (C): Menyusun laporan sendiri memberi draf awal, tetapi membatasi kepemilikan unit lain dan membuat pemeriksaan mereka terlambat dalam proses. Skor 2 (A): Menunggu kiriman tanpa menyepakati format atau tenggat membuat unit lain menentukan sendiri ritme kerja dan meningkatkan risiko keterlambatan. Skor 1 (D): Menyerahkan seluruh penyusunan ke unit paling senior mengabaikan pembagian peran dan kapasitas tiga unit lainnya.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -13759,7 +13759,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menghubungi pejabat baru dan menyepakati kelanjutannya. Skor 4: Mengirim surat resmi berisi ringkasan kerja sama yang berjalan. Skor 3: Menunggu pejabat baru menghubungi unit Anda lebih dulu. Skor 2: Menganggap kerja sama dengan mitra tersebut sudah selesai. Skor 1: Mencari mitra pengganti tanpa mengonfirmasi mitra lama.",
+          "explanation": "Skor 5 (B): Menghubungi pejabat baru dan menyepakati kelanjutan memperbarui titik kontak serta memastikan komitmen lama ditinjau bersama. Skor 4 (C): Mengirim surat resmi memberi dokumentasi dan konteks, tetapi belum memastikan dialog atau persetujuan atas kelanjutan kerja sama. Skor 3 (A): Menunggu pejabat baru menghubungi membuat kerja sama tetap terhenti dan menggantungkan kesinambungan pada inisiatif mitra. Skor 2 (D): Menganggap kerja sama selesai hanya karena penghubung berganti mengabaikan kesinambungan institusi dan komitmen yang mungkin masih berlaku. Skor 1 (E): Mencari mitra pengganti tanpa konfirmasi dapat merusak hubungan dan meninggalkan kewajiban dengan mitra lama.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -13805,12 +13805,12 @@
             "D": 1,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Membuka dialog dan menyesuaikan rencana bersama warga. Skor 4: Menjelaskan manfaat program tersebut kepada warga. Skor 3: Meminta kepala desa membantu meyakinkan warga yang menolak. Skor 2: Menjalankan program sesuai rencana karena anggaran sudah ada. Skor 1: Membatalkan program tanpa berdialog dengan warga.",
+          "explanation": "Skor 5 (E): Membuka dialog dan menyesuaikan rencana bersama warga mengakui dampak program serta memanfaatkan pengetahuan lokal penerima manfaat. Skor 4 (B): Menjelaskan manfaat memberi informasi, tetapi tanpa mendengar keberatan komunikasi menjadi persuasi satu arah dan belum melibatkan warga. Skor 3 (C): Meminta kepala desa meyakinkan warga menggunakan saluran lokal, tetapi berisiko menekan tanpa memahami alasan penolakan mereka. Skor 2 (A): Menjalankan program hanya karena anggaran tersedia mengutamakan penyerapan dana dibanding kebutuhan, partisipasi, dan manfaat bagi warga. Skor 1 (D): Membatalkan tanpa dialog menghentikan potensi dampak buruk, tetapi tidak mengetahui apakah rancangan dapat diperbaiki atau kebutuhan dipenuhi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKALIBRASI SKOR PERLU DITINJAU: opsi B menjelaskan manfaat mendapat skor 4, padahal skenario menyebut warga menolak karena tidak dilibatkan. Uji apakah persuasi satu arah layak ditempatkan di atas konsultasi/partisipasi substantif."
         },
         {
           "id": "SKD26-SET03-TKP-014",
@@ -13851,12 +13851,12 @@
             "D": 3,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menyusun rencana publikasi bersama humas dan media. Skor 4: Mengirimkan siaran pers kepada media lokal. Skor 3: Menunggu media datang sendiri untuk meliput program. Skor 2: Mengandalkan media sosial kantor tanpa melibatkan media lain. Skor 1: Menghindari media karena khawatir program dikritik.",
+          "explanation": "Skor 5 (B): Menyusun rencana publikasi bersama humas dan media menyelaraskan pesan, waktu, fakta, dan persetujuan sehingga sosialisasi terkoordinasi. Skor 4 (C): Mengirim siaran pers memberi bahan informasi kepada media, tetapi belum membangun rencana bersama atau menyiapkan respons pertanyaan publik. Skor 3 (D): Menunggu media datang membuat publikasi bergantung pada pihak luar dan tidak menjamin informasi program tersampaikan. Skor 2 (A): Mengandalkan media sosial kantor dapat menjangkau pengikut yang ada, tetapi mengabaikan peluang memperluas informasi melalui media lokal. Skor 1 (E): Menghindari media karena takut kritik menghambat transparansi dan menghilangkan kesempatan menjawab pertanyaan publik secara faktual.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.\nKALIBRASI SKOR PERLU DITINJAU: mengirim siaran pers tanpa rencana publikasi bersama mendapat skor 4. Nilai ini bergantung pada kebutuhan sosialisasi dan apakah humas telah menyetujui pesan serta kanal."
         },
         {
           "id": "SKD26-SET03-TKP-015",
@@ -13897,7 +13897,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Aktif berdiskusi dan menjalin hubungan untuk kolaborasi. Skor 4: Berkenalan dengan peserta di kelompok Anda saja. Skor 3: Fokus pada materi tanpa banyak berinteraksi dengan peserta. Skor 2: Berinteraksi hanya dengan peserta dari instansi sendiri. Skor 1: Menyendiri selama diklat agar dapat beristirahat.",
+          "explanation": "Skor 5 (B): Aktif berdiskusi dan membangun hubungan lintas instansi membuka peluang berbagi pengalaman, sumber daya, dan kolaborasi setelah diklat. Skor 4 (D): Berkenalan hanya dalam kelompok memberi awal jejaring, tetapi terbatas dan belum membuka hubungan dengan peserta instansi lain. Skor 3 (C): Fokus pada materi menjaga tujuan pembelajaran, tetapi mengurangi kesempatan bertukar pengalaman dan membangun jejaring profesional. Skor 2 (E): Berinteraksi hanya dengan rekan satu instansi membatasi manfaat lintas organisasi dari kegiatan bersama. Skor 1 (A): Menyendiri sepanjang diklat menghilangkan kesempatan berpartisipasi dan membangun hubungan, meski istirahat pribadi tetap wajar pada jeda.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
