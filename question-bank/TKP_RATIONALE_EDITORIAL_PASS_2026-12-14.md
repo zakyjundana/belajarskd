@@ -73,3 +73,11 @@
 - Cakupan meningkat dari 257 menjadi **265/450**; sisa **185/450**.
 - Fokus: persiapan presentasi, pelaporan bukti perjalanan dinas palsu, respons terhadap kritik warga, klarifikasi instruksi, tugas lapangan, konflik kepentingan dalam penilaian hibah, ajakan grup daring yang mengajarkan kebencian, dan ajakan penyegelan rumah ibadah secara sepihak.
 - Skor tidak diubah. Catatan kalibrasi: SET06-TKP-034 A, SET06-TKP-037 B, SET06-TKP-039 A.
+
+
+## Batch akhir Set 06 item 041–045 — Anti Radikalisme
+
+- Ditambahkan 25 alasan A–E pada lima soal SET06-TKP-041–045.
+- Cakupan bertambah dari 265 menjadi **270/450**; sisa **180/450**.
+- Set 06 kini lengkap (45/45). Fokus: menilai kekaguman terhadap kelompok teror secara proporsional tanpa menyamakan pendapat dengan keterlibatan, penanganan simbol organisasi terlarang, pendidikan wawasan kebangsaan yang dialogis, penggunaan kendaraan dinas, dan seleksi kerja yang bebas diskriminasi identitas.
+- Tidak ada skor diubah. Catatan kalibrasi terbuka untuk SET06-TKP-041–043.

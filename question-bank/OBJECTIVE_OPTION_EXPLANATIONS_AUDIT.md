@@ -212,3 +212,19 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET06-TKP-037 opsi B (skor 3):** meminta pengurangan durasi lapangan dapat menjadi penyesuaian yang sah jika ada alasan keselamatan atau operasional; stem belum menjelaskan konteks permintaan tersebut.
 - **SET06-TKP-039 opsi A (skor 3):** mengabaikan ajakan akun yang mengajarkan kebencian menghindari keterlibatan, namun belum melapor; perlu diuji terhadap opsi menolak saja atau menolak plus melaporkan.
 - Tidak ada skor yang diubah pada batch ini.
+
+
+## Pembaruan batch Set 06 item 041–045 — 14 Desember 2026
+
+- Ditambahkan lima soal TKP Anti Radikalisme dengan lima alasan A–E per soal: **25 alasan tambahan**.
+- Cakupan meningkat menjadi **270/450**; tersisa **180/450**.
+- Penjelasan membedakan pandangan/cerita dari dukungan nyata terhadap kekerasan dan menekankan penanganan melalui jalur sah.
+- Skor tidak diubah; catatan kalibrasi tetap terbuka.
+
+
+## Catatan kalibrasi terbuka — batch Set 06 item 041–045
+
+- **SET06-TKP-041 opsi D/E (skor 3/2):** perlu membedakan cerita atau kekaguman terhadap kelompok kekerasan dari indikator keterlibatan nyata; jangan mendorong pelaporan hanya karena pendapat tanpa tanda konkret.
+- **SET06-TKP-042 opsi C (skor 4):** menanyakan maksud simbol secara pribadi bisa menjadi langkah awal, tetapi tingkat kecukupannya perlu dibandingkan dengan kewajiban menindaklanjuti penggunaan simbol yang dinyatakan terlarang.
+- **SET06-TKP-043 opsi C (skor 4):** ceramah satu arah dapat efektif untuk sebagian konteks, tetapi perbedaan dengan membacakan materi perlu dibuktikan melalui isi dan rancangan kegiatan.
+- Tidak ada skor yang diubah.
