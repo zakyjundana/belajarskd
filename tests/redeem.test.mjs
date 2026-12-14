@@ -13,6 +13,7 @@ import {
 } from "../functions/_lib/redeem.js";
 import { onRequestPost as generateCode } from "../functions/api/admin/redeem/generate.js";
 import { onRequestPost as redeemCode } from "../functions/api/redeem.js";
+import { onRequestPost as revokeCode } from "../functions/api/admin/redeem/revoke.js";
 
 const SESSION_SECRET = "redeem-test-session-secret-".repeat(2);
 const PURCHASED_AT = "2026-12-13T10:00:00.000Z";
@@ -73,6 +74,10 @@ class RedeemD1 {
           return { attempts: next.attempts };
         }
         if (sql.includes("FROM access_products")) return db.products.get(params[0]) || null;
+        if (sql.includes("FROM redeem_codes WHERE token_hash")) {
+          const code = db.codesByHash.get(params[0]);
+          return code ? { id: code.id, status: code.status } : null;
+        }
         if (sql.includes("FROM redeem_batches WHERE external_order_ref")) {
           return [...db.batches.values()].find((item) => item.external_order_ref === params[0]) || null;
         }
@@ -118,6 +123,27 @@ class RedeemD1 {
         const [id, redeem_code_id, actor_user_id, details_json] = p;
         this.events.push({ id, redeem_code_id, actor_user_id, event_type: "GENERATED", details_json });
         results.push({ meta: { changes: 1 } });
+      } else if (sql.includes("UPDATE redeem_codes SET status = 'REVOKED'")) {
+        const [revoked_by, revoked_at, revocation_id, token_hash] = p;
+        const code = this.codesByHash.get(token_hash);
+        if (code && code.status === "AVAILABLE") {
+          code.status = "REVOKED";
+          code.revoked_by = revoked_by;
+          code.revoked_at = revoked_at;
+          code.revocation_id = revocation_id;
+          results.push({ meta: { changes: 1 } });
+        } else {
+          results.push({ meta: { changes: 0 } });
+        }
+      } else if (sql.includes("INSERT INTO redeem_events") && sql.includes("'REVOKED'")) {
+        const [id, actor_user_id, details_json, token_hash, revocation_id, expectedUser] = p;
+        const code = this.codesByHash.get(token_hash);
+        if (code && code.revocation_id === revocation_id && code.revoked_by === expectedUser) {
+          this.events.push({ id, redeem_code_id: code.id, actor_user_id, event_type: "REVOKED", details_json });
+          results.push({ meta: { changes: 1 } });
+        } else {
+          results.push({ meta: { changes: 0 } });
+        }
       } else if (sql.includes("UPDATE redeem_codes SET status = 'REDEEMED'")) {
         const [redeemed_by, redeemed_at, redemption_id, token_hash] = p;
         const code = this.codesByHash.get(token_hash);
@@ -277,4 +303,34 @@ test("one code cannot be redeemed by two different accounts", async () => {
 
   assert.equal(responses.filter((response) => response.status === 200).length, 1);
   assert.equal(db.entitlements.length, 1);
+});
+
+test("admin can revoke an unused code before it is delivered", async () => {
+  const db = new RedeemD1();
+  const env = { DB: db, SESSION_SECRET, REDEEM_ADMIN_USER_IDS: "admin-1" };
+  const adminCookie = await sessionCookie(db, "admin-1");
+  const buyerCookie = await sessionCookie(db, "buyer-1");
+
+  const generated = await generateCode({
+    request: postRequest("/api/admin/redeem/generate", adminCookie, {
+      sku: "premium_30d",
+      orderReference: "SHOPEE-ORDER-20261213-004",
+      purchasedAt: PURCHASED_AT
+    }),
+    env
+  });
+  const code = (await generated.json()).code;
+
+  const revoked = await revokeCode({
+    request: postRequest("/api/admin/redeem/revoke", adminCookie, { code }),
+    env
+  });
+  assert.equal(revoked.status, 200);
+
+  const attempted = await redeemCode({
+    request: postRequest("/api/redeem", buyerCookie, { code }),
+    env
+  });
+  assert.equal(attempted.status, 410);
+  assert.equal(db.entitlements.length, 0);
 });
