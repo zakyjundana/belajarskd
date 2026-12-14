@@ -335,3 +335,8 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET08-TKP-003 opsi D (skor 5):** pencatatan manual saat listrik padam hanya benar bila prosedur, keamanan data, dan otorisasi memang mengizinkan; stem perlu memperjelas ketentuan tersebut.
 - **SET08-TKP-007 opsi A (skor 3):** mengarahkan pasien ke BPJS mungkin tepat untuk aspek pembiayaan, tetapi keluhan tentang perlakuan fasilitas kesehatan perlu ditangani fasilitas juga.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan TKP — 14 Desember 2026
+
+Pemeriksaan sumber kanonis dan bank runtime pada head PR #37 `774b6c9` menunjukkan **331/450** soal TKP mempunyai lima uraian skor spesifik; **119/450** masih memerlukan uraian. Set 01–07 lengkap, Set 08 item 001–016 lengkap, dan Set 08 item 017–045 serta Set 09–10 belum lengkap. Semua uraian tetap draf editorial yang perlu review SME; kelengkapan A–E tidak membuktikan ketepatan bobot skor. Audit 59 perbedaan skor Set 01 tetap terpisah dan belum diputuskan reviewer independen.

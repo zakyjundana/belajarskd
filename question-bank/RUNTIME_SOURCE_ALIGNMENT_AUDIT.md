@@ -198,3 +198,8 @@ Set 07 telah lengkap 45/45 dengan alasan A–E spesifik. Cakupan kanonis/runtime
 ## Pembaruan batch Set 08 item 001–008 — 14 Desember 2026
 
 Sumber kanonis/runtime kini **323/450** TKP lengkap. Set 07 lengkap; Set 08 item 001–008 juga lengkap. Sisa 127 item. Tidak ada perubahan peta skor.
+
+
+## Pembaruan cakupan TKP — 14 Desember 2026
+
+Head PR #37 `774b6c9` memuat 331/450 item TKP dengan lima alasan spesifik yang terkonversi ke runtime bank; 119/450 masih memerlukan alasan. Set 01–07 lengkap, Set 08 item 001–016 lengkap, dan Set 08 item 017–045 serta Set 09–10 masih terbuka. Angka ini adalah kelengkapan field/editorial, bukan validasi substansi. Belum ada respons reviewer independen yang diterima.

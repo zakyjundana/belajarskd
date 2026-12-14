@@ -137,3 +137,13 @@
 - Cakupan meningkat dari 315 menjadi **323/450**; sisa **127/450**.
 - Fokus: penjelasan prosedur berulang, penolakan uang rokok, gangguan listrik, dokumen buram, pengaturan petugas loket, pertanyaan teknis, kesetaraan pasien BPJS, dan membangun jejaring profesional lintas instansi.
 - Skor tidak diubah. Catatan kalibrasi terbuka pada SET08-TKP-002 D, SET08-TKP-003 D, SET08-TKP-007 A.
+
+
+## Batch Set 08 item 009–016 — Jejaring Kerja dan Sosial Budaya
+
+- Ditambahkan delapan soal dengan 40 alasan A–E spesifik.
+- Cakupan kumulatif meningkat dari 323 menjadi **331/450**; sisa **119/450**.
+- Fokus: verifikasi perbedaan data antarinstansi, permintaan riset perguruan tinggi, penyesuaian gaya kerja, pengarahan relawan vaksinasi, koordinasi saat atasan cuti, kerja lintas generasi, kemitraan UMKM, serta netralitas ASN saat warga berbeda pilihan politik.
+- Tidak ada peta skor yang diubah.
+- Catatan kalibrasi wajib: **SET08-TKP-014 opsi B (skor 4)** memakai usia sebagai dasar pembagian tugas; nilai ini tampak terlalu tinggi dan berisiko stereotip. **SET08-TKP-016 opsi A (skor 3)** menyarankan warga tidak membahas politik; bedakan netralitas ASN dari pembatasan diskusi politik warga yang sah.
+- Semua alasan baru adalah draf editorial internal, bukan validasi ahli atau kunci skor resmi.
