@@ -3,7 +3,7 @@
   "created_at": "2026-12-12",
   "source_file": "data/BelajarSKD_QuestionBank_v3_draft.json",
   "source_version": "3.0.0-draft",
-  "source_blob_sha": "f7a77e0e7961563a23af813685061394992785ed",
+  "source_blob_sha": "534bdd1415e3fe16e1419397e8c3d5091d734dc2",
   "status": "blind_external_review_material",
   "official_score_key": false,
   "scoring_note": "Paket ini diambil langsung dari 450 soal TKP sumber kanonis v3 yang dikonversi ke website. Urutan opsi diacak secara deterministik per soal. Paket tidak memuat skor internal, pembahasan, urutan jawaban terbaik, tingkat kesulitan, maupun prioritas review. Beri skor mandiri 1–5 untuk setiap opsi dan jelaskan alasannya. Skor latihan bukan kunci resmi BKN/PANRB.",
@@ -9870,7 +9870,7 @@
       "question_id": "SKD26-SET08-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Anti Radikalisme",
-      "prompt": "Anda diajak mengikuti kajian tertutup yang mengajarkan bahwa pemerintah tidak sah dan boleh dilawan. Anda ...",
+      "prompt": "Anda menerima undangan ke pertemuan tertutup. Pesan undangan secara eksplisit mengajak peserta melakukan kekerasan terhadap orang yang berbeda pandangan. Anda ...",
       "options": [
         {
           "label": "A",
@@ -9886,7 +9886,7 @@
         },
         {
           "label": "D",
-          "text": "Datang sekali untuk mengetahui isi kajian sebelum memutuskan sikap"
+          "text": "Meminta klarifikasi lebih lanjut melalui kanal komunikasi tanpa menghadiri pertemuan."
         },
         {
           "label": "E",
@@ -9898,7 +9898,7 @@
       "question_id": "SKD26-SET08-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Anti Radikalisme",
-      "prompt": "Anda diminta menjadi panitia kegiatan keagamaan yang narasumbernya dikenal menyebarkan ujaran kebencian. Anda ...",
+      "prompt": "Saat menelaah materi publik calon narasumber, Anda menemukan pernyataan yang dapat diverifikasi berisi ujaran kebencian terhadap kelompok tertentu. Anda menjadi panitia kegiatan tersebut. Anda ...",
       "options": [
         {
           "label": "A",
@@ -9926,7 +9926,7 @@
       "question_id": "SKD26-SET08-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Anti Radikalisme",
-      "prompt": "Rekan menolak mengikuti upacara bendera dengan alasan hormat bendera adalah syirik. Anda ...",
+      "prompt": "Seorang rekan menyampaikan keberatan mengikuti upacara bendera karena menganggap penghormatan terhadap bendera bertentangan dengan keyakinannya. Anda ingin tetap menghormati keyakinan dan ketentuan penugasan resmi instansi. Anda ...",
       "options": [
         {
           "label": "A",
@@ -9946,7 +9946,7 @@
         },
         {
           "label": "E",
-          "text": "Menjelaskan aturan kewajiban mengikuti upacara bagi ASN kepadanya"
+          "text": "Menyampaikan ketentuan kehadiran yang berlaku di instansi tanpa menanyakan kendala atau opsi yang mungkin tersedia."
         }
       ]
     },
