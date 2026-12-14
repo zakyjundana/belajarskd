@@ -9954,7 +9954,7 @@
       "question_id": "SKD26-SET08-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Anti Radikalisme",
-      "prompt": "Rekan meminta Anda menandatangani petisi untuk mengganti dasar negara. Anda ...",
+      "prompt": "Rekan meminta Anda menandatangani petisi yang secara eksplisit menyerukan penggunaan kekerasan untuk mengganti dasar negara. Anda ...",
       "options": [
         {
           "label": "A",
@@ -9982,11 +9982,11 @@
       "question_id": "SKD26-SET08-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Anti Radikalisme",
-      "prompt": "Anda mendengar ceramah yang menyatakan bahwa bekerja sebagai ASN adalah haram karena mengabdi pada pemerintah kafir. Anda ...",
+      "prompt": "Anda mendengar ceramah yang secara eksplisit mengajak jamaah menyerang warga yang berbeda keyakinan. Ceramah itu juga menyebut pegawai ASN yang melayani semua warga sebagai musuh. Anda ...",
       "options": [
         {
           "label": "A",
-          "text": "Mengabaikan ceramah tersebut dan bekerja seperti biasa"
+          "text": "Tidak ikut menyebarkan dan memeriksa sumber ceramah, tetapi belum melaporkan ajakan kekerasan yang konkret."
         },
         {
           "label": "B",
@@ -9998,7 +9998,7 @@
         },
         {
           "label": "D",
-          "text": "Meminta penjelasan tokoh agama kredibel dan tetap mengabdi"
+          "text": "Menyimpan materi, melaporkan ajakan kekerasan melalui saluran resmi, dan tetap melayani semua warga tanpa diskriminasi."
         },
         {
           "label": "E",
@@ -10010,7 +10010,7 @@
       "question_id": "SKD26-SET08-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Anti Radikalisme",
-      "prompt": "Seorang warga melaporkan dugaan kegiatan perekrutan kelompok radikal di lingkungannya. Anda ...",
+      "prompt": "Seorang warga menyerahkan bukti pesan yang secara eksplisit mengajak perekrutan anggota untuk melakukan kekerasan terhadap kelompok lain. Anda ...",
       "options": [
         {
           "label": "A",
@@ -10038,7 +10038,7 @@
       "question_id": "SKD26-SET08-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Anti Radikalisme",
-      "prompt": "Anda diminta menjadi juri lomba pidato, dan salah satu peserta menyampaikan ajakan membenci kelompok tertentu. Anda ...",
+      "prompt": "Anda menjadi juri lomba pidato. Salah satu peserta mengajak pendengar melakukan kekerasan atau diskriminasi terhadap kelompok tertentu. Anda ...",
       "options": [
         {
           "label": "A",
@@ -10074,7 +10074,7 @@
         },
         {
           "label": "B",
-          "text": "Mengingatkan warga tersebut agar menghapus ancamannya"
+          "text": "Mengingatkan warga tersebut agar menghentikan ancamannya sambil menyimpan bukti, tetapi belum melapor."
         },
         {
           "label": "C",
@@ -10082,7 +10082,7 @@
         },
         {
           "label": "D",
-          "text": "Melaporkan ancaman itu kepada aparat"
+          "text": "Mengamankan bukti ancaman dan melaporkannya melalui kanal resmi yang relevan."
         },
         {
           "label": "E",
