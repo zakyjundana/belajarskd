@@ -108,3 +108,8 @@ Pemeriksaan peta skor per keluarga:
 Karena itu, jangan menyalin alasan atau bobot satu item ke sembilan variasi lain berdasarkan akhiran ID. Telaah setiap skenario dan opsi secara terpisah.
 
 Daftar kandidat item yang perlu perhatian khusus disimpan pada TKP_CANONICAL_V3_PRIORITY_FLAGS.md. Dokumen itu bersifat internal dan tidak boleh diberikan kepada reviewer pada ronde blind pertama sebelum penilaian mandiri dikunci.
+
+
+## Statistik konflik skor — pembaruan 14 Desember 2026
+
+Ekstraksi ulang tabel per opsi yang sama persis menghasilkan 59 konflik di 30 soal Set 01. Skor kanonis lebih tinggi pada 35 kasus dan lebih rendah pada 24 kasus. Distribusi delta (kanonis dikurangi pembanding): +1 = 24; +2 = 9; +3 = 2; −1 = 23; −2 = 1. Lima konflik kanonis 4 vs pembanding 1/2 dimasukkan dalam prioritas tinggi. Register review buta: `question-bank/TKP_59_SCORE_CONFLICT_FIRST_PASS_REVIEW_2026-12-14.md`. Tidak ada skor yang diubah.
