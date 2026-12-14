@@ -38,13 +38,14 @@ CREATE TABLE IF NOT EXISTS redeem_codes (
     CHECK (status IN ('AVAILABLE', 'REDEEMED', 'REVOKED')),
   redeemed_by TEXT REFERENCES users(id),
   redeemed_at TEXT,
+  redemption_id TEXT UNIQUE,
   revoked_by TEXT REFERENCES users(id),
   revoked_at TEXT,
   created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')),
   CHECK (
-    (status = 'AVAILABLE' AND redeemed_by IS NULL AND redeemed_at IS NULL AND revoked_by IS NULL AND revoked_at IS NULL)
-    OR (status = 'REDEEMED' AND redeemed_by IS NOT NULL AND redeemed_at IS NOT NULL AND revoked_by IS NULL AND revoked_at IS NULL)
-    OR (status = 'REVOKED' AND redeemed_by IS NULL AND redeemed_at IS NULL AND revoked_by IS NOT NULL AND revoked_at IS NOT NULL)
+    (status = 'AVAILABLE' AND redeemed_by IS NULL AND redeemed_at IS NULL AND redemption_id IS NULL AND revoked_by IS NULL AND revoked_at IS NULL)
+    OR (status = 'REDEEMED' AND redeemed_by IS NOT NULL AND redeemed_at IS NOT NULL AND redemption_id IS NOT NULL AND revoked_by IS NULL AND revoked_at IS NULL)
+    OR (status = 'REVOKED' AND redeemed_by IS NULL AND redeemed_at IS NULL AND redemption_id IS NULL AND revoked_by IS NOT NULL AND revoked_at IS NOT NULL)
   )
 );
 
