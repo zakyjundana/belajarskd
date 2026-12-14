@@ -213,3 +213,8 @@ Head PR #37 berikutnya memuat 339/450 item TKP dengan lima alasan spesifik yang 
 ## Pembaruan cakupan TKP — Set 08 item 025–032
 
 Cakupan kanonis/runtime kini **347/450**; **103/450** masih tanpa lima alasan spesifik. Set 08 item 001–032 lengkap secara field. Flag kalibrasi tambahan: SET08-TKP-028 A dan SET08-TKP-030 E. Tidak ada peta skor diubah. CI dan Preview untuk commit ini masih menunggu.
+
+
+## Pembaruan cakupan TKP — Set 08 item 033–040
+
+Head setelah batch memuat **355/450** item TKP lengkap A–E; **95/450** masih terbuka. Set 08 item 001–040 lengkap secara field. Skor tidak berubah. Dua stem anti-radikalisme disesuaikan untuk membedakan ajakan kekerasan yang konkret dari kritik damai/keyakinan pribadi. Set 08-040 tetap membutuhkan rujukan SOP instansi sebelum klaim kewajiban kehadiran dapat dipertahankan. Flag skor/opsi lainnya tercatat pada review_note di sumber kanonis.

@@ -350,3 +350,8 @@ Kelengkapan alasan skor spesifik pada sumber kanonis dan runtime bertambah menja
 ## Pembaruan TKP — Set 08 item 025–032
 
 Kelengkapan alasan skor A–E spesifik pada sumber kanonis dan runtime mencapai **347/450**; sisa **103/450**. Set 08 item 001–032 kini lengkap secara field. Dua opsi (SET08-028 A dan SET08-030 E) ditandai untuk telaah bobot. Seluruh alasan masih memerlukan review manusia/SME.
+
+
+## Pembaruan TKP — Set 08 item 033–040
+
+Cakupan rationale kanonis dan runtime mencapai **355/450**; 95 item masih belum lengkap. Set 08-038/039 diperjelas agar fokus pada tindakan kekerasan atau konten kebencian yang dapat diverifikasi, bukan kritik politik atau reputasi. Set 08-040 menghindari pelabelan keyakinan sebagai radikalisme serta menuntut ketentuan penugasan resmi instansi yang spesifik. Seluruh bobot tetap tidak berubah; flag kalibrasi belum menjadi keputusan reviewer.

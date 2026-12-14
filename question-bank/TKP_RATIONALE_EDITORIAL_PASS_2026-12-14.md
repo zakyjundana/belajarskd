@@ -167,3 +167,13 @@
 - Tidak ada skor diubah.
 - Flag kalibrasi: **SET08-TKP-028 A (skor 4)** tergantung apakah penggunaan pribadi komputer kantor diizinkan; **SET08-TKP-030 E (skor 4)** terlalu tinggi bila hanya mengandalkan kata sandi per berkas tanpa kontrol akses dan backup.
 - Semua alasan tetap draft editorial dan perlu review SME.
+
+
+## Batch Set 08 item 033–040 — Profesionalisme, anti-radikalisme, dan tugas kedinasan
+
+- Delapan item memperoleh 40 alasan A–E; cakupan naik dari 347 menjadi **355/450**, sisa **95/450**.
+- Tidak ada peta skor yang diubah.
+- Dua stem anti-radikalisme diperjelas: SET08-TKP-038 kini merujuk pada ajakan eksplisit melakukan kekerasan terhadap orang berbeda pandangan; SET08-TKP-039 mendasarkan penilaian pada materi publik ujaran kebencian yang dapat diverifikasi, bukan reputasi/rumor.
+- SET08-TKP-040 direvisi agar membahas penghormatan pada keyakinan pribadi sekaligus klarifikasi ketentuan penugasan resmi instansi. Opsi B dan D diperjelas untuk menghindari pemaksaan tafsir agama dan klaim kewajiban universal yang belum dibuktikan oleh SOP instansi tertentu.
+- Flag kalibrasi: SET08-TKP-036 D (pelaporan langsung tidak otomatis perilaku terburuk); SET08-TKP-037 E (perbaikan diam-diam diberi 4, tampak terlalu tinggi); SET08-TKP-034 B dan SET08-TKP-035 C (jangan menghukum pemenuhan target minimum atau kritik kebijakan yang damai tanpa konteks).
+- Semua alasan dan penyesuaian masih draft editorial internal dan belum disetujui reviewer independen/SME.
