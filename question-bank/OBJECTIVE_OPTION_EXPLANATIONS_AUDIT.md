@@ -257,3 +257,19 @@ Set 05 item 031–045 memiliki uraian A–E spesifik. Cakupan kumulatif **225/45
 - **SET07-TKP-014 opsi B (skor 3):** membiarkan mitra menyampaikan keluhan sampai selesai menghormati hak bicara, sehingga perlu dipastikan skornya tidak terlalu rendah bila rapat masih menyediakan waktu merumuskan solusi.
 - **SET07-TKP-016 opsi B (skor 3):** mengarahkan ke petugas bisa membantu saat itu, tetapi belum memastikan penyesuaian akses yang permanen; pertimbangkan kecukupan skor.
 - Tidak ada skor yang diubah.
+
+
+## Pembaruan batch Set 07 item 017–024 — 14 Desember 2026
+
+- Ditambahkan delapan soal TKP Sosial Budaya dan TIK dengan 40 alasan A–E spesifik.
+- Cakupan meningkat menjadi **294/450**; sisa **156/450**.
+- Pembahasan menjaga prinsip anti-diskriminasi dan tidak menyamakan identitas dengan radikalisme.
+- Skor tidak diubah; catatan kalibrasi tetap terbuka.
+
+
+## Catatan kalibrasi terbuka — batch Set 07 item 017–024
+
+- **SET07-TKP-022 opsi E (skor 4):** usulan doa bersama perlu mempertimbangkan keberagaman pegawai, sifat sukarela, dan tidak adanya pemaksaan. Skor 4 mungkin terlalu tinggi jika konteks kegiatan tidak memberi ruang inklusif.
+- **SET07-TKP-024 opsi A (skor 4):** persetujuan atasan belum tentu cukup untuk penggunaan platform awan yang belum disetujui instansi; kontrol keamanan dan kewenangan pengelola data harus menjadi pertimbangan.
+- **SET07-TKP-024 opsi C (skor 3):** mengunggah sebagian data yang dianggap tidak sensitif tetap belum memverifikasi dasar pemrosesan dan platform; skor perlu dikalibrasi.
+- Tidak ada skor yang diubah.

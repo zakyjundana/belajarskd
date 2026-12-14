@@ -97,3 +97,11 @@
 - Cakupan naik dari 278 menjadi **286/450**; sisa **164/450**.
 - Fokus: bantuan lintas unit sesuai kapasitas, pendampingan mitra luar negeri, kerahasiaan tender, undangan dari peserta tender, koordinasi relawan bencana, pengelolaan keluhan mitra dalam rapat, fasilitasi keputusan rapat antarinstansi, serta aksesibilitas bagi rekan penyandang disabilitas.
 - Skor tidak diubah. Catatan kalibrasi dibuka pada SET07-TKP-012 B, SET07-TKP-014 B, dan SET07-TKP-016 B.
+
+
+## Batch Set 07 item 017–024 — Sosial Budaya dan TIK
+
+- Ditambahkan 40 alasan spesifik A–E pada SET07-TKP-017–024.
+- Cakupan naik dari 286 menjadi **294/450**; sisa **156/450**.
+- Fokus: tidak bergabung dengan grup penyebar konten SARA, penghormatan pada perbedaan keyakinan, representasi budaya, mediasi sengketa lahan, empati dan privasi rekan, respons kantor saat pegawai berduka akibat bencana, pelindungan situs yang dihormati komunitas adat, dan larangan memakai platform awan yang belum disetujui untuk data warga.
+- Skor tidak diubah. Catatan kalibrasi terbuka pada SET07-TKP-022 E serta SET07-TKP-024 A/C.
