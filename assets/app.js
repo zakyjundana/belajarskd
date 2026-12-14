@@ -326,7 +326,7 @@ function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg')
   if(reveal){if(it.tkp){if(it.w[i]==5)c+=' ok'}else if(i===it.a){c+=' ok';mark='<svg class="ico" aria-label="Jawaban benar"><use href="#i-check"/></svg>'}else if(sel===i){c+=' no';mark='<svg class="ico" aria-label="Jawabanmu"><use href="#i-x"/></svg>'}}
   return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${optionContent}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
  const sourceNotes=reveal?(it.option_explanations||(it.raw?(it.tkp?it.raw.score_rationales:it.raw.option_explanations):null)):null;
- const optionNotes=sourceNotes?(it.optionIndexes?it.optionIndexes.map((original,display)=>({letter:L[display],text:sourceNotes[L[original]]})):L.map(letter=>({letter,text:sourceNotes[letter]})).filter(x=>x.text)):[];
+ const optionNotes=sourceNotes?(it.optionIndexes?it.optionIndexes.map((original,display)=>({letter:L[display],text:sourceNotes[L[original]]})):[...L].map(letter=>({letter,text:sourceNotes[letter]})).filter(x=>x.text)):[];
  const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${esc(x.text)}</li>`).join('')}</ol></details>`:'';
  return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${esc(it.p)}</div>`:'')+notesHtml}
 
