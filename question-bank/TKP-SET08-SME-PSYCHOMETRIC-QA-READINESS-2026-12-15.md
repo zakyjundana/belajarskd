@@ -5,23 +5,23 @@ Scope: `SKD26-SET08-TKP-001`–`SKD26-SET08-TKP-045` (45 items / 225 options)
 Related PR: #54
 Status: **BLOCKED — preparation only; no SME approval, empirical calibration, or production QA claimed**
 
-## 1. Current source-of-truth finding — BLOCKER
+## 1. Canonical-to-browser runtime parity — implementation completed; QA pending
 
-The revised Set 08 exists in the v3 editorial source and compact `data/bank.json`. However, the website's `index.html` loads `/question-bank/batch-02.js` (and the associated editorial/calibration sidecars). It does not directly load `data/bank.json`.
+The browser loads the legacy Batch 02 bank as a fallback, then `assets/app.js` dynamically fetches `/data/bank.json` and replaces matching records by immutable question ID. The legacy `question-bank/batch-02.js` is therefore not the sole browser source.
 
-A spot-check of `SKD26-SET08-TKP-001` confirms that the item text/options in `question-bank/batch-02.js` differ materially from the revised item in `data/BelajarSKD_QuestionBank_v3_draft.json`. Therefore, the earlier exact-match statement applies only to the editorial source and compact bank, **not yet to the browser-delivered question bank**.
+The deeper inspection found a real Set 08 defect in the v3 runtime payload: `data/bank.json` contained the updated stems/options/answer positions and combined explanation, but omitted the explicit per-option TKP `scores` array and `score_rationales` object. The browser's TKP renderer then defaulted to positional scores 5,4,3,2,1, which is incorrect for many Set 08 items.
 
-Required before SME review:
-- Establish one canonical source and a deterministic build/conversion path to the exact browser-loaded artifact.
-- Sync all 45 Set 08 items, option ordering, score arrays, answer keys, and rationales into the actual frontend runtime path.
-- Add an automated parity test that compares all 45 canonical records with the browser-loaded records, including the rendered option-to-score association after any option shuffling.
-- Do not deploy this content to production until parity and preview QA pass.
+Implemented on the Set 08 branch:
+- Added explicit option-indexed `scores` and A–E `score_rationales` to all 45 Set 08 records in `data/bank.json`, derived from the canonical v3 scoring map and explanation.
+- Added fail-closed browser-import validation for all Set 08 TKP records: each must have scores 1–5 exactly once and five non-empty rationales.
+- Added a runtime guard so a Set 08 TKP item cannot be instantiated without an explicit score array.
+- Added automated parity and shuffle-association tests covering all 45 items, including stem, option order, answer index, score mapping, and rationales.
 
-## 2. Empirical pilot data — BLOCKED pending dataset
+The browser import contract now preserves canonical option-to-score mapping when options are shuffled. CI and preview deployment still need to confirm the latest commit; this is not yet a manual browser/UI sign-off.
 
-No `data/pilot-responses.csv` or `data/pilot-analysis.json` was found on the Set 08 branch during readiness inspection. The existing pilot analyzer on `main` reads legacy Batch 01/02 banks and sidecars; it is not yet an approved analyzer for the v3 Set 08 source.
+## 2. Empirical pilot data — analyzer prepared; real dataset pending
 
-Do not run that analyzer against Set 08 until its question registry and option-index mapping are adapted and tested against the canonical v3 source.
+No de-identified pilot response dataset is present. A dedicated `scripts/analyze-tkp-set08-pilot.mjs` now reads the canonical v3 source and verifies exact parity with the browser-import payload before analyzing responses. Synthetic fixtures are covered by `tests/tkp-set08-pilot-analysis.test.mjs`. The legacy analyzer is not used for this Set 08 workflow.
 
 ### Minimum input contract to validate
 
@@ -30,14 +30,14 @@ Proposed CSV fields:
 - `session_id`: pseudonymous attempt/session identifier.
 - `question_id`: exact canonical question ID.
 - `option_index`: canonical option index 0–4 before display shuffling; blank means omitted.
-- Optional `served_at`, `elapsed_ms`, and `bank_version` only if collected consistently and without identifying the participant.
+- Optional `bank_version`; if present it must equal `3.0.0-draft`. The canonical option index must be recorded before display-order shuffling.
 
 Before analysis:
 - Verify consent/appropriate basis for using pilot responses.
 - Remove direct identifiers and unnecessary metadata.
 - Validate unique participant/session/question rows, known question IDs, option indices 0–4, and bank-version consistency.
 - Preserve omissions in the denominator; never silently drop them.
-- Check whether repeat attempts are clustered by participant; do not treat them as independent observations.
+- The Set 08 analyzer flags multiple sessions from the same participant; select one pre-specified attempt per participant for primary calibration.
 
 ### Analysis plan
 
@@ -70,17 +70,11 @@ For each item, reviewers should independently assess:
 
 Record reviewer identity/qualification outside the public repository if privacy requires; record anonymized reviewer codes, item ID, decision, rationale, severity, and resolution in the review log. Disagreements require adjudication; do not mark an item approved by averaging scores.
 
-## 4. Preview/browser QA — BLOCKED pending runtime parity
+## 4. Preview/browser QA — pending latest deployment and manual inspection
 
-Cloudflare Pages preview deployment exists for the current Set 08 branch:
-- Preview: `https://2813b039.belajarskd.pages.dev`
-- Branch: `qa/tkp-set08-deep-audit-20261215`
-- Commit: `ef97524a6c9f3a782f1b24125d6f62301621b7aa`
-- Pages build/deploy stages: success.
+An earlier preview exists, but the latest commits containing explicit score maps, import guards, parity tests, and the analyzer must finish deployment before browser QA. A successful Pages deployment confirms artifact publication only; it does not prove UI correctness.
 
-This confirms deployment completion only; it does not prove UI correctness or that the preview renders the revised canonical Set 08.
-
-After runtime parity is fixed, manually verify:
+After the latest preview deployment is successful, manually verify:
 - Set 08 appears in the intended tryout/navigation location.
 - Exactly 45 TKP items load, with no missing/duplicate IDs.
 - Every item renders the correct stem, five options, and explanation.
@@ -100,11 +94,11 @@ Production verification must happen only after SME decisions, canonical/runtime 
 ## 6. Exit criteria
 
 Do not request SME approval as a release sign-off, mark the set final, or merge until:
-1. Browser runtime is proven identical to canonical Set 08 for all 45 items.
-2. Pilot analyzer is adapted to the v3 source and passes synthetic fixtures, then real de-identified pilot data is analyzed.
+1. Automated canonical-to-browser parity tests pass for all 45 items, followed by manual preview verification.
+2. The v3 Set 08 pilot analyzer passes synthetic fixtures; real de-identified pilot data is analyzed when collected.
 3. All empirical flags are reviewed and documented; no statistic is misrepresented as psychometric validation.
 4. Independent SME reviews and adjudication are recorded.
 5. Preview browser/UI QA passes on desktop and mobile.
 6. Production smoke QA passes after a controlled release decision.
 
-**Current decision: HOLD.** Editorial pass and CI success remain valid for their stated scope, but they do not clear the runtime-parity, SME, empirical, or UI/production gates.
+**Current decision: HOLD.** Runtime score/rationale parity and the dedicated analyzer have been implemented in the branch. Latest CI, preview deployment, manual browser QA, real-data calibration, and independent SME review remain release gates.
