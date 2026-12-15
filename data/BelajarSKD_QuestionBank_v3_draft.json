@@ -35510,7 +35510,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menjelaskan kembali dengan bahasa sederhana, lalu memastikan bagian yang belum dipahami"
+              "text": "Jelaskan dengan bahasa sederhana dan cek kembali bagian yang belum dipahami."
             },
             {
               "key": "B",
@@ -35568,7 +35568,7 @@
             },
             {
               "key": "D",
-              "text": "Menolak, menjelaskan larangan biaya di luar ketentuan, dan memproses sesuai antrean"
+              "text": "Tolak tawaran dan proses berkas sesuai antrean serta ketentuan biaya."
             },
             {
               "key": "E",
@@ -35606,7 +35606,7 @@
             },
             {
               "key": "B",
-              "text": "Menjelaskan gangguan, menjalankan prosedur layanan darurat yang diizinkan, dan mencatat transaksi untuk rekonsiliasi"
+              "text": "Jelaskan gangguan, gunakan prosedur darurat yang sah, dan catat transaksi."
             },
             {
               "key": "C",
@@ -35664,7 +35664,7 @@
             },
             {
               "key": "E",
-              "text": "Mengirim pemberitahuan spesifik tentang bagian yang tidak terbaca, format yang diterima, dan cara mengunggah ulang"
+              "text": "Beri tahu bagian yang buram, format pengganti, dan cara mengunggah ulang."
             }
           ],
           "answer": "E",
@@ -35702,7 +35702,7 @@
             },
             {
               "key": "C",
-              "text": "Memetakan urgensi kedua pekerjaan dan berkoordinasi dengan atasan untuk pembagian atau penyesuaian tugas"
+              "text": "Koordinasikan prioritas dan pembagian tugas dengan atasan."
             },
             {
               "key": "D",
@@ -35740,7 +35740,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menghubungi petugas atau unit yang berwenang, memverifikasi jawaban, lalu menyampaikannya kepada pemohon"
+              "text": "Verifikasi jawaban ke unit berwenang, lalu sampaikan kepada pemohon."
             },
             {
               "key": "B",
@@ -35798,7 +35798,7 @@
             },
             {
               "key": "D",
-              "text": "Mendengarkan keluhan, memeriksa alur layanan, dan menindaklanjuti indikasi perlakuan tidak setara melalui penanggung jawab"
+              "text": "Periksa keluhan dan tindak lanjuti dugaan layanan yang tidak setara."
             },
             {
               "key": "E",
@@ -35836,7 +35836,7 @@
             },
             {
               "key": "B",
-              "text": "Menggali bidang kerja dan kebutuhan bersama, lalu menawarkan tindak lanjut melalui kanal kedinasan"
+              "text": "Cari peluang kerja sama dan tindak lanjuti lewat kanal kedinasan."
             },
             {
               "key": "C",
@@ -35894,7 +35894,7 @@
             },
             {
               "key": "E",
-              "text": "Mengusulkan rekonsiliasi dengan membandingkan definisi, periode, dan sumber kedua data"
+              "text": "Cocokkan definisi, periode, dan sumber kedua data sebelum menyepakati angka."
             }
           ],
           "answer": "E",
@@ -35932,7 +35932,7 @@
             },
             {
               "key": "C",
-              "text": "Menelaah tujuan, manfaat, risiko data, dan kewenangan, lalu memproses melalui mekanisme resmi"
+              "text": "Telaah manfaat, risiko data, dan kewenangan melalui prosedur kerja sama resmi."
             },
             {
               "key": "D",
@@ -35970,7 +35970,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyepakati tujuan, pembagian peran, tenggat, dan cara komunikasi yang dapat diterima bersama"
+              "text": "Sepakati tujuan, peran, tenggat, dan pola komunikasi tim."
             },
             {
               "key": "B",
@@ -36028,7 +36028,7 @@
             },
             {
               "key": "D",
-              "text": "Memastikan tugas sesuai kompetensi dan aturan, memberi briefing keselamatan, pendampingan, serta jalur eskalasi"
+              "text": "Pastikan tugas relawan sesuai kompetensi, dengan briefing dan supervisi."
             },
             {
               "key": "E",
@@ -36066,7 +36066,7 @@
             },
             {
               "key": "B",
-              "text": "Memeriksa delegasi kewenangan pelaksana harian dan kapasitas tim sebelum menyepakati dukungan"
+              "text": "Periksa kewenangan pelaksana harian dan kapasitas tim sebelum menyetujui bantuan."
             },
             {
               "key": "C",
@@ -36124,7 +36124,7 @@
             },
             {
               "key": "E",
-              "text": "Memfasilitasi pembahasan berbasis kebutuhan tugas, menguji cara kerja, lalu menyepakati standar bersama"
+              "text": "Fasilitasi uji cara kerja dan sepakati standar berdasarkan kebutuhan tugas."
             }
           ],
           "answer": "E",
@@ -36162,7 +36162,7 @@
             },
             {
               "key": "C",
-              "text": "Menyusun kriteria terbuka, menjangkau sentra dan asosiasi UMKM, lalu memberi informasi pendaftaran setara"
+              "text": "Buka kriteria dan jangkau UMKM lewat sentra serta asosiasi."
             },
             {
               "key": "D",
@@ -36200,7 +36200,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menjaga netralitas, menghentikan penggunaan fasilitas jabatan untuk dukungan politik, dan mengajak warga berdialog tertib"
+              "text": "Jaga netralitas dan hentikan penggunaan fasilitas jabatan untuk kampanye."
             },
             {
               "key": "B",
@@ -36258,7 +36258,7 @@
             },
             {
               "key": "D",
-              "text": "Mengusulkan penugasan berdasarkan kompetensi, persyaratan keselamatan, dan kesempatan yang setara"
+              "text": "Tetapkan penugasan berdasar kompetensi, keselamatan, dan kesempatan setara."
             },
             {
               "key": "E",
@@ -36296,7 +36296,7 @@
             },
             {
               "key": "B",
-              "text": "Meminta panitia membuka kesempatan berdasarkan minat dan kompetensi dengan kriteria yang transparan"
+              "text": "Buka rekrutmen panitia dengan kriteria kompetensi yang transparan."
             },
             {
               "key": "C",
@@ -36354,7 +36354,7 @@
             },
             {
               "key": "E",
-              "text": "Menghentikan situasi dengan aman, mendukung anak, dan melibatkan orang tua atau sekolah untuk penanganan berkelanjutan"
+              "text": "Lindungi anak dan libatkan orang tua atau sekolah untuk menghentikan perundungan."
             }
           ],
           "answer": "E",
@@ -36392,7 +36392,7 @@
             },
             {
               "key": "C",
-              "text": "Membahas dampak pekerjaan dan mencari penyesuaian jadwal yang wajar tanpa merendahkan adatnya"
+              "text": "Bahas dampak kerja dan sepakati penyesuaian jadwal yang wajar."
             },
             {
               "key": "D",
@@ -36430,7 +36430,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengajak tenaga kesehatan menjelaskan dasar medis, risiko aktual, dan langkah pencegahan secara terbuka"
+              "text": "Libatkan tenaga kesehatan untuk menjelaskan fakta dan pencegahan stigma."
             },
             {
               "key": "B",
@@ -36488,7 +36488,7 @@
             },
             {
               "key": "D",
-              "text": "Memeriksa persyaratan yang sama bagi semua pemohon dan menghentikan pertanyaan asal-usul yang tidak relevan"
+              "text": "Terapkan syarat yang sama dan hentikan pertanyaan asal-usul yang tak relevan."
             },
             {
               "key": "E",
@@ -36526,7 +36526,7 @@
             },
             {
               "key": "B",
-              "text": "Mempelajari aplikasi, mencoba alur kerja, dan meminta bantuan resmi bila menemui kendala"
+              "text": "Pelajari aplikasi, praktikkan alurnya, dan minta bantuan resmi bila perlu."
             },
             {
               "key": "C",
@@ -36584,7 +36584,7 @@
             },
             {
               "key": "E",
-              "text": "Melapor, meminta tim TI menilai pemulihan, merekonstruksi dari sumber sah, lalu menerapkan pencadangan terjadwal"
+              "text": "Laporkan, pulihkan lewat TI dan sumber sah, lalu jadwalkan pencadangan."
             }
           ],
           "answer": "E",
@@ -36622,7 +36622,7 @@
             },
             {
               "key": "C",
-              "text": "Meminta unggahan dihentikan, menyimpan bukti seperlunya, dan melaporkan melalui kanal keamanan atau atasan sesuai tingkat risikonya"
+              "text": "Hentikan unggahan, amankan bukti, dan laporkan sesuai tingkat risiko."
             },
             {
               "key": "D",
@@ -36660,7 +36660,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mencatat bukti gangguan, melapor ke dukungan teknis, dan menyampaikan kendala kepada atasan sebelum tenggat"
+              "text": "Dokumentasikan gangguan, lapor teknis, dan beri tahu atasan sebelum tenggat."
             },
             {
               "key": "B",
@@ -36718,7 +36718,7 @@
             },
             {
               "key": "D",
-              "text": "Mengusulkan uji coba, pelatihan berbasis tugas, prosedur bantuan, dan evaluasi sebelum penerapan penuh"
+              "text": "Uji aplikasi, latih petugas, siapkan bantuan, lalu evaluasi sebelum peluncuran."
             },
             {
               "key": "E",
@@ -36756,7 +36756,7 @@
             },
             {
               "key": "B",
-              "text": "Mengingatkan secara pribadi, memastikan pekerjaan dan aturan penggunaan aset dipahami, lalu eskalasi bila berulang"
+              "text": "Ingatkan rekan dan eskalasi bila penggunaan aset pribadi berulang."
             },
             {
               "key": "C",
@@ -36814,7 +36814,7 @@
             },
             {
               "key": "E",
-              "text": "Mengikuti uji kompatibilitas dan pelatihan, lalu menyampaikan temuan keamanan serta kebutuhan kerja kepada tim transisi"
+              "text": "Uji kompatibilitas, ikuti pelatihan, dan laporkan temuan kepada tim transisi."
             }
           ],
           "answer": "E",
@@ -36852,7 +36852,7 @@
             },
             {
               "key": "C",
-              "text": "Menerapkan akses berbasis peran, autentikasi yang sesuai, pencadangan resmi, dan pencatatan akses"
+              "text": "Atur akses berbasis peran, autentikasi, cadangan, dan log akses."
             },
             {
               "key": "D",
@@ -36890,7 +36890,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mempelajari tugas dan regulasi bidang baru, meminta orientasi, serta menetapkan target penguasaan bersama atasan"
+              "text": "Pelajari tugas baru, minta orientasi, dan sepakati target dengan atasan."
             },
             {
               "key": "B",
@@ -36948,7 +36948,7 @@
             },
             {
               "key": "D",
-              "text": "Mengumpulkan bukti hambatan, mengkaji alternatif sesuai aturan, lalu mengusulkan uji perbaikan kepada atasan"
+              "text": "Kaji bukti hambatan dan usulkan uji perbaikan sesuai aturan."
             },
             {
               "key": "E",
@@ -36986,7 +36986,7 @@
             },
             {
               "key": "B",
-              "text": "Menolak, menjelaskan dasar ketentuan, dan menunjukkan prosedur pengajuan yang sah bila tersedia"
+              "text": "Tolak biaya tak sesuai dan jelaskan prosedur pengajuan yang sah."
             },
             {
               "key": "C",
@@ -37044,7 +37044,7 @@
             },
             {
               "key": "E",
-              "text": "Menyelesaikan lebih awal sesuai standar mutu, mencatat praktik efisien, dan berbagi cara kerja dengan tim"
+              "text": "Selesaikan sesuai mutu, catat efisiensi, dan bagikan praktiknya."
             }
           ],
           "answer": "E",
@@ -37082,7 +37082,7 @@
             },
             {
               "key": "C",
-              "text": "Melaksanakan ketentuan yang berlaku sambil menyampaikan bukti dampak dan usulan revisi melalui mekanisme resmi"
+              "text": "Jalankan aturan dan ajukan revisi berbukti melalui mekanisme resmi."
             },
             {
               "key": "D",
@@ -37120,7 +37120,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Memeriksa ketentuan terbaru, lalu menyampaikan temuan secara santun dan mengajak mencocokkan praktik kerja"
+              "text": "Cek aturan dan ajak rekan mencocokkan praktik secara santun."
             },
             {
               "key": "B",
@@ -37178,7 +37178,7 @@
             },
             {
               "key": "D",
-              "text": "Segera melaporkan dampak, mengusulkan koreksi, dan memastikan perubahan dikomunikasikan kepada pelaksana"
+              "text": "Laporkan dampak, usulkan koreksi, dan komunikasikan perubahan."
             },
             {
               "key": "E",
@@ -37216,7 +37216,7 @@
             },
             {
               "key": "B",
-              "text": "Tidak mengikuti, menyimpan informasi undangan secara aman, dan melaporkan indikasi ajakan kekerasan melalui kanal berwenang"
+              "text": "Jangan hadir; amankan informasi dan laporkan indikasi ajakan kekerasan."
             },
             {
               "key": "C",
@@ -37274,7 +37274,7 @@
             },
             {
               "key": "E",
-              "text": "Memeriksa rekam materi secara proporsional dan mengusulkan narasumber yang kredibel serta tidak menghasut kebencian"
+              "text": "Periksa rekam materi dan usulkan narasumber yang tidak menghasut."
             }
           ],
           "answer": "E",
@@ -37312,7 +37312,7 @@
             },
             {
               "key": "C",
-              "text": "Mengajak dialog secara hormat, menjelaskan ketentuan kedinasan yang berlaku, dan mengarahkan persoalan khusus ke mekanisme kepegawaian"
+              "text": "Dialog hormat, jelaskan aturan, dan arahkan kebutuhan khusus ke mekanisme kepegawaian."
             },
             {
               "key": "D",
@@ -37350,7 +37350,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menolak keterlibatan dan menjelaskan bahwa perubahan dasar negara harus tunduk pada mekanisme konstitusional"
+              "text": "Tolak ajakan dan jelaskan bahwa perubahan harus melalui mekanisme konstitusional."
             },
             {
               "key": "B",
@@ -37408,7 +37408,7 @@
             },
             {
               "key": "D",
-              "text": "Memeriksa konteks pernyataan, mencari klarifikasi dari sumber keagamaan dan hukum yang kredibel, serta tetap menjalankan tugas sesuai aturan"
+              "text": "Verifikasi pernyataan lewat sumber kredibel dan tetap jalankan tugas sesuai aturan."
             },
             {
               "key": "E",
@@ -37446,7 +37446,7 @@
             },
             {
               "key": "B",
-              "text": "Mencatat informasi faktual, menjaga identitas pelapor, dan meneruskan melalui kanal aparat atau unit berwenang tanpa menyimpulkan sendiri"
+              "text": "Catat fakta, lindungi pelapor, dan teruskan laporan ke pihak berwenang."
             },
             {
               "key": "C",
@@ -37504,7 +37504,7 @@
             },
             {
               "key": "E",
-              "text": "Menilai sesuai kriteria yang diumumkan, mendokumentasikan bagian bermasalah, dan melaporkannya kepada panitia untuk tindak lanjut"
+              "text": "Nilai sesuai rubrik, dokumentasikan ujaran, dan laporkan kepada panitia."
             }
           ],
           "answer": "E",
@@ -37542,7 +37542,7 @@
             },
             {
               "key": "C",
-              "text": "Menyimpan bukti secara aman dan segera melaporkan ancaman yang kredibel kepada aparat atau kanal resmi platform"
+              "text": "Amankan bukti dan laporkan ancaman kredibel kepada aparat atau platform."
             },
             {
               "key": "D",
