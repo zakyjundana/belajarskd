@@ -119,3 +119,13 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Set 09-025: persamaan kuadrat memberi p=2 atau 3, syarat genap memilih p=2; gabungan cukup. Set 09-026: rantai target→insentif→pelatihan dan negasi pendanaan menghasilkan target tidak tercapai. Set 09-027: p→q ekuivalen dengan ¬p∨q.
 - Figural Set 09-032–035 diperiksa: rotasi berlawanan arah jarum jam, pertambahan simbol, posisi siklik, dan matriks bentuk konsisten.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-12 — Set 09 item 016–035 + Set 10 item 001–030 (30/350)
+
+- Diperiksa: laju kerja, silogisme, induksi, kecukupan data, implikasi berantai, ekuivalensi, rute, interpretasi data, rotasi arah, pola simbol, posisi, dan matriks.
+- Hitungan dan kunci 30/30 konsisten; tidak ada perubahan indeks kunci.
+- Lima stem silogisme Set 10-019–023 dibersihkan dari awalan konteks artifisial; dua pembahasan diselaraskan.
+- Set 09-025: rasio laki-laki:perempuan 3:2 langsung memberi 40% perempuan dari pernyataan (2), sehingga kunci B. Set 09-027: ekuivalensi p→q adalah ¬p∨q, kunci D. Set 10-027: perhitungan seluruh lintasan sederhana menghasilkan 30 rute, kunci C.
+- Figural Set 09-032–035 dan Set 10-032–035 diperiksa secara tekstual: rotasi arah, pergantian simbol, siklus posisi, dan matriks konsisten dengan kunci. Visual QA browser tetap diperlukan.
+- Status SME tetap `perlu_tinjauan_SME`.
