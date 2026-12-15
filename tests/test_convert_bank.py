@@ -54,6 +54,44 @@ class ConvertBankTests(unittest.TestCase):
             item = next(item for item in payload["items"] if item["id"] == target_id)
             self.assertEqual(item["k"], "pel")
 
+    def test_tkp_classifier_does_not_match_pengguna_inside_penggunaan(self):
+        source = json.loads(SOURCE.read_text(encoding="utf-8"))
+        target = next(
+            question
+            for question_set in source["sets"]
+            for question in question_set["questions"]
+            if question.get("section") == "TKP"
+        )
+        target["topic"] = "Etika penggunaan fasilitas"
+        target_id = target["id"]
+        with tempfile.TemporaryDirectory() as temp:
+            src = Path(temp) / "source.json"
+            dst = Path(temp) / "bank.json"
+            src.write_text(json.dumps(source), encoding="utf-8")
+            result = self.run_converter(src, dst)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            payload = json.loads(dst.read_text(encoding="utf-8"))
+            item = next(item for item in payload["items"] if item["id"] == target_id)
+            self.assertEqual(item["k"], "pro")
+
+    def test_generator_only_tiu_with_invalid_answer_fails(self):
+        source = json.loads(SOURCE.read_text(encoding="utf-8"))
+        target = next(
+            question
+            for question_set in source["sets"]
+            for question in question_set["questions"]
+            if question.get("section") == "TIU" and "deret angka" in question.get("topic", "").casefold()
+        )
+        target["answer"] = "F"
+        with tempfile.TemporaryDirectory() as temp:
+            src = Path(temp) / "source.json"
+            dst = Path(temp) / "bank.json"
+            src.write_text(json.dumps(source), encoding="utf-8")
+            result = self.run_converter(src, dst)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertFalse(dst.exists())
+            self.assertIn("answer harus salah satu dari A-E", result.stderr)
+
     def test_unknown_section_fails_without_creating_output(self):
         source = json.loads(SOURCE.read_text(encoding="utf-8"))
         source["sets"][0]["questions"][0]["section"] = "TKA"
