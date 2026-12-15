@@ -212,7 +212,7 @@ test("Set 08 HR law and environmental investment questions retain lawful alterna
   const questions = new Map(source.sets.flatMap((set) => set.questions).map((item) => [item.id, item]));
   const investment = questions.get("SKD26-SET08-TWK-017");
   assert.equal(investment.answer, "E");
-  assert.match(investment.option_explanations.E, /kewajiban lingkungan/);
+  assert.match(investment.option_explanations.E, /menyelesaikan AMDAL/);
   const overseas = questions.get("SKD26-SET08-TWK-018");
   assert.equal(overseas.answer, "A");
   assert.match(overseas.option_explanations.A, /penerjemah/);
