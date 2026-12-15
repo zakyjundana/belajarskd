@@ -131,3 +131,17 @@ test("all 190 arithmetic TIU items reproduce the keyed answer", () => {
     "Numerik – Interpretasi data": 40
   });
 });
+
+test("gratification reporting channels cite the correct PerKPK 2/2019 deadlines", () => {
+  const ids = ["SKD26-SET01-TWK-013", "SKD26-SET06-TWK-020", "SKD26-SET09-TWK-024"];
+  for (const id of ids) {
+    const explanation = get(id).explanation;
+    assert.match(explanation, /PerKPK 2\/2019 Pasal 3 ayat \(1\) huruf a/);
+    assert.match(explanation, /10 hari kerja/);
+    assert.match(explanation, /30 hari kerja/);
+    assert.match(explanation, /PerKPK 1\/2026/);
+    assert.match(explanation, /tidak diubah oleh PerKPK 1\/2026|tidak mengubah Pasal 3/);
+    assert.equal(compactGet(id).p, escapeHtml(explanation), id + " runtime explanation");
+  }
+  assert.match(get("SKD26-SET06-TWK-020").explanation, /Pasal 3 ayat \(2\)/);
+});
