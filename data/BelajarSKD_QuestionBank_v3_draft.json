@@ -41234,7 +41234,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Bilangan yang tidak dapat ditulis dengan satu atau dua kata ditulis dengan angka; penulisan dalam satu kalimat dibuat konsisten; angka tidak dipakai di awal kalimat.",
+          "explanation": "Menurut EYD Edisi V, bilangan yang jika ditulis dengan huruf terdiri atas lebih dari dua kata ditulis dengan angka. 'Seratus dua puluh' dan 'tiga puluh empat' masing-masing terdiri atas tiga kata, sehingga keduanya ditulis dengan angka dalam kalimat ini. Angka juga tidak digunakan pada awal kalimat.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -41242,11 +41242,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: angka 120 diikuti padanan dalam kurung secara berlebihan, sementara bilangan 34 ditulis dengan huruf sehingga tidak konsisten dalam konteks ini.",
-            "B": "Tidak tepat: bilangan 120 ditulis dengan huruf, tetapi bilangan 34 ditulis angka tanpa alasan konsistensi yang jelas.",
-            "C": "Tidak tepat: kalimat diawali angka 120; bilangan pada awal kalimat sebaiknya ditulis dengan huruf atau susunan kalimat diubah.",
-            "D": "Tepat: kedua bilangan yang memuat tiga digit atau lebih ditulis dengan angka secara konsisten dan tidak ditempatkan di awal kalimat.",
-            "E": "Tidak tepat: penulisan 120 dengan angka dan 34 dengan huruf tidak konsisten dalam satu kalimat."
+            "A": "Tidak tepat: penulisan angka 120 sekaligus mengulangnya dalam kurung tidak diperlukan pada kalimat ini, sedangkan bilangan 34 yang terdiri atas tiga kata saat dieja lebih tepat ditulis dengan angka.",
+            "B": "Tidak tepat: 'seratus dua puluh' terdiri atas tiga kata sehingga dalam konteks ini ditulis dengan angka; bilangan 34 juga ditulis angka.",
+            "C": "Tidak tepat: kalimat diawali angka 120; susunan kalimat perlu diubah agar tidak dimulai dengan angka.",
+            "D": "Tepat: 120 dan 34 masing-masing terdiri atas lebih dari dua kata jika dieja, sehingga keduanya ditulis dengan angka dan tidak diletakkan di awal kalimat.",
+            "E": "Tidak tepat: 'tiga puluh empat' terdiri atas tiga kata sehingga dalam konteks ini ditulis dengan angka, bukan dieja."
           }
         },
         {
