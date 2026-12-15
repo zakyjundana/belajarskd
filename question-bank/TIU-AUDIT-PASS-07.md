@@ -38,7 +38,7 @@ Menyusun Editorial Issue Inventory & Redesign Blueprint untuk 350 butir TIU berd
 - **Interpretasi data (40 butir, Pass 04):** pola dominan berupa selisih dua angka atau penjumlahan tiga angka. Perlu variasi tabel multi-kategori, persentase, rerata, perubahan antarperiode, rasio, satuan, pembacaan tren, dan inferensi berbatas data. Jangan sekadar mengganti angka atau nama tabel.
 - **Deret angka (30 butir, Pass 05):** pola dominan berupa beda tetap, perkalian, dan beda berselang-seling. Perlu variasi pola campuran yang tetap dapat dibuktikan, pola bertingkat, operasi bergantian, serta item yang menguji penalaran pola tanpa ambiguitas. Hindari pola yang punya beberapa aturan sama-sama masuk akal.
 - **Silogisme verbal (50 butir, Pass 03):** terdapat pengulangan pola inferensi. Variasikan kuantor, negasi, relasi kategori, premis majemuk, dan kesimpulan yang tidak mengikuti premis; jaga agar kata seperti 'atau' dan 'sebagian' tidak mengandalkan tafsir tersembunyi.
-- **Figural hitung/posisi/matriks (30 butir dalam kelompok yang diaudit Pass 05):** variasikan transformasi dan aturan secara substantif; pastikan setiap perubahan dapat dijelaskan secara konsisten dan bukan sekadar pola visual yang mudah ditebak.
+- **Figural hitung/posisi/matriks (40 butir dalam kelompok yang diaudit Pass 05):** variasikan transformasi dan aturan secara substantif; pastikan setiap perubahan dapat dijelaskan secara konsisten dan bukan sekadar pola visual yang mudah ditebak.
 
 ### P2 — Kalibrasi dan keseimbangan paket
 - Tinjau apakah label Sedang/Sulit sejalan dengan jumlah langkah, beban baca, abstraksi, dan kompleksitas operasi. Jangan menetapkan tingkat kesulitan final tanpa data respons peserta.
