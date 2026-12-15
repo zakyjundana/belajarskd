@@ -212,3 +212,11 @@
 - Tidak ditemukan alasan substantif yang cukup untuk mengubah stem, opsi, pembahasan, atau kunci. Kunci 30/30 dipertahankan; tidak ada perubahan data bank pada batch ini.
 - Rujukan yang diperiksa/diperhatikan: Pasal 6A, 17, 22C, 25A, dan 31 UUD 1945; EYD V/KBBI; Keppres 316/1959 untuk Hari Ibu; Resolusi PBB 58/4 untuk Hari Antikorupsi; UU Tipikor Pasal 12 huruf e; UU 23/2019; serta UU 24/2009 untuk simbol negara.
 - Seluruh 10 set TWK (300 butir) telah melalui pemeriksaan editorial internal. Status `perlu_tinjauan_SME` tidak diubah: pemeriksaan ini bukan validasi ahli independen. Berikutnya lakukan konsolidasi, validasi kesesuaian source-runtime, dan tandai temuan yang tetap perlu SME.
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 08 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 08 diperiksa pada level stem, kunci, distraktor, pembahasan utama, dan alasan A–E.
+- Tidak ditemukan kesalahan kunci atau ketidakakuratan substansial yang memerlukan perubahan pada pass ini. Butir perubahan UUD membedakan larangan perubahan bentuk NKRI dalam Pasal 37 ayat (5) dari kesepakatan politik mengenai Pembukaan; butir penggunaan bahasa Indonesia memakai Perpres 63/2019 dengan opsi penerjemah; butir AMDAL membedakan persyaratan lingkungan dari asal investor; butir kosmopolitanisme dan gratifikasi pada set lain telah dipertegas pada pass sebelumnya.
+- Catatan lintas-set: tema ajakan kekerasan/pelaporan kanal resmi mulai berulang di beberapa set. Frekuensi dan variasi konteks akan dipantau dalam pemeriksaan keseluruhan TWK agar cakupan materi tidak terlalu berat pada satu pola.
+- Pemeriksaan substantif Set 08: 30/30. Revisi: 0. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
