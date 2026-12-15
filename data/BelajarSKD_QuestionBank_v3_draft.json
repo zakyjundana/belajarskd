@@ -36886,43 +36886,43 @@
           "number": 31,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda ditugaskan di bidang yang tidak sesuai latar belakang pendidikan Anda. Anda ...",
+          "question": "Anda ditugaskan pada bidang yang belum sesuai dengan latar belakang pendidikan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Meminta rekan yang ahli mengerjakan bagian yang sulit"
+              "text": "Mempelajari tugas dan regulasi bidang baru, meminta orientasi, serta menetapkan target penguasaan bersama atasan"
             },
             {
               "key": "B",
-              "text": "Mengajukan pindah tugas sebelum mencoba bidang tersebut"
+              "text": "Meminta bimbingan rekan berpengalaman sambil mempelajari pedoman kerja yang berlaku"
             },
             {
               "key": "C",
-              "text": "Mempelajari bidang baru itu dan meminta bimbingan"
+              "text": "Menjalankan tugas rutin yang sudah dipahami sambil menunggu arahan lanjutan"
             },
             {
               "key": "D",
-              "text": "Menjalankan tugas sebisanya sambil menunggu dipindahkan"
+              "text": "Mengajukan mutasi sebelum mencoba memahami tuntutan bidang baru"
             },
             {
               "key": "E",
-              "text": "Menolak tugas karena tidak sesuai dengan ijazah Anda"
+              "text": "Menolak penugasan karena tidak sesuai ijazah"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 2,
-            "C": 5,
-            "D": 4,
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mempelajari bidang baru itu dan meminta bimbingan. Skor 4: Menjalankan tugas sebisanya sambil menunggu dipindahkan. Skor 3: Meminta rekan yang ahli mengerjakan bagian yang sulit. Skor 2: Mengajukan pindah tugas sebelum mencoba bidang tersebut. Skor 1: Menolak tugas karena tidak sesuai dengan ijazah Anda.",
+          "explanation": "Skor 5 (A): Belajar terarah dan target kompetensi menunjukkan adaptasi serta tanggung jawab atas penugasan. Skor 4 (B): Bimbingan dan belajar pedoman tepat, tetapi target penguasaan dan evaluasi belum direncanakan. Skor 3 (C): Menjaga tugas yang dipahami, namun terlalu pasif untuk menguasai tanggung jawab baru. Skor 2 (D): Mutasi dapat dibahas kemudian, tetapi mengajukannya sebelum mencoba menunjukkan resistensi. Skor 1 (E): Menolak tugas tanpa dasar kewenangan atau alasan sah mengabaikan tanggung jawab jabatan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-032",
@@ -36932,43 +36932,43 @@
           "number": 32,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda melihat prosedur kerja yang tidak efisien di unit Anda. Anda ...",
+          "question": "Anda menemukan prosedur kerja unit yang berulang kali menimbulkan keterlambatan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menyampaikan keluhan tentang prosedur tersebut kepada atasan"
+              "text": "Mengumpulkan bukti hambatan, mengkaji alternatif sesuai aturan, lalu mengusulkan uji perbaikan kepada atasan"
             },
             {
               "key": "B",
-              "text": "Mengkaji alternatif dan mengusulkannya kepada atasan"
+              "text": "Menyampaikan masalah kepada atasan disertai contoh kasus dan dampaknya"
             },
             {
               "key": "C",
-              "text": "Mengeluhkan prosedur itu kepada rekan tanpa memberi usulan"
+              "text": "Mengikuti prosedur yang berlaku sambil mencatat kendala yang muncul"
             },
             {
               "key": "D",
-              "text": "Mengubah prosedur sendiri tanpa meminta izin atasan"
+              "text": "Mengubah prosedur sendiri tanpa persetujuan pemilik proses"
             },
             {
               "key": "E",
-              "text": "Mengikuti prosedur seperti biasa karena sudah ditetapkan"
+              "text": "Mengeluhkan prosedur kepada rekan tanpa mengusulkan perbaikan"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 5,
-            "C": 1,
+            "A": 5,
+            "B": 4,
+            "C": 3,
             "D": 2,
-            "E": 3
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengkaji alternatif dan mengusulkannya kepada atasan. Skor 4: Menyampaikan keluhan tentang prosedur tersebut kepada atasan. Skor 3: Mengikuti prosedur seperti biasa karena sudah ditetapkan. Skor 2: Mengubah prosedur sendiri tanpa meminta izin atasan. Skor 1: Mengeluhkan prosedur itu kepada rekan tanpa memberi usulan.",
+          "explanation": "Skor 5 (A): Analisis berbasis bukti dan uji terkendali menjaga kepatuhan sekaligus mendorong perbaikan. Skor 4 (B): Pelaporan dengan contoh membantu, tetapi belum menawarkan alternatif yang dapat diuji. Skor 3 (C): Kepatuhan terjaga dan data kendala terkumpul, namun belum ada tindak lanjut proaktif. Skor 2 (D): Perubahan sepihak dapat melanggar kontrol dan menimbulkan risiko baru. Skor 1 (E): Keluhan tanpa solusi tidak memperbaiki proses.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-033",
@@ -36978,43 +36978,43 @@
           "number": 33,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diberi wewenang menyetujui pengeluaran kecil. Seorang rekan meminta pengeluaran yang tidak sesuai aturan. Anda ...",
+          "question": "Anda berwenang menyetujui pengeluaran kecil. Rekan meminta biaya yang tidak sesuai ketentuan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menolak dan menjelaskan ketentuannya"
+              "text": "Menolak, menjelaskan dasar ketentuan, dan menunjukkan prosedur pengajuan yang sah bila tersedia"
             },
             {
               "key": "B",
-              "text": "Menyetujui pengeluaran itu karena nilainya relatif kecil"
+              "text": "Menolak permintaan dan meminta rekan mengajukan rincian yang sesuai aturan"
             },
             {
               "key": "C",
-              "text": "Menolak permintaan itu dengan sopan tanpa memberikan penjelasan"
+              "text": "Meminta klarifikasi tertulis atau pendapat atasan jika dasar kebijakan belum jelas sebelum menyetujui"
             },
             {
               "key": "D",
-              "text": "Menyetujui pengeluaran itu dan meminta bagian untuk Anda"
+              "text": "Menyetujui karena nilainya kecil dan dianggap tidak berdampak"
             },
             {
               "key": "E",
-              "text": "Meminta pendapat atasan sebelum memutuskan permintaan tersebut"
+              "text": "Menyetujui dengan meminta sebagian dana untuk kepentingan pribadi"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 2,
-            "C": 4,
-            "D": 1,
-            "E": 3
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menolak dan menjelaskan ketentuannya. Skor 4: Menolak permintaan itu dengan sopan tanpa memberikan penjelasan. Skor 3: Meminta pendapat atasan sebelum memutuskan permintaan tersebut. Skor 2: Menyetujui pengeluaran itu karena nilainya relatif kecil. Skor 1: Menyetujui pengeluaran itu dan meminta bagian untuk Anda.",
+          "explanation": "Skor 5 (A): Menjaga integritas sekaligus memberi jalur penyelesaian yang patuh aturan. Skor 4 (B): Penolakan benar dan mengarahkan koreksi, tetapi dasar aturan belum dijelaskan secara memadai. Skor 3 (C): Klarifikasi tepat bila memang ada ketidakjelasan; jika pelanggaran sudah jelas, penolakan langsung lebih tepat. Skor 2 (D): Nilai kecil tidak menghapus kewajiban mematuhi ketentuan keuangan. Skor 1 (E): Meminta bagian pribadi adalah penyalahgunaan wewenang dan indikasi korupsi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-034",
@@ -37024,43 +37024,43 @@
           "number": 34,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Unit Anda menargetkan penyelesaian layanan tiga hari, tetapi Anda bisa menyelesaikan dalam satu hari. Anda ...",
+          "question": "Target unit menyelesaikan layanan dalam tiga hari, tetapi Anda mampu menyelesaikannya lebih cepat tanpa mengurangi pemeriksaan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menyelesaikannya pada hari kedua agar tetap ada waktu cadangan"
+              "text": "Menyelesaikan lebih awal sesuai standar mutu, mencatat praktik efisien, dan berbagi cara kerja dengan tim"
             },
             {
               "key": "B",
-              "text": "Menyelesaikannya tepat pada hari ketiga sesuai target unit"
+              "text": "Menyelesaikan lebih awal dan memberi tahu penanggung jawab agar status layanan diperbarui"
             },
             {
               "key": "C",
-              "text": "Menyelesaikannya dalam satu hari tanpa memberi tahu tim"
+              "text": "Menyelesaikan pada hari kedua untuk menyediakan waktu pemeriksaan akhir"
             },
             {
               "key": "D",
-              "text": "Menunda penyelesaian agar tidak diberi tugas tambahan"
+              "text": "Menunggu hingga hari ketiga meskipun seluruh pemeriksaan telah selesai"
             },
             {
               "key": "E",
-              "text": "Menyelesaikan secepatnya dan berbagi cara kerja dengan tim"
+              "text": "Menunda pekerjaan agar tidak mendapat tambahan tugas"
             }
           ],
-          "answer": "E",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 2,
-            "C": 4,
-            "D": 1,
-            "E": 5
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menyelesaikan secepatnya dan berbagi cara kerja dengan tim. Skor 4: Menyelesaikannya dalam satu hari tanpa memberi tahu tim. Skor 3: Menyelesaikannya pada hari kedua agar tetap ada waktu cadangan. Skor 2: Menyelesaikannya tepat pada hari ketiga sesuai target unit. Skor 1: Menunda penyelesaian agar tidak diberi tugas tambahan.",
+          "explanation": "Skor 5 (A): Kecepatan, mutu, dokumentasi, dan pembelajaran tim diperkuat secara bersamaan. Skor 4 (B): Hasil cepat dan komunikasi status baik, tetapi pembelajaran proses belum dibagikan. Skor 3 (C): Pemeriksaan akhir memberi kontrol, tetapi waktu tambahan perlu memiliki alasan mutu yang nyata. Skor 2 (D): Menahan hasil tanpa alasan mengurangi responsivitas dan manfaat bagi pengguna. Skor 1 (E): Penundaan sengaja bertentangan dengan profesionalisme dan kepentingan layanan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-035",
@@ -37070,43 +37070,43 @@
           "number": 35,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Ada kebijakan baru yang menurut Anda kurang tepat. Anda ...",
+          "question": "Anda menilai kebijakan baru kurang tepat, tetapi kebijakan tersebut telah ditetapkan dan berlaku. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menolak menjalankan kebijakan yang Anda anggap kurang tepat"
+              "text": "Melaksanakan ketentuan yang berlaku sambil menyampaikan bukti dampak dan usulan revisi melalui mekanisme resmi"
             },
             {
               "key": "B",
-              "text": "Menjalankan kebijakan tersebut tanpa memberikan masukan"
+              "text": "Melaksanakan kebijakan dan meminta penjelasan atasan atas bagian yang belum jelas"
             },
             {
               "key": "C",
-              "text": "Mengkritik kebijakan itu secara terbuka di media sosial"
+              "text": "Melaksanakan hanya bagian kebijakan yang menurut Anda sesuai dengan pendapat pribadi"
             },
             {
               "key": "D",
-              "text": "Menjalankannya sambil memberi masukan lewat jalur resmi"
+              "text": "Mengkritik kebijakan dengan membuka informasi internal di media sosial"
             },
             {
               "key": "E",
-              "text": "Menjalankan sebagian kebijakan yang menurut Anda tepat saja"
+              "text": "Menolak melaksanakan kebijakan tanpa menggunakan mekanisme keberatan"
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "scoring": {
-            "A": 1,
+            "A": 5,
             "B": 4,
             "C": 2,
-            "D": 5,
+            "D": 1,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menjalankannya sambil memberi masukan lewat jalur resmi. Skor 4: Menjalankan kebijakan tersebut tanpa memberikan masukan. Skor 3: Menjalankan sebagian kebijakan yang menurut Anda tepat saja. Skor 2: Mengkritik kebijakan itu secara terbuka di media sosial. Skor 1: Menolak menjalankan kebijakan yang Anda anggap kurang tepat.",
+          "explanation": "Skor 5 (A): Menjaga kepatuhan sambil memberi umpan balik berbasis bukti melalui jalur yang sah. Skor 4 (B): Pelaksanaan dan klarifikasi tepat, tetapi belum mengusulkan perbaikan berbasis dampak. Skor 2 (C): Memilih sendiri bagian yang ditaati menimbulkan penerapan tidak konsisten dan melampaui kewenangan. Skor 1 (D): Membuka informasi internal dapat melanggar kerahasiaan dan tidak menggantikan mekanisme resmi. Skor 3 (E): Keberatan dapat disampaikan, tetapi penolakan sepihak mengganggu pelaksanaan tugas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-036",
@@ -37116,43 +37116,43 @@
           "number": 36,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda melihat rekan senior bekerja tidak sesuai prosedur. Anda ...",
+          "question": "Anda melihat rekan senior menjalankan pekerjaan dengan cara yang tampak tidak sesuai prosedur. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Membiarkannya karena ia pegawai yang lebih senior"
+              "text": "Memeriksa ketentuan terbaru, lalu menyampaikan temuan secara santun dan mengajak mencocokkan praktik kerja"
             },
             {
               "key": "B",
-              "text": "Menyampaikannya santun disertai dasar prosedur"
+              "text": "Menanyakan alasan praktik tersebut dan membandingkannya dengan prosedur yang berlaku"
             },
             {
               "key": "C",
-              "text": "Mengikuti caranya karena ia lebih berpengalaman"
+              "text": "Mencatat kejadian dan berkonsultasi dengan atasan jika ada risiko keselamatan atau pelanggaran serius"
             },
             {
               "key": "D",
-              "text": "Melaporkannya kepada atasan tanpa berbicara dengannya"
+              "text": "Membiarkan karena rekan tersebut lebih senior"
             },
             {
               "key": "E",
-              "text": "Bertanya kepadanya alasan cara kerja tersebut"
+              "text": "Mengikuti cara kerjanya agar hubungan tetap baik"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 5,
-            "C": 2,
-            "D": 1,
-            "E": 4
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menyampaikannya santun disertai dasar prosedur. Skor 4: Bertanya kepadanya alasan cara kerja tersebut. Skor 3: Membiarkannya karena ia pegawai yang lebih senior. Skor 2: Mengikuti caranya karena ia lebih berpengalaman. Skor 1: Melaporkannya kepada atasan tanpa berbicara dengannya.",
+          "explanation": "Skor 5 (A): Verifikasi aturan dan dialog menghormati pengalaman sekaligus memastikan kepatuhan. Skor 4 (B): Pertanyaan terbuka baik untuk memahami konteks, tetapi perlu koreksi bila ketidaksesuaian terbukti. Skor 3 (C): Konsultasi proporsional untuk risiko serius; untuk masalah ringan dialog langsung sebaiknya didahulukan. Skor 2 (D): Senioritas tidak menggantikan kewajiban mengikuti prosedur. Skor 1 (E): Meniru praktik yang berpotensi salah mengutamakan relasi daripada mutu dan kepatuhan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-037",
@@ -37162,43 +37162,43 @@
           "number": 37,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda menyadari ada kekeliruan dalam kebijakan yang Anda rumuskan setelah diterapkan. Anda ...",
+          "question": "Anda menemukan kekeliruan dalam kebijakan yang Anda rumuskan setelah kebijakan diterapkan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menunggu adanya keluhan sebelum melakukan perbaikan"
+              "text": "Segera melaporkan dampak, mengusulkan koreksi, dan memastikan perubahan dikomunikasikan kepada pelaksana"
             },
             {
               "key": "B",
-              "text": "Membela kebijakan tersebut agar tidak dianggap keliru"
+              "text": "Mengumpulkan bukti dampak dan mengajukan revisi melalui mekanisme persetujuan yang berlaku"
             },
             {
               "key": "C",
-              "text": "Melaporkan kekeliruan dan mengusulkan perbaikan"
+              "text": "Memperbaiki redaksi dokumen diam-diam tanpa mencatat perubahan atau memberi tahu pihak terkait"
             },
             {
               "key": "D",
-              "text": "Menyalahkan pelaksana kebijakan atas masalah yang muncul"
+              "text": "Menunggu keluhan muncul sebelum menindaklanjuti"
             },
             {
               "key": "E",
-              "text": "Memperbaiki kebijakan itu diam-diam tanpa melapor"
+              "text": "Menyalahkan pelaksana agar kekeliruan tidak dikaitkan dengan perumusan kebijakan"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 2,
-            "C": 5,
-            "D": 1,
-            "E": 4
+            "A": 5,
+            "B": 4,
+            "C": 2,
+            "D": 3,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melaporkan kekeliruan dan mengusulkan perbaikan. Skor 4: Memperbaiki kebijakan itu diam-diam tanpa melapor. Skor 3: Menunggu adanya keluhan sebelum melakukan perbaikan. Skor 2: Membela kebijakan tersebut agar tidak dianggap keliru. Skor 1: Menyalahkan pelaksana kebijakan atas masalah yang muncul.",
+          "explanation": "Skor 5 (A): Transparansi, koreksi formal, dan komunikasi mencegah dampak berlanjut serta menjaga akuntabilitas. Skor 4 (B): Usulan berbasis bukti tepat, tetapi risiko sementara perlu segera dilaporkan jika berdampak pada layanan. Skor 2 (C): Perubahan diam-diam merusak jejak keputusan dan dapat membuat pelaksana memakai versi berbeda. Skor 3 (D): Menunggu keluhan membiarkan risiko yang sudah diketahui tetap berlangsung. Skor 1 (E): Mengalihkan kesalahan tanpa pemeriksaan fakta melanggar tanggung jawab profesional.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-038",
@@ -37208,43 +37208,43 @@
           "number": 38,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diajak mengikuti kajian tertutup yang mengajarkan bahwa pemerintah tidak sah dan boleh dilawan. Anda ...",
+          "question": "Anda menerima undangan kajian tertutup yang menurut informasi awal membenarkan kekerasan terhadap warga dan mengajak menolak tatanan hukum dengan ancaman. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menolak dan melaporkannya kepada pihak berwenang"
+              "text": "Tidak mengikuti, menyimpan informasi undangan secara aman, dan melaporkan indikasi ajakan kekerasan melalui kanal berwenang"
             },
             {
               "key": "B",
-              "text": "Mengikuti kajian dan mengajak rekan lain untuk ikut bergabung"
+              "text": "Menolak undangan dan meminta klarifikasi dari penyelenggara melalui cara aman tanpa menghadiri kegiatan"
             },
             {
               "key": "C",
-              "text": "Menolak ajakan tersebut tanpa melaporkannya kepada siapa pun"
+              "text": "Menolak ajakan tersebut tanpa menyebarkan informasi yang belum terverifikasi"
             },
             {
               "key": "D",
-              "text": "Mengikuti kajian, tetapi tidak menyebarkan ajarannya kepada orang lain"
+              "text": "Menghadiri untuk mengamati sendiri meski ada indikasi ajakan kekerasan dan tidak ada kebutuhan kedinasan"
             },
             {
               "key": "E",
-              "text": "Datang sekali untuk mengetahui isi kajian sebelum memutuskan sikap"
+              "text": "Mengikuti dan mengajak rekan lain hadir"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 1,
-            "C": 4,
+            "B": 4,
+            "C": 3,
             "D": 2,
-            "E": 3
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menolak dan melaporkannya kepada pihak berwenang. Skor 4: Menolak ajakan tersebut tanpa melaporkannya kepada siapa pun. Skor 3: Datang sekali untuk mengetahui isi kajian sebelum memutuskan sikap. Skor 2: Mengikuti kajian, tetapi tidak menyebarkan ajarannya kepada orang lain. Skor 1: Mengikuti kajian dan mengajak rekan lain untuk ikut bergabung.",
+          "explanation": "Skor 5 (A): Tidak terlibat dan melaporkan indikasi konkret kekerasan secara proporsional tanpa melakukan konfrontasi sendiri. Skor 4 (B): Penolakan disertai klarifikasi aman, tetapi indikasi ancaman yang kredibel tetap perlu disampaikan ke pihak berwenang. Skor 3 (C): Tidak ikut serta dan tidak menyebarkan rumor, tetapi belum ada tindak lanjut atas indikasi yang dapat diverifikasi. Skor 2 (D): Menghadiri tanpa kebutuhan dan tanpa mitigasi menempatkan diri pada risiko serta dapat memberi legitimasi. Skor 1 (E): Mengikuti dan merekrut orang lain memperluas keterlibatan dalam kegiatan berisiko.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-039",
@@ -37254,43 +37254,43 @@
           "number": 39,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diminta menjadi panitia kegiatan keagamaan yang narasumbernya dikenal menyebarkan ujaran kebencian. Anda ...",
+          "question": "Anda menjadi panitia kegiatan keagamaan. Calon narasumber pernah menyampaikan ujaran kebencian terhadap kelompok tertentu. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengajak rekan menghadiri acara itu karena narasumbernya dianggap berani"
+              "text": "Memeriksa rekam materi secara proporsional dan mengusulkan narasumber yang kredibel serta tidak menghasut kebencian"
             },
             {
               "key": "B",
-              "text": "Menjadi panitia dan ikut mempromosikan acara agar pesertanya banyak"
+              "text": "Menyampaikan keberatan kepada ketua panitia dengan bukti pernyataan dan meminta penilaian bersama"
             },
             {
               "key": "C",
-              "text": "Mengusulkan narasumber lain yang menyejukkan"
+              "text": "Tetap menjadi panitia sambil mengusulkan moderator dan aturan acara yang mencegah ujaran kebencian"
             },
             {
               "key": "D",
-              "text": "Menyampaikan keberatan kepada ketua panitia tentang pilihan narasumber tersebut"
+              "text": "Mempromosikan acara tanpa menilai risiko isi kegiatan"
             },
             {
               "key": "E",
-              "text": "Tetap menjadi panitia karena narasumber sudah ditetapkan sejak awal"
+              "text": "Mendukung narasumber karena dianggap berani menyerang kelompok lain"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 1,
-            "B": 2,
-            "C": 5,
-            "D": 4,
-            "E": 3
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengusulkan narasumber lain yang menyejukkan. Skor 4: Menyampaikan keberatan kepada ketua panitia tentang pilihan narasumber tersebut. Skor 3: Tetap menjadi panitia karena narasumber sudah ditetapkan sejak awal. Skor 2: Menjadi panitia dan ikut mempromosikan acara agar pesertanya banyak. Skor 1: Mengajak rekan menghadiri acara itu karena narasumbernya dianggap berani.",
+          "explanation": "Skor 5 (A): Verifikasi berbasis bukti dan alternatif narasumber melindungi kebebasan beragama tanpa memberi panggung pada hasutan. Skor 4 (B): Keberatan berbukti dan proses kolektif tepat, tetapi solusi alternatif belum dipastikan. Skor 3 (C): Mitigasi moderator berguna, tetapi tidak selalu cukup bila narasumber terbukti berulang menghasut kebencian. Skor 2 (D): Promosi tanpa penilaian risiko dapat memperluas penyebaran ujaran kebencian. Skor 1 (E): Dukungan terhadap serangan kelompok lain memperkuat intoleransi dan diskriminasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-040",
@@ -37300,43 +37300,43 @@
           "number": 40,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rekan menolak mengikuti upacara bendera dengan alasan hormat bendera adalah syirik. Anda ...",
+          "question": "Seorang rekan menyatakan tidak ingin mengikuti upacara bendera karena keyakinan pribadinya. Anda mengetahui hal itu. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mendukung sikapnya karena menghormati keyakinan sesama rekan"
+              "text": "Mengajak dialog secara hormat, menjelaskan ketentuan kedinasan yang berlaku, dan mengarahkan persoalan khusus ke mekanisme kepegawaian"
             },
             {
               "key": "B",
-              "text": "Mengajaknya berdiskusi bersama tokoh agama tentang makna upacara"
+              "text": "Menjelaskan kewajiban kedinasan dan menanyakan apakah ada kebutuhan akomodasi yang perlu diproses secara resmi"
             },
             {
               "key": "C",
-              "text": "Ikut tidak mengikuti upacara agar rekan tidak merasa sendirian"
+              "text": "Menghormati keyakinannya dan tidak mempermalukannya, sambil menyerahkan penilaian kewajiban kepada atasan berwenang"
             },
             {
               "key": "D",
-              "text": "Menjelaskan aturan kewajiban mengikuti upacara bagi ASN kepadanya"
+              "text": "Mendukung ketidakhadiran tanpa memeriksa ketentuan kedinasan"
             },
             {
               "key": "E",
-              "text": "Membiarkannya karena keyakinan adalah urusan pribadi rekan tersebut"
+              "text": "Ikut tidak hadir agar rekan tidak merasa sendiri"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 2,
-            "B": 5,
-            "C": 1,
-            "D": 4,
-            "E": 3
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengajaknya berdiskusi bersama tokoh agama tentang makna upacara. Skor 4: Menjelaskan aturan kewajiban mengikuti upacara bagi ASN kepadanya. Skor 3: Membiarkannya karena keyakinan adalah urusan pribadi rekan tersebut. Skor 2: Mendukung sikapnya karena menghormati keyakinan sesama rekan. Skor 1: Ikut tidak mengikuti upacara agar rekan tidak merasa sendirian.",
+          "explanation": "Skor 5 (A): Dialog hormat, informasi aturan, dan mekanisme resmi menjaga kewajiban tanpa merendahkan keyakinan. Skor 4 (B): Penjelasan aturan dan pemeriksaan kebutuhan akomodasi tepat; perlu memastikan proses formal dan proporsional. Skor 3 (C): Menghindari pemaksaan pribadi baik, tetapi belum membantu menyelesaikan persoalan kewajiban kedinasan. Skor 2 (D): Dukungan tanpa memeriksa aturan dapat mendorong pelanggaran kewajiban. Skor 1 (E): Ikut tidak hadir berarti mengabaikan kewajiban sendiri dan tidak menyelesaikan masalah rekan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-041",
@@ -37346,27 +37346,27 @@
           "number": 41,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rekan meminta Anda menandatangani petisi untuk mengganti dasar negara. Anda ...",
+          "question": "Rekan meminta Anda menandatangani petisi yang mengusulkan penggantian dasar negara melalui cara di luar mekanisme konstitusional. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menolak dan menjelaskan kedudukan Pancasila sebagai dasar negara"
+              "text": "Menolak keterlibatan dan menjelaskan bahwa perubahan dasar negara harus tunduk pada mekanisme konstitusional"
             },
             {
               "key": "B",
-              "text": "Menolak menandatangani petisi tanpa memberikan penjelasan"
+              "text": "Menolak menandatangani dan menyarankan diskusi melalui saluran demokratis yang sah"
             },
             {
               "key": "C",
-              "text": "Diam saja dan tidak menanggapi permintaan rekan tersebut"
+              "text": "Tidak menandatangani dan mengakhiri percakapan tanpa memperdebatkan isi petisi"
             },
             {
               "key": "D",
-              "text": "Menandatangani dan ikut menyebarkan petisi tersebut"
+              "text": "Menandatangani karena tidak enak menolak rekan"
             },
             {
               "key": "E",
-              "text": "Menandatanganinya karena merasa tidak enak menolak permintaan rekan"
+              "text": "Menandatangani dan ikut menyebarkan petisi tersebut"
             }
           ],
           "answer": "A",
@@ -37374,15 +37374,15 @@
             "A": 5,
             "B": 4,
             "C": 3,
-            "D": 1,
-            "E": 2
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menolak dan menjelaskan kedudukan Pancasila sebagai dasar negara. Skor 4: Menolak menandatangani petisi tanpa memberikan penjelasan. Skor 3: Diam saja dan tidak menanggapi permintaan rekan tersebut. Skor 2: Menandatanganinya karena merasa tidak enak menolak permintaan rekan. Skor 1: Menandatangani dan ikut menyebarkan petisi tersebut.",
+          "explanation": "Skor 5 (A): Penolakan disertai penjelasan konstitusional dan alternatif sah menjaga prinsip sekaligus hubungan profesional. Skor 4 (B): Penolakan dan arahan ke saluran demokratis tepat, meski dasar konstitusional belum dijelaskan. Skor 3 (C): Tidak ikut terlibat aman, tetapi tidak memberi pemahaman atau alternatif dialog. Skor 2 (D): Tekanan sosial bukan alasan untuk mendukung tindakan yang bertentangan dengan kewajiban. Skor 1 (E): Dukungan dan penyebaran memperluas ajakan di luar mekanisme konstitusional.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-042",
@@ -37392,43 +37392,43 @@
           "number": 42,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda mendengar ceramah yang menyatakan bahwa bekerja sebagai ASN adalah haram karena mengabdi pada pemerintah kafir. Anda ...",
+          "question": "Anda mendengar ceramah yang menyebut seluruh pengabdian sebagai ASN tidak sah karena alasan ideologis. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Meminta penjelasan tokoh agama kredibel dan tetap mengabdi"
+              "text": "Memeriksa konteks pernyataan, mencari klarifikasi dari sumber keagamaan dan hukum yang kredibel, serta tetap menjalankan tugas sesuai aturan"
             },
             {
               "key": "B",
-              "text": "Merenungkan isi ceramah itu dalam waktu yang cukup lama"
+              "text": "Tidak menyebarkan klaim dan meminta klarifikasi kepada sumber kompeten bila pernyataan itu memengaruhi pemahaman Anda"
             },
             {
               "key": "C",
-              "text": "Menyebarkan ceramah itu kepada rekan ASN lainnya"
+              "text": "Mengabaikan ceramah dan melanjutkan pekerjaan tanpa menindaklanjuti informasi tersebut"
             },
             {
               "key": "D",
-              "text": "Mengabaikan ceramah tersebut dan bekerja seperti biasa"
+              "text": "Mempertimbangkan berhenti bekerja hanya berdasarkan ceramah itu"
             },
             {
               "key": "E",
-              "text": "Mempertimbangkan untuk berhenti menjadi ASN"
+              "text": "Menyebarkan ceramah kepada rekan agar mereka ikut mempertanyakan keabsahan tugas"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 3,
-            "C": 1,
-            "D": 4,
-            "E": 2
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Meminta penjelasan tokoh agama kredibel dan tetap mengabdi. Skor 4: Mengabaikan ceramah tersebut dan bekerja seperti biasa. Skor 3: Merenungkan isi ceramah itu dalam waktu yang cukup lama. Skor 2: Mempertimbangkan untuk berhenti menjadi ASN. Skor 1: Menyebarkan ceramah itu kepada rekan ASN lainnya.",
+          "explanation": "Skor 5 (A): Klarifikasi lintas sumber kredibel mencegah keputusan berdasarkan klaim sepihak dan menjaga profesionalisme. Skor 4 (B): Sikap kritis dan tidak menyebarkan klaim baik, tetapi klarifikasi aktif lebih membantu meluruskan pemahaman. Skor 3 (C): Tetap bekerja menghindari dampak langsung, tetapi tidak menguji informasi yang berpotensi menyesatkan. Skor 2 (D): Keputusan karier besar berdasarkan satu ceramah tanpa verifikasi tidak proporsional. Skor 1 (E): Penyebaran tanpa verifikasi memperluas klaim yang dapat merusak kepercayaan dan ketertiban kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-043",
@@ -37438,43 +37438,43 @@
           "number": 43,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seorang warga melaporkan dugaan kegiatan perekrutan kelompok radikal di lingkungannya. Anda ...",
+          "question": "Warga melaporkan dugaan perekrutan kelompok yang mungkin mengarah pada kekerasan. Bukti yang disampaikan masih awal. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Memberi tahu kelompok tersebut bahwa mereka sedang dilaporkan"
+              "text": "Mencatat informasi faktual, menjaga identitas pelapor, dan meneruskan melalui kanal aparat atau unit berwenang tanpa menyimpulkan sendiri"
             },
             {
               "key": "B",
-              "text": "Mencatat laporan dan meneruskannya ke aparat"
+              "text": "Mencatat laporan dan berkonsultasi dengan atasan mengenai kanal pelaporan yang tepat"
             },
             {
               "key": "C",
-              "text": "Mengabaikan laporan karena belum ada bukti yang kuat"
+              "text": "Menyarankan warga melapor sendiri tanpa mencatat informasi yang telah disampaikan"
             },
             {
               "key": "D",
-              "text": "Menyarankan warga itu melapor sendiri ke kantor polisi"
+              "text": "Mengabaikan laporan sampai tersedia bukti lengkap"
             },
             {
               "key": "E",
-              "text": "Meneruskan laporan tersebut kepada atasan tanpa mencatat detailnya"
+              "text": "Menghubungi pihak yang dilaporkan untuk memperingatkan bahwa ada pengaduan"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 1,
-            "B": 5,
-            "C": 2,
-            "D": 3,
-            "E": 4
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mencatat laporan dan meneruskannya ke aparat. Skor 4: Meneruskan laporan tersebut kepada atasan tanpa mencatat detailnya. Skor 3: Menyarankan warga itu melapor sendiri ke kantor polisi. Skor 2: Mengabaikan laporan karena belum ada bukti yang kuat. Skor 1: Memberi tahu kelompok tersebut bahwa mereka sedang dilaporkan.",
+          "explanation": "Skor 5 (A): Informasi dicatat dan diteruskan secara aman; petugas tidak menghakimi atau melakukan penyelidikan di luar kewenangan. Skor 4 (B): Konsultasi kanal tepat, tetapi tindak lanjut harus segera dilakukan dan detail faktual dijaga. Skor 3 (C): Mengarahkan warga dapat membantu, tetapi petugas mengabaikan tanggung jawab menerima dan meneruskan laporan. Skor 2 (D): Menunggu bukti lengkap dapat menghilangkan kesempatan pencegahan dan verifikasi oleh pihak berwenang. Skor 1 (E): Peringatan dapat membahayakan pelapor atau mengganggu pemeriksaan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-044",
@@ -37484,43 +37484,43 @@
           "number": 44,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diminta menjadi juri lomba pidato, dan salah satu peserta menyampaikan ajakan membenci kelompok tertentu. Anda ...",
+          "question": "Anda menjadi juri lomba pidato. Salah satu peserta menyampaikan ajakan membenci kelompok tertentu. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Memberi nilai tinggi karena pesertanya tampil berani"
+              "text": "Menilai sesuai kriteria yang diumumkan, mendokumentasikan bagian bermasalah, dan melaporkannya kepada panitia untuk tindak lanjut"
             },
             {
               "key": "B",
-              "text": "Memberi nilai biasa seperti peserta lainnya"
+              "text": "Memberi penilaian sesuai rubrik dan menyampaikan catatan tertulis mengenai ajakan kebencian kepada ketua juri"
             },
             {
               "key": "C",
-              "text": "Menilai sesuai kriteria dan memberi catatan kepada panitia"
+              "text": "Mengurangi nilai secara spontan tanpa menjelaskan dasar penilaian kepada panitia"
             },
             {
               "key": "D",
-              "text": "Memberi nilai rendah tanpa menyampaikan catatan apa pun"
+              "text": "Memberi nilai biasa tanpa mencatat isi pidato yang menghasut kebencian"
             },
             {
               "key": "E",
-              "text": "Mendukung isi pidatonya di depan peserta lain"
+              "text": "Memberi nilai tinggi dan mendukung ajakan tersebut di depan peserta"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 2,
-            "B": 3,
-            "C": 5,
-            "D": 4,
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menilai sesuai kriteria dan memberi catatan kepada panitia. Skor 4: Memberi nilai rendah tanpa menyampaikan catatan apa pun. Skor 3: Memberi nilai biasa seperti peserta lainnya. Skor 2: Memberi nilai tinggi karena pesertanya tampil berani. Skor 1: Mendukung isi pidatonya di depan peserta lain.",
+          "explanation": "Skor 5 (A): Penilaian objektif, dokumentasi, dan eskalasi menjaga integritas lomba serta keselamatan peserta. Skor 4 (B): Catatan tertulis dan pelaporan tepat, tetapi dokumentasi yang terhubung ke rubrik perlu dipastikan. Skor 3 (C): Sanksi tanpa dasar tertulis mengurangi transparansi dan konsistensi penjurian. Skor 2 (D): Mengabaikan ajakan kebencian melewatkan tanggung jawab juri terhadap aturan acara. Skor 1 (E): Dukungan terbuka melegitimasi kebencian dan melanggar tanggung jawab juri.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-045",
@@ -37530,43 +37530,43 @@
           "number": 45,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seorang warga mengirim ancaman kepada pemuka agama lain melalui media sosial. Anda mengetahuinya. Anda ...",
+          "question": "Anda melihat unggahan media sosial berisi ancaman kekerasan terhadap pemuka agama dari kelompok lain. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Ikut mengancam pemuka agama tersebut"
+              "text": "Menyimpan bukti secara aman dan segera melaporkan ancaman yang kredibel kepada aparat atau kanal resmi platform"
             },
             {
               "key": "B",
-              "text": "Mengabaikannya karena ancaman di media sosial jarang terjadi"
+              "text": "Melaporkan unggahan melalui fitur platform dan menyampaikan informasi kepada aparat bila ada ancaman spesifik atau segera"
             },
             {
               "key": "C",
-              "text": "Melaporkan ancaman itu kepada aparat"
+              "text": "Mengingatkan pengunggah secara pribadi agar menghapus ancaman tanpa menyimpan bukti atau melapor"
             },
             {
               "key": "D",
-              "text": "Mengingatkan warga tersebut agar menghapus ancamannya"
+              "text": "Mengabaikan karena ancaman di media sosial dianggap tidak nyata"
             },
             {
               "key": "E",
-              "text": "Menyukai unggahannya karena sependapat dengan sebagian isinya"
+              "text": "Menyukai atau membagikan unggahan karena setuju dengan sebagian isinya"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 1,
-            "B": 3,
-            "C": 5,
-            "D": 4,
-            "E": 2
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melaporkan ancaman itu kepada aparat. Skor 4: Mengingatkan warga tersebut agar menghapus ancamannya. Skor 3: Mengabaikannya karena ancaman di media sosial jarang terjadi. Skor 2: Menyukai unggahannya karena sependapat dengan sebagian isinya. Skor 1: Ikut mengancam pemuka agama tersebut.",
+          "explanation": "Skor 5 (A): Bukti dijaga dan ancaman kredibel dilaporkan kepada pihak yang dapat menilai serta mencegah bahaya. Skor 4 (B): Pelaporan platform tepat, tetapi ancaman spesifik atau segera juga perlu disampaikan kepada aparat. Skor 3 (C): Peringatan pribadi berisiko memicu eskalasi dan menghilangkan bukti; tidak cukup untuk ancaman serius. Skor 2 (D): Mengabaikan ancaman dapat membiarkan risiko terhadap target tetap berlangsung. Skor 1 (E): Interaksi positif memperkuat dan menyebarkan ancaman.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         }
       ]
     },
