@@ -6502,7 +6502,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 02, tentukan angka berikutnya pada deret 6, 11, 16, 21, 26, ...",
+          "question": "Tentukan suku berikutnya pada deret 6, 11, 16, 21, 26, ...",
           "options": [
             {
               "key": "A",
@@ -6548,7 +6548,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 02, tentukan angka berikutnya pada deret 5, 15, 45, 135, 405, ...",
+          "question": "Tentukan suku berikutnya pada deret 5, 15, 45, 135, 405, ...",
           "options": [
             {
               "key": "A",
@@ -6594,7 +6594,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 02, tentukan angka berikutnya pada deret 7, 11, 17, 21, 27, ...",
+          "question": "Tentukan suku berikutnya pada deret 7, 11, 17, 21, 27, ...",
           "options": [
             {
               "key": "A",
@@ -7422,7 +7422,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Jika suatu analis data telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan analis data tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Jika seorang analis data telah menjalani pemeriksaan, maka laporan hasil pemeriksaannya diterbitkan. Pada kasus ini laporan tersebut tidak diterbitkan. Kesimpulan logisnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -7468,7 +7468,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Sebagian analis data memiliki karakteristik petugas evaluasi. Semua hal yang memiliki karakteristik petugas evaluasi juga memenuhi kriteria pegawai unit. Kesimpulannya...",
+          "question": "Sebagian analis data juga termasuk petugas evaluasi. Semua petugas evaluasi memenuhi kriteria pegawai unit. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
