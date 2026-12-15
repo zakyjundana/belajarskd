@@ -5531,7 +5531,7 @@
             },
             {
               "key": "D",
-              "text": "Pelayanan dimulai pukul 08.00 Wib."
+              "text": "Pelayanan dimulai pukul 08:00 WIB."
             },
             {
               "key": "E",
@@ -5539,7 +5539,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Penulisan waktu pada kalimat formal menggunakan kata 'pukul', angka jam dan menit dipisahkan dengan tanda titik, serta singkatan zona waktu ditulis dengan huruf kapital seluruhnya. Karena itu, bentuk 'pukul 08.00 WIB' pada opsi E paling tepat. Opsi lain menggunakan singkatan yang tidak baku dalam konteks ini, tanda titik dua, atau kapitalisasi singkatan zona waktu yang keliru.",
+          "explanation": "Untuk menyatakan waktu tertentu, bentuk yang tepat ialah 'pukul'. Dalam penulisan waktu dengan angka, EYD V menggunakan tanda titik sebagai pemisah jam dan menit, sehingga bentuknya 'pukul 08.00 WIB'. Singkatan WIB ditulis dengan huruf kapital. Bentuk '08:00' menggunakan tanda titik dua, bukan format yang dipakai dalam kaidah ejaan bahasa Indonesia untuk penulisan waktu pada konteks ini.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5550,7 +5550,7 @@
             "A": "Tidak tepat: singkatan 'pk.' bukan bentuk yang digunakan dalam penulisan formal pada soal ini.",
             "B": "Tidak tepat: format waktu dalam kaidah ejaan bahasa Indonesia menggunakan tanda titik antara jam dan menit.",
             "C": "Tidak tepat: singkatan WIB harus ditulis dengan huruf kapital seluruhnya, bukan 'Wib'.",
-            "D": "Tidak tepat: singkatan zona waktu ditulis 'WIB' dengan huruf kapital seluruhnya.",
+            "D": "Tidak tepat: penulisan waktu menggunakan tanda titik antara jam dan menit, bukan tanda titik dua.",
             "E": "Tepat: 'pukul' menyatakan waktu tertentu, angka jam-menit dipisahkan titik, dan WIB ditulis kapital."
           }
         },
@@ -5813,7 +5813,7 @@
             },
             {
               "key": "D",
-              "text": "Menyimpan video itu sebagai bukti lalu melaporkannya kepada pimpinan tanpa berbicara dengan rekan"
+              "text": "Membalas dengan sindiran terbuka di grup agar rekan tersebut merasa malu."
             },
             {
               "key": "E",
@@ -5821,7 +5821,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Nasionalisme ditunjukkan dengan menjaga persatuan secara aktif dan santun, bukan membalas atau membiarkan.",
+          "explanation": "Nasionalisme dan penghormatan terhadap keberagaman ditunjukkan dengan menjaga persatuan serta menolak penghinaan berbasis suku. Mengingatkan secara santun dan tidak meneruskan konten merupakan respons konstruktif. Meneruskan video memperluas diskriminasi, membalas dengan penghinaan menambah konflik, mempermalukan rekan di grup tidak menyelesaikan masalah secara proporsional, dan keluar dari grup tidak membantu menghentikan penyebaran.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5832,7 +5832,7 @@
             "A": "Tidak tepat: meneruskan video memperluas penyebaran konten yang merendahkan kelompok etnis.",
             "B": "Tidak tepat: membalas dengan penghinaan terhadap suku lain menambah diskriminasi dan konflik.",
             "C": "Tepat: mengoreksi secara santun dan tidak meneruskan konten membantu menjaga persatuan tanpa membalas kebencian.",
-            "D": "Kurang tepat sebagai langkah awal: pelaporan dapat diperlukan, tetapi komunikasi langsung yang proporsional dapat lebih dahulu menghentikan perilaku.",
+            "D": "Tidak tepat: mempermalukan rekan secara terbuka dapat memperuncing konflik dan bukan cara santun untuk menghentikan konten diskriminatif.",
             "E": "Tidak cukup: keluar dari grup menghindari keterlibatan, tetapi tidak membantu meluruskan perilaku yang berpotensi memecah belah."
           }
         },
@@ -6173,11 +6173,11 @@
           "number": 24,
           "topic": "Integritas",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda menemukan indikasi bahwa rekan kerja berulang kali mengajukan klaim lembur yang tidak sesuai dengan catatan tugas. Tindakan paling tepat adalah ...",
+          "question": "Dalam pemeriksaan internal, Anda menemukan bukti awal bahwa seorang rekan berulang kali mencantumkan jam lembur yang tidak pernah dijalankannya. Tindakan yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Memeriksa fakta melalui data yang boleh diakses dan melaporkan indikasi tersebut melalui atasan atau kanal pengawasan internal"
+              "text": "Mencatat temuan secara faktual dan melaporkannya melalui kanal pengawasan atau pelaporan resmi sesuai prosedur."
             },
             {
               "key": "B",
@@ -6197,7 +6197,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Dugaan klaim lembur fiktif perlu ditangani berbasis fakta dan melalui mekanisme yang berwenang. Pegawai sebaiknya memeriksa informasi yang memang boleh diakses, menjaga kerahasiaan, dan menyampaikan indikasi melalui atasan atau kanal pengawasan internal. Teguran personal tidak selalu tepat sebagai langkah pertama karena dapat memicu konflik atau mengganggu pemeriksaan; menyebarkan tuduhan ke grup atau media juga berisiko melanggar privasi dan merusak proses.",
+          "explanation": "Dugaan pencatatan lembur fiktif yang berulang perlu ditangani secara tertelusur dan tidak disebarkan sebagai tuduhan. Catat fakta serta bukti yang diperoleh secara sah, jaga kerahasiaannya, lalu laporkan melalui atasan/pengawasan internal atau kanal whistleblowing sesuai prosedur. Menegur pribadi bukan kewajiban awal dan dapat tidak tepat bila ada bukti awal atau risiko penghilangan bukti; menyebarkan ke media atau grup kantor berisiko merusak proses pemeriksaan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -6205,11 +6205,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tepat: pemeriksaan terbatas pada data yang sah diakses dan pelaporan melalui kanal internal menjaga akuntabilitas tanpa menyebarkan tuduhan.",
-            "B": "Tidak tepat: membawa dugaan ke media sebelum pemeriksaan resmi berisiko mengganggu penanganan dan merugikan pihak terkait.",
-            "C": "Tidak tepat: menyebarkan dugaan ke grup kantor memperluas tuduhan tanpa proses verifikasi.",
-            "D": "Tidak tepat: membiarkan indikasi yang berulang mengabaikan tanggung jawab menjaga integritas pencatatan.",
-            "E": "Tidak tepat: konfrontasi publik dapat memicu konflik dan mengganggu pemeriksaan."
+            "A": "Tidak tepat: teguran pribadi saja tidak cukup untuk menangani dugaan kecurangan berulang yang sudah memiliki bukti awal; gunakan kanal pemeriksaan resmi.",
+            "B": "Tidak tepat: membawa dugaan ke media sebelum pemeriksaan resmi berisiko merusak proses dan privasi.",
+            "C": "Tidak tepat: menyebarkan tuduhan di grup kantor memperluas informasi yang belum diputuskan dan bukan mekanisme penanganan.",
+            "D": "Tidak tepat: pembiaran membuat pencatatan yang diduga fiktif terus berlangsung.",
+            "E": "Tidak tepat: melapor melalui kanal resmi lebih tepat daripada menyebarkan dugaan ke media."
           }
         },
         {
