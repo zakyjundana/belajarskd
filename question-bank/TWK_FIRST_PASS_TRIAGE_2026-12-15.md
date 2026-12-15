@@ -22,7 +22,7 @@
 
 ## Review outcome
 
-- 210/300 TWK items (Set 01–07) received first-pass triage.
+- 240/300 TWK items (Set 01–08) received first-pass triage.
 - No answer-key changes were made in this pass.
 - The substantive changes above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
 - All items remain `perlu_tinjauan_SME`; this is not a sign-off.
@@ -80,3 +80,13 @@
 - `SKD26-SET07-TWK-024`: clarified the distinction between discounts generally available to all customers (which may fall under an exception if unrelated to official duties) and a special discount offered by a permit applicant to the official handling the permit (job-related benefit to reject and report if it cannot be refused).
 - No answer-key changes were made. All items remain `perlu_tinjauan_SME`.
 - First-pass triage coverage is now **210/300 TWK**. Set 08–10 (90 items) remain.
+
+
+## Set 08 triage — 15 December 2026
+
+- Screened Set 08 (30 items) for stem precision, key/explanation alignment, and legal/ethical nuance.
+- `SKD26-SET08-TWK-017`: narrowed the AMDAL scenario to an industrial activity explicitly required by regulation to prepare AMDAL. The explanation now says environmental obligations depend on activity type, scale, and impact; investment benefits do not justify an unlawful exemption.
+- `SKD26-SET08-TWK-020`: corrected a clear explanation mismatch. The stem asks for the definition of integrity, but the old main explanation described whistleblowing systems. It now defines integrity as consistency among values, words, and actions grounded in honesty.
+- `SKD26-SET08-TWK-027`: refined the cross-border job explanation to describe the risk of illegal migrant-worker placement, exploitation, or TPPO without assuming every illegal offer is definitively trafficking; it directs residents to BP2MI and Disnaker.
+- No answer-key changes were made. All items remain `perlu_tinjauan_SME`.
+- First-pass triage coverage is now **240/300 TWK**. Set 09–10 (60 items) remain.
