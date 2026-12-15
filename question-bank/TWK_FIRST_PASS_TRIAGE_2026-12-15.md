@@ -170,3 +170,11 @@
 - `SKD26-SET05-TWK-030` disempurnakan: opsi yang sebelumnya menganggap permintaan bayaran tinggi otomatis tidak mencerminkan bela negara diganti dengan tindakan mengajar tanpa koordinasi, karena kompensasi yang wajar tidak otomatis meniadakan nilai pengabdian. Pembahasan kini menekankan koordinasi dengan sekolah/dinas, kebutuhan, kompetensi, kurikulum, dan ketentuan yang berlaku.
 - Butir sejarah Satgas Saber Pungli tetap diposisikan sebagai fakta historis: Perpres 87/2016 telah dicabut oleh Perpres 49/2025; tidak dinyatakan masih berlaku.
 - Pemeriksaan substantif Set 05: 30/30. Revisi editorial: 1 butir. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 06 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 06 diperiksa pada level ketepatan konsep, stem, kunci, distraktor, pembahasan utama, dan alasan A–E.
+- Tidak ditemukan alasan kuat untuk mengubah kunci atau menulis ulang butir pada pass ini. Catatan pemantauan: soal KIK (motif batik) sudah berhati-hati membedakan pendataan kekayaan intelektual komunal dari klaim otomatis pelanggaran hak cipta; soal simbol negara membedakan penghormatan terhadap bendera/lambang dari kesimpulan pidana otomatis; soal pelaporan gratifikasi membedakan UPG dari kewenangan penetapan status oleh KPK.
+- Rujukan yang dicocokkan: UUD 1945 Pasal 3, 14, 24A, 24C, 28F, 36B; UU 24/2009; UU 23/2019; UU 28/1999; PerKPK 2/2019 sebagaimana diubah PerKPK 1/2026; serta UU 5/2017 untuk konteks pemajuan kebudayaan/KIK.
+- Pemeriksaan substantif Set 06: 30/30. Revisi: 0. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
