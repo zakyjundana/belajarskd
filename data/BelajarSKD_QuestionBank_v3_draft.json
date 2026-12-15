@@ -10903,31 +10903,31 @@
           "number": 16,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Instansi Anda mengadakan pengadaan seragam. Produk Dalam Negeri (PDN) dan produk impor sama-sama memenuhi spesifikasi; harga PDN sedikit lebih tinggi tetapi masih wajar. Sikap yang tepat adalah ...",
+          "question": "Makna politik luar negeri Indonesia yang bebas aktif adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Memilih produk impor karena paling murah"
+              "text": "Menolak semua kerja sama internasional karena dapat mengurangi kedaulatan"
             },
             {
               "key": "B",
-              "text": "Mengutamakan produk lokal sesuai ketentuan penggunaan produk dalam negeri"
+              "text": "Mengikuti keputusan negara besar agar Indonesia tidak terisolasi"
             },
             {
               "key": "C",
-              "text": "Membagi pengadaan setengah lokal dan setengah impor tanpa dasar"
+              "text": "Bebas menentukan sikap sesuai kepentingan nasional dan aktif berkontribusi pada perdamaian dunia"
             },
             {
               "key": "D",
-              "text": "Menunda pengadaan sampai ada produk lokal yang harganya lebih murah daripada produk impor"
+              "text": "Tidak mengambil sikap dalam isu internasional apa pun"
             },
             {
               "key": "E",
-              "text": "Membeli produk lokal berapa pun harganya"
+              "text": "Selalu mendukung negara yang memiliki hubungan dagang terbesar"
             }
           ],
-          "answer": "B",
-          "explanation": "Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana diubah, terakhir dengan Perpres 46/2025, mengatur pengutamaan Produk Dalam Negeri. Pasal 19 mengarahkan PPK menggunakan PDN dalam penyusunan spesifikasi teknis/KAK dengan memperhatikan kemampuan industri dalam negeri; ketentuan Pasal 66 mengatur kewajiban penggunaan PDN dan syarat terkait jenis produk serta TKDN/BMP. Dalam skenario ini, PDN yang memenuhi spesifikasi perlu diutamakan sesuai ketentuan, dengan tetap memperhatikan kewajaran harga, mutu, dan prinsip value for money. Pengutamaan PDN bukan berarti membeli tanpa batas harga atau mengabaikan proses pengadaan.",
+          "answer": "C",
+          "explanation": "Politik luar negeri bebas aktif berarti Indonesia tidak mengikatkan diri secara otomatis pada kekuatan atau blok tertentu, tetapi tetap aktif berperan dalam mewujudkan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Bebas bukan berarti pasif atau tanpa prinsip; aktif bukan berarti mengikuti kepentingan negara lain.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -10935,11 +10935,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: harga terendah tidak selalu menjadi satu-satunya pertimbangan ketika aturan pengadaan mengatur pengutamaan produk dalam negeri.",
-            "B": "Tepat: PDN yang memenuhi spesifikasi diutamakan sesuai ketentuan penggunaan produk dalam negeri, dengan tetap memperhatikan mutu dan kewajaran harga.",
-            "C": "Tidak tepat: pembagian setengah-setengah tanpa kriteria tidak mengikuti tujuan pengadaan atau ketentuan PDN.",
-            "D": "Tidak tepat: menunda tanpa dasar menghambat kebutuhan; harga produk lokal sudah disebut masih wajar.",
-            "E": "Tidak tepat: pengutamaan produk dalam negeri bukan kewajiban membeli tanpa batas harga atau mengabaikan efisiensi."
+            "A": "Tidak tepat: bebas aktif tidak berarti menolak kerja sama internasional; Indonesia dapat bekerja sama sambil menjaga kemandirian sikap.",
+            "B": "Tidak tepat: mengikuti keputusan negara besar menghilangkan kebebasan menentukan sikap berdasarkan kepentingan nasional.",
+            "C": "Tepat: Indonesia menentukan sikap secara mandiri dan aktif berkontribusi pada perdamaian dunia.",
+            "D": "Tidak tepat: sikap bebas aktif tidak berarti pasif atau tidak peduli pada persoalan internasional.",
+            "E": "Tidak tepat: hubungan dagang tidak menjadi satu-satunya dasar menentukan sikap politik luar negeri."
           }
         },
         {
@@ -11232,31 +11232,31 @@
           "number": 23,
           "topic": "Integritas",
           "difficulty": "Belum dikalibrasi",
-          "question": "Kantor menyediakan konsumsi rapat berlebih. Rekan mengusulkan sisa makanan dibawa pulang untuk keluarga masing-masing. Sikap yang paling tepat adalah ...",
+          "question": "Setelah rapat kantor, terdapat sisa konsumsi yang masih layak. Tindakan yang paling akuntabel adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Mengusulkan sisa konsumsi ditangani sesuai ketentuan dan arahan penanggung jawab kegiatan"
+              "text": "Meminta arahan penanggung jawab dan menyalurkan sisa yang masih layak sesuai ketentuan, keamanan pangan, dan pencatatan"
             },
             {
               "key": "B",
-              "text": "Membawa pulang sisa makanan secukupnya karena jika tidak dibawa akan terbuang percuma"
+              "text": "Membawa pulang seluruh sisa konsumsi untuk keluarga tanpa meminta persetujuan"
             },
             {
               "key": "C",
-              "text": "Menyimpan untuk acara pribadi"
+              "text": "Menyimpan sisa konsumsi untuk acara pribadi berikutnya"
             },
             {
               "key": "D",
-              "text": "Menjual sisa konsumsi"
+              "text": "Menjual sisa konsumsi kepada pegawai"
             },
             {
               "key": "E",
-              "text": "Membuang semua sisa makanan"
+              "text": "Membuang seluruh sisa konsumsi tanpa memeriksa apakah masih layak dan dapat dimanfaatkan"
             }
           ],
           "answer": "A",
-          "explanation": "Barang yang dibeli dengan anggaran negara dikelola sesuai aturan dan tidak dimanfaatkan untuk kepentingan pribadi.",
+          "explanation": "Sisa konsumsi yang dibiayai anggaran kantor perlu ditangani secara transparan dan bertanggung jawab. Penanggung jawab kegiatan perlu memastikan pemanfaatan atau penyalurannya sesuai ketentuan instansi, keamanan pangan, dan pencatatan yang diperlukan. Mengambil untuk kepentingan pribadi, menyimpan untuk acara pribadi, atau menjual tanpa dasar tidak dapat dibenarkan; membuang seluruhnya tanpa menilai kelayakan juga berisiko menimbulkan pemborosan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -11264,11 +11264,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tepat: sisa konsumsi yang dibeli dari anggaran kantor harus dikelola secara transparan menurut ketentuan dan arahan penanggung jawab, bukan dibawa pulang untuk kepentingan pribadi.",
-            "B": "Tidak tepat: membawa pulang makanan untuk keluarga tanpa dasar/izin menggunakan fasilitas yang dibiayai anggaran untuk kepentingan pribadi.",
-            "C": "Tidak tepat: menyimpan untuk acara pribadi memanfaatkan barang yang dibeli dari anggaran kantor di luar peruntukannya.",
-            "D": "Tidak tepat: menjual sisa konsumsi untuk keuntungan pribadi tidak sesuai pengelolaan barang/konsumsi kantor.",
-            "E": "Tidak tepat: membuang seluruh sisa tanpa memeriksa opsi penanganan yang diizinkan juga tidak bertanggung jawab."
+            "A": "Tepat: arahan penanggung jawab, kelayakan pangan, ketentuan instansi, dan pencatatan menjaga akuntabilitas sekaligus mencegah pemborosan.",
+            "B": "Tidak tepat: membawa pulang tanpa persetujuan mengabaikan tata kelola dan kewenangan penanggung jawab.",
+            "C": "Tidak tepat: menyimpan untuk acara pribadi menggunakan konsumsi yang dibiayai kantor di luar tujuan kegiatan.",
+            "D": "Tidak tepat: menjual sisa konsumsi tanpa dasar atau mekanisme yang sah tidak sesuai tata kelola anggaran.",
+            "E": "Tidak tepat: membuang tanpa menilai kelayakan dan opsi penyaluran yang diizinkan dapat menimbulkan pemborosan."
           }
         },
         {
