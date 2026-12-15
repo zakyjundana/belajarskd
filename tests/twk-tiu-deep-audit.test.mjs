@@ -189,3 +189,16 @@ test("TWK Set 06 protects proportionality in KIK, queue fairness, and anti-viole
   assert.equal(compactGet("SKD26-SET06-TWK-029").q, escapeHtml(armed.question));
   assert.deepEqual(compactGet("SKD26-SET06-TWK-029").option_explanations, armed.option_explanations);
 });
+
+test("TWK Set 07 protects lawful worship rights and distinguishes general discounts from job-related benefits", () => {
+  const worship = get("SKD26-SET07-TWK-017");
+  assert.equal(worship.answer, "B");
+  assert.match(worship.options.find((option) => option.key === "B").text, /menghormati izin yang sah/);
+  assert.match(worship.explanation, /persetujuan mayoritas tidak menjadi veto/);
+  assert.equal(compactGet("SKD26-SET07-TWK-017").o[1], escapeHtml(worship.options.find((option) => option.key === "B").text));
+
+  const discount = get("SKD26-SET07-TWK-024");
+  assert.match(discount.explanation, /berlaku umum bagi semua pelanggan/);
+  assert.match(discount.explanation, /diskon khusus/);
+  assert.equal(compactGet("SKD26-SET07-TWK-024").p, escapeHtml(discount.explanation));
+});
