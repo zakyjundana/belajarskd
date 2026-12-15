@@ -7446,7 +7446,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, analis data belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak diterbitkan, analis data tersebut belum menjalani pemeriksaan. Opsi lain tidak dapat disimpulkan dari premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -7454,9 +7454,9 @@
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
-            "B": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+            "B": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa analis data tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
             "C": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
-            "D": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
+            "D": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; analis data tersebut belum menjalani pemeriksaan.",
             "E": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens."
           }
         },
@@ -7492,18 +7492,18 @@
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian analis data memiliki karakteristik petugas evaluasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian analis data juga termasuk petugas evaluasi. Semua petugas evaluasi memenuhi kriteria pegawai unit. Karena itu, sebagian analis data memenuhi kriteria pegawai unit.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan analis data dengan pegawai unit tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pegawai unit termasuk analis data. Kesimpulan yang sah adalah “Sebagian analis data memenuhi kriteria pegawai unit”.",
-            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota analis data. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian analis data memenuhi kriteria pegawai unit”.",
-            "C": "Tepat: Sebagian analis data memiliki karakteristik petugas evaluasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-            "D": "Premis sudah menjamin keberadaan sebagian anggota analis data yang pegawai unit. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian analis data memenuhi kriteria pegawai unit”.",
-            "E": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian analis data memenuhi kriteria pegawai unit”, bukan klaim negatif pada opsi ini."
+            "A": "Tidak tepat: premis menyatakan sebagian analis data termasuk petugas evaluasi, bukan bahwa semua pegawai unit adalah analis data. Opsi membalik arah hubungan dan memperluas kuantor.",
+            "B": "Tidak tepat: premis hanya menjamin hubungan itu pada sebagian analis data, bukan semua analis data. Kuantor 'semua' melampaui informasi yang diberikan.",
+            "C": "Tepat: sebagian analis data termasuk petugas evaluasi, dan semua petugas evaluasi memenuhi kriteria pegawai unit; jadi sebagian analis data memenuhi kriteria pegawai unit.",
+            "D": "Tidak tepat: premis menjamin sebagian analis data memenuhi kriteria pegawai unit, sehingga klaim bahwa tidak ada analis data yang memenuhi kriteria tersebut bertentangan dengan premis.",
+            "E": "Tidak tepat: premis menyatakan semua petugas evaluasi memenuhi kriteria pegawai unit, bukan bahwa sebagian petugas evaluasi berada di luar kriteria tersebut."
           }
         },
         {
@@ -11608,7 +11608,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 03, tentukan angka berikutnya pada deret 7, 13, 19, 25, 31, ...",
+          "question": "Tentukan suku berikutnya pada deret 7, 13, 19, 25, 31, ...",
           "options": [
             {
               "key": "A",
@@ -11654,7 +11654,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 03, tentukan angka berikutnya pada deret 6, 12, 24, 48, 96, ...",
+          "question": "Tentukan suku berikutnya pada deret 6, 12, 24, 48, 96, ...",
           "options": [
             {
               "key": "A",
@@ -11700,7 +11700,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 03, tentukan angka berikutnya pada deret 8, 10, 16, 18, 24, ...",
+          "question": "Tentukan suku berikutnya pada deret 8, 10, 16, 18, 24, ...",
           "options": [
             {
               "key": "A",
