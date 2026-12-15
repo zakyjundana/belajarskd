@@ -22,7 +22,7 @@
 
 ## Review outcome
 
-- 180/300 TWK items (Set 01–06) received first-pass triage.
+- 210/300 TWK items (Set 01–07) received first-pass triage.
 - No answer-key changes were made in this pass.
 - The substantive changes above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
 - All items remain `perlu_tinjauan_SME`; this is not a sign-off.
@@ -71,3 +71,12 @@
 - `SKD26-SET06-TWK-020` already includes the clarified UPG reporting timelines from PerKPK 2/2019 Article 3.
 - No answer-key changes were made. All items remain `perlu_tinjauan_SME`.
 - First-pass triage coverage is now **180/300 TWK**. Set 07–10 (120 items) remain.
+
+
+## Set 07 triage — 15 December 2026
+
+- Screened Set 07 (30 items) for stem clarity, key/explanation alignment, and current legal nuances.
+- `SKD26-SET07-TWK-017`: clarified that dialogue around a valid house-of-worship permit must not turn majority agreement into an extra veto. The right to worship remains protected; facilitation is for de-escalation and orderly implementation.
+- `SKD26-SET07-TWK-024`: clarified the distinction between discounts generally available to all customers (which may fall under an exception if unrelated to official duties) and a special discount offered by a permit applicant to the official handling the permit (job-related benefit to reject and report if it cannot be refused).
+- No answer-key changes were made. All items remain `perlu_tinjauan_SME`.
+- First-pass triage coverage is now **210/300 TWK**. Set 08–10 (90 items) remain.
