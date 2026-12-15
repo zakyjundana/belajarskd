@@ -21201,34 +21201,34 @@
           "options": [
             {
               "key": "A",
-              "text": "Melaporkan rekan kepada atasan tanpa terlebih dahulu berbicara dengannya"
+              "text": "Menenangkan pemohon, lalu menegur rekan secara empat mata"
             },
             {
               "key": "B",
-              "text": "Membela rekan di depan pemohon agar wibawa petugas tetap terjaga"
+              "text": "Melaporkan rekan kepada atasan tanpa terlebih dahulu berbicara dengannya"
             },
             {
               "key": "C",
-              "text": "Pura-pura tidak tahu karena itu bukan pemohon yang Anda layani"
+              "text": "Membela rekan di depan pemohon agar wibawa petugas tetap terjaga"
             },
             {
               "key": "D",
-              "text": "Menenangkan pemohon, lalu menegur rekan secara empat mata"
+              "text": "Pura-pura tidak tahu karena itu bukan pemohon yang Anda layani"
             },
             {
               "key": "E",
               "text": "Membantu menyelesaikan layanan pemohon dan membiarkan rekan bekerja"
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 1,
-            "C": 2,
-            "D": 5,
+            "B": 3,
+            "C": 1,
+            "D": 2,
+            "A": 5,
             "E": 4
           },
-          "explanation": "Skor 5 (D): Menenangkan pemohon terlebih dahulu memulihkan kualitas layanan, lalu menyampaikan umpan balik secara privat menjaga martabat rekan dan mendorong perbaikan perilaku. Skor 4 (E): Membantu menyelesaikan layanan mengurangi dampak langsung bagi warga, tetapi membiarkan perilaku rekan tanpa umpan balik membuat akar masalah berpotensi berulang. Skor 3 (A): Melapor kepada atasan dapat diperlukan bila perilaku berulang atau serius, tetapi melewati klarifikasi awal kurang proporsional untuk kejadian yang masih dapat ditangani langsung. Skor 2 (C): Berpura-pura tidak tahu membiarkan pemohon menanggung dampak perilaku buruk dan mengabaikan tanggung jawab kolektif atas mutu pelayanan. Skor 1 (B): Membela rekan di depan pemohon menempatkan citra petugas di atas pengalaman warga dan dapat memperburuk konflik serta mengesankan keluhan tidak dihargai.",
+          "explanation": "Skor 5 (A): Menenangkan pemohon terlebih dahulu memulihkan kualitas layanan, lalu menyampaikan umpan balik secara privat menjaga martabat rekan dan mendorong perbaikan perilaku. Skor 4 (E): Membantu menyelesaikan layanan mengurangi dampak langsung bagi warga, tetapi membiarkan perilaku rekan tanpa umpan balik membuat akar masalah berpotensi berulang. Skor 3 (B): Melapor kepada atasan dapat diperlukan bila perilaku berulang atau serius, tetapi melewati klarifikasi awal kurang proporsional untuk kejadian yang masih dapat ditangani langsung. Skor 2 (D): Berpura-pura tidak tahu membiarkan pemohon menanggung dampak perilaku buruk dan mengabaikan tanggung jawab kolektif atas mutu pelayanan. Skor 1 (C): Membela rekan di depan pemohon menempatkan citra petugas di atas pengalaman warga dan dapat memperburuk konflik serta mengesankan keluhan tidak dihargai.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -21650,26 +21650,26 @@
             },
             {
               "key": "C",
-              "text": "Menyimpan ide tersebut karena khawatir usulan Anda ditolak"
+              "text": "Mengusulkan penggabungan kepada kedua pimpinan disertai kajian"
             },
             {
               "key": "D",
-              "text": "Membicarakan ide tersebut dengan rekan di unit lain"
+              "text": "Menyimpan ide tersebut karena khawatir usulan Anda ditolak"
             },
             {
               "key": "E",
-              "text": "Mengusulkan penggabungan kepada kedua pimpinan disertai kajian"
+              "text": "Membicarakan ide tersebut dengan rekan di unit lain"
             }
           ],
-          "answer": "E",
+          "answer": "C",
           "scoring": {
             "A": 1,
             "B": 3,
-            "C": 2,
-            "D": 4,
-            "E": 5
+            "D": 2,
+            "E": 4,
+            "C": 5
           },
-          "explanation": "Skor 5 (E): Mengajukan penggabungan kepada kedua pimpinan disertai kajian manfaat, biaya, dan risiko menjadikan ide kolaborasi dapat dinilai serta diputuskan secara akuntabel. Skor 4 (D): Membahas ide dengan rekan unit lain membangun dukungan awal, tetapi belum menjadi usulan formal dengan analisis dan persetujuan pemilik anggaran. Skor 3 (B): Menyampaikan ide secara informal menunjukkan inisiatif, namun percakapan sela rapat belum cukup untuk memastikan tindak lanjut lintas unit. Skor 2 (C): Menyimpan ide karena takut ditolak menghambat inovasi dan membuat peluang efisiensi tidak pernah diuji. Skor 1 (A): Menjalankan kegiatan sendiri tanpa menilai peluang integrasi mempertahankan duplikasi yang sebenarnya mungkin dapat dihindari.",
+          "explanation": "Skor 5 (C): Mengajukan penggabungan kepada kedua pimpinan disertai kajian manfaat, biaya, dan risiko menjadikan ide kolaborasi dapat dinilai serta diputuskan secara akuntabel. Skor 4 (E): Membahas ide dengan rekan unit lain membangun dukungan awal, tetapi belum menjadi usulan formal dengan analisis dan persetujuan pemilik anggaran. Skor 3 (B): Menyampaikan ide secara informal menunjukkan inisiatif, namun percakapan sela rapat belum cukup untuk memastikan tindak lanjut lintas unit. Skor 2 (D): Menyimpan ide karena takut ditolak menghambat inovasi dan membuat peluang efisiensi tidak pernah diuji. Skor 1 (A): Menjalankan kegiatan sendiri tanpa menilai peluang integrasi mempertahankan duplikasi yang sebenarnya mungkin dapat dihindari.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -21699,26 +21699,26 @@
             },
             {
               "key": "C",
-              "text": "Mengundang perwakilan komunitas pemuda datang ke kantor"
+              "text": "Mendatangi kegiatan mereka dan mendengarkan kebutuhannya"
             },
             {
               "key": "D",
-              "text": "Menunda tugas tersebut sampai pekerjaan lain selesai"
+              "text": "Mengundang perwakilan komunitas pemuda datang ke kantor"
             },
             {
               "key": "E",
-              "text": "Mendatangi kegiatan mereka dan mendengarkan kebutuhannya"
+              "text": "Menunda tugas tersebut sampai pekerjaan lain selesai"
             }
           ],
-          "answer": "E",
+          "answer": "C",
           "scoring": {
             "A": 2,
             "B": 3,
-            "C": 4,
-            "D": 1,
-            "E": 5
+            "D": 4,
+            "E": 1,
+            "C": 5
           },
-          "explanation": "Skor 5 (E): Mendatangi kegiatan komunitas dan mendengarkan kebutuhan mereka membangun relasi dua arah berdasarkan pemahaman, bukan sekadar undangan formal. Skor 4 (C): Mengundang perwakilan ke kantor membuka ruang dialog, tetapi belum tentu menjangkau komunitas secara luas atau memahami konteks kegiatan mereka. Skor 3 (B): Surat resmi merupakan langkah tertib untuk memulai hubungan, namun komunikasi satu arah belum menggali kebutuhan dan membangun kepercayaan. Skor 2 (A): Menunggu komunitas datang membuat jejaring tidak berkembang dan memindahkan seluruh inisiatif kepada pihak luar. Skor 1 (D): Menunda tanpa mengatur prioritas atau jadwal tindak lanjut berarti mengabaikan penugasan.",
+          "explanation": "Skor 5 (C): Mendatangi kegiatan komunitas dan mendengarkan kebutuhan mereka membangun relasi dua arah berdasarkan pemahaman, bukan sekadar undangan formal. Skor 4 (D): Mengundang perwakilan ke kantor membuka ruang dialog, tetapi belum tentu menjangkau komunitas secara luas atau memahami konteks kegiatan mereka. Skor 3 (B): Surat resmi merupakan langkah tertib untuk memulai hubungan, namun komunikasi satu arah belum menggali kebutuhan dan membangun kepercayaan. Skor 2 (A): Menunggu komunitas datang membuat jejaring tidak berkembang dan memindahkan seluruh inisiatif kepada pihak luar. Skor 1 (E): Menunda tanpa mengatur prioritas atau jadwal tindak lanjut berarti mengabaikan penugasan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -21748,26 +21748,26 @@
             },
             {
               "key": "C",
-              "text": "Melaporkan perselisihan tersebut kepada ketua panitia"
+              "text": "Menengahi dengan tenang dan mengajak fokus pada tujuan acara"
             },
             {
               "key": "D",
-              "text": "Membiarkan karena perselisihan itu bukan urusan Anda"
+              "text": "Melaporkan perselisihan tersebut kepada ketua panitia"
             },
             {
               "key": "E",
-              "text": "Menengahi dengan tenang dan mengajak fokus pada tujuan acara"
+              "text": "Membiarkan karena perselisihan itu bukan urusan Anda"
             }
           ],
-          "answer": "E",
+          "answer": "C",
           "scoring": {
             "A": 4,
             "B": 1,
-            "C": 3,
-            "D": 2,
-            "E": 5
+            "D": 3,
+            "E": 2,
+            "C": 5
           },
-          "explanation": "Skor 5 (E): Menengahi dengan tenang, mendengar kedua pihak, dan mengembalikan fokus pada tujuan bersama menangani konflik tanpa memihak serta menjaga acara tetap berjalan. Skor 4 (A): Memisahkan tugas dapat meredakan ketegangan sementara, tetapi tidak menyelesaikan sumber perselisihan dan perlu tindak lanjut. Skor 3 (C): Melapor kepada ketua panitia tepat bila konflik melampaui kapasitas Anda, tetapi tidak memanfaatkan kesempatan meredakan persoalan ringan secara langsung. Skor 2 (D): Membiarkan konflik berkembang dapat mengganggu acara dan merusak hubungan kerja lintas instansi. Skor 1 (B): Memihak rekan satu instansi mengorbankan objektivitas dan memperuncing konflik antarlembaga.",
+          "explanation": "Skor 5 (C): Menengahi dengan tenang, mendengar kedua pihak, dan mengembalikan fokus pada tujuan bersama menangani konflik tanpa memihak serta menjaga acara tetap berjalan. Skor 4 (A): Memisahkan tugas dapat meredakan ketegangan sementara, tetapi tidak menyelesaikan sumber perselisihan dan perlu tindak lanjut. Skor 3 (D): Melapor kepada ketua panitia tepat bila konflik melampaui kapasitas Anda, tetapi tidak memanfaatkan kesempatan meredakan persoalan ringan secara langsung. Skor 2 (E): Membiarkan konflik berkembang dapat mengganggu acara dan merusak hubungan kerja lintas instansi. Skor 1 (B): Memihak rekan satu instansi mengorbankan objektivitas dan memperuncing konflik antarlembaga.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -21793,30 +21793,30 @@
             },
             {
               "key": "B",
-              "text": "Menghentikan program tanpa melakukan evaluasi"
+              "text": "Mempelajari praktik unit lain dan menjajaki kerja sama"
             },
             {
               "key": "C",
-              "text": "Menganggap unit lain hanya lebih beruntung"
+              "text": "Menghentikan program tanpa melakukan evaluasi"
             },
             {
               "key": "D",
-              "text": "Mempelajari praktik unit lain dan menjajaki kerja sama"
+              "text": "Menganggap unit lain hanya lebih beruntung"
             },
             {
               "key": "E",
               "text": "Menambah kegiatan promosi program pelatihan unit Anda"
             }
           ],
-          "answer": "D",
+          "answer": "B",
           "scoring": {
             "A": 3,
-            "B": 1,
-            "C": 2,
-            "D": 5,
+            "C": 1,
+            "D": 2,
+            "B": 5,
             "E": 4
           },
-          "explanation": "Skor 5 (D): Mempelajari praktik yang berhasil dan menjajaki kerja sama membantu mengidentifikasi penyebab perbedaan hasil serta mengadaptasi solusi yang terbukti relevan. Skor 4 (E): Promosi dapat meningkatkan jangkauan, tetapi jika masalahnya juga ada pada isi, jadwal, atau desain program, promosi saja tidak cukup. Skor 3 (A): Menunggu tanpa mengevaluasi data pendaftar atau penyebab rendahnya minat tidak menunjukkan inisiatif perbaikan. Skor 2 (C): Menganggap unit lain hanya beruntung menolak pembelajaran dan tidak didukung analisis. Skor 1 (B): Menghentikan program tanpa evaluasi menghilangkan layanan dan sumber daya yang mungkin masih dapat diperbaiki.",
+          "explanation": "Skor 5 (B): Mempelajari praktik yang berhasil dan menjajaki kerja sama membantu mengidentifikasi penyebab perbedaan hasil serta mengadaptasi solusi yang terbukti relevan. Skor 4 (E): Promosi dapat meningkatkan jangkauan, tetapi jika masalahnya juga ada pada isi, jadwal, atau desain program, promosi saja tidak cukup. Skor 3 (A): Menunggu tanpa mengevaluasi data pendaftar atau penyebab rendahnya minat tidak menunjukkan inisiatif perbaikan. Skor 2 (D): Menganggap unit lain hanya beruntung menolak pembelajaran dan tidak didukung analisis. Skor 1 (C): Menghentikan program tanpa evaluasi menghilangkan layanan dan sumber daya yang mungkin masih dapat diperbaiki.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -21842,30 +21842,30 @@
             },
             {
               "key": "B",
-              "text": "Menyarankannya membaca peraturan yang berkaitan"
+              "text": "Berbagi pengalaman beserta dokumen yang boleh dibagikan"
             },
             {
               "key": "C",
-              "text": "Memberikan saran singkat berdasarkan pengalaman Anda"
+              "text": "Menyarankannya membaca peraturan yang berkaitan"
             },
             {
               "key": "D",
-              "text": "Berbagi pengalaman beserta dokumen yang boleh dibagikan"
+              "text": "Memberikan saran singkat berdasarkan pengalaman Anda"
             },
             {
               "key": "E",
               "text": "Menyuruhnya bertanya kepada orang lain saja"
             }
           ],
-          "answer": "D",
+          "answer": "B",
           "scoring": {
             "A": 1,
-            "B": 3,
-            "C": 4,
-            "D": 5,
+            "C": 3,
+            "D": 4,
+            "B": 5,
             "E": 2
           },
-          "explanation": "Skor 5 (D): Berbagi pengalaman dan dokumen yang memang boleh dibagikan memberi bantuan konkret sekaligus menjaga kerahasiaan dan batas akses informasi. Skor 4 (C): Memberi saran berdasarkan pengalaman membantu rekan, tetapi lebih terbatas daripada berbagi contoh dokumen yang telah dipastikan boleh diakses. Skor 3 (B): Mengarahkan pada peraturan memberi sumber yang otoritatif, namun belum menjawab kebutuhan praktis atau konteks penerapannya. Skor 2 (E): Menyuruh bertanya kepada orang lain tanpa alasan mengalihkan permintaan dan tidak menunjukkan semangat kolaborasi. Skor 1 (A): Menolak hanya karena sibuk tanpa menawarkan waktu atau sumber bantuan menghambat pertukaran pengetahuan antarinstansi.",
+          "explanation": "Skor 5 (B): Berbagi pengalaman dan dokumen yang memang boleh dibagikan memberi bantuan konkret sekaligus menjaga kerahasiaan dan batas akses informasi. Skor 4 (D): Memberi saran berdasarkan pengalaman membantu rekan, tetapi lebih terbatas daripada berbagi contoh dokumen yang telah dipastikan boleh diakses. Skor 3 (C): Mengarahkan pada peraturan memberi sumber yang otoritatif, namun belum menjawab kebutuhan praktis atau konteks penerapannya. Skor 2 (E): Menyuruh bertanya kepada orang lain tanpa alasan mengalihkan permintaan dan tidak menunjukkan semangat kolaborasi. Skor 1 (A): Menolak hanya karena sibuk tanpa menawarkan waktu atau sumber bantuan menghambat pertukaran pengetahuan antarinstansi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
