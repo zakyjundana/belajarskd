@@ -14614,7 +14614,7 @@
             },
             {
               "key": "C",
-              "text": "Mengerjakan tugas yang paling mudah lebih dulu agar cepat ada hasil"
+              "text": "Memilih satu tugas berdasarkan prioritas awal yang telah disepakati, tetapi belum mengonfirmasi kembali kepada atasan ketika dua tenggat sama."
             },
             {
               "key": "D",
@@ -14633,7 +14633,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Skor 5 (B): Menyusun prioritas dan mengonfirmasi kepada atasan memperjelas urutan berdasarkan dampak, urgensi, dan kapasitas serta memungkinkan penyesuaian kewenangan. Skor 4 (C): Mengerjakan yang paling mudah memberi hasil cepat, tetapi kemudahan belum tentu sejalan dengan urgensi atau dampak kedua tugas. Skor 3 (A): Mengerjakan bergantian tanpa menyelesaikan satu pun dapat membagi perhatian dan membuat kedua tenggat sama-sama terancam. Skor 2 (D): Meminta rekan mengambil tugas tanpa persetujuan dapat mengalihkan tanggung jawab tanpa memastikan kapasitas, kewenangan, dan prioritasnya. Skor 1 (E): Menunda keduanya sampai tenggat diperjelas mengabaikan informasi tenggat yang sudah tersedia dan memperbesar risiko terlambat.",
+          "explanation": "Skor 5 (B): Menyusun prioritas dan mengonfirmasinya kepada atasan memperjelas urutan berdasarkan dampak, urgensi, dan kapasitas. Skor 4 (C): Menggunakan prioritas awal memberi arah kerja, tetapi belum mengonfirmasi benturan dua tenggat kepada atasan. Skor 3 (A): Mengerjakan bergantian tanpa menyelesaikan satu pun dapat membagi perhatian dan membuat kedua tenggat terancam. Skor 2 (D): Meminta rekan mengambil tugas tanpa persetujuan dapat mengalihkan tanggung jawab tanpa memastikan kapasitas dan kewenangan. Skor 1 (E): Menunda keduanya mengabaikan tenggat yang sudah tersedia.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14664,7 +14664,7 @@
             },
             {
               "key": "D",
-              "text": "Tetap lembur sampai pekerjaan selesai walaupun sangat kelelahan"
+              "text": "Menyelesaikan pekerjaan paling mendesak dengan batas lembur yang aman setelah berkoordinasi, tetapi belum menata ulang beban kerja jangka menengah."
             },
             {
               "key": "E",
@@ -14679,7 +14679,7 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Menyampaikan beban kerja kepada atasan dan mengatur prioritas membuka penyesuaian target, dukungan, dan pembagian tugas yang aman. Skor 4 (D): Terus lembur saat sangat kelelahan berisiko menurunkan keselamatan dan mutu; beban perlu dibicarakan dan diprioritaskan. Skor 3 (C): Mengurangi ketelitian untuk mengejar selesai dapat menghasilkan kesalahan dan risiko yang justru menambah pekerjaan ulang. Skor 2 (B): Mengambil cuti tanpa serah terima tidak memberi tim informasi atau pembagian pekerjaan yang diperlukan untuk menjaga kesinambungan. Skor 1 (A): Meninggalkan pekerjaan tanpa serah terima dapat mengganggu layanan dan membuat tim tidak mengetahui status tugas yang tertunda.",
+          "explanation": "Skor 5 (E): Menyampaikan beban kerja kepada atasan dan mengatur prioritas membuka penyesuaian target, dukungan, dan pembagian tugas yang aman. Skor 4 (D): Menangani pekerjaan paling mendesak dengan batas lembur dan koordinasi menjaga kebutuhan segera, tetapi belum memperbaiki beban kerja jangka menengah. Skor 3 (C): Mengurangi ketelitian demi kecepatan meningkatkan risiko kesalahan dan pekerjaan ulang. Skor 2 (B): Mengambil cuti tanpa serah terima mengganggu kesinambungan pekerjaan. Skor 1 (A): Meninggalkan pekerjaan tanpa informasi atau serah terima mengganggu layanan dan tim.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14702,7 +14702,7 @@
             },
             {
               "key": "B",
-              "text": "Bekerja lembur untuk mengejar tenggat tanpa memberi tahu atasan"
+              "text": "Menyusun rencana lembur terbatas dan mengabarkan progres kepada rekan, tetapi belum menyampaikan risiko tenggat kepada atasan."
             },
             {
               "key": "C",
@@ -14725,7 +14725,7 @@
             "D": 5,
             "E": 2
           },
-          "explanation": "Skor 5 (D): Memberi tahu lebih awal beserta rencana penyelesaian memungkinkan atasan menilai dampak, mengatur ulang prioritas, dan memberi dukungan. Skor 4 (B): Lembur tanpa memberi tahu atasan mungkin mengejar tenggat, tetapi membuat risiko dan kebutuhan dukungan tidak terlihat hingga terlambat. Skor 3 (C): Meminta tambahan waktu pada hari tenggat terlambat memberi tahu dan menyulitkan pihak lain menyesuaikan rencana. Skor 2 (E): Menyerahkan pekerjaan belum selesai pada hari tenggat tanpa pemberitahuan sebelumnya mengganggu proses lanjutan dan akuntabilitas. Skor 1 (A): Menyalahkan tugas menumpuk tidak memberi informasi lebih awal atau rencana untuk menyelesaikan pekerjaan yang terlambat.",
+          "explanation": "Skor 5 (D): Memberi tahu atasan lebih awal beserta rencana penyelesaian memungkinkan penyesuaian prioritas dan dukungan. Skor 4 (B): Rencana lembur terbatas dan komunikasi progres menunjukkan upaya, tetapi risiko tenggat belum disampaikan kepada pengambil keputusan. Skor 3 (C): Meminta tambahan waktu pada hari tenggat terlambat memberi tahu dan menyulitkan penyesuaian. Skor 2 (E): Menyerahkan pekerjaan belum selesai tanpa pemberitahuan mengganggu proses lanjutan. Skor 1 (A): Menyalahkan tugas lain tanpa rencana tidak menyelesaikan keterlambatan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14802,7 +14802,7 @@
             },
             {
               "key": "D",
-              "text": "Mengerjakan tugas tersebut tanpa bertanya apa pun"
+              "text": "Mulai mengerjakan bagian yang jelas dan sesuai kompetensi, tetapi belum mengonfirmasi tujuan atau prioritas keseluruhan."
             },
             {
               "key": "E",
@@ -14817,7 +14817,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Skor 5 (C): Mengerjakan sesuai kemampuan sambil mengonfirmasi atasan memastikan tugas dipahami, kewenangan jelas, dan pekerjaan tidak melampaui kompetensi atau aturan. Skor 4 (D): Langsung mengerjakan tanpa klarifikasi dapat salah memahami tujuan, prioritas, atau batas kewenangan tugas tambahan. Skor 3 (B): Mengerjakan seadanya karena bukan tugas utama berisiko menghasilkan keluaran buruk dan tidak mengklarifikasi ekspektasi atau kewenangan. Skor 2 (E): Menolak semata-mata karena tidak tercantum dalam uraian jabatan terlalu kaku bila tugas masih sah, relevan, dan diperintahkan sesuai kewenangan. Skor 1 (A): Mengabaikan tugas dan berharap dilupakan menghindari komunikasi serta membuat pemberi tugas tidak dapat mengatur ulang pekerjaan.",
+          "explanation": "Skor 5 (C): Mengerjakan sesuai kemampuan sambil mengonfirmasi atasan memastikan tugas dipahami, kewenangan jelas, dan tidak melampaui kompetensi. Skor 4 (D): Memulai bagian yang jelas menunjukkan inisiatif, tetapi tanpa klarifikasi tujuan atau prioritas berisiko salah arah. Skor 3 (B): Mengerjakan seadanya karena bukan tugas utama berisiko menghasilkan keluaran buruk. Skor 2 (E): Menolak semata-mata karena tidak tercantum dalam uraian jabatan terlalu kaku jika tugas sah dan sesuai kewenangan. Skor 1 (A): Mengabaikan tugas dan berharap dilupakan menghindari komunikasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14894,7 +14894,7 @@
             },
             {
               "key": "D",
-              "text": "Membalas surel tersebut keesokan harinya saat jam kerja"
+              "text": "Membalas pada jam kerja berikutnya setelah memeriksa bahwa tidak ada tenggat mendesak, tetapi belum memberi konfirmasi penerimaan kepada pengirim."
             },
             {
               "key": "E",
@@ -14909,7 +14909,7 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Menilai urgensi lalu menindaklanjuti seperlunya membedakan hal mendesak dari yang dapat menunggu, sambil menjaga batas kerja yang wajar. Skor 4 (D): Membalas pada jam kerja berikutnya menjaga batas waktu kerja dan tepat untuk surel yang tidak mendesak, tetapi perlu penilaian urgensi terlebih dahulu. Skor 3 (C): Menunggu sampai ada yang bertanya membuat tindak lanjut reaktif dan berisiko melewatkan tenggat atau kebutuhan mendesak. Skor 2 (B): Membalas singkat tanpa menindaklanjuti tidak memenuhi kebutuhan pengirim dan dapat memberi kesan tugas sudah ditangani padahal belum. Skor 1 (A): Menghapus surel hanya karena datang di luar jam kerja dapat menghilangkan informasi penting tanpa menilai urgensi atau tenggatnya.",
+          "explanation": "Skor 5 (E): Menilai urgensi lalu menindaklanjuti seperlunya membedakan hal mendesak dari yang dapat menunggu dan menjaga batas kerja wajar. Skor 4 (D): Membalas pada jam kerja berikutnya setelah menilai urgensi menjaga batas kerja, tetapi belum memberi konfirmasi penerimaan atau status kepada pengirim. Skor 3 (C): Menunggu sampai ada yang bertanya membuat tindak lanjut reaktif. Skor 2 (B): Membalas singkat tanpa menindaklanjuti tidak memenuhi kebutuhan pengirim. Skor 1 (A): Menghapus surel tanpa menilai urgensi dapat menghilangkan informasi penting.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14944,7 +14944,7 @@
             },
             {
               "key": "E",
-              "text": "Bekerja sebisanya sesuai kondisi di rumah"
+              "text": "Mengatur jam kerja dan memberi tahu atasan mengenai kendala di rumah, tetapi belum menyiapkan ruang kerja yang lebih kondusif."
             }
           ],
           "answer": "B",
@@ -14955,7 +14955,7 @@
             "D": 3,
             "E": 4
           },
-          "explanation": "Skor 5 (B): Mengatur ruang dan jadwal menciptakan kondisi kerja lebih terarah dan membantu menjaga produktivitas di rumah. Skor 4 (E): Bekerja sesuai kondisi menunjukkan usaha, tetapi tanpa menata lingkungan dan jadwal produktivitas dapat tetap tidak konsisten. Skor 3 (D): Bekerja hanya ketika ada instruksi langsung menunjukkan inisiatif rendah dan dapat membuat pekerjaan rutin terabaikan. Skor 2 (C): Mengabaikan sebagian tugas tanpa komunikasi mengganggu layanan dan tidak mencari penyesuaian yang dapat dilakukan. Skor 1 (A): Mengaku bekerja padahal tidak melakukan pekerjaan merupakan ketidakjujuran dan merusak kepercayaan serta akuntabilitas.",
+          "explanation": "Skor 5 (B): Mengatur ruang dan jadwal menciptakan kondisi kerja lebih terarah dan menjaga produktivitas. Skor 4 (E): Mengatur jam dan mengomunikasikan kendala menunjukkan tanggung jawab, tetapi belum menata lingkungan agar gangguan berkurang. Skor 3 (D): Bekerja hanya saat ada instruksi langsung menunjukkan inisiatif rendah. Skor 2 (C): Mengabaikan tugas tanpa komunikasi mengganggu layanan. Skor 1 (A): Mengaku bekerja padahal tidak mengerjakan apa pun merupakan ketidakjujuran.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14970,7 +14970,7 @@
           "number": 39,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda menerima selebaran ajakan mendirikan negara berdasarkan paham tertentu di luar Pancasila. Anda ...",
+          "question": "Anda menerima selebaran yang secara eksplisit mengajak melakukan serangan kekerasan terhadap warga atau petugas untuk mengganti sistem pemerintahan. Anda ...",
           "options": [
             {
               "key": "A",
@@ -15001,7 +15001,7 @@
             "D": 2,
             "E": 4
           },
-          "explanation": "Skor 5 (C): Melapor tanpa menyebarkan dapat menjadi langkah tepat bila terdapat ancaman konkret atau ajakan kekerasan yang dapat diverifikasi, tetapi isi ideologi saja perlu dinilai dalam konteks hukum dan kebebasan berekspresi. Skor 4 (E): Membuang selebaran mengurangi penyebaran langsung, tetapi menghilangkan kesempatan menilai apakah ada ancaman nyata atau kebutuhan pelaporan yang sah. Skor 3 (A): Menyimpan selebaran tanpa menilai konteks atau melapor tidak menangani potensi risiko dan dapat membuat materi beredar tanpa pemahaman. Skor 2 (D): Membagikan selebaran untuk diskusi kantor memperluas materi yang belum diverifikasi dan mengubahnya menjadi isu internal tanpa prosedur penanganan. Skor 1 (B): Menyebarkan selebaran memperluas ajakan tanpa verifikasi atau penilaian dampaknya dan dapat memperbesar konflik.",
+          "explanation": "Skor 5 (C): Melaporkan ajakan kekerasan yang konkret kepada aparat melalui kanal yang tepat, tanpa menyebarkannya, memungkinkan penilaian dan penanganan ancaman. Skor 4 (E): Membuang selebaran mengurangi penyebaran langsung, tetapi dapat menghilangkan bukti dan tidak memastikan ancaman ditangani. Skor 3 (A): Menyimpan tanpa menilai atau melapor tidak menangani ancaman yang dinyatakan secara eksplisit. Skor 2 (D): Membagikan untuk diskusi memperluas materi ajakan kekerasan di lingkungan kerja. Skor 1 (B): Menyebarkan ajakan kekerasan memperluas potensi ancaman.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -15152,9 +15152,9 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TKP",
           "number": 43,
-          "topic": "Anti Radikalisme",
+          "topic": "Literasi Digital dan Integritas Informasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seseorang mengajak Anda menyebarkan video hasil suntingan yang memfitnah aparat keamanan. Anda ...",
+          "question": "Seseorang mengajak Anda menyebarkan video hasil suntingan yang memuat tuduhan palsu tentang tindakan aparat keamanan. Anda ...",
           "options": [
             {
               "key": "A",
@@ -15185,7 +15185,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Menolak penyebaran dan melaporkan melalui kanal yang sesuai dapat membantu peninjauan konten yang diduga hasil manipulasi tanpa menekan kritik yang sah. Skor 4 (B): Menolak menyebarkan mencegah amplifikasi, tetapi belum menilai apakah konten palsu perlu dilaporkan melalui mekanisme yang tersedia. Skor 3 (C): Mengabaikan tanpa menonton menghindari amplifikasi, tetapi belum melakukan pemeriksaan atau pelaporan jika ada indikasi pemalsuan yang berdampak. Skor 2 (D): Menonton dan menyimpan salinan pribadi tanpa tujuan pelaporan dapat memperluas penyimpanan konten yang menyesatkan dan tidak memastikan keasliannya. Skor 1 (A): Menyebarkan video hasil suntingan karena dianggap kritik mencampuradukkan kritik yang sah dengan materi yang sengaja difabrikasi atau menyesatkan.",
+          "explanation": "Skor 5 (E): Menolak penyebaran dan melaporkan dugaan manipulasi melalui kanal yang sesuai membantu peninjauan tanpa menekan kritik yang sah. Skor 4 (B): Menolak menyebarkan mencegah amplifikasi, tetapi belum menilai apakah konten palsu perlu dilaporkan. Skor 3 (C): Mengabaikan tanpa menilai menghindari amplifikasi, tetapi tidak membantu penanganan jika ada indikasi pemalsuan yang berdampak. Skor 2 (D): Menyimpan salinan tanpa tujuan pelaporan dapat memperluas penyimpanan konten menyesatkan. Skor 1 (A): Menyebarkan video hasil suntingan memperluas informasi palsu.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -15198,9 +15198,9 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TKP",
           "number": 44,
-          "topic": "Anti Radikalisme",
+          "topic": "Kepatuhan Hukum dan Etika",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seseorang mengklaim ajaran agamanya mewajibkan pengikut menolak hukum negara. Anda ...",
+          "question": "Rekan mengajak Anda mengabaikan aturan keselamatan kerja yang berlaku karena menurutnya aturan tersebut tidak sesuai dengan pandangan pribadinya. Anda ...",
           "options": [
             {
               "key": "A",
@@ -15212,7 +15212,7 @@
             },
             {
               "key": "C",
-              "text": "Menjelaskan bahwa taat hukum negara sejalan dengan nilai agama"
+              "text": "Menjelaskan dasar aturan keselamatan dan mengajak menggunakan mekanisme keberatan yang sah tanpa mengabaikan aturan yang berlaku."
             },
             {
               "key": "D",
@@ -15231,7 +15231,7 @@
             "D": 3,
             "E": 1
           },
-          "explanation": "Skor 5 (C): Menjelaskan kewajiban mematuhi hukum dengan hormat tanpa merendahkan agama menjaga percakapan tetap pada aturan bersama dan mencegah generalisasi tentang keyakinan. Skor 4 (B): Mengajak berdiskusi tentang dasar pandangan membuka ruang klarifikasi dan dialog yang hormat, meski belum menyampaikan informasi atau posisi yang jelas. Skor 3 (D): Diam dapat menghindari konflik, tetapi tidak membantu klarifikasi ketika diminta menanggapi klaim yang memengaruhi kepatuhan hukum. Skor 2 (A): Mengiyakan demi menjaga perasaan membiarkan klaim yang dapat menimbulkan salah paham tentang hubungan kewajiban hukum dan keyakinan. Skor 1 (E): Mengikuti ajaran hanya karena terdengar meyakinkan mengabaikan pemeriksaan aturan dan tanggung jawab sebagai warga/pegawai.",
+          "explanation": "Skor 5 (C): Menjelaskan dasar aturan keselamatan dan jalur keberatan yang sah menjaga kepatuhan sekaligus membuka ruang dialog tanpa merendahkan pandangan pribadi rekan. Skor 4 (B): Mengajak berdiskusi membuka ruang klarifikasi, tetapi belum menyampaikan dasar aturan atau langkah aman selama keberatan diproses. Skor 3 (D): Diam menghindari konflik, tetapi tidak membantu memastikan keselamatan kerja. Skor 2 (A): Mengiyakan demi menjaga perasaan membiarkan ajakan mengabaikan aturan yang melindungi pekerja. Skor 1 (E): Mengikuti ajakan mengabaikan keselamatan dan tanggung jawab kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -15246,7 +15246,7 @@
           "number": 45,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda membaca artikel yang menyatakan NKRI tidak sah dan harus diganti. Anda ...",
+          "question": "Anda membaca artikel yang mengajak pembaca melakukan kekerasan terhadap warga dan merusak fasilitas umum untuk mengganti sistem pemerintahan. Anda ...",
           "options": [
             {
               "key": "A",
@@ -15277,7 +15277,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Skor 5 (D): Melaporkan dan membagikan informasi yang dapat diperiksa mungkin relevan jika konten memuat ancaman atau ajakan kekerasan; pandangan politik damai yang kritis tidak boleh otomatis diperlakukan sebagai pelanggaran. Skor 4 (E): Tidak menyebarkan mencegah amplifikasi, tetapi tidak menjawab kebutuhan klarifikasi jika ada klaim faktual keliru atau ancaman konkret. Skor 3 (B): Mengabaikan sebagai pendapat pribadi dapat menghindari amplifikasi, tetapi tidak memeriksa apakah ada ancaman konkret atau klaim faktual yang perlu dikoreksi. Skor 2 (A): Menyimpan artikel untuk dibaca kembali tidak menyebarkan, tetapi belum memeriksa konteks atau membedakan pendapat politik dari ajakan kekerasan. Skor 1 (C): Membagikan untuk memancing diskusi memperluas materi tanpa konteks dan dapat menyebarkan klaim yang belum diverifikasi.",
+          "explanation": "Skor 5 (D): Melaporkan ajakan kekerasan melalui kanal yang sesuai dan membagikan informasi faktual yang relevan tanpa menyebarkan materi berbahaya. Skor 4 (E): Tidak menyebarkan mencegah amplifikasi, tetapi belum memastikan ancaman konkret ditangani melalui kanal yang tepat. Skor 3 (B): Mengabaikan tanpa memeriksa konteks menghindari amplifikasi, tetapi tidak menangani ancaman yang dinyatakan. Skor 2 (A): Menyimpan tanpa menilai atau melapor tidak menangani ajakan kekerasan. Skor 1 (C): Membagikan untuk memancing diskusi memperluas ajakan kekerasan dan dapat meningkatkan risiko.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -18758,7 +18758,7 @@
             },
             {
               "key": "D",
-              "text": "Menerima undangan tersebut dan menyiapkan materi seadanya"
+              "text": "Menerima undangan dan menyiapkan materi berdasarkan pengalaman yang dikuasai, tetapi belum meminta izin atasan atau memeriksa pedoman berbagi praktik."
             },
             {
               "key": "E",
@@ -18773,7 +18773,7 @@
             "D": 4,
             "E": 1
           },
-          "explanation": "Skor 5 (B): Meminta izin dan menyiapkan materi bermanfaat menjaga kewenangan organisasi serta kualitas informasi yang dibagikan kepada instansi lain. Skor 4 (D): Menerima dan menyiapkan seadanya berisiko menyampaikan materi kurang akurat atau tidak bermanfaat tanpa persiapan memadai. Skor 3 (A): Meminta rekan menggantikan dapat menjaga keahlian bila sesuai, tetapi tanpa menjelaskan alasan dan mengoordinasikan dengan atasan membuat tindak lanjut tidak pasti. Skor 2 (C): Menolak hanya karena merasa belum ahli melewatkan kesempatan berbagi praktik yang dikuasai; kebutuhan materi dapat disesuaikan dengan kompetensi. Skor 1 (E): Meminta honor tambahan di luar ketentuan menciptakan konflik kepentingan dan melanggar tata kelola pemberian imbalan.",
+          "explanation": "Skor 5 (B): Meminta izin dan menyiapkan materi bermanfaat menjaga kewenangan organisasi serta kualitas informasi. Skor 4 (D): Menyiapkan materi sesuai pengalaman menunjukkan kesiapan berbagi, tetapi belum memastikan persetujuan organisasi dan batas informasi yang boleh disampaikan. Skor 3 (A): Meminta rekan menggantikan dapat sesuai bila kompetensinya lebih tepat, tetapi perlu koordinasi dan alasan yang jelas. Skor 2 (C): Menolak hanya karena merasa belum ahli melewatkan kesempatan berbagi pengalaman yang dikuasai. Skor 1 (E): Meminta honor di luar ketentuan menimbulkan konflik kepentingan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -18976,7 +18976,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Meminta humas meluruskan informasi secara proporsional"
+              "text": "Meminta humas menyiapkan klarifikasi berbasis fakta dan memberi kesempatan mitra meninjau, tetapi belum menyepakati pernyataan bersama."
             },
             {
               "key": "B",
@@ -19003,7 +19003,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Skor 5 (C): Membicarakan klaim dengan mitra dan menyepakati pernyataan bersama memberi ruang koreksi langsung serta menjaga hubungan dan atribusi yang akurat. Skor 4 (A): Meminta humas meluruskan secara proporsional memberi respons institusional, tetapi belum memberi kesempatan mitra mengoreksi atau menyepakati pernyataan bersama. Skor 3 (D): Membiarkan klaim dapat menghindari konflik, tetapi membiarkan atribusi kontribusi bersama menjadi tidak akurat. Skor 2 (E): Membalas melalui media sosial memindahkan persoalan ke konflik publik dan berisiko memperbesar kesalahpahaman. Skor 1 (B): Memutus kerja sama sebagai reaksi awal tidak proporsional dan dapat merusak manfaat proyek bersama sebelum klarifikasi dilakukan.",
+          "explanation": "Skor 5 (C): Membicarakan klaim dengan mitra dan menyepakati pernyataan bersama memberi ruang koreksi langsung serta menjaga hubungan dan atribusi akurat. Skor 4 (A): Klarifikasi berbasis fakta melalui humas dan kesempatan mitra meninjau membantu menjaga akurasi, tetapi belum menghasilkan pernyataan bersama. Skor 3 (D): Membiarkan klaim menghindari konflik, tetapi membiarkan atribusi kontribusi bersama tidak akurat. Skor 2 (E): Membalas melalui media sosial memperbesar konflik publik. Skor 1 (B): Memutus kerja sama sebagai reaksi awal tidak proporsional sebelum klarifikasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
