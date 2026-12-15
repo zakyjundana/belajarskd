@@ -22,7 +22,7 @@
 
 ## Review outcome
 
-- 60/300 TWK items received first-pass triage.
+- 90/300 TWK items (Set 01–03) received first-pass triage.
 - No answer-key changes were made in this pass.
 - The substantive changes above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
 - All items remain `perlu_tinjauan_SME`; this is not a sign-off.
@@ -42,3 +42,12 @@
 - Independently verify all legal/constitutional claims against current primary sources.
 - Complete full option-by-option human review of all 300 TWK and 350 TIU items.
 - Obtain independent SME review before changing any disputed TKP score.
+
+
+## Set 03 triage — 15 December 2026
+
+- Screened Set 03 (30 items) for stem clarity, key/explanation alignment, and high-risk legal or public-integrity claims.
+- Checked the procurement-preference scenario against the current Perpres 16/2018 framework as amended by Perpres 12/2021 and Perpres 46/2025; the explanation correctly avoids interpreting domestic preference as unlimited price tolerance or permission to bypass procurement rules.
+- Reviewed the gratification-reporting effect under UU Tipikor Article 12C, the conflict-of-interest definition under UU 30/2014 Article 1(14), the handling of unused state-funded meeting consumption, fictitious activity reporting, and the data-exfiltration scenario.
+- No answer-key changes or new source corrections were needed in this set. All 30 items remain `perlu_tinjauan_SME`; this is still a triage pass, not full A–E SME review.
+- First-pass triage coverage is now **90/300 TWK**. Set 04–10 (210 items) remain to be screened.
