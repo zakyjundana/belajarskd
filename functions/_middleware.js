@@ -28,7 +28,7 @@ function withSecurityHeaders(response, pathname = "") {
   });
 }
 
-const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html", "/qa/figural-preview.html"]);
+const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html", "/qa/figural-preview.html", "/qa/figural-preview"]);
 // The public account page needs this one same-origin bootstrap script before login.
 const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js", "/assets/figural-preview.js", "/favicon.svg"]);
 const PUBLIC_API_PATHS = new Set([
