@@ -7156,15 +7156,15 @@
           "number": 35,
           "topic": "Figural – Matriks transformasi dan relasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n■   ▲   ○\n▲   ○   ■\n○   ■   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n■   ▲   ○\n○   ■   ▲\n▲   ○   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "■"
+              "text": "▲"
             },
             {
               "key": "B",
-              "text": "▲"
+              "text": "■"
             },
             {
               "key": "C",
@@ -7180,7 +7180,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Setiap baris bergeser satu posisi ke kiri secara siklik. Baris ketiga menjadi ○, ■, ▲.",
+          "explanation": "Setiap baris bergeser satu posisi ke kanan secara siklik. Baris ketiga menjadi ▲, ○, ■.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -39713,11 +39713,11 @@
           "number": 35,
           "topic": "Figural – Matriks transformasi dan relasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n◆   ●   ▲\n●   ▲   ◆\n▲   ◆   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n◆   ●   ▲\n◆   ●   ▲\n?   ●   ▲\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◆"
+              "text": "●"
             },
             {
               "key": "B",
@@ -39729,15 +39729,15 @@
             },
             {
               "key": "D",
-              "text": "●"
+              "text": "■"
             },
             {
               "key": "E",
-              "text": "■"
+              "text": "◆"
             }
           ],
-          "answer": "D",
-          "explanation": "Setiap baris bergeser satu posisi ke kiri secara siklik. Baris ketiga menjadi ▲, ◆, ●.",
+          "answer": "E",
+          "explanation": "Setiap kolom mempertahankan simbol yang sama dari baris pertama hingga baris ketiga. Kolom pertama selalu ◆, sehingga sel kosong adalah ◆.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
