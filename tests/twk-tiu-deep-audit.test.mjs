@@ -202,3 +202,21 @@ test("TWK Set 07 protects lawful worship rights and distinguishes general discou
   assert.match(discount.explanation, /diskon khusus/);
   assert.equal(compactGet("SKD26-SET07-TWK-024").p, escapeHtml(discount.explanation));
 });
+
+test("TWK Set 08 explains AMDAL scope, integrity, and cross-border recruitment risks accurately", () => {
+  const amdal = get("SKD26-SET08-TWK-017");
+  assert.match(amdal.question, /menurut ketentuan wajib AMDAL/);
+  assert.match(amdal.explanation, /jenis, skala, dan dampak kegiatan/);
+  assert.match(amdal.explanation, /PP 22\/2021/);
+  assert.equal(compactGet("SKD26-SET08-TWK-017").p, escapeHtml(amdal.explanation));
+
+  const integrity = get("SKD26-SET08-TWK-020");
+  assert.match(integrity.explanation, /konsistensi antara nilai yang diyakini, ucapan, dan tindakan/);
+  assert.doesNotMatch(integrity.explanation, /Whistleblowing system/);
+  assert.equal(compactGet("SKD26-SET08-TWK-020").p, escapeHtml(integrity.explanation));
+
+  const recruitment = get("SKD26-SET08-TWK-027");
+  assert.match(recruitment.explanation, /dapat menimbulkan risiko/);
+  assert.match(recruitment.explanation, /BP2MI, Disnaker/);
+  assert.equal(compactGet("SKD26-SET08-TWK-027").p, escapeHtml(recruitment.explanation));
+});
