@@ -26926,7 +26926,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 06, tentukan angka berikutnya pada deret 10, 13, 16, 19, 22, ...",
+          "question": "Tentukan suku berikutnya pada deret 10, 13, 16, 19, 22, ...",
           "options": [
             {
               "key": "A",
@@ -26972,7 +26972,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 06, tentukan angka berikutnya pada deret 4, 12, 36, 108, 324, ...",
+          "question": "Tentukan suku berikutnya pada deret 4, 12, 36, 108, 324, ...",
           "options": [
             {
               "key": "A",
@@ -27018,7 +27018,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 06, tentukan angka berikutnya pada deret 11, 13, 19, 21, 27, ...",
+          "question": "Tentukan suku berikutnya pada deret 11, 13, 19, 21, 27, ...",
           "options": [
             {
               "key": "A",
@@ -27340,7 +27340,7 @@
           "number": 10,
           "topic": "Numerik – Perbandingan",
           "difficulty": "Sedang",
-          "question": "Sebanyak 30 tiket dibagi ke kelompok A dan B dengan perbandingan 3:3. Berapa tiket di kelompok A?",
+          "question": "Sebanyak 30 tiket dibagi ke kelompok A dan B dengan perbandingan 2:3. Berapa tiket yang diterima kelompok A?",
           "options": [
             {
               "key": "A",
@@ -27360,22 +27360,22 @@
             },
             {
               "key": "E",
-              "text": "15"
+              "text": "12"
             }
           ],
           "answer": "E",
-          "explanation": "Total bagian = 3 + 3 = 6. Satu bagian = 30 : 6 = 5. Kelompok A = 3 × 5 = 15 tiket.",
+          "explanation": "Total bagian = 2 + 3 = 5. Satu bagian = 30 ÷ 5 = 6. Kelompok A menerima 2 × 6 = 12 tiket.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: kelompok A harus berjumlah 3×(30÷6)=15. Angka 10 tidak memenuhi pembagian total menurut rasio 3:3.",
-            "B": "Tidak tepat: kelompok A harus berjumlah 3×(30÷6)=15. Angka 28 tidak memenuhi pembagian total menurut rasio 3:3.",
-            "C": "Tidak tepat: kelompok A harus berjumlah 3×(30÷6)=15. Angka 3 tidak memenuhi pembagian total menurut rasio 3:3.",
-            "D": "Tidak tepat: kelompok A harus berjumlah 3×(30÷6)=15. Angka 22 tidak memenuhi pembagian total menurut rasio 3:3.",
-            "E": "Tepat: total bagian 3+3=6; satu bagian 30÷6=5. Kelompok A berisi 3 bagian, yaitu 15."
+            "A": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(30÷5)=12 tiket, bukan 10.",
+            "B": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(30÷5)=12 tiket, bukan 28.",
+            "C": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(30÷5)=12 tiket, bukan 3.",
+            "D": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(30÷5)=12 tiket, bukan 22.",
+            "E": "Tepat: kelompok A menerima 2 bagian. Satu bagian 30÷5=6, sehingga 2×6=12 tiket."
           }
         },
         {
@@ -27386,7 +27386,7 @@
           "number": 11,
           "topic": "Numerik – Perbandingan",
           "difficulty": "Sedang",
-          "question": "Sebanyak 48 tiket dibagi ke kelompok A dan B dengan perbandingan 4:4. Berapa tiket di kelompok A?",
+          "question": "Sebanyak 48 tiket dibagi ke kelompok A dan B dengan perbandingan 3:5. Berapa tiket yang diterima kelompok A?",
           "options": [
             {
               "key": "A",
@@ -27394,7 +27394,7 @@
             },
             {
               "key": "B",
-              "text": "24"
+              "text": "18"
             },
             {
               "key": "C",
@@ -27410,18 +27410,18 @@
             }
           ],
           "answer": "B",
-          "explanation": "Total bagian = 4 + 4 = 8. Satu bagian = 48 : 8 = 6. Kelompok A = 4 × 6 = 24 tiket.",
+          "explanation": "Total bagian = 3 + 5 = 8. Satu bagian = 48 ÷ 8 = 6. Kelompok A menerima 3 × 6 = 18 tiket.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: kelompok A harus berjumlah 4×(48÷8)=24. Angka 19 tidak memenuhi pembagian total menurut rasio 4:4.",
-            "B": "Tepat: total bagian 4+4=8; satu bagian 48÷8=6. Kelompok A berisi 4 bagian, yaitu 24.",
-            "C": "Tidak tepat: kelompok A harus berjumlah 4×(48÷8)=24. Angka 37 tidak memenuhi pembagian total menurut rasio 4:4.",
-            "D": "Tidak tepat: kelompok A harus berjumlah 4×(48÷8)=24. Angka 12 tidak memenuhi pembagian total menurut rasio 4:4.",
-            "E": "Tidak tepat: kelompok A harus berjumlah 4×(48÷8)=24. Angka 31 tidak memenuhi pembagian total menurut rasio 4:4."
+            "A": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 3×(48÷8)=18 tiket, bukan 19.",
+            "B": "Tepat: kelompok A menerima 3 bagian. Satu bagian 48÷8=6, sehingga 3×6=18 tiket.",
+            "C": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 3×(48÷8)=18 tiket, bukan 37.",
+            "D": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 3×(48÷8)=18 tiket, bukan 12.",
+            "E": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 3×(48÷8)=18 tiket, bukan 31."
           }
         },
         {
@@ -27432,7 +27432,7 @@
           "number": 12,
           "topic": "Numerik – Perbandingan",
           "difficulty": "Sedang",
-          "question": "Sebanyak 70 tiket dibagi ke kelompok A dan B dengan perbandingan 5:5. Berapa tiket di kelompok A?",
+          "question": "Sebanyak 70 tiket dibagi ke kelompok A dan B dengan perbandingan 2:5. Berapa tiket yang diterima kelompok A?",
           "options": [
             {
               "key": "A",
@@ -27440,7 +27440,7 @@
             },
             {
               "key": "B",
-              "text": "35"
+              "text": "20"
             },
             {
               "key": "C",
@@ -27456,18 +27456,18 @@
             }
           ],
           "answer": "B",
-          "explanation": "Total bagian = 5 + 5 = 10. Satu bagian = 70 : 10 = 7. Kelompok A = 5 × 7 = 35 tiket.",
+          "explanation": "Total bagian = 2 + 5 = 7. Satu bagian = 70 ÷ 7 = 10. Kelompok A menerima 2 × 10 = 20 tiket.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: kelompok A harus berjumlah 5×(70÷10)=35. Angka 42 tidak memenuhi pembagian total menurut rasio 5:5.",
-            "B": "Tepat: total bagian 5+5=10; satu bagian 70÷10=7. Kelompok A berisi 5 bagian, yaitu 35.",
-            "C": "Tidak tepat: kelompok A harus berjumlah 5×(70÷10)=35. Angka 30 tidak memenuhi pembagian total menurut rasio 5:5.",
-            "D": "Tidak tepat: kelompok A harus berjumlah 5×(70÷10)=35. Angka 23 tidak memenuhi pembagian total menurut rasio 5:5.",
-            "E": "Tidak tepat: kelompok A harus berjumlah 5×(70÷10)=35. Angka 48 tidak memenuhi pembagian total menurut rasio 5:5."
+            "A": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(70÷7)=20 tiket, bukan 42.",
+            "B": "Tepat: kelompok A menerima 2 bagian. Satu bagian 70÷7=10, sehingga 2×10=20 tiket.",
+            "C": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(70÷7)=20 tiket, bukan 30.",
+            "D": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(70÷7)=20 tiket, bukan 23.",
+            "E": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 2×(70÷7)=20 tiket, bukan 48."
           }
         },
         {
@@ -27478,7 +27478,7 @@
           "number": 13,
           "topic": "Numerik – Perbandingan",
           "difficulty": "Sedang",
-          "question": "Sebanyak 96 tiket dibagi ke kelompok A dan B dengan perbandingan 6:6. Berapa tiket di kelompok A?",
+          "question": "Sebanyak 96 tiket dibagi ke kelompok A dan B dengan perbandingan 5:7. Berapa tiket yang diterima kelompok A?",
           "options": [
             {
               "key": "A",
@@ -27494,7 +27494,7 @@
             },
             {
               "key": "D",
-              "text": "48"
+              "text": "40"
             },
             {
               "key": "E",
@@ -27502,18 +27502,18 @@
             }
           ],
           "answer": "D",
-          "explanation": "Total bagian = 6 + 6 = 12. Satu bagian = 96 : 12 = 8. Kelompok A = 6 × 8 = 48 tiket.",
+          "explanation": "Total bagian = 5 + 7 = 12. Satu bagian = 96 ÷ 12 = 8. Kelompok A menerima 5 × 8 = 40 tiket.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: kelompok A harus berjumlah 6×(96÷12)=48. Angka 43 tidak memenuhi pembagian total menurut rasio 6:6.",
-            "B": "Tidak tepat: kelompok A harus berjumlah 6×(96÷12)=48. Angka 55 tidak memenuhi pembagian total menurut rasio 6:6.",
-            "C": "Tidak tepat: kelompok A harus berjumlah 6×(96÷12)=48. Angka 36 tidak memenuhi pembagian total menurut rasio 6:6.",
-            "D": "Tepat: total bagian 6+6=12; satu bagian 96÷12=8. Kelompok A berisi 6 bagian, yaitu 48.",
-            "E": "Tidak tepat: kelompok A harus berjumlah 6×(96÷12)=48. Angka 61 tidak memenuhi pembagian total menurut rasio 6:6."
+            "A": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 5×(96÷12)=40 tiket, bukan 43.",
+            "B": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 5×(96÷12)=40 tiket, bukan 55.",
+            "C": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 5×(96÷12)=40 tiket, bukan 36.",
+            "D": "Tepat: kelompok A menerima 5 bagian. Satu bagian 96÷12=8, sehingga 5×8=40 tiket.",
+            "E": "Tidak tepat: hasil pembagian rasio untuk kelompok A adalah 5×(96÷12)=40 tiket, bukan 61."
           }
         },
         {
@@ -27754,7 +27754,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Semua produk lokal memenuhi kriteria barang berstandar. Sebagian komoditas termasuk produk lokal. Kesimpulan yang pasti adalah...",
+          "question": "Semua produk lokal memenuhi kriteria barang berstandar. Sebagian komoditas termasuk produk lokal. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -27800,7 +27800,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Tidak ada produk lokal yang termasuk barang berstandar. Semua komoditas termasuk produk lokal. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada produk lokal yang termasuk barang berstandar. Semua komoditas termasuk produk lokal. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -27846,7 +27846,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Jika suatu produk lokal telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan produk lokal tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -27870,14 +27870,14 @@
             }
           ],
           "answer": "A",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, produk lokal belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, produk lokal tersebut belum diperiksa, berdasarkan hubungan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
+            "A": "Tepat: jika pemeriksaan selalu diikuti penerbitan laporan, tetapi laporan tidak diterbitkan, maka berdasarkan modus tollens produk lokal tersebut belum diperiksa.",
             "B": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
             "C": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
             "D": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
@@ -27892,7 +27892,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Sebagian produk lokal memiliki karakteristik barang berstandar. Semua hal yang memiliki karakteristik barang berstandar juga memenuhi kriteria komoditas. Kesimpulannya...",
+          "question": "Sebagian produk lokal merupakan barang berstandar. Semua barang berstandar memenuhi kriteria komoditas. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -27916,14 +27916,14 @@
             }
           ],
           "answer": "A",
-          "explanation": "Sebagian produk lokal memiliki karakteristik barang berstandar, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian produk lokal merupakan barang berstandar. Semua barang berstandar memenuhi kriteria komoditas. Karena itu, sebagian produk lokal memenuhi kriteria komoditas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: Sebagian produk lokal memiliki karakteristik barang berstandar, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "A": "Tepat: sebagian produk lokal merupakan barang berstandar, dan semua barang berstandar memenuhi kriteria komoditas; jadi sebagian produk lokal memenuhi kriteria komoditas.",
             "B": "Premis sudah menjamin keberadaan sebagian anggota produk lokal yang komoditas. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian produk lokal memenuhi kriteria komoditas”.",
             "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian produk lokal memenuhi kriteria komoditas”, bukan klaim negatif pada opsi ini.",
             "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan produk lokal dengan komoditas tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh komoditas termasuk produk lokal. Kesimpulan yang sah adalah “Sebagian produk lokal memenuhi kriteria komoditas”.",
@@ -27938,7 +27938,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Semua produk lokal termasuk kelompok barang berstandar. Sebagian komoditas tidak termasuk kelompok barang berstandar. Kesimpulan yang pasti adalah...",
+          "question": "Semua produk lokal termasuk kelompok barang berstandar. Sebagian komoditas tidak termasuk kelompok barang berstandar. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -28078,7 +28078,7 @@
           "number": 26,
           "topic": "Silogisme tiga premis",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rapat koordinasi dipimpin oleh Kepala Bagian atau Sekretaris. Jika rapat dipimpin Sekretaris, notula dibuat oleh Rina. Notula rapat kemarin tidak dibuat oleh Rina. Simpulan yang tepat adalah ...",
+          "question": "Rapat koordinasi dipimpin tepat oleh salah satu dari dua orang: Kepala Bagian atau Sekretaris. Jika rapat dipimpin Sekretaris, notula dibuat oleh Rina. Notula rapat kemarin tidak dibuat oleh Rina. Siapa yang memimpin rapat kemarin?",
           "options": [
             {
               "key": "A",
@@ -28102,7 +28102,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Modus tollens: notula bukan oleh Rina, maka rapat tidak dipimpin Sekretaris. Silogisme disjungtif: karena bukan Sekretaris, rapat dipimpin Kepala Bagian. Siapa pembuat notula tidak dapat disimpulkan.",
+          "explanation": "Karena notula tidak dibuat Rina, rapat tidak dipimpin Sekretaris (modus tollens). Stem menetapkan hanya satu dari dua pemimpin yang mungkin; jadi rapat dipimpin Kepala Bagian. Siapa pembuat notula tidak dapat disimpulkan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -28114,7 +28114,7 @@
             "C": "Tidak tepat: kesimpulan rapat dipimpin Kepala Bagian tidak berarti Kepala Bagian sendiri membuat notula.",
             "D": "Tidak tepat: jika rapat dipimpin Sekretaris, notula dibuat Rina; notula bukan oleh Rina, sehingga rapat bukan dipimpin Sekretaris.",
             "E": "Tidak tepat: tidak ada premis tentang kehadiran Rina; yang diketahui hanya notula rapat tidak dibuat olehnya.",
-            "A": "Tepat: Modus tollens: notula bukan oleh Rina, maka rapat tidak dipimpin Sekretaris. Silogisme disjungtif: karena bukan Sekretaris, rapat dipimpin Kepala Bagian. Siapa pembuat notula tidak dapat disimpulkan."
+            "A": "Tepat: notula bukan dibuat Rina, maka rapat bukan dipimpin Sekretaris. Karena tepat satu dari Kepala Bagian atau Sekretaris yang memimpin, jawabannya Kepala Bagian."
           }
         },
         {
