@@ -2355,31 +2355,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 149, Selasa 113, Rabu 94. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Tabel menunjukkan jumlah layanan yang diselesaikan tiga unit selama dua hari: Unit A—Senin 42, Selasa 48; Unit B—Senin 35, Selasa 45; Unit C—Senin 50, Selasa 40. Unit dengan kenaikan jumlah layanan terbesar dari Senin ke Selasa adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "24"
+       "text": "Unit A"
       },
       {
        "key": "B",
-       "text": "31"
+       "text": "Unit B"
       },
       {
        "key": "C",
-       "text": "36"
+       "text": "Unit C"
       },
       {
        "key": "D",
-       "text": "43"
+       "text": "Unit A dan B sama besar"
       },
       {
        "key": "E",
-       "text": "49"
+       "text": "Ketiganya sama besar"
       }
      ],
-     "answer": "C",
-     "explanation": "Selisih = 149 − 113 = 36 berkas.",
+     "answer": "B",
+     "explanation": "Perubahan A = 48 − 42 = 6; B = 45 − 35 = 10; C = 40 − 50 = −10. Kenaikan terbesar terjadi pada Unit B, yaitu 10 layanan.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -6961,31 +6961,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 156, Selasa 118, Rabu 97. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Rekap kehadiran pelatihan: Kelas P memiliki 32 peserta terdaftar dan 28 hadir; Kelas Q 40 terdaftar dan 34 hadir; Kelas R 30 terdaftar dan 27 hadir. Kelas dengan tingkat kehadiran tertinggi adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "33"
+       "text": "Kelas P"
       },
       {
        "key": "B",
-       "text": "38"
+       "text": "Kelas Q"
       },
       {
        "key": "C",
-       "text": "45"
+       "text": "Kelas R"
       },
       {
        "key": "D",
-       "text": "26"
+       "text": "Kelas P dan R sama"
       },
       {
        "key": "E",
-       "text": "51"
+       "text": "Semua sama"
       }
      ],
-     "answer": "B",
-     "explanation": "Selisih = 156 − 118 = 38 berkas.",
+     "answer": "C",
+     "explanation": "P = 28/32 = 87,5%; Q = 34/40 = 85%; R = 27/30 = 90%. Tingkat kehadiran tertinggi adalah Kelas R.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -11612,31 +11612,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 163, Selasa 123, Rabu 100. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Tabel penggunaan anggaran (dalam juta rupiah): Pelatihan—pagu 80, realisasi 68; Operasional—pagu 60, realisasi 54; Pemeliharaan—pagu 40, realisasi 30. Berapa total anggaran yang belum terealisasi?",
      "options": [
       {
        "key": "A",
-       "text": "53"
+       "text": "18 juta"
       },
       {
        "key": "B",
-       "text": "35"
+       "text": "24 juta"
       },
       {
        "key": "C",
-       "text": "28"
+       "text": "28 juta"
       },
       {
        "key": "D",
-       "text": "40"
+       "text": "30 juta"
       },
       {
        "key": "E",
-       "text": "47"
+       "text": "32 juta"
       }
      ],
-     "answer": "D",
-     "explanation": "Selisih = 163 − 123 = 40 berkas.",
+     "answer": "C",
+     "explanation": "Sisa Pelatihan = 80 − 68 = 12; Operasional = 6; Pemeliharaan = 10. Total sisa = 12 + 6 + 10 = Rp28 juta.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -16263,31 +16263,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 170, Selasa 128, Rabu 103. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Data pengiriman dokumen: Senin 24 dokumen dalam 3 perjalanan; Selasa 35 dokumen dalam 5 perjalanan; Rabu 32 dokumen dalam 4 perjalanan. Hari dengan rata-rata dokumen terbanyak per perjalanan adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "30"
+       "text": "Senin"
       },
       {
        "key": "B",
-       "text": "37"
+       "text": "Selasa"
       },
       {
        "key": "C",
-       "text": "55"
+       "text": "Rabu"
       },
       {
        "key": "D",
-       "text": "42"
+       "text": "Senin dan Rabu sama"
       },
       {
        "key": "E",
-       "text": "49"
+       "text": "Selasa dan Rabu sama"
       }
      ],
      "answer": "D",
-     "explanation": "Selisih = 170 − 128 = 42 berkas.",
+     "explanation": "Senin = 24/3 = 8 dokumen per perjalanan; Selasa = 35/5 = 7; Rabu = 32/4 = 8. Senin dan Rabu sama-sama tertinggi.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -20914,31 +20914,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 177, Selasa 133, Rabu 106. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Rekap permohonan: Jenis X—diterima 120, selesai 102; Jenis Y—diterima 150, selesai 135; Jenis Z—diterima 80, selesai 64. Jenis permohonan dengan persentase penyelesaian tertinggi adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "32"
+       "text": "Jenis X"
       },
       {
        "key": "B",
-       "text": "44"
+       "text": "Jenis Y"
       },
       {
        "key": "C",
-       "text": "57"
+       "text": "Jenis Z"
       },
       {
        "key": "D",
-       "text": "51"
+       "text": "X dan Y sama"
       },
       {
        "key": "E",
-       "text": "39"
+       "text": "Y dan Z sama"
       }
      ],
      "answer": "B",
-     "explanation": "Selisih = 177 − 133 = 44 berkas.",
+     "explanation": "X = 102/120 = 85%; Y = 135/150 = 90%; Z = 64/80 = 80%. Jenis Y memiliki persentase penyelesaian tertinggi.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -25565,31 +25565,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 184, Selasa 138, Rabu 109. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Tiga cabang mencatat jumlah pengunjung dan transaksi: Cabang A 200 pengunjung, 50 transaksi; Cabang B 180 pengunjung, 54 transaksi; Cabang C 240 pengunjung, 60 transaksi. Cabang dengan rasio transaksi terhadap pengunjung tertinggi adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "46"
+       "text": "Cabang A"
       },
       {
        "key": "B",
-       "text": "41"
+       "text": "Cabang B"
       },
       {
        "key": "C",
-       "text": "34"
+       "text": "Cabang C"
       },
       {
        "key": "D",
-       "text": "53"
+       "text": "A dan C sama"
       },
       {
        "key": "E",
-       "text": "59"
+       "text": "Semua sama"
       }
      ],
-     "answer": "A",
-     "explanation": "Selisih = 184 − 138 = 46 berkas.",
+     "answer": "B",
+     "explanation": "A = 50/200 = 25%; B = 54/180 = 30%; C = 60/240 = 25%. Cabang B memiliki rasio tertinggi.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -30216,31 +30216,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 191, Selasa 143, Rabu 112. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Data produksi tiga hari: Senin 125 unit, Selasa 150 unit, Rabu 145 unit. Target produksi harian adalah 140 unit. Berapa total kelebihan produksi dibanding target selama tiga hari?",
      "options": [
       {
        "key": "A",
-       "text": "55"
+       "text": "0 unit"
       },
       {
        "key": "B",
-       "text": "43"
+       "text": "5 unit"
       },
       {
        "key": "C",
-       "text": "36"
+       "text": "10 unit"
       },
       {
        "key": "D",
-       "text": "61"
+       "text": "15 unit"
       },
       {
        "key": "E",
-       "text": "48"
+       "text": "20 unit"
       }
      ],
-     "answer": "E",
-     "explanation": "Selisih = 191 − 143 = 48 berkas.",
+     "answer": "D",
+     "explanation": "Selisih harian: Senin −15, Selasa +10, Rabu +5. Kelebihan pada hari yang melampaui target = 10 + 5 = 15 unit.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -34867,31 +34867,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 198, Selasa 148, Rabu 115. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Tabel waktu penyelesaian (jam): Berkas A—target 4, aktual 5; Berkas B—target 6, aktual 5; Berkas C—target 8, aktual 10. Berkas yang selesai lebih cepat daripada target adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "63"
+       "text": "Berkas A"
       },
       {
        "key": "B",
-       "text": "38"
+       "text": "Berkas B"
       },
       {
        "key": "C",
-       "text": "57"
+       "text": "Berkas C"
       },
       {
        "key": "D",
-       "text": "50"
+       "text": "A dan C"
       },
       {
        "key": "E",
-       "text": "45"
+       "text": "Semua berkas"
       }
      ],
-     "answer": "D",
-     "explanation": "Selisih = 198 − 148 = 50 berkas.",
+     "answer": "B",
+     "explanation": "Berkas A dan C membutuhkan waktu lebih lama dari target. Berkas B selesai dalam 5 jam, lebih cepat 1 jam dari target 6 jam.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -39518,31 +39518,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 205, Selasa 153, Rabu 118. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Data layanan dua wilayah: Wilayah Utara menyelesaikan 360 dari 400 permohonan; Wilayah Selatan menyelesaikan 285 dari 300 permohonan. Pernyataan yang tepat adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "40"
+       "text": "Utara memiliki persentase penyelesaian lebih tinggi"
       },
       {
        "key": "B",
-       "text": "47"
+       "text": "Selatan memiliki persentase penyelesaian 95%"
       },
       {
        "key": "C",
-       "text": "59"
+       "text": "Keduanya memiliki persentase sama"
       },
       {
        "key": "D",
-       "text": "65"
+       "text": "Utara menyelesaikan lebih banyak permohonan dan persentasenya lebih tinggi"
       },
       {
        "key": "E",
-       "text": "52"
+       "text": "Selatan menyelesaikan lebih banyak permohonan"
       }
      ],
-     "answer": "E",
-     "explanation": "Selisih = 205 − 153 = 52 berkas.",
+     "answer": "B",
+     "explanation": "Utara = 360/400 = 90%. Selatan = 285/300 = 95%. Jadi persentase penyelesaian Wilayah Selatan adalah 95%, meskipun jumlah absolut yang selesai lebih sedikit.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -44169,31 +44169,31 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 212, Selasa 158, Rabu 121. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Jumlah peserta Program B adalah 36 orang. Jika 25% peserta membatalkan keikutsertaan, berapa jumlah peserta yang tetap mengikuti program?",
      "options": [
       {
        "key": "A",
-       "text": "61"
+       "text": "24 orang"
       },
       {
        "key": "B",
-       "text": "49"
+       "text": "25 orang"
       },
       {
        "key": "C",
-       "text": "54"
+       "text": "27 orang"
       },
       {
        "key": "D",
-       "text": "67"
+       "text": "28 orang"
       },
       {
        "key": "E",
-       "text": "42"
+       "text": "30 orang"
       }
      ],
      "answer": "C",
-     "explanation": "Selisih = 212 − 158 = 54 berkas.",
+     "explanation": "Jumlah pembatalan = 25% × 36 = 9 orang. Peserta yang tetap mengikuti program = 36 − 9 = 27 orang.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
