@@ -10,7 +10,8 @@ function loadBank(path, globalName, withEditorial = false) {
   if (withEditorial) {
     for (const editorialPath of [
       "../question-bank/batch-02-editorial-explanations.js",
-      "../question-bank/batch-02-tkp-calibration.js"
+      "../question-bank/batch-02-tkp-calibration.js",
+      "../question-bank/batch-02-tkp-calibration-rest.js"
     ]) {
       vm.runInNewContext(
         readFileSync(new URL(editorialPath, import.meta.url), "utf8"),
@@ -43,7 +44,7 @@ test("all Batch 02 TKP items use each score from 1 to 5 exactly once", () => {
   assert.equal(report.averageScorePerAnsweredItem, 3);
 });
 
-test("all 19 high-priority archetypes remain calibrated across ten variants each", () => {
+test("the original 19 high-priority archetypes remain calibrated across ten variants each", () => {
   assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION.patternCount, 27);
   assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION.questionCount, 270);
   assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION.revisedOptionCount, 27);
@@ -56,16 +57,37 @@ test("all 19 high-priority archetypes remain calibrated across ten variants each
   }
 });
 
-test("all eight medium-priority archetypes are calibrated across ten variants each", () => {
+test("all 26 medium-priority archetypes are calibrated across ten variants each", () => {
   const medium = reviewManifest.items.filter((item) => item.severity === "medium");
-  assert.equal(medium.length, 8);
-  assert.equal(medium.filter((item) => item.review_status === "calibrated").length, 8);
+  assert.equal(medium.length, 26);
+  assert.equal(medium.filter((item) => item.review_status === "calibrated").length, 26);
   for (const item of medium) {
     const suffix = item.question_id.slice(-7);
     const variants = calibrated.filter((question) => question.id.endsWith("-" + suffix));
     assert.equal(variants.length, 10, `${suffix} must include ten contextual variants`);
     assert.ok(variants.every((question) => question.score_rationales),
       `${suffix} must include A–E score explanations`);
+  }
+});
+
+test("the remaining 18 archetypes receive 180 calibrated variants and 900 A–E rationales", () => {
+  assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION_REST.patternCount, 18);
+  assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION_REST.questionCount, 180);
+  assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION_REST.rationaleCount, 900);
+  const suffixes = [
+    "001","002","004","005","007","009","011","012","016",
+    "017","019","021","023","026","027","029","034","037"
+  ];
+  for (const suffix of suffixes) {
+    const variants = batch02.questions.filter(question => question.id.endsWith("-TKP-"+suffix));
+    assert.equal(variants.length, 10, "TKP-"+suffix+" must have ten contextual variants");
+    for (const question of variants) {
+      assert.deepEqual(Array.from(question.scores).sort((a,b)=>a-b), [1,2,3,4,5]);
+      assert.deepEqual(Object.keys(question.score_rationales).sort(), ["A","B","C","D","E"]);
+      question.scores.forEach((score,index) => {
+        assert.ok(question.score_rationales["ABCDE"[index]].startsWith("Skor "+score+" —"));
+      });
+    }
   }
 });
 
@@ -156,15 +178,15 @@ test("the eight medium-priority score-4 phrases are constructive but incomplete"
   }
 });
 
-test("all 27 flagged review archetypes are calibrated and no medium flags remain pending", () => {
-  assert.equal(report.reviewFlagCount, 27);
+test("all 45 TKP archetypes are calibrated and no review flags remain pending", () => {
+  assert.equal(report.reviewFlagCount, 45);
   assert.equal(report.highPriorityReviewFlags, 19);
-  assert.equal(report.mediumPriorityReviewFlags, 8);
+  assert.equal(report.mediumPriorityReviewFlags, 26);
   assert.equal(report.calibratedHighPriorityPatterns, 19);
-  assert.equal(report.calibratedMediumPriorityPatterns, 8);
-  assert.equal(report.calibratedQuestionCount, 270);
+  assert.equal(report.calibratedMediumPriorityPatterns, 26);
+  assert.equal(report.calibratedQuestionCount, 450);
   assert.equal(report.pendingMediumPriorityPatterns, 0);
-  assert.equal(reviewManifest.status, "all_flagged_archetypes_calibrated");
+  assert.equal(reviewManifest.status, "all_45_archetypes_editorially_calibrated");
   assert.ok(highPatterns.every((item) => item.review_status === "calibrated"));
   assert.ok(reviewManifest.items.every((item) => item.review_status === "calibrated"));
   assert.equal(report.errors.length, 0);

@@ -138,5 +138,5 @@ test("an ID missing from Batch 02 aborts the import before Q is spliced", async 
 test("bank.json stays marked as a draft pending SME review", async () => {
   const bank = JSON.parse(await read("data/bank.json"));
   assert.equal(bank.status, "draft_requires_SME_review");
-  assert.equal(bank.items.length, 1030);
+  assert.equal(bank.items.length, 1100);
 });

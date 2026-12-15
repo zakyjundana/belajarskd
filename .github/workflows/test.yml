@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main]
+    branches: [main, 'qa/**']
 
 permissions:
   contents: read
@@ -31,7 +31,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run Node.js unit tests
+      - name: Verify canonical bank converter is reproducible
+        run: |
+          python3 tools/convert_bank.py data/BelajarSKD_QuestionBank_v3_draft.json /tmp/belajarskd-bank.json
+          cmp /tmp/belajarskd-bank.json data/bank.json
+
+      - name: Run unit tests
         run: npm test
 
       - name: Test question bank converter
@@ -42,3 +47,9 @@ jobs:
 
       - name: Audit TKP score consistency
         run: npm run audit:tkp-scores
+
+      - name: Audit canonical runtime bank alignment
+        run: npm run audit:runtime-bank
+
+      - name: Audit canonical TKP score mapping
+        run: npm run audit:canonical-tkp

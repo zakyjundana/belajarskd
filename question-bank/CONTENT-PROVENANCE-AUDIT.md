@@ -1,7 +1,7 @@
 # Preliminary content provenance audit
 
-**Audit scope:** repository content visible on the `main` branch at the time this audit was prepared.  
-**Purpose:** identify which content may be considered for a future reusable-content release.  
+**Audit scope:** repository content visible on the `main` branch at the time this audit was prepared.
+**Purpose:** identify which content may be considered for a future reusable-content release.
 **Important:** this is a preliminary file-level audit, not legal clearance and not item-by-item verification. No content is granted a new reuse license by this document.
 
 ## Classification rules

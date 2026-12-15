@@ -17,7 +17,7 @@ class ConvertBankTests(unittest.TestCase):
             cwd=ROOT, text=True, capture_output=True, check=False,
         )
 
-    def test_current_master_converts_with_explicit_70_generator_skips(self):
+    def test_current_master_converts_with_explicit_70_generator_pools(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "bank.json"
             result = self.run_converter(SOURCE, output)
@@ -25,13 +25,8 @@ class ConvertBankTests(unittest.TestCase):
             payload = json.loads(output.read_text(encoding="utf-8"))
             self.assertEqual(payload["version"], "3.0.0-draft")
             self.assertEqual(payload["status"], "draft_requires_SME_review")
-            self.assertEqual(len(payload["items"]), 1030)
+            self.assertEqual(len(payload["items"]), 1100)
             self.assertIn("1100 diperiksa.", result.stdout)
-            self.assertIn("TIU: Numerik – Deret angka: 30", result.stdout)
-            self.assertIn("TIU: Figural – Matriks simbol: 10", result.stdout)
-            self.assertIn("TIU: Figural – Pertambahan jumlah: 10", result.stdout)
-            self.assertIn("TIU: Figural – Pola posisi: 10", result.stdout)
-            self.assertIn("TIU: Figural – Rotasi arah: 10", result.stdout)
             self.assertEqual(sum(1 for item in payload["items"] if item.get("tkp") == 1), 450)
 
     def test_tkp_classifier_matches_ai_as_a_whole_word_only(self):

@@ -64,17 +64,27 @@ def classify_tiu(topic: str) -> str | None:
         return "kec"
     if any(word in t for word in ("persentase", "kecepatan", "interpretasi")):
         return "cer"
-    # These 70 items are designed for the website's dedicated generators:
-    # 30 number-series and 40 figural questions. They remain in the master bank.
-    if "deret angka" in t or "figural" in t:
-        return None
+    if "deret angka" in t:
+        return "der"
+    if "rotasi arah" in t:
+        return "fse"
+    if "pertambahan jumlah" in t:
+        return "fse"
+    if "pola posisi" in t:
+        return "fse"
+    if "matriks simbol" in t:
+        return "fma"
+    if "figural" in t:
+        return "fse"
+    if "deret" in t:
+        return "der"
     raise BankValidationError(f"Topik TIU belum dipetakan: {topic!r}")
 
 
 def classify_tkp(topic: str) -> str:
     t = topic.casefold()
     groups = [
-        ("rad", ("radikal",)),
+        ("rad", ("radikal", "radikalisme")),
         ("tik", ("teknologi", "informasi", "data", "digital")),
         ("sos", ("sosial", "empati", "inklusif", "perspektif", "keadilan")),
         ("jej", ("jejaring", "kerja sama", "lintas unit", "komunikasi", "negosiasi", "konflik")),
@@ -119,6 +129,39 @@ def validate_question(question: Any, set_index: int, question_index: int) -> tup
     return question_id, section, [by_key[key] for key in LETTERS]
 
 
+def extract_tkp_rationales(question: dict[str, Any], order: list[str]) -> dict[str, str] | None:
+    explanation = question.get("explanation")
+    scoring = question["scoring"]
+    if not isinstance(explanation, str):
+        return None
+    pattern = re.compile(r"Skor\s+([1-5])\s*\(([A-E])\)\s*:\s*", re.IGNORECASE)
+    matches = list(pattern.finditer(explanation))
+    if len(matches) != 5:
+        return None
+    rationales: dict[str, str] = {}
+    for index, match in enumerate(matches):
+        score = int(match.group(1))
+        source_key = match.group(2).upper()
+        if int(scoring[source_key]) != score:
+            return None
+        end = matches[index + 1].start() if index + 1 < len(matches) else len(explanation)
+        rationale = explanation[match.end():end].strip(" ;\n\t")
+        if not rationale:
+            return None
+        compact_key = LETTERS[order.index(source_key)]
+        rationales[compact_key] = f"Skor {score} — {rationale}"
+    return rationales if set(rationales) == set(LETTERS) else None
+
+
+def remove_original_tkp_labels(explanation: str) -> str:
+    return re.sub(
+        r"(Skor\s+[1-5])\s*\([A-E]\)\s*:",
+        r"\1:",
+        explanation,
+        flags=re.IGNORECASE,
+    )
+
+
 def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
     if not isinstance(source, dict) or not isinstance(source.get("sets"), list):
         raise BankValidationError("Root JSON harus berupa objek dengan properti 'sets' berupa array")
@@ -157,6 +200,8 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
                 "k": category,
                 "q": encode_text(question["question"]),
                 "id": question_id,
+                "topic": topic,
+                "difficulty": question.get("difficulty", ""),
             }
             if section == "TKP":
                 scoring = question.get("scoring")
@@ -170,8 +215,12 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
                 item.update({
                     "o": [encode_text(next(option["text"] for option in options if option["key"] == key))
                           for key in order],
+                    "scores": [int(scoring[key]) for key in order],
                     "tkp": 1,
                 })
+                rationales = extract_tkp_rationales(question, order)
+                if rationales:
+                    item["score_rationales"] = rationales
             else:
                 answer = question.get("answer")
                 if not isinstance(answer, str) or answer not in tuple(LETTERS):
@@ -182,8 +231,21 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
                 })
                 if "kecukupan" in topic.casefold():
                     item["fixed"] = 1
+                option_notes = question.get("option_explanations")
+                if option_notes is not None:
+                    if set(option_notes) != set(LETTERS) or any(
+                        not isinstance(option_notes[key], str) or not option_notes[key].strip()
+                        for key in LETTERS
+                    ):
+                        raise BankValidationError(f"{question_id}: option_explanations harus memuat A-E non-kosong")
+                    item["option_explanations"] = option_notes
 
-            item["p"] = encode_text(question["explanation"])
+            explanation = (
+                remove_original_tkp_labels(question["explanation"])
+                if section == "TKP"
+                else question["explanation"]
+            )
+            item["p"] = encode_text(explanation)
             output.append(item)
 
     payload = {
