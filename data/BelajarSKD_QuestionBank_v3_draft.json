@@ -38058,7 +38058,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Jika suatu akun resmi telah diperiksa, maka akses terotorisasi diterbitkan. Pada kasus ini akses terotorisasi tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Jika sebuah akun resmi telah diperiksa, maka akses terotorisasi diberikan. Pada kasus ini, akses terotorisasi tidak diberikan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -38082,14 +38082,14 @@
             }
           ],
           "answer": "A",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena akses terotorisasi tidak diberikan, akun resmi tersebut belum diperiksa, berdasarkan hubungan yang dinyatakan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
+            "A": "Tepat: jika pemeriksaan selalu diikuti pemberian akses terotorisasi, tetapi akses tidak diberikan, maka akun resmi tersebut belum diperiksa berdasarkan modus tollens.",
             "B": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
             "C": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
             "D": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
@@ -38104,7 +38104,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Sebagian akun resmi memiliki karakteristik akses terotorisasi. Semua hal yang memiliki karakteristik akses terotorisasi juga memenuhi kriteria pengguna. Kesimpulannya...",
+          "question": "Sebagian akun resmi memperoleh akses terotorisasi. Semua akun yang memperoleh akses terotorisasi memenuhi kriteria pengguna. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -38128,7 +38128,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Sebagian akun resmi memiliki karakteristik akses terotorisasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian akun resmi memperoleh akses terotorisasi. Semua akun yang memperoleh akses terotorisasi memenuhi kriteria pengguna. Karena itu, sebagian akun resmi memenuhi kriteria pengguna.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -38136,7 +38136,7 @@
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Premis hanya menjamin hubungan itu pada sebagian anggota akun resmi. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian akun resmi memenuhi kriteria pengguna”.",
-            "B": "Tepat: Sebagian akun resmi memiliki karakteristik akses terotorisasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "B": "Tepat: sebagian akun resmi memperoleh akses terotorisasi, dan semua akun yang memperoleh akses tersebut memenuhi kriteria pengguna; jadi sebagian akun resmi memenuhi kriteria pengguna.",
             "C": "Premis sudah menjamin keberadaan sebagian anggota akun resmi yang pengguna. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian akun resmi memenuhi kriteria pengguna”.",
             "D": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian akun resmi memenuhi kriteria pengguna”, bukan klaim negatif pada opsi ini.",
             "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan akun resmi dengan pengguna tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pengguna termasuk akun resmi. Kesimpulan yang sah adalah “Sebagian akun resmi memenuhi kriteria pengguna”."
@@ -38150,7 +38150,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Semua akun resmi termasuk kelompok akses terotorisasi. Sebagian pengguna tidak termasuk kelompok akses terotorisasi. Kesimpulan yang pasti adalah...",
+          "question": "Semua akun resmi termasuk kelompok yang memiliki akses terotorisasi. Sebagian pengguna tidak termasuk kelompok yang memiliki akses terotorisasi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -42244,7 +42244,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 09, tentukan angka berikutnya pada deret 13, 19, 25, 31, 37, ...",
+          "question": "Tentukan suku berikutnya pada deret 13, 19, 25, 31, 37, ...",
           "options": [
             {
               "key": "A",
@@ -42290,7 +42290,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 09, tentukan angka berikutnya pada deret 2, 4, 8, 16, 32, ...",
+          "question": "Tentukan suku berikutnya pada deret 2, 4, 8, 16, 32, ...",
           "options": [
             {
               "key": "A",
@@ -42336,7 +42336,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 09, tentukan angka berikutnya pada deret 14, 16, 22, 24, 30, ...",
+          "question": "Tentukan suku berikutnya pada deret 14, 16, 22, 24, 30, ...",
           "options": [
             {
               "key": "A",
