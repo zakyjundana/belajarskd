@@ -2431,7 +2431,7 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° searah jarum jam. Urutannya: ↘ → ↓ → ↙ → ← → ↖ → ... Arah berikutnya adalah ...",
           "options": [
@@ -2470,7 +2470,7 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n●   |   □□□   |   ●●●●●   |   □□□□□□□   |   ●●●●●●●●●   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -2509,7 +2509,7 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A dan B maju satu posisi searah jarum jam. Urutannya:\nA · · B · · · ·  →  · A · · B · · ·  →  · · A · · B · ·  →  · · · A · · B ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -2548,7 +2548,7 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ○   ▲\n○   ▲   ●\n▲   ●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -7037,7 +7037,7 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° searah jarum jam. Urutannya: ← → ↑ → → → ↓ → ... Arah berikutnya adalah ...",
           "options": [
@@ -7076,7 +7076,7 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n▲   |   ◇◇   |   ▲▲▲▲   |   ◇◇◇◇◇   |   ▲▲▲▲▲▲▲   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -7115,7 +7115,7 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju dua posisi, B tetap. Urutannya:\n· A · · B · · ·  →  · · · A B · · ·  →  · · · · B A · ·  →  · · · · B · · A  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -7154,7 +7154,7 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n■   ▲   ○\n○   ■   ▲\n▲   ○   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -11688,7 +11688,7 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° berlawanan arah jarum jam. Urutannya: ↗ → ↑ → ↖ → ← → ... Arah berikutnya adalah ...",
           "options": [
@@ -11727,7 +11727,7 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n★   |   ▷▷   |   ★★★★   |   ▷▷▷▷▷▷▷▷   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -11766,7 +11766,7 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju satu posisi searah jarum jam dan B satu posisi berlawanan arah. Urutannya:\n· · A · · B · ·  →  · · · A B · · ·  →  · · · B A · · ·  →  · · B · · A · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -11805,7 +11805,7 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n◆   ●   □\n●   □   ◆\n□   ◆   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -16339,7 +16339,7 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° berlawanan arah jarum jam. Urutannya: ↓ → → → ↑ → ← → ... Arah berikutnya adalah ...",
           "options": [
@@ -16378,7 +16378,7 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n⬟⬟   |   ✧✧✧   |   ♥♥♥♥   |   ⬡⬡⬡⬡⬡⬡   |   ✚✚✚✚✚✚✚   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -16417,7 +16417,7 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju tiga posisi dan B maju satu posisi searah jarum jam. Urutannya:\n· · · A · · B ·  →  · · · · · · A B  →  B A · · · · · ·  →  · B · · A · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -16456,7 +16456,7 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n↑   ↗   →\n↗   →   ↘\n→   ↘   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -20990,7 +20990,7 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° searah jarum jam. Urutannya: ↖ → → → ↙ → ↑ → ... Arah berikutnya adalah ...",
           "options": [
@@ -21029,7 +21029,7 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n●   |   △△△   |   ●●●●●●   |   △△△△△△△△△△   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -21068,7 +21068,7 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A bergerak satu posisi berlawanan arah dan B satu posisi searah jarum jam. Urutannya:\n· · · · A · · B  →  B · · A · · · ·  →  · B A · · · · ·  →  · A B · · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -21107,7 +21107,7 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ○   ●\n○   ●   ○\n●   ○   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -25641,7 +25641,7 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° berlawanan arah jarum jam. Urutannya: → → ↖ → ↓ → ↗ → ... Arah berikutnya adalah ...",
           "options": [
@@ -25680,7 +25680,7 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n■■   |   ☆☆☆☆☆   |   ■■■■■■■■   |   ☆☆☆☆☆☆☆☆☆☆☆   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -25719,7 +25719,7 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju dua posisi searah dan B dua posisi berlawanan arah. Urutannya:\nB · · · · A · ·  →  · · · · · · B A  →  · A · · B · · ·  →  · · B A · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -25758,7 +25758,7 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ●●   ●●●\n●●   ●●●   ●●●●\n●●●   ●●●●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -30292,7 +30292,7 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 45° lalu 90° searah jarum jam. Urutannya: ↙ → ← → ↑ → ↗ → ... Arah berikutnya adalah ...",
           "options": [
@@ -30331,7 +30331,7 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n◆   |   ▷▷▷▷   |   ◆◆◆◆◆◆◆◆◆   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -30370,7 +30370,7 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju tiga posisi searah dan B satu posisi berlawanan arah. Urutannya:\n· B · · · · A ·  →  B A · · · · · ·  →  · · · · A · · B  →  · · · · · · B A  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -30409,7 +30409,7 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ○   ◐\n○   ◐   ●\n◐   ●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -34943,7 +34943,7 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 90° lalu 45° searah jarum jam. Urutannya: ↑ → → → ↘ → ↙ → ... Arah berikutnya adalah ...",
           "options": [
@@ -34982,7 +34982,7 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n⬟⬟   |   ♡♡♡   |   ☀☀☀☀☀   |   ⬡⬡⬡⬡⬡⬡⬡⬡   |   ♥♥♥♥♥♥♥♥♥♥♥♥   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -35021,7 +35021,7 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A bergerak setengah putaran dan B tetap. Urutannya:\n· · B · · · · A  →  · · B A · · · ·  →  · · B · · · · A  →  · · B A · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -35060,7 +35060,7 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ●●   ●●●\n○   ○○   ○○○\n▲   ▲▲   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -39594,7 +39594,7 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola berputar 180° setiap tahap. Urutannya: ↘ → ↖ → ↘ → ↖ → ... Arah berikutnya adalah ...",
           "options": [
@@ -39633,7 +39633,7 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n▲   |   ☆☆   |   ▲▲▲   |   ☆☆☆☆☆   |   ▲▲▲▲▲▲▲▲   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -39672,7 +39672,7 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju satu posisi dan B maju tiga posisi searah jarum jam. Urutannya:\nA · · B · · · ·  →  · A · · · · B ·  →  · B A · · · · ·  →  · · · A B · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -39711,7 +39711,7 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n◆   ●   ▲\n◆   ●   ▲\n?   ●   ▲\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
@@ -44245,7 +44245,7 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi dan transformasi arah",
+          "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
           "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola putaran bertambah 45° setiap tahap: 45°, 90°, 135°, lalu 180°. Urutannya: ← → ↖ → ↗ → ↓ → ... Arah berikutnya adalah ...",
           "options": [
@@ -44284,7 +44284,7 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Kuantitas dan atribut berulang",
+          "topic": "Figural – Pertambahan jumlah",
           "difficulty": "Belum dikalibrasi",
           "question": "Perhatikan kelompok simbol berikut:\n●●●●●●●●   |   □□□□□□□   |   ●●●●●   |   □□□□   |   ●●   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
@@ -44323,7 +44323,7 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "topic": "Figural – Pola posisi",
           "difficulty": "Belum dikalibrasi",
           "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A mundur tiga posisi dan B mundur satu posisi. Urutannya:\n· A · · B · · ·  →  · · · B · · A ·  →  · · B A · · · ·  →  A B · · · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
@@ -44362,7 +44362,7 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks transformasi dan relasi",
+          "topic": "Figural – Matriks simbol",
           "difficulty": "Belum dikalibrasi",
           "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n▲   ●   ▲\n●   ○   ●\n▲   ●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
