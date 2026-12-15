@@ -2597,7 +2597,7 @@
             },
             {
               "key": "B",
-              "text": "Menjelaskan gangguan dan meminta warga menunggu tanpa perkiraan atau alternatif."
+              "text": "Menjelaskan gangguan dan meminta warga menunggu tanpa perkiraan atau alternatif.; tindak lanjut belum jelas."
             },
             {
               "key": "C",
@@ -2609,7 +2609,7 @@
             },
             {
               "key": "E",
-              "text": "Menjelaskan gangguan, membuka antrean manual yang tercatat, memprioritaskan kebutuhan mendesak sesuai aturan, dan memberi pembaruan berkala."
+              "text": "Jelaskan gangguan, buka antrean manual tercatat, terapkan prioritas sah, dan beri pembaruan berkala."
             }
           ],
           "answer": "E",
@@ -2654,7 +2654,7 @@
             },
             {
               "key": "E",
-              "text": "Menolak perubahan yang tidak berdasar, menyajikan data sebenarnya, dan menawarkan analisis penyebab serta rencana perbaikan."
+              "text": "Tolak manipulasi, laporkan angka sebenarnya, lalu analisis penyebab dan usulkan perbaikan."
             }
           ],
           "answer": "E",
@@ -2687,7 +2687,7 @@
             },
             {
               "key": "B",
-              "text": "Mengambil alih seluruh tugas tanpa berdiskusi sehingga koordinasi makin kabur."
+              "text": "Mengambil alih seluruh tugas tanpa berdiskusi sehingga koordinasi makin kabur.; tindak lanjut belum jelas."
             },
             {
               "key": "C",
@@ -2695,7 +2695,7 @@
             },
             {
               "key": "D",
-              "text": "Menghubungi rekan untuk memahami hambatan, menyepakati bantuan dan pembagian ulang yang realistis, lalu mengabarkan risiko kepada koordinator."
+              "text": "Klarifikasi hambatan, sepakati bantuan dan pembagian ulang, lalu laporkan risiko ke koordinator."
             },
             {
               "key": "E",
@@ -2728,7 +2728,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mempelajari panduan, mencoba pada lingkungan uji, berbagi temuan dengan tim, dan meminta pendampingan untuk kendala yang belum terpecahkan."
+              "text": "Pelajari panduan, uji fitur di lingkungan aman, berbagi temuan, dan minta bantuan bila perlu."
             },
             {
               "key": "B",
@@ -2740,7 +2740,7 @@
             },
             {
               "key": "D",
-              "text": "Meminta rekan mengerjakan semua transaksi digital untuk selamanya."
+              "text": "Meminta rekan mengerjakan semua transaksi digital untuk selamanya.; risiko utama tetap terbuka."
             },
             {
               "key": "E",
@@ -2748,7 +2748,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Adaptasi berarti belajar aktif, menguji secara aman, dan membantu tim bertransisi. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Adaptasi teknologi dinilai dari kemauan belajar aktif, uji coba yang aman, berbagi pengetahuan, dan kemampuan meminta dukungan. Skor 5 (A): Mempelajari panduan, mencoba di lingkungan uji, berbagi temuan, dan meminta pendampingan menggabungkan inisiatif dengan kehati-hatian. Skor 4 (B): Menunggu pelatihan wajib tetap mengikuti jalur resmi, tetapi mengabaikan kesempatan belajar mandiri dari panduan yang tersedia. Skor 3 (C): Bertahan pada cara lama tanpa memberi tahu pengelola sistem menyembunyikan hambatan dan dapat mengganggu transisi. Skor 2 (D): Menyerahkan seluruh transaksi digital kepada rekan menciptakan ketergantungan dan tidak meningkatkan kompetensi sendiri. Skor 1 (E): Menyalahkan aplikasi di depan pengguna tanpa bukti tidak menyelesaikan masalah dan merusak kepercayaan.",
           "scoring": {
             "A": 5,
             "B": 4,
@@ -2789,7 +2789,7 @@
             },
             {
               "key": "E",
-              "text": "Memetakan prioritas dan hambatan, menyusun tahapan kerja terukur, serta memantau mutu agar kecepatan tidak mengorbankan hasil."
+              "text": "Atur prioritas, tahapan kerja, dan pemantauan mutu."
             }
           ],
           "answer": "E",
@@ -2818,7 +2818,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengulang istilah teknis dari aturan tanpa memeriksa pemahaman warga."
+              "text": "Mengulang istilah teknis dari aturan tanpa memeriksa pemahaman warga.; tindak lanjut belum jelas."
             },
             {
               "key": "B",
@@ -2826,7 +2826,7 @@
             },
             {
               "key": "C",
-              "text": "Mendengarkan tanpa menyela, menjelaskan perubahan dengan bahasa sederhana dan bukti resmi, lalu menunjukkan kanal klarifikasi."
+              "text": "Dengarkan warga, jelaskan perubahan secara sederhana, lalu arahkan ke kanal klarifikasi resmi."
             },
             {
               "key": "D",
@@ -2863,7 +2863,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengikuti pelatihan hanya untuk memperoleh sertifikat tanpa praktik."
+              "text": "Mengikuti pelatihan hanya untuk memperoleh sertifikat tanpa praktik.; tindak lanjut belum jelas."
             },
             {
               "key": "B",
@@ -2871,7 +2871,7 @@
             },
             {
               "key": "C",
-              "text": "Menyusun rencana belajar spesifik, berlatih dengan tugas nyata, meminta umpan balik, dan mengevaluasi peningkatan secara berkala."
+              "text": "Buat rencana belajar, praktikkan pada tugas, minta umpan balik, dan ukur kemajuan."
             },
             {
               "key": "D",
@@ -2883,7 +2883,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Pengembangan diri memerlukan tujuan belajar, praktik, umpan balik, dan evaluasi. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pengembangan diri harus menjawab kesenjangan kompetensi yang nyata dan terlihat pada hasil kerja. Skor 5 (C): Rencana belajar spesifik, praktik pada tugas nyata, umpan balik, dan evaluasi berkala menghubungkan pembelajaran dengan perbaikan kinerja. Skor 4 (A): Pelatihan menambah pengetahuan, tetapi mengejar sertifikat tanpa praktik belum menunjukkan kemampuan yang dibutuhkan. Skor 3 (B): Menunggu pelatihan dari atasan masih membuka jalur belajar organisasi, tetapi kurang inisiatif dan berisiko memperpanjang keterlambatan. Skor 2 (D): Menghindari tugas menutupi kesenjangan kompetensi dan memindahkan beban kepada rekan. Skor 1 (E): Menyalahkan beban kerja sebagai satu-satunya sebab mengabaikan umpan balik tentang kebutuhan peningkatan keterampilan.",
           "scoring": {
             "A": 4,
             "B": 3,
@@ -2912,7 +2912,7 @@
             },
             {
               "key": "B",
-              "text": "Memilih alternatif yang paling disukai pimpinan tanpa analisis."
+              "text": "Memilih alternatif yang paling disukai pimpinan tanpa analisis.; tindak lanjut belum jelas."
             },
             {
               "key": "C",
@@ -2920,7 +2920,7 @@
             },
             {
               "key": "D",
-              "text": "Menetapkan kriteria keputusan, memeriksa data yang paling menentukan, meminta masukan ahli, dan mendokumentasikan risiko serta alasan pilihan."
+              "text": "Tetapkan kriteria, periksa data kunci, minta masukan ahli, dan catat risiko keputusan."
             },
             {
               "key": "E",
@@ -2928,7 +2928,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Keputusan yang baik berbasis kriteria, bukti relevan, pertimbangan risiko, dan akuntabilitas. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Keputusan dalam situasi darurat harus cukup cepat, tetapi tetap berbasis kriteria, bukti yang relevan, dan pertanggungjawaban risiko. Skor 5 (D): Menetapkan kriteria, memeriksa data penentu, meminta masukan ahli, serta mencatat risiko dan alasan pilihan menghasilkan keputusan yang dapat dipertanggungjawabkan. Skor 4 (A): Mengumpulkan data tambahan dengan batas waktu dan memberi tahu pihak terkait lebih baik daripada menebak, tetapi belum menetapkan kriteria pembanding atau meminta masukan ahli. Skor 3 (C): Mendengar pihak terdampak memberi perspektif, tetapi musyawarah tanpa kriteria belum cukup untuk memilih alternatif secara konsisten. Skor 2 (B): Mengikuti preferensi pimpinan tanpa menguji bukti mengabaikan dampak dan dasar keputusan. Skor 1 (E): Memilih secara acak tidak memiliki dasar rasional dan tidak dapat dipertanggungjawabkan.",
           "scoring": {
             "A": 3,
             "B": 4,
@@ -2965,15 +2965,15 @@
             },
             {
               "key": "D",
-              "text": "Memfasilitasi pembicaraan berbasis fakta, mendengar kepentingan kedua pihak, dan menyepakati pembagian kerja serta tindak lanjut."
+              "text": "Fasilitasi dialog berbasis fakta dan sepakati pembagian kerja serta tindak lanjut."
             },
             {
               "key": "E",
-              "text": "Meminta keduanya berhenti berbicara tanpa menyelesaikan sumber masalah."
+              "text": "Meminta keduanya berhenti berbicara tanpa menyelesaikan sumber masalah.; tindak lanjut belum jelas."
             }
           ],
           "answer": "D",
-          "explanation": "Konflik dikelola dengan dialog, fokus pada pekerjaan, dan kesepakatan yang dapat dipantau. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Konflik yang mengganggu layanan perlu dikelola melalui fakta, dialog yang setara, dan kesepakatan kerja. Skor 5 (D): Memfasilitasi pembicaraan, mendengar kedua pihak, dan menyepakati pembagian kerja serta tindak lanjut menangani sumber konflik. Skor 4 (E): Menghentikan percakapan dapat meredakan ketegangan sesaat, tetapi tidak menyelesaikan penyebab atau mengatur kerja berikutnya. Skor 3 (B): Memihak rekan senior mungkin mempercepat keputusan, tetapi senioritas bukan dasar menilai pokok perselisihan. Skor 2 (C): Membiarkan konflik mengabaikan dampaknya terhadap pelayanan dan koordinasi. Skor 1 (A): Menyebarkan cerita untuk menekan pihak yang berselisih memperluas konflik dan merusak kepercayaan.",
           "scoring": {
             "A": 1,
             "B": 3,
@@ -2998,7 +2998,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Tidak membagikan kata sandi, membantu rekan memakai prosedur pemulihan akun resmi, dan menghubungi dukungan TI bila perlu."
+              "text": "Jaga kata sandi; bantu pemulihan akun lewat prosedur resmi dan dukungan TI."
             },
             {
               "key": "B",
@@ -3051,11 +3051,11 @@
             },
             {
               "key": "C",
-              "text": "Menghapus kolom yang dianggap tidak perlu tanpa memeriksa dasar hukum."
+              "text": "Menghapus kolom yang dianggap tidak perlu tanpa memeriksa dasar hukum.; prinsip dasar diabaikan."
             },
             {
               "key": "D",
-              "text": "Mendokumentasikan titik duplikasi, mengusulkan perbaikan berbasis kebutuhan dan aturan, lalu menguji solusi bersama pemilik proses."
+              "text": "Catat duplikasi, usulkan perbaikan sesuai aturan, lalu uji bersama pemilik proses."
             },
             {
               "key": "E",
@@ -3088,7 +3088,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyerahkan seluruh tugas kepada rekan yang lebih berpengalaman."
+              "text": "Menyerahkan seluruh tugas kepada rekan yang lebih berpengalaman.; risiko utama tetap terbuka."
             },
             {
               "key": "B",
@@ -3104,7 +3104,7 @@
             },
             {
               "key": "E",
-              "text": "Memastikan tujuan dan standar, mempelajari pedoman, meminta arahan pada bagian kritis, dan menyampaikan progres serta risiko sejak awal."
+              "text": "Pastikan standar, pelajari pedoman, minta arahan kritis, dan laporkan progres serta risiko."
             }
           ],
           "answer": "E",
@@ -3133,7 +3133,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Memberi waktu, mengajukan pertanyaan klarifikasi yang sopan, memastikan kebutuhan dipahami, dan menjelaskan pilihan bantuan."
+              "text": "Dengarkan, klarifikasi kebutuhan, pastikan pemahaman, lalu jelaskan pilihan bantuan."
             },
             {
               "key": "B",
@@ -3141,7 +3141,7 @@
             },
             {
               "key": "C",
-              "text": "Meminta pemohon datang kembali dengan pendamping tanpa menilai kebutuhan."
+              "text": "Meminta pemohon datang kembali dengan pendamping tanpa menilai kebutuhan.; dampaknya belum dinilai."
             },
             {
               "key": "D",
@@ -3153,7 +3153,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Empati berarti memahami kebutuhan tanpa merendahkan dan tetap menjaga kepastian layanan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Empati berarti memberi ruang bagi pemohon untuk menyampaikan kebutuhan, memeriksa pemahaman, dan menjaga akses layanan. Skor 5 (A): Memberi waktu, bertanya dengan sopan, memastikan kebutuhan, lalu menjelaskan pilihan bantuan menggabungkan empati dan ketepatan layanan. Skor 4 (E): Menyimpulkan lalu meminta konfirmasi dapat memeriksa pemahaman, tetapi mengambil kesimpulan terlalu cepat sebelum menggali kebutuhan berisiko melewatkan konteks. Skor 3 (C): Pendamping dapat membantu bila diinginkan pemohon, tetapi meminta datang kembali tanpa asesmen awal menunda layanan. Skor 2 (D): Mempercepat percakapan demi antrean mengutamakan kecepatan daripada pemahaman kebutuhan. Skor 1 (B): Mengalihkan tanpa penjelasan membuat pemohon dipingpong dan tidak memperoleh kepastian.",
           "scoring": {
             "A": 5,
             "B": 1,
@@ -3186,11 +3186,11 @@
             },
             {
               "key": "C",
-              "text": "Segera memberi tahu pihak terkait, menyiapkan koreksi dengan jejak perubahan, dan menjelaskan dampak kesalahan."
+              "text": "Laporkan kesalahan, koreksi dengan jejak perubahan, dan jelaskan dampaknya."
             },
             {
               "key": "D",
-              "text": "Mengubah file sumber diam-diam tanpa memberi tahu penerima laporan."
+              "text": "Mengubah file sumber diam-diam tanpa memberi tahu penerima laporan.; tindak lanjut belum jelas."
             },
             {
               "key": "E",
@@ -3223,7 +3223,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menggunakan kriteria antrean dan urgensi yang sama, mencatat pengecualian yang sah, dan menjelaskan urutan secara transparan."
+              "text": "Terapkan kriteria setara, catat pengecualian sah, dan jelaskan urutan layanan."
             },
             {
               "key": "B",
@@ -3231,7 +3231,7 @@
             },
             {
               "key": "C",
-              "text": "Mendahulukan kenalan karena hubungan baik dapat membantu pekerjaan."
+              "text": "Mendahulukan kenalan karena hubungan baik dapat membantu pekerjaan.; prinsip dasar diabaikan."
             },
             {
               "key": "D",
@@ -3272,7 +3272,7 @@
             },
             {
               "key": "B",
-              "text": "Menelusuri titik kebingungan, memperbaiki petunjuk bersama pemilik proses, dan menguji apakah perubahan dipahami pengguna."
+              "text": "Telusuri sumber kebingungan, perbaiki petunjuk, lalu uji pemahaman pengguna."
             },
             {
               "key": "C",
@@ -3284,7 +3284,7 @@
             },
             {
               "key": "E",
-              "text": "Menjawab setiap keluhan secara individual tanpa memperbaiki sumber masalah."
+              "text": "Menjawab setiap keluhan secara individual tanpa memperbaiki sumber masalah.; tindak lanjut belum jelas."
             }
           ],
           "answer": "B",
@@ -3325,11 +3325,11 @@
             },
             {
               "key": "D",
-              "text": "Mengirim permintaan berulang tanpa menyepakati tenggat atau format."
+              "text": "Mengirim permintaan berulang tanpa menyepakati tenggat atau format.; tindak lanjut belum jelas."
             },
             {
               "key": "E",
-              "text": "Menyepakati format data, penanggung jawab, tenggat, dan mekanisme eskalasi bersama kedua unit."
+              "text": "Sepakati format data, penanggung jawab, tenggat, dan jalur eskalasi lintas unit."
             }
           ],
           "answer": "E",
@@ -3362,11 +3362,11 @@
             },
             {
               "key": "B",
-              "text": "Mengubah angka berdasarkan perkiraan agar proses tidak tertunda."
+              "text": "Mengubah angka berdasarkan perkiraan agar proses tidak tertunda.; prinsip dasar diabaikan."
             },
             {
               "key": "C",
-              "text": "Memeriksa dokumen sumber dan sistem, meminta klarifikasi melalui prosedur, lalu mencatat koreksi sebelum proses dilanjutkan."
+              "text": "Cocokkan dokumen sumber, klarifikasi lewat prosedur, lalu catat koreksi."
             },
             {
               "key": "D",
@@ -3415,11 +3415,11 @@
             },
             {
               "key": "D",
-              "text": "Mengurangi pemeriksaan kualitas agar semua cepat selesai."
+              "text": "Mengurangi pemeriksaan kualitas agar semua cepat selesai.; risiko utama tetap terbuka."
             },
             {
               "key": "E",
-              "text": "Menyusun prioritas berdasarkan urgensi dan dampak, membagi pekerjaan secara realistis, serta mengomunikasikan risiko kapasitas."
+              "text": "Prioritaskan urgensi dan dampak, bagi tugas realistis, dan komunikasikan risiko kapasitas."
             }
           ],
           "answer": "E",
@@ -3448,11 +3448,11 @@
           "options": [
             {
               "key": "A",
-              "text": "Menjelaskan dasar persyaratan, memeriksa apakah ada mekanisme pengecualian yang sah, dan memberi alternatif sesuai ketentuan."
+              "text": "Jelaskan dasar aturan, periksa pengecualian sah, dan tawarkan alternatif sesuai ketentuan."
             },
             {
               "key": "B",
-              "text": "Menyuruh pemohon mencari petugas lain yang lebih longgar."
+              "text": "Menyuruh pemohon mencari petugas lain yang lebih longgar.; dampaknya belum dinilai."
             },
             {
               "key": "C",
@@ -3505,11 +3505,11 @@
             },
             {
               "key": "D",
-              "text": "Mempertahankan kecepatan karena target jumlah lebih penting."
+              "text": "Mempertahankan kecepatan karena target jumlah lebih penting.; dampaknya belum dinilai."
             },
             {
               "key": "E",
-              "text": "Menganalisis sumber kesalahan, memperbaiki langkah kontrol, dan memantau mutu setelah perubahan diterapkan."
+              "text": "Telusuri sumber kesalahan, perbaiki kontrol, dan pantau mutu setelah penerapan."
             }
           ],
           "answer": "E",
@@ -3542,11 +3542,11 @@
             },
             {
               "key": "B",
-              "text": "Mengirim seluruh berkas karena semua anggota grup adalah pegawai."
+              "text": "Mengirim seluruh berkas karena semua anggota grup adalah pegawai.; dampaknya belum dinilai."
             },
             {
               "key": "C",
-              "text": "Memastikan kewenangan dan kebutuhan penerima, membatasi data yang dibagikan, memakai kanal resmi, dan mencatat pengiriman."
+              "text": "Pastikan kewenangan, batasi data, gunakan kanal resmi, dan catat pengiriman."
             },
             {
               "key": "D",
@@ -3591,11 +3591,11 @@
             },
             {
               "key": "C",
-              "text": "Memberi instruksi singkat tanpa menjelaskan perubahan prioritas."
+              "text": "Memberi instruksi singkat tanpa menjelaskan perubahan prioritas.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
-              "text": "Menjelaskan alasan perubahan, menyusun ulang tujuan dan peran bersama tim, lalu menetapkan pemantauan berkala."
+              "text": "Jelaskan alasan perubahan, susun ulang tujuan dan peran, lalu pantau pelaksanaan."
             },
             {
               "key": "E",
@@ -3640,15 +3640,15 @@
             },
             {
               "key": "D",
-              "text": "Meminta pengguna menunggu sampai sistem diperbarui tanpa alternatif."
+              "text": "Meminta pengguna menunggu sampai sistem diperbarui tanpa alternatif.; risiko utama tetap terbuka."
             },
             {
               "key": "E",
-              "text": "Menyediakan bantuan dan alternatif akses yang setara, lalu melaporkan kebutuhan aksesibilitas untuk perbaikan sistem."
+              "text": "Sediakan bantuan dan akses setara, lalu usulkan perbaikan aksesibilitas sistem."
             }
           ],
           "answer": "E",
-          "explanation": "Pelayanan inklusif menghilangkan hambatan akses tanpa mengurangi kemandirian dan hak pengguna. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pelayanan inklusif menghilangkan hambatan akses dengan tetap menghormati pilihan, privasi, dan kemandirian pengguna. Skor 5 (E): Memberi bantuan atau alternatif akses setara sekaligus melaporkan hambatan sistemik menangani kebutuhan langsung dan perbaikan jangka panjang. Skor 4 (C): Menawarkan pendamping dapat membantu saat itu, tetapi mewajibkan pendamping setiap kunjungan membatasi kemandirian dan tidak memperbaiki akses sistem. Skor 3 (B): Memakai perangkat pribadi tanpa izin atau prosedur berisiko terhadap privasi dan keamanan data. Skor 2 (D): Meminta pengguna menunggu pembaruan tanpa alternatif menunda hak akses. Skor 1 (A): Mengarahkan ke layanan yang tidak setara memindahkan beban kepada pengguna dan mempertahankan diskriminasi akses.",
           "scoring": {
             "A": 1,
             "B": 3,
@@ -3673,7 +3673,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengidentifikasi risiko, menetapkan kontrol dan uji terbatas, serta menyiapkan pemantauan dan mekanisme pemulihan."
+              "text": "Petakan risiko, tetapkan kontrol, uji terbatas, dan siapkan pemantauan serta pemulihan."
             },
             {
               "key": "B",
@@ -3681,7 +3681,7 @@
             },
             {
               "key": "C",
-              "text": "Menerapkan penuh karena manfaat kecepatan sudah terlihat."
+              "text": "Menerapkan penuh karena manfaat kecepatan sudah terlihat.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
@@ -3693,7 +3693,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Manajemen risiko menilai kemungkinan dan dampak serta menyiapkan kontrol sebelum penerapan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Manajemen risiko dilakukan sebelum perubahan diterapkan, dengan kontrol yang sebanding terhadap kemungkinan dan dampak kesalahan. Skor 5 (A): Mengidentifikasi risiko, menetapkan kontrol, melakukan uji terbatas, dan menyiapkan pemantauan serta pemulihan mencakup pencegahan hingga respons. Skor 4 (C): Menguji satu unit dan memantau hasil memberi bukti awal, tetapi tanpa kontrol data dan mekanisme pemulihan risiko penting belum terkendali. Skor 3 (D): Menolak perubahan tanpa menilai mitigasi menghindari risiko, tetapi tidak membandingkan opsi pengendalian yang mungkin. Skor 2 (E): Menyerahkan risiko kepada tiap petugas menghasilkan kontrol yang tidak konsisten dan sulit diawasi. Skor 1 (B): Menunggu kesalahan terjadi baru menyiapkan kontrol merupakan pendekatan reaktif yang dapat merugikan pengguna.",
           "scoring": {
             "A": 5,
             "B": 1,
@@ -3730,11 +3730,11 @@
             },
             {
               "key": "D",
-              "text": "Mengurutkan tugas berdasarkan urgensi, dampak, dan ketergantungan, lalu mengomunikasikan penyesuaian bila kapasitas tidak cukup."
+              "text": "Urutkan tugas menurut urgensi, dampak, dan ketergantungan; komunikasikan kendala kapasitas."
             },
             {
               "key": "E",
-              "text": "Membagi waktu sama rata tanpa melihat tenggat dan dampak."
+              "text": "Membagi waktu sama rata tanpa melihat tenggat dan dampak.; dampaknya belum dinilai."
             }
           ],
           "answer": "D",
@@ -3763,7 +3763,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Meninjau penyebab sistemik, melibatkan pelaksana, memperbarui kontrol kerja, dan memeriksa efektivitas perbaikan."
+              "text": "Telusuri akar sistemik, libatkan pelaksana, perbarui kontrol, dan uji efektivitasnya."
             },
             {
               "key": "B",
@@ -3775,7 +3775,7 @@
             },
             {
               "key": "D",
-              "text": "Menghapus catatan kesalahan agar reputasi unit terjaga."
+              "text": "Menghapus catatan kesalahan agar reputasi unit terjaga.; prinsip dasar diabaikan."
             },
             {
               "key": "E",
@@ -3808,7 +3808,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengadakan dialog dengan kelompok terdampak, memetakan kebutuhan dan kekhawatiran, lalu menyesuaikan rancangan berdasarkan bukti."
+              "text": "Dialogi kelompok terdampak, petakan kebutuhan, dan sesuaikan rancangan berbasis bukti."
             },
             {
               "key": "B",
@@ -3816,7 +3816,7 @@
             },
             {
               "key": "C",
-              "text": "Memaksa program berjalan karena sudah disetujui pimpinan."
+              "text": "Memaksa program berjalan karena sudah disetujui pimpinan.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
@@ -3828,7 +3828,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Orientasi masyarakat dimulai dengan mendengar kebutuhan dan menguji rancangan bersama warga. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Orientasi masyarakat menuntut pemahaman terhadap kelompok terdampak sebelum rancangan diterapkan secara penuh. Skor 5 (A): Berdialog dengan kelompok terdampak, memetakan kebutuhan dan kekhawatiran, lalu menyesuaikan rancangan berdasarkan bukti menggabungkan partisipasi dan perbaikan. Skor 4 (C): Menjaga mandat program dan menjadwalkan dialog sebelum pelaksanaan penuh lebih baik daripada mengabaikan warga, tetapi hasil dialog belum dipakai untuk menilai atau menyesuaikan rancangan. Skor 3 (D): Menghentikan program tanpa menggali alasan penolakan tidak menghasilkan pemahaman maupun alternatif. Skor 2 (B): Hanya mendengar warga yang mendukung menghasilkan masukan bias dan mengabaikan pihak yang terdampak. Skor 1 (E): Menganggap penolakan sebagai ketidakpatuhan menutup ruang dialog dan mengabaikan kebutuhan warga.",
           "scoring": {
             "A": 5,
             "B": 2,
@@ -3857,7 +3857,7 @@
             },
             {
               "key": "B",
-              "text": "Mengumumkan perubahan sebagai keputusan final tanpa ruang tanya jawab."
+              "text": "Mengumumkan perubahan sebagai keputusan final tanpa ruang tanya jawab.; tindak lanjut belum jelas."
             },
             {
               "key": "C",
@@ -3869,11 +3869,11 @@
             },
             {
               "key": "E",
-              "text": "Menjelaskan tujuan dan dampak, mendengar hambatan, melibatkan perwakilan dalam uji coba, dan memberi dukungan transisi."
+              "text": "Jelaskan tujuan, dengar hambatan, libatkan pegawai dalam uji coba, dan siapkan transisi."
             }
           ],
           "answer": "E",
-          "explanation": "Perubahan lebih berkelanjutan bila tujuan jelas, hambatan didengar, dan transisi didukung. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pengelolaan perubahan yang baik menggabungkan komunikasi tujuan, pendengaran hambatan, keterlibatan, dan dukungan transisi. Skor 5 (E): Menjelaskan tujuan, mendengar hambatan, melibatkan perwakilan dalam uji coba, dan memberi dukungan transisi membangun pemahaman sekaligus kesiapan pelaksanaan. Skor 4 (B): Menjelaskan dasar perubahan dan membuka kanal pertanyaan memberi ruang klarifikasi, tetapi belum melibatkan pegawai dalam uji coba atau menyiapkan dukungan transisi. Skor 3 (A): Mengabaikan kekhawatiran tetap mendorong perubahan, tetapi kehilangan informasi penting tentang hambatan implementasi. Skor 2 (C): Menunda tanpa batas tidak menyelesaikan kekhawatiran maupun menyiapkan perubahan. Skor 1 (D): Mengganti pegawai yang menyampaikan keberatan bersifat represif dan menghambat umpan balik yang sah.",
           "scoring": {
             "A": 3,
             "B": 4,
@@ -3898,7 +3898,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyampaikan fakta kepada rekan secara profesional, membantu koreksi segera, dan melakukan eskalasi bila risiko tidak ditangani."
+              "text": "Sampaikan fakta, bantu koreksi, dan eskalasi bila risiko belum tertangani."
             },
             {
               "key": "B",
@@ -3943,7 +3943,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menerapkan prioritas sesuai ketentuan, menjaga antrean transparan, dan menambah kanal bantuan bila tersedia."
+              "text": "Terapkan prioritas sah, jaga transparansi antrean, dan tambah kanal bantuan bila tersedia."
             },
             {
               "key": "B",
@@ -3951,7 +3951,7 @@
             },
             {
               "key": "C",
-              "text": "Melayani sesuai urutan kedatangan tanpa mempertimbangkan prioritas kelompok rentan."
+              "text": "Melayani sesuai urutan kedatangan tanpa mempertimbangkan prioritas kelompok rentan.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
@@ -3992,11 +3992,11 @@
             },
             {
               "key": "B",
-              "text": "Mengumpulkan kronologi dan data, menguji kemungkinan penyebab, melibatkan pihak teknis, dan memantau hasil perbaikan."
+              "text": "Kumpulkan kronologi, uji penyebab, libatkan teknisi, dan pantau hasil perbaikan."
             },
             {
               "key": "C",
-              "text": "Mengabaikan gangguan selama layanan masih bisa berjalan."
+              "text": "Mengabaikan gangguan selama layanan masih bisa berjalan.; risiko utama tetap terbuka."
             },
             {
               "key": "D",
@@ -4041,11 +4041,11 @@
             },
             {
               "key": "C",
-              "text": "Menyepakati kriteria prioritas berdasarkan dampak layanan, mencari opsi berbagi, dan mendokumentasikan kesepakatan."
+              "text": "Sepakati prioritas berbasis dampak, cari opsi berbagi, dan dokumentasikan hasil."
             },
             {
               "key": "D",
-              "text": "Menyerahkan seluruh sumber daya kepada unit yang lebih senior."
+              "text": "Menyerahkan seluruh sumber daya kepada unit yang lebih senior.; risiko utama tetap terbuka."
             },
             {
               "key": "E",
@@ -4086,7 +4086,7 @@
             },
             {
               "key": "C",
-              "text": "Memeriksa ketentuan penanganan darurat, memastikan identitas melalui cara yang diperbolehkan, dan mendokumentasikan tindak lanjut."
+              "text": "Periksa prosedur darurat, verifikasi identitas secara sah, dan catat tindak lanjut."
             },
             {
               "key": "D",
@@ -4094,11 +4094,11 @@
             },
             {
               "key": "E",
-              "text": "Meminta petugas lain mengambil keputusan tanpa memberi informasi."
+              "text": "Meminta petugas lain mengambil keputusan tanpa memberi informasi.; prinsip dasar diabaikan."
             }
           ],
           "answer": "C",
-          "explanation": "Situasi darurat memerlukan fleksibilitas yang tetap berada dalam aturan dan jejak akuntabilitas. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Kondisi darurat dapat memerlukan penyesuaian proses, tetapi kewenangan, verifikasi identitas, dan pencatatan tetap harus dijaga. Skor 5 (C): Memeriksa ketentuan darurat, melakukan verifikasi melalui cara yang diperbolehkan, dan mencatat tindak lanjut memberi respons cepat yang tetap akuntabel. Skor 4 (A): Memeriksa apakah prosedur darurat tersedia menjaga kepatuhan, tetapi menolak otomatis sebelum menilai verifikasi alternatif dapat menunda layanan yang sah. Skor 3 (B): Meloloskan tanpa verifikasi atau pencatatan menghilangkan kontrol dan jejak keputusan. Skor 2 (D): Meminta pemohon kembali setelah dokumen pulih dapat menunda bantuan atau hak layanan yang mendesak. Skor 1 (E): Menyerahkan keputusan kepada petugas lain tanpa menyampaikan konteks tidak memastikan kewenangan maupun kesinambungan penanganan.",
           "scoring": {
             "A": 4,
             "B": 3,
@@ -4123,7 +4123,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengajak tim memetakan proses, memilih perubahan yang aman, menguji hasil, dan mendokumentasikan standar baru."
+              "text": "Petakan proses, pilih perubahan aman, uji hasil, dan dokumentasikan standar baru."
             },
             {
               "key": "B",
@@ -4139,7 +4139,7 @@
             },
             {
               "key": "E",
-              "text": "Mengubah proses langsung tanpa persetujuan pemilik proses."
+              "text": "Mengubah proses langsung tanpa persetujuan pemilik proses.; dampaknya belum dinilai."
             }
           ],
           "answer": "A",
@@ -4172,11 +4172,11 @@
             },
             {
               "key": "B",
-              "text": "Mengamankan area sementara, memberi peringatan, dan segera melaporkan agar petugas berwenang memperbaiki dengan aman."
+              "text": "Amankan area, beri peringatan, dan laporkan agar petugas berwenang memperbaiki."
             },
             {
               "key": "C",
-              "text": "Memasang tanda peringatan di sekitar kabel tanpa melaporkannya ke petugas."
+              "text": "Memasang tanda peringatan di sekitar kabel tanpa melaporkannya ke petugas.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
@@ -4213,7 +4213,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengandalkan ingatan pegawai lama melalui percakapan singkat."
+              "text": "Mengandalkan ingatan pegawai lama melalui percakapan singkat.; tindak lanjut belum jelas."
             },
             {
               "key": "B",
@@ -4225,7 +4225,7 @@
             },
             {
               "key": "D",
-              "text": "Mengatur serah terima terstruktur, mendokumentasikan proses kritis, dan memastikan penerus dapat mempraktikkan tugas."
+              "text": "Atur serah terima, dokumentasikan proses kritis, dan pastikan penerus mampu praktik."
             },
             {
               "key": "E",
@@ -4233,7 +4233,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Pengetahuan organisasi perlu didokumentasikan dan dialihkan agar layanan berkelanjutan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pengelolaan pengetahuan memastikan prosedur penting tetap tersedia dan dapat dijalankan setelah pegawai berpindah. Skor 5 (D): Serah terima terstruktur, dokumentasi proses kritis, dan praktik oleh penerus memastikan pengetahuan tidak berhenti sebagai catatan. Skor 4 (A): Wawancara terstruktur dan pencatatan menangkap pengetahuan penting, tetapi belum memastikan penerus mampu mempraktikkannya. Skor 3 (C): Membiarkan penerus belajar sendiri meningkatkan risiko kesalahan dan hilangnya pengetahuan tacit. Skor 2 (B): Catatan yang hanya tersimpan di perangkat pribadi tidak menjadi aset pengetahuan organisasi. Skor 1 (E): Mengandalkan pegawai lama untuk selalu dihubungi tidak berkelanjutan dan tidak membangun kemandirian penerus.",
           "scoring": {
             "A": 4,
             "B": 2,
@@ -4258,7 +4258,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengumpulkan masukan terpilah dari kelompok terdampak dan menilai penyesuaian yang adil tanpa mengubah tujuan layanan."
+              "text": "Kumpulkan masukan terpilah dan nilai penyesuaian adil tanpa mengubah tujuan layanan."
             },
             {
               "key": "B",
@@ -4266,7 +4266,7 @@
             },
             {
               "key": "C",
-              "text": "Mempertahankan aturan sama persis meski menciptakan hambatan yang tidak perlu."
+              "text": "Mempertahankan aturan sama persis meski menciptakan hambatan yang tidak perlu.; dampaknya belum dinilai."
             },
             {
               "key": "D",
@@ -4311,7 +4311,7 @@
             },
             {
               "key": "C",
-              "text": "Mengambil rata-rata kedua angka tanpa memeriksa sebab selisih."
+              "text": "Mengambil rata-rata kedua angka tanpa memeriksa sebab selisih.; dampaknya belum dinilai."
             },
             {
               "key": "D",
@@ -4319,7 +4319,7 @@
             },
             {
               "key": "E",
-              "text": "Mencocokkan definisi, periode, dan sumber data, menelusuri selisih, lalu menetapkan data rujukan dengan catatan metodologi."
+              "text": "Cocokkan definisi, periode, dan sumber; telusuri selisih serta catat metodologi rujukan."
             }
           ],
           "answer": "E",
@@ -4356,11 +4356,11 @@
             },
             {
               "key": "C",
-              "text": "Mengunggah sebagian data tanpa persetujuan atau penilaian risiko."
+              "text": "Mengunggah sebagian data tanpa persetujuan atau penilaian risiko.; risiko utama tetap terbuka."
             },
             {
               "key": "D",
-              "text": "Memeriksa kebijakan dan dasar pemrosesan, tidak mengunggah data sensitif ke layanan yang tidak disetujui, dan mencari alternatif aman."
+              "text": "Periksa dasar pemrosesan, hindari layanan AI tak disetujui, dan cari alternatif aman."
             },
             {
               "key": "E",
@@ -4397,11 +4397,11 @@
             },
             {
               "key": "B",
-              "text": "Mencatat pengaduan secara netral, menjaga kerahasiaan pelapor, memeriksa bukti, dan meneruskan ke kanal pengawasan."
+              "text": "Catat netral, lindungi identitas pelapor, verifikasi bukti, dan teruskan ke pengawasan."
             },
             {
               "key": "C",
-              "text": "Mencatat pengaduan dan meminta pelapor melengkapi bukti sebelum diproses."
+              "text": "Mencatat pengaduan dan meminta pelapor melengkapi bukti sebelum diproses.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
@@ -4442,7 +4442,7 @@
             },
             {
               "key": "B",
-              "text": "Memberikan alat kepada unit yang paling dekat dengan pimpinan."
+              "text": "Memberikan alat kepada unit yang paling dekat dengan pimpinan.; prinsip dasar diabaikan."
             },
             {
               "key": "C",
@@ -4454,7 +4454,7 @@
             },
             {
               "key": "E",
-              "text": "Membuat inventaris kebutuhan, menetapkan prioritas berdasarkan urgensi dan dampak, serta mengatur pemakaian bersama."
+              "text": "Inventarisasi kebutuhan, prioritaskan dampak, dan atur pemakaian alat bersama."
             }
           ],
           "answer": "E",
@@ -4487,7 +4487,7 @@
             },
             {
               "key": "B",
-              "text": "Menghabiskan anggaran tahun berjalan untuk memperluas kegiatan tanpa rencana lanjut."
+              "text": "Menghabiskan anggaran tahun berjalan untuk memperluas kegiatan tanpa rencana lanjut.; tindak lanjut belum jelas."
             },
             {
               "key": "C",
@@ -4495,7 +4495,7 @@
             },
             {
               "key": "D",
-              "text": "Menyusun rencana keberlanjutan, memperkuat kapasitas pelaksana, dan mengidentifikasi sumber daya serta indikator jangka panjang."
+              "text": "Rencanakan keberlanjutan, perkuat kapasitas, dan tetapkan sumber daya serta indikator."
             },
             {
               "key": "E",
@@ -4503,7 +4503,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Keberlanjutan memerlukan kapasitas, sumber daya, dan tata kelola jangka panjang. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Keberlanjutan program perlu disiapkan sebelum pendanaan awal berakhir, dengan memperhitungkan kapasitas dan sumber daya jangka panjang. Skor 5 (D): Rencana keberlanjutan, penguatan kapasitas, identifikasi sumber daya, dan indikator jangka panjang menyiapkan transisi yang dapat dievaluasi. Skor 4 (B): Memperluas kegiatan setelah mengecek kapasitas dapat memberi manfaat jangka pendek, tetapi tanpa rencana pendanaan lanjutan justru dapat menambah komitmen yang tidak terjamin. Skor 3 (C): Menyerahkan isu keberlanjutan kepada periode berikutnya tidak menyiapkan transisi atau pemilik tindak lanjut. Skor 2 (E): Mengurangi dokumentasi melemahkan evaluasi, akuntabilitas, dan serah terima. Skor 1 (A): Menghentikan program tanpa mengevaluasi manfaat mengabaikan dampak terhadap penerima layanan.",
           "scoring": {
             "A": 1,
             "B": 4,
@@ -4540,11 +4540,11 @@
             },
             {
               "key": "D",
-              "text": "Menyetujui selama kendaraan dikembalikan dalam keadaan baik."
+              "text": "Menyetujui selama kendaraan dikembalikan dalam keadaan baik.; risiko utama tetap terbuka."
             },
             {
               "key": "E",
-              "text": "Mengingatkan aturan penggunaan aset, menolak ikut serta, dan melaporkan indikasi penyalahgunaan melalui mekanisme yang tepat."
+              "text": "Ingatkan aturan, tolak penyalahgunaan, dan laporkan melalui mekanisme yang tepat."
             }
           ],
           "answer": "E",
@@ -4573,7 +4573,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menjelaskan standar waktu dan tahapan secara transparan, memeriksa apakah ada jalur prioritas yang sah, dan memberi pembaruan status."
+              "text": "Jelaskan standar waktu, periksa jalur prioritas sah, dan beri pembaruan status."
             },
             {
               "key": "B",
@@ -4589,7 +4589,7 @@
             },
             {
               "key": "E",
-              "text": "Meminta pemohon menghubungi petugas lain untuk mencari jalan pintas."
+              "text": "Meminta pemohon menghubungi petugas lain untuk mencari jalan pintas.; prinsip dasar diabaikan."
             }
           ],
           "answer": "A",
