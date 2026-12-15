@@ -4414,7 +4414,7 @@
             },
             {
               "key": "C",
-              "text": "Melayani sesuai urutan kedatangan tanpa mempertimbangkan prioritas kelompok rentan."
+              "text": "Menerapkan urutan kedatangan dan menjaga antrean tercatat, tetapi belum menerapkan prioritas kelompok rentan sesuai ketentuan."
             },
             {
               "key": "D",
@@ -4426,7 +4426,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Prioritas sah, transparan, dan menambah kanal bantuan. Skor 4 (C): Adil secara urutan, tetapi mengabaikan perlakuan khusus yang sah. Skor 3 (B): Subjektif, berisiko bias. Skor 2 (D): Tidak adil; menghargai tekanan, bukan kebutuhan. Skor 1 (E): Menutup layanan tanpa informasi.",
+          "explanation": "Skor 5 (A): Menerapkan prioritas sah, menjaga antrean transparan, dan menambah kanal bantuan. Skor 4 (C): Urutan kedatangan dan pencatatan menjaga keteraturan, tetapi belum menerapkan prioritas khusus kelompok rentan yang diatur. Skor 3 (B): Pemilihan berdasarkan penilaian pribadi berisiko bias. Skor 2 (D): Mengutamakan pihak yang paling keras mengeluh tidak berbasis kebutuhan atau aturan. Skor 1 (E): Menutup antrean tanpa informasi.",
           "scoring": {
             "A": 5,
             "B": 3,
@@ -4463,7 +4463,7 @@
             },
             {
               "key": "D",
-              "text": "Menerapkan solusi sementara tanpa mencatat dampaknya."
+              "text": "Menerapkan solusi sementara sambil mencatat waktu, dampak, dan kondisi gangguan, tetapi belum menguji akar penyebab."
             },
             {
               "key": "E",
@@ -4471,7 +4471,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Kronologi, uji penyebab, pihak teknis, pemantauan. Skor 4 (D): Menjaga layanan meski tanpa pencatatan. Skor 3 (E): Mahal dan belum tentu menyelesaikan masalah. Skor 2 (C): Membiarkan gangguan. Skor 1 (A): Menyalahkan tanpa bukti.",
+          "explanation": "Skor 5 (B): Mengumpulkan kronologi dan data, menguji penyebab, melibatkan pihak teknis, serta memantau perbaikan. Skor 4 (D): Menjaga layanan dengan solusi sementara dan pencatatan, tetapi belum menguji akar penyebab. Skor 3 (E): Mengganti seluruh perangkat tanpa diagnosis berisiko mahal dan tidak tepat sasaran. Skor 2 (C): Membiarkan gangguan berulang selama layanan masih berjalan. Skor 1 (A): Menyalahkan operator tanpa bukti.",
           "scoring": {
             "A": 1,
             "B": 5,
@@ -4500,7 +4500,7 @@
             },
             {
               "key": "B",
-              "text": "Membagi sumber daya sama rata tanpa melihat kebutuhan."
+              "text": "Mengusulkan pembagian sementara yang seimbang sambil mengumpulkan data kebutuhan tiap unit, tetapi belum menetapkan prioritas berdasarkan dampak layanan."
             },
             {
               "key": "C",
@@ -4516,7 +4516,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Kriteria dampak, opsi berbagi, dan dokumentasi. Skor 4 (B): Kompromi wajar meski tanpa melihat kebutuhan. Skor 3 (A): Posisional, tidak kolaboratif. Skor 2 (D): Senioritas bukan kriteria. Skor 1 (E): Menghindari diskusi.",
+          "explanation": "Skor 5 (C): Menetapkan kriteria dampak, mencari opsi berbagi, dan mendokumentasikan kesepakatan. Skor 4 (B): Pembagian sementara yang seimbang dapat meredakan perselisihan sambil mengumpulkan data, tetapi belum memprioritaskan dampak layanan. Skor 3 (A): Memaksakan kebutuhan unit sendiri tidak kolaboratif. Skor 2 (D): Senioritas bukan dasar pembagian sumber daya. Skor 1 (E): Menghindari diskusi sampai salah satu pihak menyerah.",
           "scoring": {
             "A": 3,
             "B": 4,
@@ -4541,7 +4541,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menolak otomatis karena semua dokumen belum tersedia."
+              "text": "Menjelaskan persyaratan dan menahan proses sambil memeriksa apakah ada prosedur darurat yang sah, tetapi belum memeriksa cara verifikasi alternatif."
             },
             {
               "key": "B",
@@ -4561,7 +4561,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Memeriksa ketentuan darurat, memverifikasi identitas melalui cara yang diperbolehkan, dan mendokumentasikan tindak lanjut menyeimbangkan akses mendesak dengan kepatuhan serta jejak audit. Skor 4 (A): Menolak otomatis menjaga kelengkapan administrasi, tetapi tidak memeriksa apakah terdapat mekanisme darurat yang sah sehingga kebutuhan mendesak bisa terabaikan. Skor 3 (B): Meloloskan tanpa verifikasi atau pencatatan mempercepat layanan, tetapi menghilangkan kontrol identitas dan akuntabilitas yang tetap diperlukan saat darurat. Skor 2 (D): Meminta pemohon kembali setelah dokumen pulih menunggu kelengkapan, tetapi dapat menunda hak layanan tanpa menilai mekanisme pengganti yang sah. Skor 1 (E): Menyerahkan keputusan kepada petugas lain tanpa informasi tidak memastikan kewenangan, konteks, atau jejak keputusan dan berisiko menambah keterlambatan.",
+          "explanation": "Skor 5 (C): Memeriksa ketentuan darurat, memverifikasi identitas dengan cara yang diperbolehkan, dan mencatat tindak lanjut. Skor 4 (A): Menahan proses sambil memeriksa mekanisme darurat menjaga kepatuhan, tetapi belum menilai cara verifikasi alternatif. Skor 3 (B): Meloloskan tanpa verifikasi atau pencatatan mempercepat layanan tetapi menghilangkan kontrol. Skor 2 (D): Meminta pemohon kembali setelah dokumen pulih dapat menunda hak layanan. Skor 1 (E): Menyerahkan keputusan tanpa informasi tidak memastikan kewenangan atau konteks.",
           "scoring": {
             "A": 4,
             "B": 3,
@@ -4599,7 +4599,7 @@
             },
             {
               "key": "D",
-              "text": "Memilih ide paling menarik tanpa mengukur manfaat."
+              "text": "Memilih ide berdasarkan manfaat awal dan mengukur dampak sederhana, tetapi belum melakukan uji terbatas atau mendokumentasikan standar baru."
             },
             {
               "key": "E",
@@ -4607,7 +4607,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Pemetaan, uji, dan standar baru. Skor 4 (D): Ada pilihan, meski tanpa ukuran manfaat. Skor 3 (E): Melanggar tata kelola proses. Skor 2 (B): Menolak inovasi. Skor 1 (C): Semua ide sekaligus tanpa uji.",
+          "explanation": "Skor 5 (A): Memetakan proses, memilih perubahan aman, menguji hasil, dan mendokumentasikan standar baru. Skor 4 (D): Menilai manfaat awal memberi dasar pemilihan, tetapi tanpa uji terbatas atau dokumentasi perubahan. Skor 3 (E): Mengubah proses tanpa persetujuan pemilik proses melanggar tata kelola. Skor 2 (B): Menolak ide hanya karena belum pernah dicoba menutup peluang perbaikan. Skor 1 (C): Menerapkan seluruh ide sekaligus tanpa uji menimbulkan risiko.",
           "scoring": {
             "A": 5,
             "B": 2,
@@ -4640,7 +4640,7 @@
             },
             {
               "key": "C",
-              "text": "Memasang tanda peringatan di sekitar kabel tanpa melaporkannya ke petugas."
+              "text": "Memasang tanda dan menjaga jarak dari kabel, tetapi belum melaporkan bahaya tersebut kepada petugas berwenang."
             },
             {
               "key": "D",
@@ -4652,7 +4652,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Mengamankan area, memberi peringatan, dan melapor. Skor 4 (C): Mengurangi risiko, tetapi tanpa perbaikan. Skor 3 (E): Pasif menunggu. Skor 2 (A): Berbahaya tanpa kompetensi. Skor 1 (D): Berisiko sengatan listrik.",
+          "explanation": "Skor 5 (B): Mengamankan area, memberi peringatan, dan segera melaporkan agar petugas berwenang memperbaiki dengan aman. Skor 4 (C): Tanda dan pembatasan jarak mengurangi risiko langsung, tetapi bahaya belum diteruskan untuk perbaikan. Skor 3 (E): Menunggu laporan orang lain bersifat pasif. Skor 2 (A): Memperbaiki tanpa kompetensi atau alat sesuai dapat membahayakan diri. Skor 1 (D): Memindahkan kabel tanpa memutus atau mengamankan sumber listrik sangat berbahaya.",
           "scoring": {
             "A": 2,
             "B": 5,
@@ -4677,7 +4677,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengandalkan ingatan pegawai lama melalui percakapan singkat."
+              "text": "Mewawancarai pegawai lama dengan daftar pertanyaan terstruktur dan mencatat prosedur utama, tetapi belum memastikan penerus mempraktikkannya."
             },
             {
               "key": "B",
@@ -4697,7 +4697,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Serah terima terstruktur, dokumentasi proses kritis, dan praktik oleh penerus memastikan pengetahuan dapat digunakan kembali tanpa bergantung pada pegawai yang pindah. Skor 4 (A): Percakapan dengan pegawai berpengalaman menangkap sebagian pengetahuan tacit, tetapi ingatan dari obrolan singkat tidak menjamin detail kritis terdokumentasi atau dipahami penerus. Skor 3 (C): Memberi ruang bagi penerus belajar mandiri dapat membangun kemandirian, tetapi menunggu sampai pegawai pindah meningkatkan risiko hilangnya pengetahuan dan gangguan layanan. Skor 2 (B): Catatan pribadi mungkin menyimpan informasi, tetapi tidak tersedia secara institusional dan dapat hilang saat perangkat atau pemiliknya tidak lagi dapat diakses. Skor 1 (E): Mengandalkan pegawai lama untuk selalu dihubungi tidak berkelanjutan dan tidak memindahkan pengetahuan ke sistem kerja organisasi.",
+          "explanation": "Skor 5 (D): Serah terima terstruktur, dokumentasi proses kritis, dan praktik penerus menjaga kesinambungan pengetahuan. Skor 4 (A): Wawancara terstruktur dan catatan prosedur menangkap pengetahuan penting, tetapi belum memastikan penerus dapat menjalankan tugas. Skor 3 (C): Membiarkan penerus belajar sendiri setelah pegawai pindah meningkatkan risiko kehilangan pengetahuan. Skor 2 (B): Catatan pribadi tidak menjadi pengetahuan institusional. Skor 1 (E): Mengandalkan pegawai lama untuk selalu dihubungi tidak berkelanjutan.",
           "scoring": {
             "A": 4,
             "B": 2,
@@ -4727,7 +4727,7 @@
             },
             {
               "key": "B",
-              "text": "Hanya meminta masukan dari pengguna yang paling aktif."
+              "text": "Mengumpulkan masukan dari beberapa kelompok pengguna yang berbeda, tetapi belum menilai dampak secara terpilah atau menguji penyesuaian."
             },
             {
               "key": "C",
@@ -4743,7 +4743,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Masukan terpilah dan penyesuaian adil. Skor 4 (B): Ada masukan, meski sampelnya bias. Skor 3 (C): Kaku meski ada hambatan. Skor 2 (D): Generalisasi dari satu kasus. Skor 1 (E): Menghapus kebijakan tanpa ukuran.",
+          "explanation": "Skor 5 (A): Mengumpulkan masukan terpilah dan menilai penyesuaian yang adil tanpa mengubah tujuan layanan. Skor 4 (B): Masukan dari beberapa kelompok lebih beragam, tetapi belum dianalisis secara terpilah atau diuji sebagai penyesuaian. Skor 3 (C): Mempertahankan aturan sama persis dapat mengabaikan hambatan yang tidak perlu. Skor 2 (D): Satu pengalaman tidak mewakili semua kelompok. Skor 1 (E): Menghapus kebijakan tanpa mengukur dampak.",
           "scoring": {
             "A": 5,
             "B": 4,
@@ -4780,7 +4780,7 @@
             },
             {
               "key": "D",
-              "text": "Menggunakan angka yang terakhir diperbarui tanpa pemeriksaan."
+              "text": "Memeriksa tanggal pembaruan tiap basis data sebagai langkah awal, tetapi belum membandingkan definisi, periode, dan sumber."
             },
             {
               "key": "E",
@@ -4788,7 +4788,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Rekonsiliasi definisi, periode, dan metodologi. Skor 4 (D): Heuristik wajar, meski tanpa pemeriksaan. Skor 3 (C): Kompromi tanpa analisis. Skor 2 (A): Memilih angka demi citra; manipulatif. Skor 1 (B): Menghapus data tanpa dokumentasi.",
+          "explanation": "Skor 5 (E): Mencocokkan definisi, periode, dan sumber, menelusuri selisih, lalu menetapkan data rujukan dengan catatan metodologi. Skor 4 (D): Memeriksa kebaruan data merupakan langkah awal, tetapi tanggal pembaruan saja tidak membuktikan kesetaraan definisi atau cakupan. Skor 3 (C): Mengambil rata-rata tanpa menelusuri sebab selisih dapat menghasilkan angka yang tidak bermakna. Skor 2 (A): Memilih angka terbesar demi tampilan cakupan memanipulasi kebutuhan. Skor 1 (B): Menghapus data tanpa dokumentasi merusak jejak audit.",
           "scoring": {
             "A": 2,
             "B": 1,
@@ -4829,11 +4829,11 @@
             },
             {
               "key": "E",
-              "text": "Menghapus nama saja meski data lain masih mengidentifikasi orang."
+              "text": "Menghapus nama dan nomor identitas langsung, tetapi belum menilai apakah kombinasi atribut lain masih dapat mengidentifikasi individu."
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Cek kebijakan, tidak mengunggah data sensitif, cari alternatif. Skor 4 (E): Upaya anonimisasi, meski belum memadai. Skor 3 (A): Masalah keamanan akun, tetapi tanpa data pribadi. Skor 2 (C): Mengunggah sebagian tanpa persetujuan. Skor 1 (B): Mengunggah data pribadi asli; pelanggaran PDP.",
+          "explanation": "Skor 5 (D): Memeriksa kebijakan dan dasar pemrosesan, menghindari layanan yang tidak disetujui, dan mencari alternatif aman. Skor 4 (E): Menghapus pengenal langsung mengurangi sebagian risiko, tetapi atribut gabungan lain masih dapat mengidentifikasi individu. Skor 3 (A): Berbagi akun pribadi menimbulkan risiko kredensial dan pengendalian akses. Skor 2 (C): Mengunggah sebagian data tanpa persetujuan atau penilaian risiko tetap membuka paparan. Skor 1 (B): Mengunggah data asli ke layanan publik tanpa dasar yang sah menimbulkan risiko pelindungan data paling tinggi.",
           "scoring": {
             "A": 3,
             "B": 1,
@@ -4866,7 +4866,7 @@
             },
             {
               "key": "C",
-              "text": "Mencatat pengaduan dan meminta pelapor melengkapi bukti sebelum diproses."
+              "text": "Mencatat pengaduan dan meminta bukti tambahan sambil memulai verifikasi awal yang dapat dilakukan."
             },
             {
               "key": "D",
@@ -4878,7 +4878,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Netral, rahasia, berbasis bukti, kanal pengawasan. Skor 4 (C): Tercatat, meski menunda proses. Skor 3 (D): Mengabaikan dugaan pungli. Skor 2 (E): Menghukum tanpa proses dan kewenangan. Skor 1 (A): Membuka identitas pelapor; terberat.",
+          "explanation": "Skor 5 (B): Mencatat netral, menjaga kerahasiaan pelapor, memeriksa bukti, dan meneruskan ke kanal pengawasan. Skor 4 (C): Meminta bukti tambahan sambil memulai verifikasi awal menjaga proses tetap berjalan, tetapi belum memastikan kerahasiaan dan eskalasi melalui kanal pengawasan. Skor 3 (D): Mengabaikan laporan membiarkan dugaan pungli tanpa pemeriksaan. Skor 2 (E): Menghukum tanpa proses atau kewenangan melanggar asas pemeriksaan yang adil. Skor 1 (A): Membuka identitas pelapor dapat memicu intimidasi dan menghambat pelaporan.",
           "scoring": {
             "A": 1,
             "B": 5,
@@ -4903,7 +4903,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyimpan alat di unit sendiri agar selalu tersedia."
+              "text": "Mencatat alat yang dipakai unit sendiri dan menginformasikan ketersediaannya, tetapi belum menyusun jadwal berbagi lintas unit."
             },
             {
               "key": "B",
@@ -4923,7 +4923,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Inventaris, prioritas, dan pemakaian bersama. Skor 4 (A): Menimbun alat; tidak kolaboratif. Skor 3 (C): Boros, tetapi tidak diskriminatif. Skor 2 (D): Konflik antarunit. Skor 1 (B): Nepotisme.",
+          "explanation": "Skor 5 (E): Membuat inventaris kebutuhan, menetapkan prioritas berdasarkan urgensi dan dampak, serta mengatur pemakaian bersama. Skor 4 (A): Mencatat penggunaan dan memberi informasi ketersediaan meningkatkan transparansi, tetapi belum mengatur jadwal lintas unit. Skor 3 (C): Membeli alat baru tanpa memeriksa pemanfaatan yang ada berisiko pemborosan. Skor 2 (D): Membiarkan unit berebut alat mengganggu layanan dan keselamatan. Skor 1 (B): Membagi berdasarkan kedekatan dengan pimpinan merupakan favoritisme.",
           "scoring": {
             "A": 4,
             "B": 1,
@@ -4952,7 +4952,7 @@
             },
             {
               "key": "B",
-              "text": "Menghabiskan anggaran tahun berjalan untuk memperluas kegiatan tanpa rencana lanjut."
+              "text": "Menggunakan sebagian anggaran untuk memperluas kegiatan setelah mengecek kapasitas, tetapi belum menyusun rencana pendanaan setelah proyek berakhir."
             },
             {
               "key": "C",
@@ -4968,7 +4968,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Menyusun rencana setelah pendanaan proyek berakhir, memperkuat kapasitas pelaksana, mencari sumber daya berkelanjutan, dan menetapkan indikator jangka panjang mengurangi risiko program berhenti. Skor 4 (B): Memperluas kegiatan dapat menambah manfaat jangka pendek, tetapi menghabiskan anggaran tanpa rencana pendanaan atau kapasitas lanjutan justru meningkatkan risiko program terhenti. Bobot 4 wajib dikaji. Skor 3 (C): Mengakui bahwa keberlanjutan perlu dipikirkan tetapi menyerahkannya kepada periode berikutnya tidak menyiapkan transisi, sumber daya, atau penanggung jawab. Skor 2 (E): Mengurangi dokumentasi mungkin tampak memudahkan perubahan, tetapi melemahkan kesinambungan pengetahuan, pelacakan keputusan, evaluasi, dan serah terima. Skor 1 (A): Menghentikan program tanpa menilai manfaat, kebutuhan penerima, atau pilihan transisi mengabaikan hasil yang mungkin masih dibutuhkan masyarakat.",
+          "explanation": "Skor 5 (D): Menyusun rencana keberlanjutan, memperkuat kapasitas pelaksana, mengidentifikasi sumber daya, dan menetapkan indikator jangka panjang. Skor 4 (B): Perluasan setelah mengecek kapasitas memberi manfaat jangka pendek, tetapi belum menjamin sumber daya setelah proyek berakhir. Skor 3 (C): Menyerahkan keberlanjutan kepada periode berikutnya tidak menyiapkan transisi. Skor 2 (E): Mengurangi dokumentasi melemahkan evaluasi dan serah terima. Skor 1 (A): Menghentikan program tanpa evaluasi manfaat mengabaikan kebutuhan penerima.",
           "scoring": {
             "A": 1,
             "B": 4,
@@ -4998,7 +4998,7 @@
             },
             {
               "key": "B",
-              "text": "Membahasnya dengan rekan tanpa melakukan tindak lanjut."
+              "text": "Mengingatkan pengguna kendaraan tentang aturan dan meminta konfirmasi bahwa kendaraan tidak dipakai untuk urusan pribadi, tetapi belum melaporkan indikasi penyalahgunaan."
             },
             {
               "key": "C",
@@ -5014,7 +5014,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Mengingatkan, menolak, dan melaporkan. Skor 4 (B): Tidak ikut serta, meski pasif. Skor 3 (A): Membiarkan penyalahgunaan. Skor 2 (D): Menyetujui penyalahgunaan. Skor 1 (C): Ikut menyalahgunakan aset.",
+          "explanation": "Skor 5 (E): Mengingatkan aturan, menolak ikut serta, dan melaporkan indikasi penyalahgunaan melalui mekanisme tepat. Skor 4 (B): Mengingatkan dan meminta konfirmasi dapat menghentikan penggunaan pribadi, tetapi belum melaporkan indikasi yang perlu ditangani. Skor 3 (A): Membiarkan penggunaan singkat tetap mengabaikan aturan aset. Skor 2 (D): Menyetujui penggunaan pribadi selama kendaraan kembali baik tetap menyalahgunakan fasilitas. Skor 1 (C): Ikut menggunakan aset dinas untuk kepentingan pribadi merupakan penyalahgunaan langsung.",
           "scoring": {
             "A": 3,
             "B": 4,
@@ -5051,7 +5051,7 @@
             },
             {
               "key": "D",
-              "text": "Mengatakan tidak bisa tanpa menjelaskan proses."
+              "text": "Menjelaskan standar waktu dan tahapan proses, tetapi belum memeriksa apakah tersedia jalur prioritas yang sah."
             },
             {
               "key": "E",
@@ -5059,7 +5059,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Transparan, jalur sah, dan pembaruan status. Skor 4 (D): Jujur, tetapi tanpa penjelasan. Skor 3 (B): Janji yang tidak jujur. Skor 2 (C): Mengabaikan pertanyaan. Skor 1 (E): Mendorong jalan pintas.",
+          "explanation": "Skor 5 (A): Menjelaskan standar dan tahapan, memeriksa jalur prioritas sah, serta memberi pembaruan status. Skor 4 (D): Penjelasan standar dan tahapan memberi kepastian, tetapi belum memeriksa apakah ada jalur prioritas yang sah. Skor 3 (B): Menjanjikan waktu yang tidak dapat dipastikan menciptakan ekspektasi keliru. Skor 2 (C): Mengabaikan pertanyaan tidak membantu pemohon memahami proses. Skor 1 (E): Mendorong jalan pintas merusak integritas layanan.",
           "scoring": {
             "A": 5,
             "B": 3,
@@ -8120,7 +8120,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menolak karena berkas tidak lengkap sesuai syarat yang berlaku"
+              "text": "Menjelaskan syarat dan membantu memeriksa dokumen asli, tetapi belum memeriksa apakah SOP mengizinkan pemindaian di loket."
             },
             {
               "key": "B",
@@ -8147,7 +8147,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Skor 5 (C): Memindai KTP asli di loket, apabila SOP membolehkan, menyelesaikan kekurangan salinan tanpa perjalanan tambahan dan tetap berada dalam prosedur. Skor 4 (D): Menjelaskan syarat dengan sabar dan menunjukkan lokasi fotokopi membantu pemohon menemukan solusi, tetapi masih membebankan perjalanan dan biaya kepada lansia. Skor 3 (B): Meminta pemohon kembali besok memberi tahu langkah yang diperlukan, tetapi menunda penyelesaian dan menambah perjalanan tanpa mengecek alternatif yang diizinkan. Skor 2 (E): Menyarankan keluarga mengurus berkas dapat membantu secara praktis, tetapi mengalihkan beban kepada orang lain dan tidak menilai kemampuan pemohon mengurus sendiri. Skor 1 (A): Menolak hanya karena salinan tidak tersedia tanpa memeriksa apakah dokumen asli dapat dipindai menutup kemungkinan solusi yang tetap sesuai prosedur.",
+          "explanation": "Skor 5 (C): Memindai KTP asli jika SOP membolehkan menyelesaikan kebutuhan tanpa perjalanan tambahan dan tetap mematuhi prosedur. Skor 4 (A): Menjelaskan syarat dan memeriksa dokumen asli menunjukkan kehati-hatian, tetapi belum memeriksa apakah pemindaian di loket diperbolehkan. Skor 3 (B): Meminta kembali besok menunda layanan tanpa mengecek alternatif. Skor 2 (E): Mengalihkan urusan ke keluarga membebankan proses kepada pihak lain. Skor 1 (D): Menolak otomatis tanpa memeriksa opsi yang diizinkan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8274,7 +8274,7 @@
             },
             {
               "key": "E",
-              "text": "Melayani rekanan tersebut segera setelah antrean yang ada selesai"
+              "text": "Menjelaskan bahwa rekanan dilayani setelah pemohon yang telah antre selesai, tetapi belum menyampaikan dasar antrean kepada atasan."
             }
           ],
           "answer": "D",
@@ -8285,7 +8285,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Skor 5 (D): Menjelaskan bahwa layanan mengikuti antrean menjaga perlakuan setara dan menyampaikan batas secara langsung meski ada tekanan dari atasan. Skor 4 (E): Melayani rekanan setelah antrean selesai pada dasarnya mempertahankan urutan yang ada, tetapi tidak secara terbuka menjelaskan atau menolak permintaan untuk mendapat perlakuan khusus. Skor 3 (A): Mendahulukan rekanan secara diam-diam tetap mengubah urutan dan menyembunyikan perlakuan khusus; kecepatan layanan tidak menghapus ketidakadilan antrean. Skor 2 (C): Mendahulukan karena perintah atasan menempatkan hierarki di atas aturan antrean dan kepastian perlakuan setara kepada pemohon. Skor 1 (B): Mendahulukan rekanan untuk memperoleh imbalan merupakan penyalahgunaan posisi demi keuntungan pribadi dan pelanggaran integritas berat.",
+          "explanation": "Skor 5 (D): Menjelaskan aturan antrean kepada atasan dan mempertahankan urutan yang setara. Skor 4 (E): Menyelesaikan antrean yang ada sebelum melayani rekanan menjaga urutan, tetapi belum menjelaskan dasar dan menolak permintaan khusus secara terbuka. Skor 3 (A): Mendahulukan secara diam-diam tetap mengubah urutan dan menyembunyikan perlakuan khusus. Skor 2 (C): Mengutamakan perintah atasan di atas aturan antrean. Skor 1 (B): Meminta imbalan untuk mendahulukan rekanan merupakan penyalahgunaan jabatan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8496,7 +8496,7 @@
             },
             {
               "key": "C",
-              "text": "Meminta surat permintaan resmi sebelum memberikan data apa pun"
+              "text": "Meminta surat permintaan resmi dan memeriksa dasar kewenangan, tetapi belum memilah informasi terbuka yang dapat dibagikan segera."
             },
             {
               "key": "D",
@@ -8515,7 +8515,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Skor 5 (B): Memberikan data yang memang terbuka dan mengarahkan permintaan data terbatas melalui jalur resmi menerapkan pembatasan akses secara proporsional. Skor 4 (C): Meminta surat resmi sebelum memberikan data apa pun menjaga administrasi, tetapi terlalu luas bila data terbuka sebenarnya dapat dibagikan tanpa akses khusus. Skor 3 (D): Meminta izin atasan menunjukkan kehati-hatian, tetapi permintaan izin atas seluruh data tanpa memilah keterbukaan dan kebutuhan akses dapat membuka informasi berlebihan. Skor 2 (E): Menganggap status pegawai pemerintah cukup untuk membuka seluruh data mengabaikan klasifikasi, tujuan penggunaan, dan pembatasan akses. Skor 1 (A): Menolak seluruh data termasuk informasi terbuka terlalu membatasi kerja sama dan tidak membedakan informasi publik dari informasi rahasia.",
+          "explanation": "Skor 5 (B): Memberikan data terbuka dan mengarahkan data terbatas melalui jalur resmi menerapkan akses secara proporsional. Skor 4 (C): Surat resmi dan pemeriksaan kewenangan menjaga administrasi, tetapi belum memilah data terbuka yang dapat dibagikan segera. Skor 3 (D): Meminta izin atasan atas seluruh data menunjukkan kehati-hatian, tetapi belum membatasi akses sesuai kebutuhan. Skor 2 (E): Status sebagai pegawai pemerintah tidak otomatis memberi hak melihat seluruh data. Skor 1 (A): Menolak seluruh data termasuk informasi terbuka terlalu membatasi kerja sama.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8550,7 +8550,7 @@
             },
             {
               "key": "E",
-              "text": "Menyampaikan ide kerja sama tersebut kepada atasan secara lisan"
+              "text": "Menyampaikan usulan tertulis kepada atasan dengan manfaat dan calon peran puskesmas, tetapi belum menghubungi pihak puskesmas."
             }
           ],
           "answer": "A",
@@ -8561,7 +8561,7 @@
             "D": 1,
             "E": 4
           },
-          "explanation": "Skor 5 (A): Menyusun usulan dan berkoordinasi langsung dengan puskesmas mengubah peluang kolaborasi menjadi langkah kerja yang dapat dibahas bersama. Skor 4 (E): Menyampaikan ide kepada atasan membuka dukungan organisasi, tetapi belum menjajaki kebutuhan, kesiapan, atau bentuk kerja sama dengan puskesmas. Skor 3 (C): Menunggu pihak lain memulai menjaga hubungan tetap terbuka, tetapi membiarkan peluang kolaborasi tertunda tanpa inisiatif. Skor 2 (B): Menjalankan program seperti biasa menjaga kontinuitas, tetapi mengabaikan kesempatan meningkatkan efektivitas melalui kerja sama. Skor 1 (D): Menganggap kerja sama pasti memperlambat tanpa memeriksa proses atau manfaat menutup pilihan perbaikan sejak awal.",
+          "explanation": "Skor 5 (A): Menyusun usulan dan berkoordinasi langsung dengan puskesmas mengubah peluang menjadi rencana kolaborasi. Skor 4 (E): Usulan tertulis dengan manfaat dan calon peran memberi dasar keputusan atasan, tetapi belum menjajaki kebutuhan dan kesiapan mitra. Skor 3 (C): Menunggu pihak puskesmas memulai membuat peluang kerja sama tertunda. Skor 2 (B): Menjalankan program seperti biasa mengabaikan potensi peningkatan efektivitas. Skor 1 (D): Menganggap kerja sama pasti memperlambat tanpa menilai manfaat menutup peluang perbaikan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8584,7 +8584,7 @@
             },
             {
               "key": "B",
-              "text": "Menerima keterlibatan mereka dan memberikan tugas tertentu"
+              "text": "Menerima keterlibatan dan menawarkan tugas awal sesuai kebutuhan, tetapi belum menyepakati peran bersama organisasi."
             },
             {
               "key": "C",
