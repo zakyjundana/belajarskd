@@ -73,3 +73,15 @@ The separate user-uploaded files previously associated with the larger question-
 - If a question is substantially copied or adapted from a source with unclear permissions, exclude it from the reusable release or obtain permission.
 - Keep attribution to the original news publisher when a factual excerpt is used, and verify whether the excerpt itself may be reproduced.
 - The current audit does not yet compare all 1,100 questions against the source PDFs or establish rights for the larger `bank.json` dataset.
+
+
+## Direct sample inspection — source PDFs vs. Batch 01
+
+A direct read of the source PDFs confirms the following:
+
+- `soal TWK CPNS.pdf` contains full TWK items with five answer choices, keyed answers, and lengthy explanations. Its opening sample concerns respectful treatment of the national flag and cites UU No. 24 Tahun 2009. The same PDF includes other explanatory material and third-party article excerpts.
+- `soal TKP CPNS PDF.pdf` contains full situational TKP items, five choices, keyed answers, and option-by-option scoring rationales. Its opening sample concerns a public official receiving farmers who have just come from the field.
+- The inspected opening samples are not verbatim matches for the first Batch 01 TWK and TKP items reviewed. Batch 01's opening TWK sample concerns cross-district river pollution; its TKP sample set includes other workplace scenarios. This is limited to the samples inspected and does not establish that all 30 Batch 01 items are independent.
+- The Library search did not locate the exact `bank.json`, `convert_bank.py`, or ZIP source artifacts by filename in this pass. Prior workflow notes mention those artifacts, but the actual larger dataset and source history were not available for direct comparison here.
+
+**Audit consequence:** keep Batch 01, Batch 02, legacy questions, and the larger 1,100-question dataset at `pending` for reusable-content clearance. The source PDFs are confirmed to contain substantial question-and-answer expression, so they cannot be treated as harmless syllabus-only references. A full item-level comparison and rights review remain necessary. No finding in this section grants permission or establishes legal clearance.
