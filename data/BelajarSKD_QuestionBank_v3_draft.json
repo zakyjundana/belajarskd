@@ -36196,43 +36196,43 @@
           "number": 16,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Warga di wilayah kerja Anda bersitegang karena berbeda pilihan politik menjelang pemilu. Sebagai ASN, Anda ...",
+          "question": "Warga di wilayah kerja Anda berselisih karena berbeda pilihan politik menjelang pemilu. Sebagai ASN, apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menyarankan warga untuk tidak membahas politik di lingkungan"
+              "text": "Menjaga netralitas, menghentikan penggunaan fasilitas jabatan untuk dukungan politik, dan mengajak warga berdialog tertib"
             },
             {
               "key": "B",
-              "text": "Ikut berkampanye untuk calon yang menurut Anda paling layak"
+              "text": "Mengingatkan warga agar tidak menggunakan forum layanan pemerintah untuk kampanye"
             },
             {
               "key": "C",
-              "text": "Menyampaikan dukungan pada salah satu calon agar perdebatan selesai"
+              "text": "Tidak ikut berdebat dan tetap menjalankan tugas secara profesional"
             },
             {
               "key": "D",
-              "text": "Tidak ikut terlibat sama sekali dalam perdebatan tersebut"
+              "text": "Menyatakan dukungan kepada calon yang dianggap dapat mengakhiri perselisihan"
             },
             {
               "key": "E",
-              "text": "Bersikap netral dan mengajak warga menjaga kerukunan"
+              "text": "Menggunakan akun kedinasan untuk mengampanyekan calon pilihan"
             }
           ],
-          "answer": "E",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 1,
-            "C": 2,
-            "D": 4,
-            "E": 5
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Bersikap netral dan mengajak warga menjaga kerukunan. Skor 4: Tidak ikut terlibat sama sekali dalam perdebatan tersebut. Skor 3: Menyarankan warga untuk tidak membahas politik di lingkungan. Skor 2: Menyampaikan dukungan pada salah satu calon agar perdebatan selesai. Skor 1: Ikut berkampanye untuk calon yang menurut Anda paling layak.",
+          "explanation": "Skor 5 (A): Netralitas dijaga aktif dan batas penggunaan fasilitas jabatan ditegaskan tanpa memihak. Skor 4 (B): Mencegah politisasi forum kedinasan, tetapi belum meredakan ketegangan warga secara konstruktif. Skor 3 (C): Tidak berpihak dan tetap profesional, namun kesempatan mendorong suasana dialogis belum digunakan. Skor 2 (D): Memihak calon justru memperburuk konflik dan melanggar netralitas ASN. Skor 1 (E): Akun dan kewenangan kedinasan tidak boleh dipakai untuk kampanye politik.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-017",
@@ -36242,43 +36242,43 @@
           "number": 17,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pegawai perempuan selalu dikecualikan dari tugas lapangan tanpa melihat kompetensinya. Anda ...",
+          "question": "Pegawai perempuan di unit Anda selalu dikecualikan dari tugas lapangan tanpa mempertimbangkan kompetensi. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengusulkan pembagian tugas berdasarkan kompetensi"
+              "text": "Mengusulkan penugasan berdasarkan kompetensi, persyaratan keselamatan, dan kesempatan yang setara"
             },
             {
               "key": "B",
-              "text": "Mendukung pengecualian karena tugas lapangan memang berat"
+              "text": "Membahas pola pengecualian dengan atasan serta meminta kriteria penugasan yang objektif"
             },
             {
               "key": "C",
-              "text": "Membantu rekan perempuan apabila mereka meminta bantuan"
+              "text": "Membantu rekan perempuan hanya ketika mereka meminta bantuan"
             },
             {
               "key": "D",
-              "text": "Menganggap hal itu sudah menjadi kebiasaan di kantor"
+              "text": "Menerima praktik tersebut karena sudah menjadi kebiasaan unit"
             },
             {
               "key": "E",
-              "text": "Menyampaikan kondisi tersebut kepada atasan secara lisan"
+              "text": "Mendukung pengecualian semua pegawai perempuan dengan alasan tugas lapangan berat"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 1,
+            "B": 4,
             "C": 3,
             "D": 2,
-            "E": 4
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengusulkan pembagian tugas berdasarkan kompetensi. Skor 4: Menyampaikan kondisi tersebut kepada atasan secara lisan. Skor 3: Membantu rekan perempuan apabila mereka meminta bantuan. Skor 2: Menganggap hal itu sudah menjadi kebiasaan di kantor. Skor 1: Mendukung pengecualian karena tugas lapangan memang berat.",
+          "explanation": "Skor 5 (A): Kriteria objektif menghapus bias sekaligus tetap mempertimbangkan kebutuhan dan keselamatan tugas. Skor 4 (B): Eskalasi tepat dan meminta dasar keputusan, tetapi belum menawarkan mekanisme penugasan yang terukur. Skor 3 (C): Bantuan individual tidak memperbaiki praktik sistemik yang membatasi kesempatan. Skor 2 (D): Kebiasaan bukan pembenaran bagi perlakuan diskriminatif. Skor 1 (E): Pengecualian berdasarkan gender mengabaikan kompetensi dan memperkuat diskriminasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-018",
@@ -36288,43 +36288,43 @@
           "number": 18,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Panitia acara kantor hanya melibatkan pegawai dari suku tertentu. Anda ...",
+          "question": "Panitia acara kantor hanya merekrut pegawai dari suku tertentu. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Membuat acara tandingan bersama rekan-rekan lain"
+              "text": "Meminta panitia membuka kesempatan berdasarkan minat dan kompetensi dengan kriteria yang transparan"
             },
             {
               "key": "B",
-              "text": "Diam saja karena kepanitiaan bukan urusan Anda"
+              "text": "Menyampaikan keberatan kepada ketua panitia dan menawarkan mekanisme pendaftaran terbuka"
             },
             {
               "key": "C",
-              "text": "Menganggapnya wajar karena mereka lebih kompak"
+              "text": "Menawarkan diri membantu tanpa membahas eksklusivitas rekrutmen"
             },
             {
               "key": "D",
-              "text": "Menawarkan diri untuk ikut membantu panitia"
+              "text": "Membiarkan karena kepanitiaan dianggap bukan urusan Anda"
             },
             {
               "key": "E",
-              "text": "Mengusulkan kepanitiaan terbuka bagi semua"
+              "text": "Membuat acara tandingan untuk kelompok suku lain"
             }
           ],
-          "answer": "E",
+          "answer": "A",
           "scoring": {
-            "A": 1,
-            "B": 3,
-            "C": 2,
-            "D": 4,
-            "E": 5
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengusulkan kepanitiaan terbuka bagi semua. Skor 4: Menawarkan diri untuk ikut membantu panitia. Skor 3: Diam saja karena kepanitiaan bukan urusan Anda. Skor 2: Menganggapnya wajar karena mereka lebih kompak. Skor 1: Membuat acara tandingan bersama rekan-rekan lain.",
+          "explanation": "Skor 5 (A): Membuka akses dan menetapkan kriteria transparan menyelesaikan akar eksklusi. Skor 4 (B): Keberatan dan solusi disampaikan, tetapi perlu dipastikan perubahan benar-benar diterapkan. Skor 3 (C): Partisipasi pribadi tidak mengatasi diskriminasi terhadap pegawai lain. Skor 2 (D): Pembiaran membuat praktik eksklusif berlanjut. Skor 1 (E): Acara tandingan memperkuat segregasi dan konflik antarkelompok.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-019",
@@ -36334,43 +36334,43 @@
           "number": 19,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anak tetangga sering dirundung karena warna kulitnya. Anda ...",
+          "question": "Anak tetangga dirundung berulang karena warna kulitnya. Anda menyaksikan kejadian tersebut. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menghibur anak tersebut setiap kali bertemu"
+              "text": "Menghentikan situasi dengan aman, mendukung anak, dan melibatkan orang tua atau sekolah untuk penanganan berkelanjutan"
             },
             {
               "key": "B",
-              "text": "Menasihati anak-anak yang merundungnya"
+              "text": "Menegur anak yang merundung dan menjelaskan bahwa ejekan berbasis warna kulit tidak dapat diterima"
             },
             {
               "key": "C",
-              "text": "Melapor ke orang tua dan sekolah agar dihentikan"
+              "text": "Menghibur korban setelah kejadian tanpa memberi tahu orang dewasa yang bertanggung jawab"
             },
             {
               "key": "D",
-              "text": "Ikut menertawakan ejekan anak-anak tersebut"
+              "text": "Membiarkan karena dianggap konflik biasa ant anak-anak"
             },
             {
               "key": "E",
-              "text": "Membiarkannya karena itu hanya urusan anak-anak"
+              "text": "Ikut menertawakan korban agar diterima kelompok"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 3,
+            "A": 5,
             "B": 4,
-            "C": 5,
-            "D": 1,
-            "E": 2
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melapor ke orang tua dan sekolah agar dihentikan. Skor 4: Menasihati anak-anak yang merundungnya. Skor 3: Menghibur anak tersebut setiap kali bertemu. Skor 2: Membiarkannya karena itu hanya urusan anak-anak. Skor 1: Ikut menertawakan ejekan anak-anak tersebut.",
+          "explanation": "Skor 5 (A): Perlindungan segera dan pelibatan orang dewasa tepercaya menangani keselamatan serta pola perundungan berulang. Skor 4 (B): Teguran langsung memberi batas, tetapi belum memastikan korban terlindungi dan kejadian tidak berulang. Skor 3 (C): Dukungan emosional penting, namun tanpa intervensi pola perundungan dapat berlanjut. Skor 2 (D): Menganggap wajar membuat korban tidak terlindungi. Skor 1 (E): Ikut mengejek memperparah kekerasan dan diskriminasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-020",
@@ -36380,43 +36380,43 @@
           "number": 20,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rekan Anda sering menunda pekerjaan karena urusan adat keluarga besarnya. Anda ...",
+          "question": "Rekan sering terlambat menyelesaikan pekerjaan dan menyebut urusan adat keluarga sebagai alasannya. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Memaklumi saja tanpa membicarakannya"
+              "text": "Membahas dampak pekerjaan dan mencari penyesuaian jadwal yang wajar tanpa merendahkan adatnya"
             },
             {
               "key": "B",
-              "text": "Mengeluhkan sikapnya kepada rekan lain"
+              "text": "Mendengarkan kendalanya lalu menyepakati pembagian kerja dan tenggat yang realistis"
             },
             {
               "key": "C",
-              "text": "Mengejek adat keluarganya di depan rekan"
+              "text": "Membantu sebagian tugasnya sementara tanpa membicarakan pola keterlambatan"
             },
             {
               "key": "D",
-              "text": "Membantu menyelesaikan sebagian pekerjaannya"
+              "text": "Mengeluhkan kebiasaannya kepada rekan lain"
             },
             {
               "key": "E",
-              "text": "Membicarakan jadwal kerja yang dapat disesuaikan"
+              "text": "Mengejek adat keluarganya di depan tim"
             }
           ],
-          "answer": "E",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 2,
-            "C": 1,
-            "D": 4,
-            "E": 5
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Membicarakan jadwal kerja yang dapat disesuaikan. Skor 4: Membantu menyelesaikan sebagian pekerjaannya. Skor 3: Memaklumi saja tanpa membicarakannya. Skor 2: Mengeluhkan sikapnya kepada rekan lain. Skor 1: Mengejek adat keluarganya di depan rekan.",
+          "explanation": "Skor 5 (A): Masalah kinerja ditangani langsung dan adil, sementara penghormatan budaya tetap dijaga. Skor 4 (B): Empati dan kesepakatan kerja baik, tetapi akuntabilitas atas pekerjaan tertunda perlu diperjelas. Skor 3 (C): Bantuan sementara tidak menyelesaikan penyebab dan dapat memindahkan beban secara tidak adil. Skor 2 (D): Gosip memperburuk relasi tanpa memperbaiki kinerja. Skor 1 (E): Ejekan terhadap adat bersifat diskriminatif dan merusak lingkungan kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-021",
@@ -36426,43 +36426,43 @@
           "number": 21,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Dalam rapat RT, warga menolak rumah singgah bagi penyintas penyakit menular yang sudah dinyatakan sembuh. Anda ...",
+          "question": "Dalam rapat RT, warga menolak rumah singgah bagi penyintas penyakit menular yang telah dinyatakan sembuh. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengikuti suara mayoritas warga dalam rapat"
+              "text": "Mengajak tenaga kesehatan menjelaskan dasar medis, risiko aktual, dan langkah pencegahan secara terbuka"
             },
             {
               "key": "B",
-              "text": "Menghadirkan tenaga kesehatan untuk menjelaskan fakta"
+              "text": "Menyampaikan informasi kesehatan yang telah diverifikasi dan mengarahkan pertanyaan teknis kepada tenaga kesehatan"
             },
             {
               "key": "C",
-              "text": "Menjelaskan informasi kesehatan sejauh yang Anda ketahui"
+              "text": "Mengusulkan penundaan keputusan singkat untuk memperoleh penjelasan tenaga kesehatan"
             },
             {
               "key": "D",
-              "text": "Diam saja agar tidak berselisih dengan warga"
+              "text": "Diam agar tidak berselisih dengan warga"
             },
             {
               "key": "E",
-              "text": "Ikut menolak rumah singgah demi rasa aman warga"
+              "text": "Mendukung penolakan tanpa memeriksa fakta medis"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 5,
-            "C": 4,
+            "A": 5,
+            "B": 4,
+            "C": 3,
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menghadirkan tenaga kesehatan untuk menjelaskan fakta. Skor 4: Menjelaskan informasi kesehatan sejauh yang Anda ketahui. Skor 3: Mengikuti suara mayoritas warga dalam rapat. Skor 2: Diam saja agar tidak berselisih dengan warga. Skor 1: Ikut menolak rumah singgah demi rasa aman warga.",
+          "explanation": "Skor 5 (A): Informasi dari tenaga kompeten mengurangi stigma dan memungkinkan keputusan berbasis bukti. Skor 4 (B): Informasi terverifikasi membantu, tetapi forum penjelasan langsung lebih efektif menjawab kekhawatiran warga. Skor 3 (C): Penundaan terarah dapat berguna, namun belum menjamin warga memperoleh informasi yang dibutuhkan. Skor 2 (D): Diam membiarkan stigma dan informasi keliru mendominasi keputusan. Skor 1 (E): Penolakan tanpa dasar medis memperkuat diskriminasi terhadap penyintas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-022",
@@ -36472,43 +36472,43 @@
           "number": 22,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Warga keturunan tertentu kerap ditanya berulang kali soal kewarganegaraannya saat mengurus dokumen. Anda ...",
+          "question": "Warga keturunan tertentu berulang kali ditanya asal-usul keluarganya saat mengurus dokumen meskipun dokumen sah telah lengkap. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Melayani sesuai dokumen sah tanpa diskriminasi"
+              "text": "Memeriksa persyaratan yang sama bagi semua pemohon dan menghentikan pertanyaan asal-usul yang tidak relevan"
             },
             {
               "key": "B",
-              "text": "Memeriksa dokumennya dengan lebih teliti"
+              "text": "Melayani berdasarkan dokumen dan kriteria resmi tanpa membedakan latar belakang warga"
             },
             {
               "key": "C",
-              "text": "Bertanya tentang asal-usul keluarganya"
+              "text": "Memeriksa dokumen lebih lama hanya karena latar belakang keturunannya dianggap perlu dicermati"
             },
             {
               "key": "D",
-              "text": "Mempersulit pelayanannya"
+              "text": "Menanyakan asal-usul keluarga untuk memastikan apakah warga benar-benar penduduk setempat"
             },
             {
               "key": "E",
-              "text": "Melayaninya seperti warga lain"
+              "text": "Mempersulit proses agar warga tersebut tidak kembali mengurus dokumen"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 3,
+            "B": 4,
             "C": 2,
-            "D": 1,
-            "E": 4
+            "D": 3,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melayani sesuai dokumen sah tanpa diskriminasi. Skor 4: Melayaninya seperti warga lain. Skor 3: Memeriksa dokumennya dengan lebih teliti. Skor 2: Bertanya tentang asal-usul keluarganya. Skor 1: Mempersulit pelayanannya.",
+          "explanation": "Skor 5 (A): Menghentikan praktik tidak relevan dan memastikan standar pemeriksaan seragam mengatasi sumber diskriminasi. Skor 4 (B): Perlakuan setara benar, meski belum menindaklanjuti pola pertanyaan diskriminatif yang terjadi berulang. Skor 2 (C): Pemeriksaan tambahan tanpa dasar objektif menimbulkan perlakuan tidak setara. Skor 3 (D): Asal-usul keluarga bukan syarat bila tidak relevan dengan ketentuan dokumen. Skor 1 (E): Sengaja mempersulit layanan merupakan diskriminasi dan penyalahgunaan kewenangan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-023",
