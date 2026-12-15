@@ -39729,14 +39729,14 @@
             },
             {
               "key": "D",
-              "text": "■"
+              "text": "◆"
             },
             {
               "key": "E",
-              "text": "◆"
+              "text": "■"
             }
           ],
-          "answer": "E",
+          "answer": "D",
           "explanation": "Setiap kolom mempertahankan simbol yang sama dari baris pertama hingga baris ketiga. Kolom pertama selalu ◆, sehingga sel kosong adalah ◆.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
