@@ -1,0 +1,44 @@
+# TWK First-Pass Triage Log — 15 December 2026
+
+**Scope:** canonical TWK Set 01–02 (60 items).  
+**Pass type:** editorial triage of stems, answer keys, explanations, and selected time-sensitive legal references.  
+**Not equivalent to:** full option-by-option SME review, independent legal opinion, or final answer-key approval.
+
+## Findings and corrections
+
+1. **Gratification reporting deadlines** — clarified `SKD26-SET01-TWK-013`, `SKD26-SET06-TWK-020`, and `SKD26-SET09-TWK-024`. The source now distinguishes:
+   - recipient reports through UPG within 10 working days under PerKPK 2/2019 Article 3(1)(a);
+   - recipient reports directly to KPK within 30 working days under Article 3(1)(b) and UU Tipikor Article 12C(2);
+   - UPG forwards the report within 10 working days under Article 3(2).
+   PerKPK 1/2026 did not amend Article 3. A regression test protects the source/runtime wording.
+
+2. **Anti-violence framing** — revised `SKD26-SET02-TWK-030`. The previous stem could capture peaceful discussion or criticism about Pancasila and religion. The new stem explicitly describes an invitation to attack a group of residents. The key remains B; options and A–E explanations were rewritten. The rationale now explicitly says peaceful criticism or theological discussion is not automatically a threat.
+
+3. **Rupiah usage reference** — `SKD26-SET02-TWK-017` cites UU 7/2011 and PBI 17/3/PBI/2015. JDIH BPK lists the PBI as in force; the question's exception for international trade is consistent with the scenario's explicitly domestic transaction.
+
+4. **SAKIP reference** — `SKD26-SET01-TWK-014` cites Perpres 29/2014. JDIH BPK lists the Perpres as in force and describes the SAKIP cycle, including planning, performance measurement, data management, reporting, review, and evaluation.
+
+5. **Public-service and constitutional references** — selected Set 01 items were cross-checked against UU 25/2009 and UUD 1945. No further key change was made in this triage pass.
+
+## Review outcome
+
+- 60/300 TWK items received first-pass triage.
+- No answer-key changes were made in this pass.
+- The four corrections above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
+- All items remain `perlu_tinjauan_SME`; this is not a sign-off.
+
+## Official / primary references checked
+
+- [UU 25/2009 — Pelayanan Publik (BPK PDF)](https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf)
+- [Perpres 29/2014 — SAKIP (JDIH BPK)](https://peraturan.bpk.go.id/Details/41515/perpres-no-29-tahun-2014)
+- [PBI 17/3/PBI/2015 — Kewajiban Penggunaan Rupiah (JDIH BPK)](https://peraturan.bpk.go.id/Details/135519/peraturan-bi-no-173pbi2015-tahun-2015)
+- [PerKPK 2/2019 — Pelaporan Gratifikasi (Peraturan.go.id)](https://peraturan.go.id/id/peraturan-kpk-no-2-tahun-2019)
+- [PerKPK 1/2026 — Perubahan Pelaporan Gratifikasi (JDIH KPK)](https://jdih.kpk.go.id/produk-hukum/80125)
+- [Surat Edaran KPK 2/2026 — Pengendalian Gratifikasi Hari Raya (KPK PDF)](https://cms.kpk.go.id/storage/9387/Surat-Edaran-KPK-No.-2-Tahun-2026-Pencegahan-Korupsi-dan-Pengendalian-Gratifikasi-terkait-Hari-Raya.pdf)
+
+## Remaining work
+
+- Continue first-pass TWK triage for Set 03–10 (240 items).
+- Independently verify all legal/constitutional claims against current primary sources.
+- Complete full option-by-option human review of all 300 TWK and 350 TIU items.
+- Obtain independent SME review before changing any disputed TKP score.
