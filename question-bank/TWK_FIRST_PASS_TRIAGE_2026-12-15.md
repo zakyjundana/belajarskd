@@ -129,3 +129,12 @@
 - Revisi substantif/editorial: `...-010` menghilangkan ambiguitas penggunaan 'jam' dengan membedakan kapitalisasi WIB secara tegas; `...-014` menyebut penerima penyerahan kedaulatan secara historis tepat sebagai RIS; `...-017` memperjelas bahwa transaksi adalah domestik dan bukan perdagangan internasional; `...-019` membedakan tenggat 30 hari kerja untuk pelaporan langsung kepada KPK menurut Pasal 12C ayat (2) dari tenggat pelaporan melalui UPG; `...-024` mengganti saran teguran pribadi sebagai langkah pertama dengan verifikasi terbatas dan pelaporan melalui kanal pengawasan internal; `...-027` diganti karena menduplikasi skenario hoaks bencana pada Set 01; `...-029` memperjelas bahwa yang ditangani adalah ajakan konkret merusak bendera, bukan kritik damai.
 - Rujukan primer yang diperiksa untuk klaim hukum: UU 7/2011 Pasal 21 (JDIH Komdigi); PBI 17/3/PBI/2015 Pasal 2 dan 4 (Bank Indonesia/peraturan.go.id); PerKPK 1/2026 dan UU Tipikor Pasal 12C (KPK); UU 7/2006 tentang ratifikasi UNCAC (JDIH BPK); serta UU 27/2022 Pasal 46 untuk kewajiban notifikasi insiden data pribadi pada butir Set 01.
 - Pemeriksaan substantif Set 02: 30/30. Revisi butir: 7. Penggantian butir duplikat: 1. Status SME: seluruh butir tetap `perlu_tinjauan_SME`; pemeriksaan internal ini bukan pengganti reviewer independen.
+
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 03 (30/300) — 15 Desember 2026
+
+- Pemeriksaan editorial internal terhadap 30 butir Set 03: kesesuaian materi dan stem, ketepatan kunci, kualitas distraktor, akurasi pembahasan, serta konsistensi alasan per opsi.
+- Revisi dilakukan pada `SKD26-SET03-TWK-016`: istilah "produk lokal" diperjelas menjadi "Produk Dalam Negeri (PDN)" agar tidak tertukar dengan produk lokal daerah yang belum tentu memenuhi definisi/kriteria PDN; pembahasan diperbarui dengan rujukan Perpres 46/2025, Pasal 19 dan 66, serta catatan mutu, kewajaran harga, TKDN/BMP sesuai jenis produk.
+- Pemeriksaan kunci: 30/30, tidak ada perubahan indeks kunci. Tidak ada butir yang ditandai sebagai otomatis lolos SME.
+- Status SME seluruh butir tetap `perlu_tinjauan_SME`. Rujukan konstitusi, EYD V/KBBI, sejarah, dan regulasi pengadaan tetap memerlukan konfirmasi reviewer ahli terhadap sumber primer.
