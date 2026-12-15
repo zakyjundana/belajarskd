@@ -90,7 +90,7 @@ class ConvertBankTests(unittest.TestCase):
             result = self.run_converter(src, dst)
             self.assertNotEqual(result.returncode, 0)
             self.assertFalse(dst.exists())
-            self.assertIn("answer harus salah satu dari A-E", result.stderr)
+            self.assertIn("answer harus persis salah satu dari A-E", result.stderr)
 
     def test_generator_only_tiu_rejects_multicharacter_answer(self):
         source = json.loads(SOURCE.read_text(encoding="utf-8"))
