@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -74,13 +75,13 @@ def classify_tkp(topic: str) -> str:
     t = topic.casefold()
     groups = [
         ("rad", ("radikal",)),
-        ("tik", ("teknologi", "informasi", "ai", "data", "digital")),
+        ("tik", ("teknologi", "informasi", "data", "digital")),
         ("sos", ("sosial", "empati", "inklusif", "perspektif", "keadilan")),
         ("jej", ("jejaring", "kerja sama", "lintas unit", "komunikasi", "negosiasi", "konflik")),
         ("pel", ("pelayanan", "antrean", "pengaduan", "masyarakat", "pengguna", "darurat")),
     ]
     for key, words in groups:
-        if any(word in t for word in words):
+        if any(word in t for word in words) or (key == "tik" and re.search(r"\\bai\\b", t)):
             return key
     return "pro"
 
