@@ -30216,7 +30216,7 @@
      "number": 30,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Data produksi tiga hari: Senin 125 unit, Selasa 150 unit, Rabu 145 unit. Target produksi harian adalah 140 unit. Berapa total kelebihan produksi dibanding target selama tiga hari?",
+     "question": "Target produksi harian adalah 140 unit. Produksi aktual selama tiga hari: Senin 125 unit, Selasa 150 unit, dan Rabu 145 unit. Berapa total kelebihan produksi yang tercatat pada hari-hari ketika target terlampaui?",
      "options": [
       {
        "key": "A",
@@ -30240,7 +30240,7 @@
       }
      ],
      "answer": "D",
-     "explanation": "Selisih harian: Senin −15, Selasa +10, Rabu +5. Kelebihan pada hari yang melampaui target = 10 + 5 = 15 unit.",
+     "explanation": "Target terlampaui pada Selasa sebanyak 150 − 140 = 10 unit dan pada Rabu sebanyak 145 − 140 = 5 unit. Total kelebihan pada kedua hari tersebut = 10 + 5 = 15 unit. Produksi Senin berada 15 unit di bawah target dan tidak dihitung sebagai kelebihan.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
