@@ -4,31 +4,34 @@ Tanggal: 15 Desember 2026
 Branch: `qa/tkp-set08-deep-audit-20261215`  
 Cakupan: `SKD26-SET08-TKP-001`–`SKD26-SET08-TKP-045` (45 butir)
 
-## Pekerjaan yang sudah diterapkan
+## Revisi yang sudah diterapkan
 - Redesign konteks dan opsi pada 45/45 soal.
-- Menulis alasan spesifik untuk kelima opsi pada 45/45 soal (225 alasan skor).
-- Menyusun ulang gradasi skor 1–5 berdasarkan kelengkapan tindakan, kepatuhan, dampak layanan, kewenangan, dan akuntabilitas.
-- Menyinkronkan kunci jawaban dengan peta skor.
-- Menyeimbangkan posisi kunci A–E: A=9, B=9, C=9, D=9, E=9.
-- Menyalin revisi ke `data/bank.json`, yaitu sumber yang dimuat aplikasi melalui `/data/bank.json`.
+- Alasan spesifik kelima skor pada 45/45 soal (225 alasan).
+- Sinkronisasi kunci dan peta skor; distribusi kunci A–E masing-masing 9.
+- Revisi opsi benar agar tidak menjadi opsi terpanjang atau seri terpanjang pada pemeriksaan otomatis.
+- Revisi tambahan pada skenario layanan, relawan, dan anti-radikalisme untuk mengurangi ambiguitas; khususnya membedakan keyakinan/perbedaan pendapat dari ajakan kekerasan yang eksplisit.
+- Sinkronisasi ke `data/bank.json`, yang dimuat aplikasi melalui `/data/bank.json`.
 
-## Pemeriksaan struktural
+## Reinspection otomatis terkini
 - Soal: 45/45.
 - Opsi: 225/225.
-- Peta skor unik 1,2,3,4,5: 45/45.
+- Peta skor berisi tepat 1,2,3,4,5: 45/45.
 - Kunci bernilai 5: 45/45.
-- Kesalahan sinkronisasi otomatis: 0.
-- Distribusi kunci: seimbang 9 per huruf.
+- Kesalahan sinkronisasi skor: 0.
+- Kunci terpanjang atau seri terpanjang: 0 soal.
+- Opsi duplikat: 0 soal.
+- Pembahasan yang kehilangan salah satu alasan skor 1–5: 0 soal.
+- Rentang panjang opsi di atas 35 karakter: 26 soal.
 
-## Temuan reinspection yang masih terbuka
-**Bias panjang opsi belum lolos.** Pada pemeriksaan otomatis awal setelah redesign, 40/45 kunci masih menjadi opsi terpanjang atau seri terpanjang. Ini harus diperbaiki dengan penyuntingan panjang opsi secara substantif, bukan menambahkan kata pengisi. Karena itu Set 08 belum boleh dinyatakan lolos final reinspection.
+## Temuan yang masih terbuka
+Walaupun kunci tidak lagi menjadi opsi terpanjang, pemeriksaan panjang belum final. Pada 26 soal, rentang antara opsi terpanjang dan terpendek masih lebih dari 35 karakter. Ini berisiko menciptakan petunjuk panjang opsi, termasuk kemungkinan kunci menjadi terlalu pendek. Perlu penyuntingan distraktor secara substantif dan pemeriksaan manual, bukan menambah kata pengisi.
 
 ## Batas validasi
-- Seluruh butir tetap berstatus `perlu_tinjauan_SME`.
+- Semua soal tetap berstatus `perlu_tinjauan_SME`.
 - Kesulitan tetap `Belum dikalibrasi`.
-- Skor 1–5 adalah rubrik editorial latihan, bukan kunci resmi BKN.
-- Belum ada klaim validasi ahli eksternal atau kalibrasi psikometrik.
+- Skor 1–5 merupakan rubrik editorial latihan, bukan kunci resmi BKN.
+- Belum ada klaim review ahli eksternal atau kalibrasi psikometrik.
 
 ## Keputusan
-Status: **REVISED — REINSPECTION PENDING**.  
-Pekerjaan berikutnya: pass khusus panjang opsi dan kualitas distraktor, kemudian reinspection seluruh 45 soal.
+Status: **REVISED — LENGTH-BALANCE AND FULL REINSPECTION PENDING**.  
+Jangan merge sebelum penyuntingan rentang panjang opsi, pemeriksaan substantif manual 45 soal, dan reinspection final selesai.
