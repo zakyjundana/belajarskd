@@ -194,7 +194,7 @@ test("TWK Set 07 protects lawful worship rights and distinguishes general discou
   const worship = get("SKD26-SET07-TWK-017");
   assert.equal(worship.answer, "B");
   assert.match(worship.options.find((option) => option.key === "B").text, /menghormati izin yang sah/);
-  assert.match(worship.explanation, /persetujuan mayoritas tidak menjadi veto/);
+  assert.match(worship.explanation, /penolakan mayoritas tidak menjadi veto/);
   assert.equal(compactGet("SKD26-SET07-TWK-017").o[1], escapeHtml(worship.options.find((option) => option.key === "B").text));
 
   const discount = get("SKD26-SET07-TWK-024");
