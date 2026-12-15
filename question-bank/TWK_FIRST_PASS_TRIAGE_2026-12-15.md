@@ -22,7 +22,7 @@
 
 ## Review outcome
 
-- 90/300 TWK items (Set 01–03) received first-pass triage.
+- 150/300 TWK items (Set 01–05) received first-pass triage.
 - No answer-key changes were made in this pass.
 - The substantive changes above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
 - All items remain `perlu_tinjauan_SME`; this is not a sign-off.
@@ -51,3 +51,12 @@
 - Reviewed the gratification-reporting effect under UU Tipikor Article 12C, the conflict-of-interest definition under UU 30/2014 Article 1(14), the handling of unused state-funded meeting consumption, fictitious activity reporting, and the data-exfiltration scenario.
 - No answer-key changes or new source corrections were needed in this set. All 30 items remain `perlu_tinjauan_SME`; this is still a triage pass, not full A–E SME review.
 - First-pass triage coverage is now **90/300 TWK**. Set 04–10 (210 items) remain to be screened.
+
+
+## Set 04–05 triage — 15 December 2026
+
+- Screened Set 04 and Set 05 (60 items) for stem clarity, key/explanation alignment, and high-risk legal or historical claims.
+- Set 04: no key changes or new source corrections were needed in this triage pass.
+- Set 05: clarified the full names of the Tiga Serangkai in `SKD26-SET05-TWK-013` and completed the constitutional description of Polri's duties in `SKD26-SET05-TWK-025`. Keys remain unchanged.
+- Verified the historical status note in `SKD26-SET05-TWK-020`: Perpres 87/2016 established Satgas Saber Pungli, but Perpres 49/2025 revoked it effective 6 May 2025. The question remains a historical-fact item and must not imply that the 2016 Perpres is still in force.
+- First-pass triage coverage is now **150/300 TWK**. Set 06–10 (150 items) remain to be screened. All items remain `perlu_tinjauan_SME`.
