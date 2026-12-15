@@ -360,3 +360,15 @@ Cakupan rationale kanonis dan runtime mencapai **355/450**; 95 item masih belum 
 ## Pembaruan TKP — penutupan Set 08
 
 Kelengkapan alasan skor A–E kini **360/450**; 90/450 masih terbuka. Set 08 lengkap secara field, tetapi seluruh alasan tetap perlu validasi manusia/SME. Empat item anti-radikalisme terakhir di Set 08 kini membedakan advokasi damai, keyakinan, dan kritik dari ajakan kekerasan/diskriminasi yang eksplisit.
+
+
+## Pembaruan status TKP — 15 Desember 2026
+
+Pemeriksaan ulang sumber kanonis pada head PR #37 menemukan status yang lebih baru daripada angka pada bagian historis di atas:
+
+- **360/450** TKP sudah memiliki lima alasan A–E yang ditulis spesifik untuk perilaku dan konteks item.
+- **90/450** masih memakai kerangka pembahasan generik yang sama, seluruhnya berada pada Set 09 dan Set 10 (45 item per set). Walaupun teksnya mencantumkan skor 1–5 dan opsi yang bersangkutan, hal tersebut belum memenuhi standar alasan perilaku yang spesifik.
+- Tidak ada skor yang diubah dalam pemeriksaan hitungan ini.
+- Semua 650 penjelasan objektif TWK/TIU tetap tersedia secara struktural, tetapi belum selesai ditinjau manusia secara substantif.
+
+Dengan demikian, angka **217/450** pada bagian historis di atas tidak lagi menggambarkan head PR saat ini. Release gate TKP tetap terbuka sampai 90 item tersebut mendapat alasan kontekstual, lalu diperiksa terhadap skor dan konteksnya. Review independen 450 item dan rekonsiliasi 59 konflik juga tetap menunggu reviewer eksternal.
