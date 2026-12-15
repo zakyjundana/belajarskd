@@ -58,3 +58,13 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Kecukupan data Set 04-025 menghasilkan dua kandidat (32 dan 37) setelah dua pernyataan digabung, sehingga jawaban "tidak cukup" benar. Silogisme tiga premis Set 04-026 dan argumen Set 04-027 juga konsisten.
 - Pola numerik masih didominasi rasio dan laju kerja dengan template serupa; perlu variasi bentuk representasi serta distraktor diagnostik pada pass redesign.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-06 — Set 05 item 006–035 (30/350)
+
+- Diperiksa: persentase, rasio, laju kerja mesin, silogisme, induksi, kecukupan data, silogisme tiga premis, penalaran analitis, penempatan, interpretasi data, dan figural.
+- Seluruh perhitungan numerik dan kunci yang diperiksa konsisten pada 30 butir; tidak ada perubahan indeks kunci.
+- Lima stem silogisme Set 05-019–023 disederhanakan untuk menghapus awalan "Dalam pemeriksaan logika untuk konteks..." dan memperjelas relasi antarhimpunan. Pembahasan Set 05-021/022 diselaraskan dengan redaksi baru.
+- Pemeriksaan khusus: kecukupan data lingkaran menghasilkan luas 154 cm² dari masing-masing pernyataan (kunci D); silogisme tiga premis relawan menghasilkan kewajiban pemeriksaan awal; penempatan enam petugas menghasilkan Q di loket 5; figural Set 05-032–035 konsisten secara tekstual.
+- Temuan variasi: Set 05 masih mengelompokkan 4 persentase, 5 rasio, 4 laju kerja, dan 5 silogisme berturut-turut dengan pola serupa. Akurasi hitungan benar, tetapi perlu redesign variasi dan distraktor agar tidak hanya mengganti angka/nama objek.
+- Status SME tetap `perlu_tinjauan_SME`.
