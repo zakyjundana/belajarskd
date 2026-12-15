@@ -46,6 +46,7 @@ test("Set 08 browser loader rejects missing or malformed explicit score maps and
   assert.ok(app.includes("scores.length!==5||scores.some((score,index)=>score!==index+1)"));
   assert.ok(app.includes("!notes||[...L].some(letter=>typeof notes[letter]!=='string'||!notes[letter].trim())"));
   assert.ok(app.includes("raw.id?.startsWith('SKD26-SET08-TKP-')"));
+  assert.ok(app.includes("!raw.score_rationales||[...L].some(letter=>typeof raw.score_rationales[letter]!=='string'||!raw.score_rationales[letter].trim())"));
 });
 
 test("option shuffling preserves each Set 08 option's score and rationale association", () => {
