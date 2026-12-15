@@ -44,6 +44,18 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid va
 .enter{animation:rise 220ms var(--ease) both}@keyframes rise{from{opacity:0;transform:translateY(8px)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+.nav-account{display:flex;align-items:center}
+.nav-account-trigger{display:flex;align-items:center;gap:7px;flex:none;border:0;background:transparent;color:var(--sec);padding:8px 12px;border-radius:8px;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+.nav-account-trigger:hover,.nav-account-trigger[aria-expanded="true"]{background:var(--raised);color:var(--ink)}
+.nav-account-trigger span{font-size:13px;transition:transform 150ms ease}
+.nav-account-trigger[aria-expanded="true"] span{transform:rotate(180deg)}
+.account-menu{position:fixed;z-index:1000;width:220px;padding:6px;background:var(--card);border:1px solid var(--line2);border-radius:12px;box-shadow:0 12px 36px rgba(20,30,45,.16)}
+.account-menu[hidden]{display:none}
+.account-menu a{display:block;padding:11px 12px;border-radius:8px;color:var(--ink);font-size:14px;text-decoration:none}
+.account-menu a:hover,.account-menu a:focus-visible{background:var(--raised);outline:none}
+@media(max-width:600px){.account-menu{width:min(240px,calc(100vw - 24px));padding:7px}.account-menu a{padding:13px 12px;min-height:44px;display:flex;align-items:center}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -93,7 +105,7 @@ main.wrap{padding-top:40px;padding-bottom:80px}
 </style>
 <header><div class="wrap">
  <a class="logo" href="#beranda"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
- <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="account.html">Akun</a></nav>
+ <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><div class="nav-account"><button id="accountMenuButton" class="nav-account-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="accountMenu">Akun <span aria-hidden="true">⌄</span></button></div></nav><div id="accountMenu" class="account-menu" role="menu" aria-labelledby="accountMenuButton" hidden><a role="menuitem" href="/account.html#dashboard">Dashboard</a><a role="menuitem" href="/account.html#riwayat">Riwayat Belajar</a></div>
 </div></header>
 
 <main class="wrap">
