@@ -2650,7 +2650,7 @@
             },
             {
               "key": "D",
-              "text": "Tolak manipulasi, laporkan angka sebenarnya, lalu analisis penyebab dan usulkan perbaikan."
+              "text": "Tolak manipulasi, sajikan angka sebenarnya, analisis penyebab, dan usulkan perbaikan."
             },
             {
               "key": "E",
@@ -2744,7 +2744,7 @@
             },
             {
               "key": "E",
-              "text": "Pelajari panduan, uji fitur di lingkungan aman, berbagi temuan, dan minta bantuan bila perlu."
+              "text": "Pelajari panduan, uji fitur di lingkungan aman, bagikan temuan, dan minta bantuan bila perlu."
             }
           ],
           "answer": "A",
@@ -3812,7 +3812,7 @@
             },
             {
               "key": "B",
-              "text": "Dialogi kelompok terdampak, petakan kebutuhan, dan sesuaikan rancangan berbasis bukti."
+              "text": "Berdialog dengan kelompok terdampak, petakan kebutuhan, dan sesuaikan rancangan berdasarkan bukti."
             },
             {
               "key": "C",
@@ -4225,7 +4225,7 @@
             },
             {
               "key": "D",
-              "text": "Atur serah terima, dokumentasikan proses kritis, dan pastikan penerus mampu praktik."
+              "text": "Atur serah terima, dokumentasikan proses kritis, dan pastikan penerus dapat mempraktikkan tugas."
             },
             {
               "key": "E",
@@ -4544,7 +4544,7 @@
             },
             {
               "key": "E",
-              "text": "Ingatkan aturan, tolak penyalahgunaan, dan laporkan melalui mekanisme yang tepat."
+              "text": "Ingatkan aturan, tolak ikut serta, dan laporkan indikasi penyalahgunaan melalui mekanisme yang tepat."
             }
           ],
           "answer": "E",
@@ -4581,7 +4581,7 @@
             },
             {
               "key": "C",
-              "text": "Jelaskan standar waktu, periksa jalur prioritas sah, dan beri pembaruan status."
+              "text": "Jelaskan standar waktu, periksa jalur prioritas yang sah, dan beri pembaruan status."
             },
             {
               "key": "D",
