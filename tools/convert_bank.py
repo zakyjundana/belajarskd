@@ -81,7 +81,7 @@ def classify_tkp(topic: str) -> str:
         ("pel", ("pelayanan", "antrean", "pengaduan", "masyarakat", "pengguna", "darurat")),
     ]
     for key, words in groups:
-        if any(word in t for word in words) or (key == "tik" and re.search(r"\\bai\\b", t)):
+        if any(word in t for word in words) or (key == "tik" and re.search(r"\bai\b", t)):
             return key
     return "pro"
 
