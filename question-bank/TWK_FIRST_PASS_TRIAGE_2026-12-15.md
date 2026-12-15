@@ -22,7 +22,7 @@
 
 ## Review outcome
 
-- 150/300 TWK items (Set 01–05) received first-pass triage.
+- 180/300 TWK items (Set 01–06) received first-pass triage.
 - No answer-key changes were made in this pass.
 - The substantive changes above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
 - All items remain `perlu_tinjauan_SME`; this is not a sign-off.
@@ -60,3 +60,14 @@
 - Set 05: clarified the full names of the Tiga Serangkai in `SKD26-SET05-TWK-013` and completed the constitutional description of Polri's duties in `SKD26-SET05-TWK-025`. Keys remain unchanged.
 - Verified the historical status note in `SKD26-SET05-TWK-020`: Perpres 87/2016 established Satgas Saber Pungli, but [Perpres 49/2025 (JDIH BPK)](https://peraturan.bpk.go.id/Details/320204/perpres-no-49-tahun-2025) revoked it effective 6 May 2025. The question remains a historical-fact item and must not imply that the 2016 Perpres is still in force.
 - First-pass triage coverage is now **150/300 TWK**. Set 06–10 (150 items) remain to be screened. All items remain `perlu_tinjauan_SME`.
+
+
+## Set 06 triage — 15 December 2026
+
+- Screened Set 06 (30 items) for stem clarity, key/explanation alignment, and high-risk legal or security claims.
+- `SKD26-SET06-TWK-016`: clarified that traditional batik motifs may be documented and recorded as Communal Intellectual Property (KIK); use of a traditional motif does not automatically prove copyright or trademark infringement.
+- `SKD26-SET06-TWK-022`: strengthened the explanation that queue changes for a superior's relative are unfair preferential treatment; maintain the published order and document/escalate pressure if it continues.
+- `SKD26-SET06-TWK-029`: narrowed the stem from vague armed religious framing to an explicit invitation to attack government officers. The rationale distinguishes concrete violence from belief or peaceful criticism and directs safe official reporting, not confrontation or vigilantism.
+- `SKD26-SET06-TWK-020` already includes the clarified UPG reporting timelines from PerKPK 2/2019 Article 3.
+- No answer-key changes were made. All items remain `perlu_tinjauan_SME`.
+- First-pass triage coverage is now **180/300 TWK**. Set 07–10 (120 items) remain.
