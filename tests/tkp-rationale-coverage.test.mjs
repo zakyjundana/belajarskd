@@ -10,7 +10,7 @@ const explicit = (q) => (String(q.explanation).match(/Skor\s+[1-5]\s*\([A-E]\)\s
 
 // Release gate, not a pass/fail on quality: a 1-5 score map is not a rationale.
 // Update EXPECTED_EXPLICIT only when new per-option rationales are actually written.
-const EXPECTED_EXPLICIT = 360;
+const EXPECTED_EXPLICIT = 450;
 
 test("canonical TKP rationale coverage is tracked honestly", () => {
   assert.equal(tkp.length, 450);
@@ -703,4 +703,25 @@ test("Set 08 final anti-radicalism questions target concrete violence, threats, 
   assert.match(sermon.question, /mengajak jamaah menyerang warga/i);
   assert.match(recruitment.question, /bukti pesan.*mengajak perekrutan anggota.*kekerasan/i);
   assert.match(speech.question, /melakukan kekerasan atau diskriminasi/i);
+});
+
+
+test("Set 09 final and all Set 10 TKP items have five item-specific rationales in source and runtime", () => {
+  const completed = tkp.filter((q) => (q.set === 9 && q.number >= 21) || q.set === 10);
+  assert.equal(completed.length, 70);
+  for (const question of completed) {
+    const matches = [...String(question.explanation).matchAll(/Skor\\s+([1-5])\\s*\\(([A-E])\\)\\s*:/g)];
+    assert.equal(matches.length, 5, question.id);
+    for (const match of matches) {
+      assert.equal(Number(question.scoring[match[2]]), Number(match[1]), question.id + " " + match[2]);
+      const start = match.index + match[0].length;
+      const next = matches[matches.indexOf(match) + 1];
+      const reason = String(question.explanation).slice(start, next ? next.index : undefined).trim();
+      assert.ok(reason.length >= 45, question.id + " " + match[2]);
+    }
+    assert.equal(question.review_status, "perlu_tinjauan_SME", question.id);
+    const runtime = compact.items.find((item) => item.id === question.id);
+    assert.equal(Object.keys(runtime?.score_rationales || {}).length, 5, question.id);
+    assert.ok(Object.values(runtime.score_rationales).every((value) => value.length >= 45), question.id);
+  }
 });
