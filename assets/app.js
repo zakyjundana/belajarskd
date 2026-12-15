@@ -932,3 +932,54 @@ addEventListener('hashchange',route);route();refreshDonationAccess();initSkdCoun
 // The home-page shortcuts use JavaScript event listeners rather than inline handlers.
 document.getElementById("homeTryoutBtn")?.addEventListener("click", () => { location.hash = "tryout"; });
 document.getElementById("homePracticeBtn")?.addEventListener("click", () => { location.hash = "latihan"; });
+
+
+/* ---------- responsive account dropdown ---------- */
+(() => {
+ const trigger=document.getElementById("accountMenuButton");
+ const menu=document.getElementById("accountMenu");
+ if(!trigger||!menu)return;
+ const close=({restoreFocus=false}={})=>{
+  menu.hidden=true;
+  trigger.setAttribute("aria-expanded","false");
+  if(restoreFocus)trigger.focus();
+ };
+ const position=()=>{
+  if(menu.hidden)return;
+  const rect=trigger.getBoundingClientRect();
+  const width=Math.min(window.innerWidth-24,240);
+  const right=Math.max(12,window.innerWidth-rect.right);
+  menu.style.width=width+"px";
+  menu.style.top=Math.min(window.innerHeight- menu.offsetHeight-12,rect.bottom+8)+"px";
+  menu.style.right=right+"px";
+  menu.style.left="auto";
+ };
+ const logout=document.getElementById("accountLogoutMenu");
+ if(logout)logout.addEventListener("click",async()=>{
+  close();
+  try{
+   const response=await fetch("/api/auth/logout",{method:"POST",credentials:"same-origin"});
+   if(!response.ok)throw new Error("Logout failed");
+   location.href="/account.html";
+  }catch{
+   alert("Belum bisa keluar. Coba lagi.");
+  }
+ });
+ trigger.addEventListener("click",()=>{
+  const opening=menu.hidden;
+  menu.hidden=!opening;
+  trigger.setAttribute("aria-expanded",String(opening));
+  if(opening)position();
+ });
+ menu.addEventListener("click",event=>{
+  if(event.target.closest("a"))close();
+ });
+ document.addEventListener("pointerdown",event=>{
+  if(!menu.hidden&&!menu.contains(event.target)&&!trigger.contains(event.target))close();
+ });
+ document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"&&!menu.hidden){event.preventDefault();close({restoreFocus:true})}
+ });
+ window.addEventListener("resize",()=>{if(!menu.hidden)position()});
+ window.addEventListener("scroll",()=>{if(!menu.hidden)close()},{passive:true});
+})();
