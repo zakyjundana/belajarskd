@@ -230,3 +230,11 @@
 - Validasi ulang setelah sinkronisasi: 300 ID tersedia; tidak ada ketidaksesuaian pada lima field konten yang diperiksa; semua butir memiliki lima opsi, kunci yang cocok dengan salah satu opsi, pembahasan utama, dan lima pembahasan opsi.
 - Status SME tidak diubah: 300/300 masih `perlu_tinjauan_SME`. Pemeriksaan internal dan sinkronisasi runtime tidak boleh disajikan sebagai validasi SME independen.
 - Lanjutkan ke TIU hanya setelah proses pemeriksaan TWK ini dinyatakan selesai secara editorial; pekerjaan SME independen tetap menjadi tindak lanjut terpisah.
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 09 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 09 diperiksa pada level stem, kunci, distraktor, pembahasan utama, dan alasan A–E.
+- Ditemukan satu kesalahan penjelasan kaidah pada `SKD26-SET09-TWK-009`: naskah menyebut bilangan yang memiliki tiga digit atau lebih, padahal kaidah yang relevan adalah bilangan yang jika dieja terdiri atas lebih dari dua kata. Kunci D tetap benar; pembahasan dan alasan opsi diperbaiki.
+- Rujukan yang dicocokkan pada set ini mencakup UUD 1945 Pasal 18, 20A, 29, dan 30; UU 37/2008 tentang Ombudsman; UU 28/1999; UU 24/2009; UU 23/2019; serta Keppres 28/2006 untuk Hari Bela Negara.
+- Pemeriksaan substantif Set 09: 30/30. Revisi pembahasan: 1 butir. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
