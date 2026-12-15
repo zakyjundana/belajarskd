@@ -16,3 +16,13 @@ Status: berjalan; belum merupakan persetujuan SME independen.
 ## Catatan metode
 
 Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pembeda. Soal tetap memerlukan pemeriksaan kualitas distraktor, variasi, serta validasi reviewer manusia.
+
+
+## Pass TIU-02 — Set 01 item 031–035 + Set 02 item 001–025 (30/350)
+
+- Pemeriksaan mencakup hitungan interpretasi data, arah/rotasi dan pola figural, deret angka, persentase, rasio, laju kerja, silogisme, penalaran induktif, serta kecukupan data.
+- Semua kunci dan hasil perhitungan yang diuji konsisten pada 30 butir; tidak ada perubahan indeks kunci.
+- Lima perbaikan redaksional: tiga stem deret Set 02 menghapus label "kode registrasi batch" yang tidak relevan; `SKD26-SET02-TIU-021` memperbaiki frasa "suatu analis data" menjadi subjek orang yang menjalani pemeriksaan; `...-022` menyederhanakan relasi silogisme agar premis dan rantai inferensi lebih jelas.
+- Temuan berulang: banyak butir persentase, rasio, dan laju kerja memakai template yang sama antarbatches. Hasil hitung benar, tetapi distraktor numerik dan alasan opsi masih sering generik. Perlu redesign variasi representasi dan alasan kesalahan spesifik; jangan menganggap pengulangan angka saja sebagai variasi substantif.
+- Butir figural 032–035 diperiksa secara tekstual: rotasi arah, pertambahan jumlah, pergeseran posisi siklik, dan matriks simbol konsisten dengan kunci. QA tampilan simbol pada UI tetap harus diverifikasi di browser.
+- Status SME tetap `perlu_tinjauan_SME` untuk semua item.
