@@ -49,3 +49,13 @@ Status: berjalan; belum merupakan persetujuan SME independen.
 - TKP-03-039 diubah dari ajakan ideologi alternatif yang bisa merupakan ekspresi politik damai menjadi ajakan eksplisit melakukan serangan kekerasan. TKP-03-045 juga difokuskan pada ajakan kekerasan terhadap warga dan perusakan fasilitas, bukan sekadar kritik terhadap legitimasi negara. TKP-03-043 dipindah ke topik Literasi Digital dan Integritas Informasi karena isu utamanya video manipulatif, bukan radikalisme.
 - TKP-03-044 dipindah ke Kepatuhan Hukum dan Etika serta diubah menjadi konflik atas aturan keselamatan kerja; perbedaan pandangan pribadi atau keyakinan tidak otomatis dilabeli radikalisme.
 - Skor tetap unik 1–5 per butir. Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TKP-06 — Set 04 item 016–045 (30/450)
+
+- Diperiksa: adaptasi budaya, akses ibadah, akomodasi jadwal, privasi, keamanan digital, transfer pengetahuan, integritas kehadiran, pekerjaan sampingan, pelaporan gratifikasi, dan anti-kekerasan.
+- Koreksi skor substantif: TKP-04-032 sebelumnya memberi skor 5 pada opsi D (sekadar menolak) dan skor 4 pada E (menolak sekaligus menyarankan pencatatan ketidakhadiran). Urutan dibalik: E=5, D=4 agar respons yang memberi solusi lebih tinggi.
+- TKP-04-039 diubah dari kecurigaan terhadap tetangga karena banyak tamu/tertutup menjadi ancaman kekerasan yang dinyatakan secara konkret; pelaporan kini didasarkan pada fakta ancaman, bukan pola hidup atau privasi seseorang.
+- TKP-04-040 dipindah ke Kerja Sama dan Inklusi karena fokusnya penolakan bekerja sama lintas latar belakang, bukan tindakan kekerasan/ekstremisme. TKP-04-043 dipindah ke Toleransi dan Keragaman karena isu utamanya pengucilan berbasis keyakinan, bukan radikalisme.
+- TKP-04-041 memperjelas ajakan kekerasan terhadap kelompok lain; TKP-04-042 pembahasannya dikoreksi agar skor 5 benar-benar merujuk opsi E (lapor ke platform dan aparat), sedangkan skor 4 merujuk opsi A (platform saja).
+- Skor 1–5 tetap unik per butir setelah koreksi. Status SME tetap `perlu_tinjauan_SME`.
