@@ -31382,7 +31382,7 @@
             },
             {
               "key": "B",
-              "text": "Mendorong dialog antarwarga yang difasilitasi tokoh masyarakat dan pemerintah"
+              "text": "Mendorong dialog yang difasilitasi pemerintah untuk menjaga ketertiban sambil menghormati izin yang sah"
             },
             {
               "key": "C",
@@ -31398,7 +31398,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Kebebasan beribadah dijamin Pasal 29 ayat (2) UUD 1945; dialog yang difasilitasi menjaga persatuan.",
+          "explanation": "Pasal 29 ayat (2) UUD 1945 menjamin kebebasan beribadah. Jika persyaratan perizinan telah dipenuhi dan izin sah diterbitkan, penolakan mayoritas tidak menjadi veto atas hak kelompok tersebut. Dialog yang difasilitasi pemerintah berguna untuk meredakan ketegangan dan menjaga ketertiban, tetapi tidak boleh dipakai untuk menunda atau meniadakan hak yang sudah dijamin.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -31407,7 +31407,7 @@
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
             "A": "Tidak tepat: menghalangi pembangunan secara fisik dapat melanggar hukum dan memperuncing konflik antarwarga.",
-            "B": "Tepat: dialog yang difasilitasi tokoh masyarakat dan pemerintah membuka ruang klarifikasi, menjaga ketertiban, dan menghormati hak beribadah sesuai ketentuan.",
+            "B": "Tepat: dialog yang difasilitasi pemerintah dapat meredakan ketegangan dan menjaga ketertiban sambil tetap menghormati izin yang sah serta hak beribadah; persetujuan mayoritas bukan syarat tambahan setelah persyaratan hukum dipenuhi.",
             "C": "Tidak tepat: meminta kelompok pindah mengabaikan hak mereka dan tidak menyelesaikan penolakan yang terjadi.",
             "D": "Tidak cukup: tidak ikut campur membiarkan ketegangan berlanjut tanpa upaya penyelesaian damai.",
             "E": "Tidak tepat: hak beribadah dan pemenuhan persyaratan hukum tidak semata-mata bergantung pada persetujuan mayoritas."
@@ -31727,7 +31727,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Diskon khusus terkait jabatan termasuk gratifikasi dalam arti luas.",
+          "explanation": "Diskon yang berlaku umum bagi semua pelanggan dan tidak terkait kedinasan dapat termasuk pengecualian tertentu dalam PerKPK 1/2026. Namun, diskon khusus yang ditawarkan pemohon izin kepada petugas setelah layanan selesai tetap merupakan fasilitas yang terkait jabatan dan berisiko menjadi gratifikasi atau konflik kepentingan. Tolak; bila tidak dapat ditolak, laporkan melalui UPG sesuai mekanisme.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
