@@ -36,3 +36,14 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Butir figural Set 01-032–035 dan Set 02-032–035 diperiksa secara tekstual; pola arah, jumlah simbol, posisi siklik, dan matriks konsisten. Render simbol di browser masih memerlukan QA visual terpisah.
 - Pola generik pada distractor numerik dan repetisi template persentase/rasio/laju tetap menjadi temuan editorial untuk pass redesign, meskipun kunci hitung benar.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-04 — Set 03 item 016–035 + Set 04 item 001–010 (30/350)
+
+- Diperiksa: laju kerja gabungan, silogisme, analogi induktif, kecukupan data, silogisme tiga premis, penguatan argumen, interpretasi data, pola figural, deret, dan persentase.
+- Kunci dan perhitungan yang diuji konsisten pada 30 butir; tidak ada perubahan indeks kunci.
+- Temuan: 15 stem silogisme Set 01–03 memakai awalan artifisial "Dalam pemeriksaan logika untuk konteks ...". Awalan tersebut tidak memberi informasi yang diperlukan dan mengganggu kelancaran soal; telah dihapus. Pembahasan Set 03-021/022 juga diselaraskan dengan redaksi premis yang diperjelas.
+- Tiga stem deret Set 04-001–003 dibersihkan dari label "kode registrasi batch" yang tidak relevan.
+- Figural Set 03-032–035 diperiksa secara tekstual: rotasi 8 arah, urutan jumlah simbol, pergeseran posisi siklik, dan matriks jumlah/bentuk konsisten dengan kunci. Tampilan visual aktual tetap perlu QA browser.
+- Numerik laju kerja dan persentase secara matematis konsisten, tetapi bentuk soal masih berulang; alasan distraktor perlu dibuat lebih diagnostik daripada sekadar menyebut angka jawaban yang benar.
+- Status SME tetap `perlu_tinjauan_SME`.
