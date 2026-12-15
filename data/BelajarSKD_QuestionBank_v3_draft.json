@@ -2277,36 +2277,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 127, Selasa 95, Rabu 78. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Sebuah unit mencatat berkas selesai sebanyak 240 pada Januari dan 300 pada Februari. Berapa persentase kenaikan jumlah berkas selesai dari Januari ke Februari?",
      "options": [
       {
        "key": "A",
-       "text": "20"
+       "text": "20%"
       },
       {
        "key": "B",
-       "text": "39"
+       "text": "25%"
       },
       {
        "key": "C",
-       "text": "27"
+       "text": "30%"
       },
       {
        "key": "D",
-       "text": "32"
+       "text": "35%"
       },
       {
        "key": "E",
-       "text": "45"
+       "text": "40%"
       }
      ],
-     "answer": "D",
-     "explanation": "Selisih = 127 − 95 = 32 berkas.",
+     "answer": "B",
+     "explanation": "Kenaikan = 300 − 240 = 60. Persentase kenaikan = 60 ÷ 240 × 100% = 25%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET01-TIU-029",
@@ -6883,36 +6884,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 134, Selasa 100, Rabu 81. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Jumlah permohonan yang diproses selama empat hari berturut-turut adalah 84, 96, 102, dan 78. Berapa rata-rata permohonan yang diproses per hari?",
      "options": [
       {
        "key": "A",
-       "text": "34"
+       "text": "86"
       },
       {
        "key": "B",
-       "text": "47"
+       "text": "88"
       },
       {
        "key": "C",
-       "text": "22"
+       "text": "90"
       },
       {
        "key": "D",
-       "text": "41"
+       "text": "92"
       },
       {
        "key": "E",
-       "text": "29"
+       "text": "94"
       }
      ],
-     "answer": "A",
-     "explanation": "Selisih = 134 − 100 = 34 berkas.",
+     "answer": "C",
+     "explanation": "Total = 84 + 96 + 102 + 78 = 360. Rata-rata = 360 ÷ 4 = 90 permohonan per hari.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET02-TIU-029",
@@ -11534,36 +11536,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 141, Selasa 105, Rabu 84. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Dari target penyelesaian 500 berkas, sebuah tim berhasil menyelesaikan 425 berkas. Berapa persentase target yang telah tercapai?",
      "options": [
       {
        "key": "A",
-       "text": "49"
+       "text": "75%"
       },
       {
        "key": "B",
-       "text": "43"
+       "text": "80%"
       },
       {
        "key": "C",
-       "text": "36"
+       "text": "82%"
       },
       {
        "key": "D",
-       "text": "31"
+       "text": "85%"
       },
       {
        "key": "E",
-       "text": "24"
+       "text": "90%"
       }
      ],
-     "answer": "C",
-     "explanation": "Selisih = 141 − 105 = 36 berkas.",
+     "answer": "D",
+     "explanation": "Persentase capaian = 425 ÷ 500 × 100% = 85%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET03-TIU-029",
@@ -16185,36 +16188,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 148, Selasa 110, Rabu 87. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Dalam satu pekan, layanan digital menangani 180 transaksi dan layanan tatap muka menangani 120 transaksi. Berapa perbandingan transaksi digital terhadap tatap muka dalam bentuk paling sederhana?",
      "options": [
       {
        "key": "A",
-       "text": "38"
+       "text": "2 : 3"
       },
       {
        "key": "B",
-       "text": "45"
+       "text": "3 : 2"
       },
       {
        "key": "C",
-       "text": "51"
+       "text": "4 : 3"
       },
       {
        "key": "D",
-       "text": "26"
+       "text": "5 : 4"
       },
       {
        "key": "E",
-       "text": "33"
+       "text": "3 : 4"
       }
      ],
-     "answer": "A",
-     "explanation": "Selisih = 148 − 110 = 38 berkas.",
+     "answer": "B",
+     "explanation": "Perbandingan 180 : 120 disederhanakan dengan membagi kedua bilangan dengan 60, sehingga menjadi 3 : 2.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET04-TIU-029",
@@ -20836,36 +20840,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 155, Selasa 115, Rabu 90. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Jumlah pengaduan yang diterima sebuah kantor turun dari 68 pada April menjadi 51 pada Mei. Berapa persentase penurunan pengaduan tersebut?",
      "options": [
       {
        "key": "A",
-       "text": "40"
+       "text": "15%"
       },
       {
        "key": "B",
-       "text": "35"
+       "text": "20%"
       },
       {
        "key": "C",
-       "text": "47"
+       "text": "25%"
       },
       {
        "key": "D",
-       "text": "28"
+       "text": "30%"
       },
       {
        "key": "E",
-       "text": "53"
+       "text": "35%"
       }
      ],
-     "answer": "A",
-     "explanation": "Selisih = 155 − 115 = 40 berkas.",
+     "answer": "C",
+     "explanation": "Penurunan = 68 − 51 = 17. Persentase penurunan = 17 ÷ 68 × 100% = 25%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET05-TIU-029",
@@ -25487,7 +25492,7 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 162, Selasa 120, Rabu 93. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Rekap layanan tiga loket menunjukkan jumlah berkas selesai: Loket A 120, Loket B 90, dan Loket C 150. Berapa selisih jumlah berkas antara loket dengan hasil tertinggi dan terendah?",
      "options": [
       {
        "key": "A",
@@ -25495,28 +25500,29 @@
       },
       {
        "key": "B",
-       "text": "42"
+       "text": "40"
       },
       {
        "key": "C",
-       "text": "55"
+       "text": "50"
       },
       {
        "key": "D",
-       "text": "37"
+       "text": "60"
       },
       {
        "key": "E",
-       "text": "49"
+       "text": "70"
       }
      ],
-     "answer": "B",
-     "explanation": "Selisih = 162 − 120 = 42 berkas.",
+     "answer": "D",
+     "explanation": "Hasil tertinggi adalah Loket C (150) dan terendah Loket B (90). Selisih = 150 − 90 = 60 berkas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET06-TIU-029",
@@ -30138,36 +30144,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 169, Selasa 125, Rabu 96. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Jumlah peserta yang hadir dalam lima sesi pelatihan adalah 72, 88, 90, 80, dan 70 orang. Berapa jumlah seluruh peserta yang hadir?",
      "options": [
       {
        "key": "A",
-       "text": "51"
+       "text": "380"
       },
       {
        "key": "B",
-       "text": "32"
+       "text": "390"
       },
       {
        "key": "C",
-       "text": "44"
+       "text": "400"
       },
       {
        "key": "D",
-       "text": "57"
+       "text": "410"
       },
       {
        "key": "E",
-       "text": "39"
+       "text": "420"
       }
      ],
      "answer": "C",
-     "explanation": "Selisih = 169 − 125 = 44 berkas.",
+     "explanation": "Jumlah peserta = 72 + 88 + 90 + 80 + 70 = 400 orang.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET07-TIU-029",
@@ -34789,36 +34796,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 176, Selasa 130, Rabu 99. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Unit A menyelesaikan 240 berkas dengan 6 petugas, sedangkan Unit B menyelesaikan 280 berkas dengan 8 petugas. Berapa selisih rata-rata berkas yang diselesaikan per petugas antara kedua unit?",
      "options": [
       {
        "key": "A",
-       "text": "34"
+       "text": "3"
       },
       {
        "key": "B",
-       "text": "46"
+       "text": "4"
       },
       {
        "key": "C",
-       "text": "41"
+       "text": "5"
       },
       {
        "key": "D",
-       "text": "53"
+       "text": "6"
       },
       {
        "key": "E",
-       "text": "59"
+       "text": "7"
       }
      ],
-     "answer": "B",
-     "explanation": "Selisih = 176 − 130 = 46 berkas.",
+     "answer": "C",
+     "explanation": "Rata-rata Unit A = 240 ÷ 6 = 40 berkas per petugas. Unit B = 280 ÷ 8 = 35. Selisih = 5 berkas per petugas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET08-TIU-029",
@@ -39440,36 +39448,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 183, Selasa 135, Rabu 102. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Anggaran program sebesar Rp160 juta dan realisasi penggunaannya Rp144 juta. Berapa persentase realisasi anggaran terhadap pagu?",
      "options": [
       {
        "key": "A",
-       "text": "55"
+       "text": "80%"
       },
       {
        "key": "B",
-       "text": "61"
+       "text": "85%"
       },
       {
        "key": "C",
-       "text": "36"
+       "text": "90%"
       },
       {
        "key": "D",
-       "text": "48"
+       "text": "92%"
       },
       {
        "key": "E",
-       "text": "43"
+       "text": "95%"
       }
      ],
-     "answer": "D",
-     "explanation": "Selisih = 183 − 135 = 48 berkas.",
+     "answer": "C",
+     "explanation": "Persentase realisasi = 144 ÷ 160 × 100% = 90%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET09-TIU-029",
@@ -44091,36 +44100,37 @@
      "number": 28,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Rekap penyelesaian berkas selama tiga hari: Senin 190, Selasa 140, Rabu 105. Berapa selisih berkas selesai pada Senin dan Selasa?",
+     "question": "Jumlah layanan yang diselesaikan selama empat bulan berturut-turut adalah 120, 132, 145, dan 159. Berapa kenaikan jumlah layanan dari bulan pertama ke bulan keempat?",
      "options": [
       {
        "key": "A",
-       "text": "38"
+       "text": "29"
       },
       {
        "key": "B",
-       "text": "45"
+       "text": "35"
       },
       {
        "key": "C",
-       "text": "50"
+       "text": "39"
       },
       {
        "key": "D",
-       "text": "63"
+       "text": "42"
       },
       {
        "key": "E",
-       "text": "57"
+       "text": "47"
       }
      ],
      "answer": "C",
-     "explanation": "Selisih = 190 − 140 = 50 berkas.",
+     "explanation": "Kenaikan dari bulan pertama ke bulan keempat = 159 − 120 = 39 layanan.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
      "v3_change": "tidak diubah",
-     "review_status": "perlu_tinjauan_SME"
+     "review_status": "perlu_tinjauan_SME",
+     "editorial_note": "Pass 08 batch 01: redaksi didesain ulang untuk memperluas variasi interpretasi data; kunci dan pembahasan perlu validasi SME."
     },
     {
      "id": "SKD26-SET10-TIU-029",
