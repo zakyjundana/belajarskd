@@ -35506,211 +35506,27 @@
           "number": 1,
           "topic": "Pelayanan Publik",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pemohon meminta Anda menjelaskan ulang prosedur untuk ketiga kalinya. Anda ...",
+          "question": "Seorang pemohon belum memahami prosedur meskipun sudah dijelaskan beberapa kali. Antrean juga mulai bertambah. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menjelaskan lagi dengan contoh dan ringkasan tertulis"
+              "text": "Menjelaskan kembali dengan bahasa sederhana, lalu memastikan bagian yang belum dipahami"
             },
             {
               "key": "B",
-              "text": "Menjelaskan kembali dengan sabar menggunakan kalimat yang lebih sederhana"
+              "text": "Memberi ringkasan tertulis dan menunjukkan kanal informasi resmi untuk dipelajari"
             },
             {
               "key": "C",
-              "text": "Menolak menjelaskan lagi karena sudah dijelaskan sebanyak dua kali"
+              "text": "Meminta pemohon membaca papan informasi sebelum bertanya kembali"
             },
             {
               "key": "D",
-              "text": "Menjelaskan secara singkat karena antrean di belakangnya masih panjang"
+              "text": "Mengakhiri penjelasan agar antrean tidak semakin panjang"
             },
             {
               "key": "E",
-              "text": "Memintanya membaca papan informasi prosedur yang ada di ruang tunggu"
-            }
-          ],
-          "answer": "A",
-          "scoring": {
-            "A": 5,
-            "B": 4,
-            "C": 1,
-            "D": 2,
-            "E": 3
-          },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menjelaskan lagi dengan contoh dan ringkasan tertulis. Skor 4: Menjelaskan kembali dengan sabar menggunakan kalimat yang lebih sederhana. Skor 3: Memintanya membaca papan informasi prosedur yang ada di ruang tunggu. Skor 2: Menjelaskan secara singkat karena antrean di belakangnya masih panjang. Skor 1: Menolak menjelaskan lagi karena sudah dijelaskan sebanyak dua kali.",
-          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
-          "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
-          "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
-        },
-        {
-          "id": "SKD26-SET08-TKP-002",
-          "set": 8,
-          "set_title": "Tryout SKD Original 08",
-          "section": "TKP",
-          "number": 2,
-          "topic": "Pelayanan Publik",
-          "difficulty": "Belum dikalibrasi",
-          "question": "Seorang pemohon menawarkan 'uang rokok' agar izinnya cepat selesai. Anda ...",
-          "options": [
-            {
-              "key": "A",
-              "text": "Menolak, tetapi memproses berkasnya lebih lambat sebagai pelajaran"
-            },
-            {
-              "key": "B",
-              "text": "Menolak dengan sopan dan menjelaskan bahwa layanan tanpa biaya tambahan"
-            },
-            {
-              "key": "C",
-              "text": "Menerima karena nilainya kecil dan pemohon memberikannya dengan ikhlas"
-            },
-            {
-              "key": "D",
-              "text": "Diam saja tanpa menolak atau menerima, lalu memproses seperti biasa"
-            },
-            {
-              "key": "E",
-              "text": "Menolak tawaran itu dan memproses berkasnya sesuai antrean"
-            }
-          ],
-          "answer": "B",
-          "scoring": {
-            "A": 3,
-            "B": 5,
-            "C": 1,
-            "D": 2,
-            "E": 4
-          },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menolak dengan sopan dan menjelaskan bahwa layanan tanpa biaya tambahan. Skor 4: Menolak tawaran itu dan memproses berkasnya sesuai antrean. Skor 3: Menolak, tetapi memproses berkasnya lebih lambat sebagai pelajaran. Skor 2: Diam saja tanpa menolak atau menerima, lalu memproses seperti biasa. Skor 1: Menerima karena nilainya kecil dan pemohon memberikannya dengan ikhlas.",
-          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
-          "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
-          "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
-        },
-        {
-          "id": "SKD26-SET08-TKP-003",
-          "set": 8,
-          "set_title": "Tryout SKD Original 08",
-          "section": "TKP",
-          "number": 3,
-          "topic": "Pelayanan Publik",
-          "difficulty": "Belum dikalibrasi",
-          "question": "Di tengah layanan, listrik padam dan komputer mati. Anda ...",
-          "options": [
-            {
-              "key": "A",
-              "text": "Meminta warga menunggu dengan sabar sampai listrik kembali menyala"
-            },
-            {
-              "key": "B",
-              "text": "Memberikan nomor antrean untuk layanan pada hari berikutnya"
-            },
-            {
-              "key": "C",
-              "text": "Meninggalkan loket sejenak sampai listrik di kantor kembali normal"
-            },
-            {
-              "key": "D",
-              "text": "Menjelaskan kondisi, mencatat data manual, dan memberi perkiraan waktu"
-            },
-            {
-              "key": "E",
-              "text": "Menutup layanan hari itu tanpa memberikan pengumuman kepada warga"
-            }
-          ],
-          "answer": "D",
-          "scoring": {
-            "A": 4,
-            "B": 3,
-            "C": 2,
-            "D": 5,
-            "E": 1
-          },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menjelaskan kondisi, mencatat data manual, dan memberi perkiraan waktu. Skor 4: Meminta warga menunggu dengan sabar sampai listrik kembali menyala. Skor 3: Memberikan nomor antrean untuk layanan pada hari berikutnya. Skor 2: Meninggalkan loket sejenak sampai listrik di kantor kembali normal. Skor 1: Menutup layanan hari itu tanpa memberikan pengumuman kepada warga.",
-          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
-          "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
-          "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
-        },
-        {
-          "id": "SKD26-SET08-TKP-004",
-          "set": 8,
-          "set_title": "Tryout SKD Original 08",
-          "section": "TKP",
-          "number": 4,
-          "topic": "Pelayanan Publik",
-          "difficulty": "Belum dikalibrasi",
-          "question": "Pemohon mengunggah dokumen buram di aplikasi sehingga tidak dapat diverifikasi. Anda ...",
-          "options": [
-            {
-              "key": "A",
-              "text": "Menunggu pemohon menyadari kesalahannya dan mengunggah ulang sendiri"
-            },
-            {
-              "key": "B",
-              "text": "Memverifikasi seadanya karena sebagian isi dokumen masih terbaca"
-            },
-            {
-              "key": "C",
-              "text": "Mengirim notifikasi jelas berisi dokumen yang perlu diunggah ulang"
-            },
-            {
-              "key": "D",
-              "text": "Menolak permohonan tanpa memberikan keterangan alasan penolakannya"
-            },
-            {
-              "key": "E",
-              "text": "Mengembalikan berkas dengan catatan singkat 'dokumen buram'"
-            }
-          ],
-          "answer": "C",
-          "scoring": {
-            "A": 3,
-            "B": 2,
-            "C": 5,
-            "D": 1,
-            "E": 4
-          },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengirim notifikasi jelas berisi dokumen yang perlu diunggah ulang. Skor 4: Mengembalikan berkas dengan catatan singkat 'dokumen buram'. Skor 3: Menunggu pemohon menyadari kesalahannya dan mengunggah ulang sendiri. Skor 2: Memverifikasi seadanya karena sebagian isi dokumen masih terbaca. Skor 1: Menolak permohonan tanpa memberikan keterangan alasan penolakannya.",
-          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
-          "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
-          "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
-        },
-        {
-          "id": "SKD26-SET08-TKP-005",
-          "set": 8,
-          "set_title": "Tryout SKD Original 08",
-          "section": "TKP",
-          "number": 5,
-          "topic": "Pelayanan Publik",
-          "difficulty": "Belum dikalibrasi",
-          "question": "Rekan meminta Anda menggantikannya di loket, sementara pekerjaan Anda sendiri menumpuk. Anda ...",
-          "options": [
-            {
-              "key": "A",
-              "text": "Mengatur prioritas bersama atasan agar loket tetap berjalan"
-            },
-            {
-              "key": "B",
-              "text": "Menggantikannya sebentar sambil menyelesaikan pekerjaan sendiri"
-            },
-            {
-              "key": "C",
-              "text": "Menyarankannya meminta rekan lain yang pekerjaannya lebih sedikit"
-            },
-            {
-              "key": "D",
-              "text": "Menolak karena pekerjaan Anda sendiri masih sangat banyak"
-            },
-            {
-              "key": "E",
-              "text": "Menyanggupi, tetapi meninggalkan loket kosong saat Anda sibuk"
+              "text": "Meminta pemohon datang lagi bersama orang yang lebih memahami prosedur"
             }
           ],
           "answer": "A",
@@ -35721,12 +35537,196 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengatur prioritas bersama atasan agar loket tetap berjalan. Skor 4: Menggantikannya sebentar sambil menyelesaikan pekerjaan sendiri. Skor 3: Menyarankannya meminta rekan lain yang pekerjaannya lebih sedikit. Skor 2: Menolak karena pekerjaan Anda sendiri masih sangat banyak. Skor 1: Menyanggupi, tetapi meninggalkan loket kosong saat Anda sibuk.",
+          "explanation": "Skor 5 (A): Penjelasan disesuaikan dan pemahaman diperiksa; kebutuhan pemohon ditangani tanpa mengabaikan antrean. Skor 4 (B): Ringkasan dan kanal resmi membantu, tetapi belum memastikan pemohon memahami bagian yang membingungkan. Skor 3 (C): Informasi tersedia, namun beban pemahaman dikembalikan kepada pemohon tanpa bantuan langsung. Skor 2 (D): Kecepatan antrean diutamakan dengan mengorbankan kejelasan layanan. Skor 1 (E): Pemohon dipingpong dan akses layanan dibuat bergantung pada bantuan orang lain.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
+        },
+        {
+          "id": "SKD26-SET08-TKP-002",
+          "set": 8,
+          "set_title": "Tryout SKD Original 08",
+          "section": "TKP",
+          "number": 2,
+          "topic": "Pelayanan Publik",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Seorang pemohon menawarkan uang tambahan agar izinnya diproses lebih cepat. Apa tindakan Anda?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Menolak, menjelaskan larangan biaya di luar ketentuan, dan memproses sesuai antrean"
+            },
+            {
+              "key": "B",
+              "text": "Menolak tawaran dan melanjutkan proses sesuai urutan tanpa penjelasan lebih lanjut"
+            },
+            {
+              "key": "C",
+              "text": "Menolak, tetapi sengaja menunda berkas pemohon sebagai teguran"
+            },
+            {
+              "key": "D",
+              "text": "Tidak menanggapi tawaran dan tetap memproses berkas seperti biasa"
+            },
+            {
+              "key": "E",
+              "text": "Menerima uang karena pemohon memberikannya secara sukarela"
+            }
+          ],
+          "answer": "A",
+          "scoring": {
+            "A": 5,
+            "B": 4,
+            "C": 2,
+            "D": 3,
+            "E": 1
+          },
+          "explanation": "Skor 5 (A): Penolakan tegas disertai edukasi menjaga integritas dan mencegah pengulangan; antrean tetap adil. Skor 4 (B): Penolakan dan kepatuhan antrean sudah benar, tetapi kesempatan menjelaskan standar biaya terlewat. Skor 2 (C): Penundaan sebagai hukuman merupakan penyalahgunaan posisi dan perlakuan tidak adil. Skor 3 (D): Tidak menerima uang, tetapi diam dapat ditafsirkan sebagai pembiaran dan tidak memberi batas yang jelas. Skor 1 (E): Pemberian sukarela tetap berpotensi gratifikasi terkait jabatan; nilai kecil tidak menghalalkan penerimaan.",
+          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+          "v2_audit_status": "DROP",
+          "v3_change": "direvisi melalui audit substantif Set 08",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
+        },
+        {
+          "id": "SKD26-SET08-TKP-003",
+          "set": 8,
+          "set_title": "Tryout SKD Original 08",
+          "section": "TKP",
+          "number": 3,
+          "topic": "Pelayanan Publik",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Listrik padam ketika pelayanan berbasis komputer sedang berlangsung. Sejumlah pemohon telah menunggu. Apa tindakan Anda?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Menjelaskan gangguan, menjalankan prosedur layanan darurat yang diizinkan, dan mencatat transaksi untuk rekonsiliasi"
+            },
+            {
+              "key": "B",
+              "text": "Mengumumkan gangguan dan meminta pemohon menunggu sampai sistem pulih tanpa kepastian pembaruan"
+            },
+            {
+              "key": "C",
+              "text": "Menghentikan sementara layanan digital, mencatat antrean, dan memberi informasi waktu pembaruan berikutnya"
+            },
+            {
+              "key": "D",
+              "text": "Meminta semua pemohon kembali esok hari tanpa memeriksa apakah ada prosedur layanan alternatif"
+            },
+            {
+              "key": "E",
+              "text": "Meninggalkan loket untuk mencari teknisi tanpa memberi informasi kepada pemohon"
+            }
+          ],
+          "answer": "A",
+          "scoring": {
+            "A": 5,
+            "B": 3,
+            "C": 4,
+            "D": 2,
+            "E": 1
+          },
+          "explanation": "Skor 5 (A): Menjaga kesinambungan layanan sekaligus jejak audit; prosedur alternatif tetap harus sah dan dapat direkonsiliasi. Skor 3 (B): Informasi diberikan, tetapi tidak ada pengelolaan antrean atau jadwal pembaruan sehingga ketidakpastian berlanjut. Skor 4 (C): Langkah aman dan transparan; lebih baik daripada menunggu pasif, meski belum menjalankan alternatif layanan yang sah. Skor 2 (D): Pemohon dibebani kunjungan ulang sebelum opsi darurat diperiksa. Skor 1 (E): Loket ditinggalkan tanpa komunikasi sehingga pemohon tidak tahu status dan penanganan.",
+          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+          "v2_audit_status": "DROP",
+          "v3_change": "direvisi melalui audit substantif Set 08",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
+        },
+        {
+          "id": "SKD26-SET08-TKP-004",
+          "set": 8,
+          "set_title": "Tryout SKD Original 08",
+          "section": "TKP",
+          "number": 4,
+          "topic": "Pelayanan Publik",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Dokumen yang diunggah pemohon tidak terbaca sehingga keabsahannya belum dapat diverifikasi. Apa tindakan Anda?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mengirim pemberitahuan spesifik tentang bagian yang tidak terbaca, format yang diterima, dan cara mengunggah ulang"
+            },
+            {
+              "key": "B",
+              "text": "Mengembalikan berkas dengan catatan singkat bahwa dokumen buram"
+            },
+            {
+              "key": "C",
+              "text": "Memverifikasi bagian yang masih terbaca dan meminta dokumen pengganti untuk bagian yang tidak jelas sebelum keputusan"
+            },
+            {
+              "key": "D",
+              "text": "Menunggu pemohon menyadari kendala dan mengunggah ulang sendiri"
+            },
+            {
+              "key": "E",
+              "text": "Menolak permohonan tanpa menjelaskan kekurangan dokumen"
+            }
+          ],
+          "answer": "A",
+          "scoring": {
+            "A": 5,
+            "B": 3,
+            "C": 4,
+            "D": 2,
+            "E": 1
+          },
+          "explanation": "Skor 5 (A): Instruksi koreksi yang lengkap mengurangi pengulangan kesalahan dan memberi pemohon langkah penyelesaian yang jelas. Skor 3 (B): Ada pemberitahuan, tetapi tidak menunjukkan bagian atau standar perbaikan sehingga pemohon mungkin mengulang kesalahan. Skor 4 (C): Pemeriksaan parsial dapat membantu, asalkan keputusan final ditahan sampai bukti yang wajib diverifikasi tersedia. Skor 2 (D): Menunggu pasif memperpanjang proses dan tidak memenuhi kewajiban memberi informasi kekurangan. Skor 1 (E): Penolakan tanpa alasan menghilangkan transparansi dan kesempatan memperbaiki berkas.",
+          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+          "v2_audit_status": "DROP",
+          "v3_change": "direvisi melalui audit substantif Set 08",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
+        },
+        {
+          "id": "SKD26-SET08-TKP-005",
+          "set": 8,
+          "set_title": "Tryout SKD Original 08",
+          "section": "TKP",
+          "number": 5,
+          "topic": "Pelayanan Publik",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Rekan meminta Anda menggantikan tugas loket karena ada keperluan mendadak, sementara pekerjaan utama Anda juga memiliki tenggat. Apa tindakan Anda?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Memetakan urgensi kedua pekerjaan dan berkoordinasi dengan atasan untuk pembagian atau penyesuaian tugas"
+            },
+            {
+              "key": "B",
+              "text": "Membantu menjaga loket sementara sambil memberi tahu atasan tentang risiko keterlambatan pekerjaan utama"
+            },
+            {
+              "key": "C",
+              "text": "Meminta rekan tersebut mencari pengganti lain tanpa mengecek ketersediaan tim"
+            },
+            {
+              "key": "D",
+              "text": "Menolak karena pekerjaan sendiri sudah menumpuk"
+            },
+            {
+              "key": "E",
+              "text": "Menyanggupi bantuan tanpa koordinasi, lalu meninggalkan loket ketika pekerjaan utama mendesak"
+            }
+          ],
+          "answer": "A",
+          "scoring": {
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
+          },
+          "explanation": "Skor 5 (A): Mempertimbangkan kesinambungan layanan dan tenggat secara transparan serta memakai kewenangan atasan untuk mengatur kapasitas. Skor 4 (B): Respons cepat menjaga loket dan mengungkap risiko, tetapi belum memastikan pembagian kerja yang berkelanjutan. Skor 3 (C): Alternatif mungkin ada, tetapi keputusan dilempar tanpa melihat kapasitas tim atau kebutuhan layanan. Skor 2 (D): Menjaga pekerjaan sendiri, tetapi tidak mencari solusi untuk kebutuhan layanan yang mendadak. Skor 1 (E): Komitmen tidak dikelola; kedua pekerjaan berisiko terbengkalai dan loket dapat kosong.",
+          "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+          "v2_audit_status": "DROP",
+          "v3_change": "direvisi melalui audit substantif Set 08",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-006",
@@ -35736,43 +35736,43 @@
           "number": 6,
           "topic": "Pelayanan Publik",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pemohon mengajukan pertanyaan teknis yang tidak Anda ketahui jawabannya. Anda ...",
+          "question": "Pemohon mengajukan pertanyaan teknis di luar kompetensi Anda. Informasi yang keliru dapat membuatnya salah mengambil keputusan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mencatat pertanyaannya dan berjanji menghubunginya kembali"
+              "text": "Menghubungi petugas atau unit yang berwenang, memverifikasi jawaban, lalu menyampaikannya kepada pemohon"
             },
             {
               "key": "B",
-              "text": "Mengatakan tidak tahu tanpa memberikan solusi atau arahan lain"
+              "text": "Mencatat pertanyaan dan memberi batas waktu yang realistis untuk menyampaikan jawaban terverifikasi"
             },
             {
               "key": "C",
-              "text": "Memberikan jawaban asal agar pemohon tidak menunggu lama"
+              "text": "Memberi perkiraan berdasarkan pengalaman sambil menyatakan bahwa informasi tersebut belum pasti"
             },
             {
               "key": "D",
-              "text": "Bertanya kepada rekan yang ahli, lalu menjawab dengan tepat"
+              "text": "Mengatakan tidak mengetahui jawabannya dan meminta pemohon mencari sendiri"
             },
             {
               "key": "E",
-              "text": "Memberikan jawaban perkiraan berdasarkan pengalaman Anda"
+              "text": "Memberi jawaban spontan agar pemohon tidak perlu menunggu"
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 2,
-            "C": 1,
-            "D": 5,
-            "E": 3
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Bertanya kepada rekan yang ahli, lalu menjawab dengan tepat. Skor 4: Mencatat pertanyaannya dan berjanji menghubunginya kembali. Skor 3: Memberikan jawaban perkiraan berdasarkan pengalaman Anda. Skor 2: Mengatakan tidak tahu tanpa memberikan solusi atau arahan lain. Skor 1: Memberikan jawaban asal agar pemohon tidak menunggu lama.",
+          "explanation": "Skor 5 (A): Jawaban bersumber dari pihak kompeten dan diverifikasi sehingga akurat serta tetap berorientasi layanan. Skor 4 (B): Menjaga akurasi dan ekspektasi, tetapi penyelesaian belum langsung dilakukan; perlu komitmen tindak lanjut. Skor 3 (C): Peringatan ketidakpastian mengurangi risiko, tetapi perkiraan tetap dapat menyesatkan bila dipakai untuk keputusan. Skor 2 (D): Jujur tentang batas kompetensi, tetapi tidak memberi rujukan atau jalur bantuan. Skor 1 (E): Mengutamakan kecepatan dengan mengorbankan akurasi dan berpotensi merugikan pemohon.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-007",
@@ -35782,43 +35782,43 @@
           "number": 7,
           "topic": "Pelayanan Publik",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pasien BPJS di fasilitas kesehatan tempat Anda bertugas mengeluh diperlakukan berbeda dari pasien umum. Anda ...",
+          "question": "Pasien peserta BPJS mengeluhkan bahwa ia mendapat perlakuan berbeda dibandingkan pasien umum. Anda bertugas di fasilitas kesehatan tersebut. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menyarankannya menyampaikan keluhan langsung ke kantor BPJS"
+              "text": "Mendengarkan keluhan, memeriksa alur layanan, dan menindaklanjuti indikasi perlakuan tidak setara melalui penanggung jawab"
             },
             {
               "key": "B",
-              "text": "Mengatakan bahwa pasien umum memang membayar lebih mahal"
+              "text": "Menjelaskan standar layanan yang berlaku sambil memeriksa apakah standar itu benar-benar diterapkan pada pasien tersebut"
             },
             {
               "key": "C",
-              "text": "Memeriksa keluhannya dan memastikan perlakuan setara"
+              "text": "Mengarahkan pasien menyampaikan keluhan ke kanal pengaduan resmi tanpa memeriksa kejadian di unit Anda"
             },
             {
               "key": "D",
-              "text": "Mengabaikan keluhan karena antrean pasien masih sangat panjang"
+              "text": "Menganggap perbedaan itu wajar karena pasien umum membayar langsung"
             },
             {
               "key": "E",
-              "text": "Menjelaskan bahwa semua pasien dilayani dengan prosedur yang sama"
+              "text": "Mengabaikan keluhan karena antrean sedang panjang"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 2,
-            "C": 5,
+            "A": 5,
+            "B": 4,
+            "C": 3,
             "D": 1,
-            "E": 4
+            "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memeriksa keluhannya dan memastikan perlakuan setara. Skor 4: Menjelaskan bahwa semua pasien dilayani dengan prosedur yang sama. Skor 3: Menyarankannya menyampaikan keluhan langsung ke kantor BPJS. Skor 2: Mengatakan bahwa pasien umum memang membayar lebih mahal. Skor 1: Mengabaikan keluhan karena antrean pasien masih sangat panjang.",
+          "explanation": "Skor 5 (A): Keluhan ditangani berbasis fakta dan ditindaklanjuti; kesetaraan layanan tidak berhenti pada penjelasan aturan. Skor 4 (B): Penjelasan disertai pemeriksaan penerapan standar; tindak lanjut formal masih perlu bila ditemukan masalah. Skor 3 (C): Kanal pengaduan tersedia, tetapi petugas melepas tanggung jawab awal untuk memeriksa masalah di tempat. Skor 1 (D): Kemampuan membayar bukan dasar membedakan hak atas layanan yang wajib diberikan setara. Skor 2 (E): Keluhan yang berpotensi menunjukkan diskriminasi dibiarkan tanpa penilaian atau tindak lanjut.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-008",
