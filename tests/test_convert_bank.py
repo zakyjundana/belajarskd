@@ -1,0 +1,72 @@
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CONVERTER = ROOT / "tools" / "convert_bank.py"
+SOURCE = ROOT / "data" / "BelajarSKD_QuestionBank_v3_draft.json"
+
+
+class ConvertBankTests(unittest.TestCase):
+    def run_converter(self, source_path, output_path):
+        return subprocess.run(
+            [sys.executable, str(CONVERTER), str(source_path), str(output_path)],
+            cwd=ROOT, text=True, capture_output=True, check=False,
+        )
+
+    def test_current_master_converts_with_explicit_70_generator_skips(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "bank.json"
+            result = self.run_converter(SOURCE, output)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            payload = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual(payload["version"], "3.0.0-draft")
+            self.assertEqual(payload["status"], "draft_requires_SME_review")
+            self.assertEqual(len(payload["items"]), 1030)
+            self.assertIn("1100 soal diperiksa", result.stdout)
+            self.assertIn("TIU: TIU:Numerik – Deret angka: 30", result.stdout)
+            self.assertIn("TIU: TIU:Figural", result.stdout)
+            self.assertEqual(sum(1 for item in payload["items"] if item.get("tkp") == 1), 450)
+
+    def test_unknown_section_fails_without_creating_output(self):
+        source = json.loads(SOURCE.read_text(encoding="utf-8"))
+        source["sets"][0]["questions"][0]["section"] = "TKA"
+        with tempfile.TemporaryDirectory() as temp:
+            src = Path(temp) / "source.json"
+            dst = Path(temp) / "bank.json"
+            src.write_text(json.dumps(source), encoding="utf-8")
+            result = self.run_converter(src, dst)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertFalse(dst.exists())
+            self.assertIn("section tidak dikenal", result.stderr)
+
+    def test_duplicate_ids_fail(self):
+        source = json.loads(SOURCE.read_text(encoding="utf-8"))
+        source["sets"][0]["questions"][1]["id"] = source["sets"][0]["questions"][0]["id"]
+        with tempfile.TemporaryDirectory() as temp:
+            src = Path(temp) / "source.json"
+            dst = Path(temp) / "bank.json"
+            src.write_text(json.dumps(source), encoding="utf-8")
+            result = self.run_converter(src, dst)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertFalse(dst.exists())
+            self.assertIn("ID soal duplikat", result.stderr)
+
+    def test_invalid_option_set_fails(self):
+        source = json.loads(SOURCE.read_text(encoding="utf-8"))
+        source["sets"][0]["questions"][0]["options"].pop()
+        with tempfile.TemporaryDirectory() as temp:
+            src = Path(temp) / "source.json"
+            dst = Path(temp) / "bank.json"
+            src.write_text(json.dumps(source), encoding="utf-8")
+            result = self.run_converter(src, dst)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertFalse(dst.exists())
+            self.assertIn("tepat 5 opsi", result.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()
