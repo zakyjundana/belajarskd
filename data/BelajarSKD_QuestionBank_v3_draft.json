@@ -36480,7 +36480,7 @@
           "number": 17,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Sebuah perusahaan asing menawarkan investasi besar di daerah Anda dengan syarat dibebaskan dari kewajiban amdal. Sikap yang paling tepat adalah ...",
+          "question": "Sebuah perusahaan asing menawarkan investasi untuk kegiatan industri yang menurut ketentuan wajib AMDAL. Pemohon meminta dibebaskan dari kewajiban AMDAL dengan alasan mempercepat investasi. Sikap yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -36500,11 +36500,11 @@
             },
             {
               "key": "E",
-              "text": "Menerima investasi hanya jika seluruh ketentuan lingkungan dipenuhi"
+              "text": "Menerima investasi hanya setelah perusahaan menyelesaikan AMDAL dan memperoleh persetujuan lingkungan yang diwajibkan"
             }
           ],
           "answer": "E",
-          "explanation": "Kepentingan nasional ditegakkan dengan memastikan investasi mematuhi hukum, bukan menolak atau menerima tanpa syarat.",
+          "explanation": "Investasi dapat dipertimbangkan tanpa membedakan asal modal, tetapi persyaratan lingkungan harus mengikuti jenis, skala, dan dampak kegiatan. Jika kegiatan termasuk kategori wajib AMDAL, perusahaan harus menyusun AMDAL dan memperoleh persetujuan lingkungan sesuai ketentuan, antara lain PP 22/2021; manfaat ekonomi tidak membenarkan dispensasi yang tidak sah.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -36516,7 +36516,7 @@
             "B": "Tidak tepat: menolak seluruh investasi asing tanpa menilai kepatuhan dan manfaatnya merupakan generalisasi.",
             "C": "Tidak tepat: sumbangan kepada daerah tidak dapat menggantikan kewajiban AMDAL atau persetujuan lingkungan.",
             "D": "Tidak tepat: menunda tanpa alasan dan kepastian tidak menyelesaikan isu kepatuhan lingkungan.",
-            "E": "Tepat: investasi dapat dipertimbangkan sepanjang kewajiban lingkungan dan ketentuan hukum dipenuhi."
+            "E": "Tepat: investasi tetap dapat berjalan sepanjang perusahaan menyelesaikan AMDAL dan memperoleh persetujuan lingkungan yang diwajibkan; status wajib AMDAL ditentukan oleh karakteristik kegiatan, bukan asal investornya."
           }
         },
         {
@@ -36645,7 +36645,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Whistleblowing system adalah kanal pelaporan dugaan pelanggaran. Kerahasiaan atau perlindungan identitas pelapor bergantung pada mekanisme dan kebijakan yang berlaku; jangan diasumsikan selalu anonim secara mutlak.",
+          "explanation": "Integritas adalah konsistensi antara nilai yang diyakini, ucapan, dan tindakan yang dilandasi kejujuran. Orang berintegritas tetap jujur dan bertanggung jawab meskipun tidak diawasi, menolak keuntungan yang tidak patut, serta tidak mengubah prinsip demi tekanan atau kepentingan pribadi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -36974,7 +36974,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Melindungi warga dari perdagangan orang memperkuat ketahanan wilayah perbatasan.",
+          "explanation": "Tawaran kerja lintas negara melalui jalur ilegal dapat menimbulkan risiko penempatan pekerja migran tanpa prosedur, eksploitasi, atau tindak pidana perdagangan orang (TPPO). Aparat desa sebaiknya memberi informasi tentang risiko dan menghubungkan warga dengan BP2MI, Disnaker, serta jalur penempatan resmi; jangan menjadi perantara ilegal, menyita dokumen, atau membatasi kebebasan warga secara sewenang-wenang.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
