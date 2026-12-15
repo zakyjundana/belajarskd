@@ -37138,7 +37138,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 08, tentukan angka berikutnya pada deret 12, 17, 22, 27, 32, ...",
+          "question": "Tentukan suku berikutnya pada deret 12, 17, 22, 27, 32, ...",
           "options": [
             {
               "key": "A",
@@ -37184,7 +37184,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 08, tentukan angka berikutnya pada deret 6, 18, 54, 162, 486, ...",
+          "question": "Tentukan suku berikutnya pada deret 6, 18, 54, 162, 486, ...",
           "options": [
             {
               "key": "A",
@@ -37230,7 +37230,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 08, tentukan angka berikutnya pada deret 13, 17, 23, 27, 33, ...",
+          "question": "Tentukan suku berikutnya pada deret 13, 17, 23, 27, 33, ...",
           "options": [
             {
               "key": "A",
@@ -37966,7 +37966,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Semua akun resmi memenuhi kriteria akses terotorisasi. Sebagian pengguna termasuk akun resmi. Kesimpulan yang pasti adalah...",
+          "question": "Semua akun resmi memenuhi kriteria akses terotorisasi. Sebagian pengguna termasuk akun resmi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -38012,7 +38012,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Tidak ada akun resmi yang termasuk akses terotorisasi. Semua pengguna termasuk akun resmi. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada akun resmi yang termasuk akses terotorisasi. Semua pengguna termasuk akun resmi. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
