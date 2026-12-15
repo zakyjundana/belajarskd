@@ -11674,8 +11674,8 @@
               "text": "280"
             }
           ],
-          "answer": "D",
-          "explanation": "Kelompok A = 12 × 8 = 96; B = 10 × 9 = 90; C = 8 × 10 = 80. Total = 96 + 90 + 80 = 266 berkas.",
+          "answer": "B",
+          "explanation": "Jumlah berkas tiap kelompok dihitung dari banyak pegawai dikalikan rata-rata berkas per orang: A = 12 × 8 = 96; B = 10 × 9 = 90; C = 8 × 10 = 80. Total = 96 + 90 + 80 = 266 berkas. Jadi kunci yang benar adalah B (266), bukan D (276). Distraktor: A (264) kurang 2; C (272) lebih 6; D (276) lebih 10; E (280) lebih 14. Pemeriksaan opsi menunjukkan hanya B yang sama dengan total hasil perhitungan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
