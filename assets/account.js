@@ -256,6 +256,9 @@
         $("#userEmail").textContent = result.user.email;
         $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";
         await loadLearningDashboard();
+        const sectionId = location.hash === "#dashHistory" ? "dashHistory" :
+          location.hash === "#learningDashboard" ? "learningDashboard" : "";
+        if (sectionId) requestAnimationFrame(() => document.getElementById(sectionId)?.scrollIntoView({ behavior:"smooth", block:"start" }));
         if (safeNext) {
           try { localStorage.removeItem(pendingNextKey); } catch {}
           location.replace(safeNext);
