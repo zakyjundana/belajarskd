@@ -120,3 +120,12 @@
 - Rujukan primer yang diperiksa: UU 24/2009 Pasal 33 (JDIH BPIP/peraturan.go.id); Perpres 46/2025 konsolidasi Pasal 66–67 (JDIH LKPP); UU 27/2022 Pasal 46 (JDIH Komdigi/BPK); UU 30/2014 Pasal 42–43 (JDIH Kemenkeu); Perpres 29/2014 (JDIH BPK/PANRB); UU 14/2008 Pasal 17 dan 19 (JDIH Komdigi); serta UU 20/2023 Pasal 24 (JDIH BPK/BKN).
 - Pemeriksaan kunci dan pembahasan Set 01: 30/30. Koreksi editorial substantif: 4 butir. Kunci diubah: 0. Status SME: tetap `perlu_tinjauan_SME` untuk seluruh 30 butir.
 - Temuan yang memerlukan keputusan/review ahli atau pemeriksaan konteks lebih lanjut tetap dicatat; tidak ada klaim bahwa satu pass internal menggantikan legal review atau SME independen.
+
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 02 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 02 diperiksa pada level stem, kunci, distraktor, pembahasan utama, dan alasan A–E. Tidak ada perubahan kunci pada 29 butir yang tidak disebut di bawah; satu kunci berubah pada `SKD26-SET02-TWK-027` karena butir duplikat diganti dengan skenario kesiapsiagaan bencana yang berbeda.
+- Revisi substantif/editorial: `...-010` menghilangkan ambiguitas penggunaan 'jam' dengan membedakan kapitalisasi WIB secara tegas; `...-014` menyebut penerima penyerahan kedaulatan secara historis tepat sebagai RIS; `...-017` memperjelas bahwa transaksi adalah domestik dan bukan perdagangan internasional; `...-019` membedakan tenggat 30 hari kerja untuk pelaporan langsung kepada KPK menurut Pasal 12C ayat (2) dari tenggat pelaporan melalui UPG; `...-024` mengganti saran teguran pribadi sebagai langkah pertama dengan verifikasi terbatas dan pelaporan melalui kanal pengawasan internal; `...-027` diganti karena menduplikasi skenario hoaks bencana pada Set 01; `...-029` memperjelas bahwa yang ditangani adalah ajakan konkret merusak bendera, bukan kritik damai.
+- Rujukan primer yang diperiksa untuk klaim hukum: UU 7/2011 Pasal 21 (JDIH Komdigi); PBI 17/3/PBI/2015 Pasal 2 dan 4 (Bank Indonesia/peraturan.go.id); PerKPK 1/2026 dan UU Tipikor Pasal 12C (KPK); UU 7/2006 tentang ratifikasi UNCAC (JDIH BPK); serta UU 27/2022 Pasal 46 untuk kewajiban notifikasi insiden data pribadi pada butir Set 01.
+- Pemeriksaan substantif Set 02: 30/30. Revisi butir: 6. Penggantian butir duplikat: 1. Status SME: seluruh butir tetap `perlu_tinjauan_SME`; pemeriksaan internal ini bukan pengganti reviewer independen.
