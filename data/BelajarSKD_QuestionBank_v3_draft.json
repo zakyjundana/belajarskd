@@ -48178,7 +48178,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Semua peta risiko memenuhi kriteria bahaya teridentifikasi. Sebagian lokasi kerja termasuk peta risiko. Kesimpulan yang pasti adalah...",
+          "question": "Semua peta risiko memenuhi kriteria bahaya teridentifikasi. Sebagian lokasi kerja termasuk peta risiko. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -48224,7 +48224,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Tidak ada peta risiko yang termasuk bahaya teridentifikasi. Semua lokasi kerja termasuk peta risiko. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada peta risiko yang termasuk bahaya teridentifikasi. Semua lokasi kerja termasuk peta risiko. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -48270,7 +48270,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Jika suatu peta risiko telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan peta risiko tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Jika sebuah peta risiko telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -48294,7 +48294,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, peta risiko belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, peta risiko tersebut belum diperiksa, berdasarkan hubungan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -48302,7 +48302,7 @@
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
-            "B": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
+            "B": "Tepat: jika pemeriksaan diikuti penerbitan laporan, tetapi laporan tidak diterbitkan, maka berdasarkan modus tollens peta risiko tersebut belum diperiksa.",
             "C": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
             "D": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
             "E": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan."
@@ -48316,7 +48316,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Sebagian peta risiko memiliki karakteristik bahaya teridentifikasi. Semua hal yang memiliki karakteristik bahaya teridentifikasi juga memenuhi kriteria lokasi kerja. Kesimpulannya...",
+          "question": "Sebagian peta risiko menunjukkan bahaya teridentifikasi. Semua peta yang menunjukkan bahaya teridentifikasi memenuhi kriteria lokasi kerja. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -48340,7 +48340,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian peta risiko memiliki karakteristik bahaya teridentifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian peta risiko menunjukkan bahaya teridentifikasi. Semua peta yang menunjukkan bahaya teridentifikasi memenuhi kriteria lokasi kerja. Karena itu, sebagian peta risiko memenuhi kriteria lokasi kerja.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -48349,7 +48349,7 @@
           "option_explanations": {
             "A": "Premis hanya menjamin hubungan itu pada sebagian anggota peta risiko. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
             "B": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”, bukan klaim negatif pada opsi ini.",
-            "C": "Tepat: Sebagian peta risiko memiliki karakteristik bahaya teridentifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "C": "Tepat: sebagian peta risiko menunjukkan bahaya teridentifikasi, dan semua peta dengan kondisi itu memenuhi kriteria lokasi kerja; jadi sebagian peta risiko memenuhi kriteria lokasi kerja.",
             "D": "Premis sudah menjamin keberadaan sebagian anggota peta risiko yang lokasi kerja. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
             "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan peta risiko dengan lokasi kerja tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh lokasi kerja termasuk peta risiko. Kesimpulan yang sah adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”."
           }
@@ -48362,7 +48362,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Semua peta risiko termasuk kelompok bahaya teridentifikasi. Sebagian lokasi kerja tidak termasuk kelompok bahaya teridentifikasi. Kesimpulan yang pasti adalah...",
+          "question": "Semua peta risiko termasuk kelompok bahaya teridentifikasi. Sebagian lokasi kerja tidak termasuk kelompok bahaya teridentifikasi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
