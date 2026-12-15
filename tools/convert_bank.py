@@ -81,7 +81,10 @@ def classify_tkp(topic: str) -> str:
         ("pel", ("pelayanan", "antrean", "pengaduan", "masyarakat", "pengguna", "darurat")),
     ]
     for key, words in groups:
-        if any(word in t for word in words) or (key == "tik" and re.search(r"\bai\b", t)):
+        # Match complete words/phrases so "pengguna" does not match "penggunaan".
+        if any(re.search(r"\b" + re.escape(word) + r"\b", t) for word in words):
+            return key
+        if key == "tik" and re.search(r"\bai\b", t):
             return key
     return "pro"
 
@@ -131,6 +134,10 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
                 raise BankValidationError(f"ID soal duplikat: {question_id}")
             seen_ids.add(question_id)
             topic = question["topic"]
+            # Validate objective answer keys even for generator-only TIU items
+            # that will not be included in this text payload.
+            if section in {"TWK", "TIU"} and question.get("answer") not in LETTERS:
+                raise BankValidationError(f"{question_id}: answer harus salah satu dari A-E")
             if section == "TWK":
                 category = classify_twk(topic)
             elif section == "TIU":
