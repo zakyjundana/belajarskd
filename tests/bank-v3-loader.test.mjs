@@ -74,7 +74,7 @@ test("bank v3 items instantiate with correct keys and TKP weights", async () => 
     const item = sandbox.__inst(raw);
     if (raw.tkp) {
       assert.deepEqual([...item.w].sort(), [1, 2, 3, 4, 5], raw.id);
-      assert.equal(item.o[item.w.indexOf(5)], raw.o[0], `${raw.id}: best TKP option scores 5`);
+      assert.equal(item.o[item.w.indexOf(5)], raw.o[raw.scores.indexOf(5)], `${raw.id}: best TKP option retains its explicit score 5`);
     } else {
       assert.equal(item.o[item.a], raw.o[raw.a], `${raw.id}: answer key survives shuffling`);
     }
