@@ -145,3 +145,17 @@ test("gratification reporting channels cite the correct PerKPK 2/2019 deadlines"
   }
   assert.match(get("SKD26-SET06-TWK-020").explanation, /Pasal 3 ayat \(2\)/);
 });
+
+test("TWK anti-violence item distinguishes peaceful discussion from explicit attack", () => {
+  const question = get("SKD26-SET02-TWK-030");
+  const runtime = compactGet("SKD26-SET02-TWK-030");
+  assert.match(question.question, /ajakan menyerang kelompok warga/);
+  assert.equal(question.answer, "B");
+  assert.match(question.explanation, /Perbedaan pandangan, kritik damai, atau diskusi tentang hubungan Pancasila dan agama tidak otomatis merupakan ancaman/);
+  assert.match(question.explanation, /ajakan eksplisit untuk menyerang kelompok warga/);
+  assert.match(question.option_explanations.B, /menolak ajakan kekerasan/);
+  assert.match(question.option_explanations.E, /doxing/);
+  assert.equal(runtime.q, escapeHtml(question.question));
+  assert.equal(runtime.p, escapeHtml(question.explanation));
+  assert.deepEqual(runtime.option_explanations, question.option_explanations);
+});
