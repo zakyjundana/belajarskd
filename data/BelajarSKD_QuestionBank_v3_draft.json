@@ -2258,7 +2258,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Semua arsip digital memenuhi kriteria dokumen terverifikasi. Sebagian berkas layanan termasuk arsip digital. Kesimpulan yang pasti adalah...",
+          "question": "Semua arsip digital memenuhi kriteria dokumen terverifikasi. Sebagian berkas layanan termasuk arsip digital. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -2304,7 +2304,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Tidak ada arsip digital yang termasuk dokumen terverifikasi. Semua berkas layanan termasuk arsip digital. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada arsip digital yang termasuk dokumen terverifikasi. Semua berkas layanan termasuk arsip digital. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -2350,7 +2350,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Jika suatu arsip digital telah diperiksa, maka dokumen terverifikasi diterbitkan. Pada kasus ini dokumen terverifikasi tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Jika suatu arsip digital telah diperiksa, maka dokumen terverifikasi diterbitkan. Pada kasus ini dokumen terverifikasi tidak diterbitkan. Kesimpulan logisnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -2396,7 +2396,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Sebagian arsip digital memiliki karakteristik dokumen terverifikasi. Semua hal yang memiliki karakteristik dokumen terverifikasi juga memenuhi kriteria berkas layanan. Kesimpulannya...",
+          "question": "Sebagian arsip digital memiliki karakteristik dokumen terverifikasi. Semua yang memiliki karakteristik dokumen terverifikasi juga memenuhi kriteria berkas layanan. Kesimpulannya ...",
           "options": [
             {
               "key": "A",
@@ -2442,7 +2442,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Semua arsip digital termasuk kelompok dokumen terverifikasi. Sebagian berkas layanan tidak termasuk kelompok dokumen terverifikasi. Kesimpulan yang pasti adalah...",
+          "question": "Semua arsip digital termasuk kelompok dokumen terverifikasi. Sebagian berkas layanan tidak termasuk kelompok dokumen terverifikasi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -7330,7 +7330,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Semua analis data memenuhi kriteria petugas evaluasi. Sebagian pegawai unit termasuk analis data. Kesimpulan yang pasti adalah...",
+          "question": "Semua analis data memenuhi kriteria petugas evaluasi. Sebagian pegawai unit termasuk analis data. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -7376,7 +7376,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Tidak ada analis data yang termasuk petugas evaluasi. Semua pegawai unit termasuk analis data. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada analis data yang termasuk petugas evaluasi. Semua pegawai unit termasuk analis data. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -7514,7 +7514,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Semua analis data termasuk kelompok petugas evaluasi. Sebagian pegawai unit tidak termasuk kelompok petugas evaluasi. Kesimpulan yang pasti adalah...",
+          "question": "Semua analis data termasuk kelompok petugas evaluasi. Sebagian pegawai unit tidak termasuk kelompok petugas evaluasi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -12436,7 +12436,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Semua proposal layak memenuhi kriteria dokumen lengkap. Sebagian pengajuan termasuk proposal layak. Kesimpulan yang pasti adalah...",
+          "question": "Semua proposal layak memenuhi kriteria dokumen lengkap. Sebagian pengajuan termasuk proposal layak. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -12482,7 +12482,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Tidak ada proposal layak yang termasuk dokumen lengkap. Semua pengajuan termasuk proposal layak. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada proposal layak yang termasuk dokumen lengkap. Semua pengajuan termasuk proposal layak. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -12528,7 +12528,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Jika suatu proposal layak telah diperiksa, maka dokumen lengkap diterbitkan. Pada kasus ini dokumen lengkap tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Jika suatu proposal yang layak telah diperiksa, maka dokumen lengkap diterbitkan. Pada kasus ini dokumen lengkap tidak diterbitkan. Kesimpulan logisnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -12552,14 +12552,14 @@
             }
           ],
           "answer": "A",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena dokumen lengkap tidak diterbitkan, proposal yang layak tersebut belum diperiksa, berdasarkan hubungan yang dinyatakan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
           "v3_change": "tidak diubah",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
+            "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; proposal yang layak tersebut belum diperiksa.",
             "B": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
             "C": "Tidak tepat: premis secara eksplisit menghubungkan pemeriksaan dengan penerbitan laporan; menyebut keduanya tidak berkaitan bertentangan dengan hubungan itu.",
             "D": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
@@ -12574,7 +12574,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Sebagian proposal layak memiliki karakteristik dokumen lengkap. Semua hal yang memiliki karakteristik dokumen lengkap juga memenuhi kriteria pengajuan. Kesimpulannya...",
+          "question": "Sebagian proposal layak juga merupakan dokumen lengkap. Semua dokumen lengkap memenuhi kriteria pengajuan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -12598,7 +12598,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Sebagian proposal layak memiliki karakteristik dokumen lengkap, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian proposal layak juga merupakan dokumen lengkap. Semua dokumen lengkap memenuhi kriteria pengajuan. Karena itu, sebagian proposal layak memenuhi kriteria pengajuan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -12606,7 +12606,7 @@
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan proposal layak dengan pengajuan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pengajuan termasuk proposal layak. Kesimpulan yang sah adalah “Sebagian proposal layak memenuhi kriteria pengajuan”.",
-            "B": "Tepat: Sebagian proposal layak memiliki karakteristik dokumen lengkap, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "B": "Tepat: sebagian proposal layak merupakan dokumen lengkap, dan semua dokumen lengkap memenuhi kriteria pengajuan; jadi sebagian proposal layak memenuhi kriteria pengajuan.",
             "C": "Premis sudah menjamin keberadaan sebagian anggota proposal layak yang pengajuan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian proposal layak memenuhi kriteria pengajuan”.",
             "D": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian proposal layak memenuhi kriteria pengajuan”, bukan klaim negatif pada opsi ini.",
             "E": "Premis hanya menjamin hubungan itu pada sebagian anggota proposal layak. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian proposal layak memenuhi kriteria pengajuan”."
@@ -12620,7 +12620,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Semua proposal layak termasuk kelompok dokumen lengkap. Sebagian pengajuan tidak termasuk kelompok dokumen lengkap. Kesimpulan yang pasti adalah...",
+          "question": "Semua proposal layak termasuk kelompok dokumen lengkap. Sebagian pengajuan tidak termasuk kelompok dokumen lengkap. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -16714,7 +16714,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 04, tentukan angka berikutnya pada deret 8, 15, 22, 29, 36, ...",
+          "question": "Tentukan suku berikutnya pada deret 8, 15, 22, 29, 36, ...",
           "options": [
             {
               "key": "A",
@@ -16760,7 +16760,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 04, tentukan angka berikutnya pada deret 2, 6, 18, 54, 162, ...",
+          "question": "Tentukan suku berikutnya pada deret 2, 6, 18, 54, 162, ...",
           "options": [
             {
               "key": "A",
@@ -16806,7 +16806,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 04, tentukan angka berikutnya pada deret 9, 12, 18, 21, 27, ...",
+          "question": "Tentukan suku berikutnya pada deret 9, 12, 18, 21, 27, ...",
           "options": [
             {
               "key": "A",
