@@ -155,3 +155,10 @@
 - Tidak ditemukan kebutuhan perubahan substansi yang cukup kuat pada batch ini. Kunci 30/30 dipertahankan; tidak ada perubahan opsi maupun pembahasan pada data bank.
 - Catatan pemantauan: `SKD26-SET05-TWK-020` secara tepat membatasi Perpres 87/2016 sebagai dasar historis pembentukan Satgas Saber Pungli dan menyebut pencabutannya oleh Perpres 49/2025; jangan menampilkan Perpres 87/2016 seolah masih berlaku. `...-018` juga sudah membatasi penerapan hukum pada maksud dan konteks, bukan menganggap setiap meme otomatis tindak pidana.
 - Status SME tetap `perlu_tinjauan_SME`. Hasil ini merupakan pemeriksaan editorial internal, bukan validasi ahli hukum/sejarah atau persetujuan SME independen.
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 04 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 04 diperiksa pada level stem, kunci, distraktor, pembahasan utama, dan alasan A–E. Tidak ditemukan kesalahan kunci yang memerlukan perubahan.
+- Dua penyempurnaan dilakukan: `SKD26-SET04-TWK-022` menegaskan verifikasi kewenangan dan pelaporan melalui kanal keamanan informasi saat ada pemotretan dokumen rahasia; `...-028` menegaskan donor darah adalah partisipasi sukarela yang mempertimbangkan kondisi kesehatan dan persetujuan, bukan kewajiban karena ajakan atasan.
+- Pemeriksaan substantif Set 04: 30/30. Revisi editorial: 2 butir. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; pemeriksaan ini belum merupakan persetujuan SME independen.
