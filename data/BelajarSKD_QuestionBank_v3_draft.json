@@ -8910,7 +8910,7 @@
             },
             {
               "key": "C",
-              "text": "Menyerahkan penjelasan program kepada kepala desa"
+              "text": "Meminta kepala desa menjelaskan konteks lokal dan mendampingi sesi tanya jawab, tetapi Anda belum menyampaikan rincian program sendiri."
             },
             {
               "key": "D",
@@ -8929,7 +8929,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Skor 5 (A): Mengikuti musyawarah dan menjelaskan program terbuka menghormati cara pengambilan keputusan setempat serta memastikan warga memahami tujuan dan dampak. Skor 4 (C): Meminta kepala desa menjelaskan memanfaatkan peran pemimpin lokal, tetapi petugas belum memastikan informasi lengkap atau menjawab pertanyaan warga. Skor 3 (E): Menjalankan program tanpa musyawarah mengejar jadwal, tetapi melewatkan kebutuhan dan persetujuan sosial yang penting. Skor 2 (D): Menganggap musyawarah memperlambat menilai partisipasi sebagai hambatan, bukan sumber informasi dan legitimasi. Skor 1 (B): Memaksa program karena sudah ditetapkan mengabaikan masukan masyarakat dan mengganti dialog dengan tekanan.",
+          "explanation": "Skor 5 (A): Ikut bermusyawarah dan menjelaskan program secara terbuka menghormati proses setempat serta memastikan warga memahami tujuan dan dampak. Skor 4 (C): Memanfaatkan peran kepala desa dan membuka tanya jawab membantu komunikasi lokal, tetapi petugas belum memastikan informasi program disampaikan secara langsung dan lengkap. Skor 3 (E): Menjalankan tanpa musyawarah mengejar jadwal, tetapi melewatkan kebutuhan dan persetujuan sosial. Skor 2 (D): Menganggap musyawarah hanya memperlambat menutup ruang partisipasi. Skor 1 (B): Memaksa program mengabaikan masukan masyarakat.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8956,7 +8956,7 @@
             },
             {
               "key": "C",
-              "text": "Menggantikannya jika pekerjaan Anda sedang tidak padat"
+              "text": "Menyepakati jadwal penggantian sesuai beban kerja, tetapi belum menyiapkan rencana cadangan saat antrean meningkat."
             },
             {
               "key": "D",
@@ -8975,7 +8975,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Skor 5 (B): Menggantikan rekan dan memastikan layanan berjalan menunjukkan saling membantu serta menjaga kesinambungan layanan saat rekan beribadah. Skor 4 (C): Bersedia menggantikan ketika beban sendiri ringan menunjukkan dukungan, tetapi bantuan bersyarat belum menjamin meja layanan tetap terjaga. Skor 3 (E): Meminta rekan menunggu antrean sepi mempertimbangkan beban layanan, tetapi berpotensi menunda ibadah dan belum mengatur pengganti sementara. Skor 2 (D): Menolak karena meja bukan tugas pribadi mengutamakan batas tugas secara kaku dibanding kesinambungan layanan dan kerja tim. Skor 1 (A): Mengeluh tentang permintaan berulang tidak menyelesaikan penjadwalan atau pembagian tugas dan dapat merusak hubungan kerja.",
+          "explanation": "Skor 5 (B): Menggantikan rekan dan memastikan layanan tetap berjalan menghormati kebutuhan ibadah sekaligus menjaga layanan. Skor 4 (C): Menyepakati jadwal penggantian mempertimbangkan beban kerja, tetapi belum menjamin pengganti tersedia saat antrean meningkat. Skor 3 (E): Meminta rekan menunggu antrean sepi dapat menunda ibadah dan belum mengatur pengganti. Skor 2 (D): Menolak karena bukan tugas pribadi mengutamakan batas tugas secara kaku. Skor 1 (A): Mengeluh tidak menyelesaikan pengaturan jadwal dan merusak hubungan kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8998,7 +8998,7 @@
             },
             {
               "key": "B",
-              "text": "Memberi contoh cara berbicara yang sopan"
+              "text": "Memberi contoh istilah yang lebih sopan dan mengajak rekan menggunakannya, tetapi belum membahas dampak istilah kasar yang sudah dipakai."
             },
             {
               "key": "C",
@@ -9021,7 +9021,7 @@
             "D": 5,
             "E": 2
           },
-          "explanation": "Skor 5 (D): Menegur secara pribadi dan santun memberi umpan balik langsung tanpa mempermalukan, sehingga rekan dapat memahami dampak dan mengubah perilaku. Skor 4 (B): Memberi contoh bahasa sopan menetapkan teladan positif, tetapi belum menyampaikan jelas bahwa kebiasaan kasar perlu dihentikan. Skor 3 (A): Diam karena menganggap istilah biasa membiarkan dampak pada rekan lain dan tidak membedakan kebiasaan lokal dari bahasa merendahkan. Skor 2 (E): Ikut memakai istilah kasar untuk akrab menormalkan perilaku yang dikeluhkan dan memperluas ketidaknyamanan. Skor 1 (C): Melapor tanpa berbicara lebih dulu dapat melewati kesempatan klarifikasi; kesesuaiannya bergantung pada tingkat ancaman atau pola pelecehan yang belum dijelaskan.",
+          "explanation": "Skor 5 (D): Menegur secara pribadi dan santun memberi umpan balik langsung tanpa mempermalukan. Skor 4 (B): Memberi contoh bahasa yang lebih sopan dan mengajak perubahan menunjukkan teladan, tetapi belum membahas dampak perilaku yang perlu dihentikan. Skor 3 (A): Diam karena menganggap istilah biasa membiarkan dampak pada rekan lain. Skor 2 (E): Ikut memakai istilah kasar menormalkan perilaku yang dikeluhkan. Skor 1 (C): Melapor tanpa klarifikasi dapat melewati kesempatan perbaikan langsung, kecuali ada ancaman atau pelecehan serius.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9140,7 +9140,7 @@
             },
             {
               "key": "C",
-              "text": "Memotret tanpa menampakkan wajah penerima"
+              "text": "Menawarkan dokumentasi tanpa wajah dan meminta persetujuan sebelum mengambil foto, tetapi belum memastikan izin penggunaan foto untuk publikasi."
             },
             {
               "key": "D",
@@ -9159,7 +9159,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Mendokumentasikan hanya dengan izin menghormati keputusan penerima bantuan serta menjaga martabat dan kendali mereka atas penggunaan gambar. Skor 4 (C): Tidak menampilkan wajah mengurangi identifikasi, tetapi belum memastikan persetujuan atas pengambilan gambar atau identifikasi melalui konteks lain. Skor 3 (D): Mengambil foto singkat karena laporan tetap mengutamakan dokumentasi daripada persetujuan, meskipun durasinya dibatasi. Skor 2 (B): Menganggap dokumentasi wajib sebagai alasan memotret mengabaikan bahwa laporan dapat dipenuhi dengan cara lain yang menghormati penerima. Skor 1 (A): Mengunggah foto tanpa izin menyebarkan identitas atau kondisi penerima tanpa persetujuan dan berisiko merendahkan martabat serta privasi.",
+          "explanation": "Skor 5 (E): Mendokumentasikan hanya dengan izin menghormati keputusan penerima serta kendali mereka atas gambar. Skor 4 (C): Menghindari wajah dan meminta persetujuan sebelum memotret mengurangi risiko identifikasi, tetapi izin penggunaan untuk publikasi masih perlu dipastikan secara terpisah. Skor 3 (D): Memotret sebentar tetap mengutamakan dokumentasi daripada persetujuan. Skor 2 (B): Menganggap dokumentasi wajib sebagai alasan memotret mengabaikan alternatif yang menghormati penerima. Skor 1 (A): Mengunggah tanpa izin menyebarkan gambar dan kondisi penerima tanpa persetujuan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9286,7 +9286,7 @@
             },
             {
               "key": "E",
-              "text": "Mencari ponsel tersebut sendiri terlebih dahulu"
+              "text": "Segera menghubungi petugas keamanan TI untuk menonaktifkan akses perangkat, tetapi belum membuat laporan insiden resmi."
             }
           ],
           "answer": "D",
@@ -9297,7 +9297,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Skor 5 (D): Melapor segera memungkinkan admin mengunci akses, mencabut sesi, dan mengurangi risiko penyalahgunaan data sebelum perangkat ditemukan. Skor 4 (E): Mencari perangkat sendiri dapat membantu pemulihan, tetapi tanpa pelaporan akses dan data kantor tetap terbuka selama pencarian. Skor 3 (A): Menunggu beberapa hari menunda pengamanan dan memberi waktu bagi pihak lain mengakses data kantor. Skor 2 (C): Membeli perangkat pengganti tanpa laporan tidak menangani kehilangan perangkat lama, kredensial, atau potensi kebocoran data. Skor 1 (B): Merahasiakan kehilangan demi menghindari teguran menutup informasi penting dan menghalangi tindakan pengamanan.",
+          "explanation": "Skor 5 (D): Melapor segera melalui mekanisme insiden agar admin dapat mengunci akses, mencabut sesi, dan mengurangi risiko penyalahgunaan data. Skor 4 (E): Menghubungi petugas keamanan TI untuk tindakan pengamanan segera, tetapi belum membuat laporan insiden yang diperlukan untuk pencatatan dan tindak lanjut. Skor 3 (A): Menunggu beberapa hari menunda pengamanan. Skor 2 (C): Membeli perangkat baru tanpa menangani perangkat lama atau potensi kebocoran. Skor 1 (B): Merahasiakan kehilangan menghalangi pengamanan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9370,7 +9370,7 @@
             },
             {
               "key": "C",
-              "text": "Mengunduh data dari portal tanpa mencantumkan sumbernya"
+              "text": "Mengunduh data dan mencatat metadata sumber untuk diri sendiri, tetapi belum mencantumkan sumber pada laporan."
             },
             {
               "key": "D",
@@ -9389,7 +9389,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Mengunduh data dari portal resmi dan mencantumkan sumber menjaga keterlacakan, akurasi, serta transparansi penggunaan data. Skor 4 (C): Mengunduh tanpa mencantumkan sumber memakai data tersedia tetapi menghilangkan atribusi dan menyulitkan pemeriksaan asal maupun versi data. Skor 3 (D): Meminta ulang melalui surat resmi menjaga formalitas, tetapi menambah proses ketika data terbuka sudah tersedia dan dapat digunakan sesuai ketentuan. Skor 2 (A): Memakai perkiraan sendiri mengganti data rujukan dengan angka yang belum teruji dan dapat menyesatkan laporan. Skor 1 (B): Mengarang data merupakan pemalsuan informasi dan merusak integritas laporan.",
+          "explanation": "Skor 5 (E): Mengunduh data dari portal resmi dan mencantumkan sumber menjaga keterlacakan dan transparansi. Skor 4 (C): Mencatat metadata sumber membantu penelusuran, tetapi sumber belum dicantumkan pada laporan sehingga pembaca tidak dapat memeriksanya langsung. Skor 3 (D): Meminta ulang melalui surat menambah proses saat data terbuka sudah tersedia. Skor 2 (A): Memakai perkiraan sendiri mengganti data rujukan dengan angka yang belum teruji. Skor 1 (B): Mengarang data merupakan pemalsuan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9420,7 +9420,7 @@
             },
             {
               "key": "D",
-              "text": "Memberikan pelatihan sesuai jadwal tanpa memperhatikan keengganan rekan"
+              "text": "Menyesuaikan jadwal pelatihan dan menyediakan sesi tanya jawab, tetapi belum memahami hambatan spesifik setiap rekan."
             },
             {
               "key": "E",
@@ -9435,7 +9435,7 @@
             "D": 4,
             "E": 3
           },
-          "explanation": "Skor 5 (A): Menjelaskan manfaat bagi tugas rekan, mendengar hambatan, dan mendampingi saat mencoba mengubah pelatihan menjadi dukungan praktis. Skor 4 (D): Mengadakan pelatihan sesuai jadwal memastikan kesempatan belajar tersedia, tetapi mengabaikan alasan keengganan dan kebutuhan pendampingan dapat membuat adopsi gagal. Skor 3 (E): Video tutorial memberi bahan belajar mandiri, tetapi tidak memastikan rekan memahami atau mampu menerapkan fitur pada pekerjaan nyata. Skor 2 (C): Membiarkan cara lama menciptakan penggunaan sistem yang tidak konsisten dan menghambat transisi organisasi. Skor 1 (B): Melaporkan keengganan tanpa lebih dulu memahami hambatan mengubah masalah adaptasi menjadi tindakan disipliner dan dapat memperbesar resistensi.",
+          "explanation": "Skor 5 (A): Menjelaskan manfaat, mendengar hambatan, dan mendampingi rekan saat mencoba aplikasi. Skor 4 (D): Menyesuaikan jadwal dan menyediakan tanya jawab memperbaiki akses pelatihan, tetapi belum menggali alasan keengganan atau kebutuhan tiap rekan. Skor 3 (E): Video tutorial memberi bahan belajar mandiri, tetapi belum memastikan penerapan. Skor 2 (C): Membiarkan cara lama menghambat transisi. Skor 1 (B): Melaporkan keengganan tanpa memahami hambatan memperbesar resistensi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9512,7 +9512,7 @@
             },
             {
               "key": "D",
-              "text": "Mengajari pengganti Anda secara lisan tanpa dokumentasi"
+              "text": "Mendampingi pengganti saat praktik dan menjelaskan alur utama, tetapi belum menyusun dokumentasi tertulis."
             },
             {
               "key": "E",
@@ -9527,7 +9527,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Skor 5 (B): Mendokumentasikan prosedur dan menyerahkan akses secara tertib menjaga kontinuitas sistem, keamanan kredensial, dan jejak tanggung jawab setelah pergantian petugas. Skor 4 (D): Mengajari pengganti secara lisan mentransfer pengetahuan langsung, tetapi tanpa dokumentasi informasi penting mudah terlupa dan sulit diverifikasi. Skor 3 (C): Menyerahkan daftar kata sandi tanpa konteks sistem memindahkan kredensial, tetapi tidak menjelaskan fungsi, ketergantungan, atau prosedur pemulihan. Skor 2 (E): Membiarkan pengganti belajar sendiri menunda transfer pengetahuan dan berisiko mengganggu layanan saat pegawai lama sudah tidak tersedia. Skor 1 (A): Mempertahankan hak akses setelah pensiun melanggar prinsip akses sesuai tugas dan membuka peluang penggunaan tanpa otorisasi.",
+          "explanation": "Skor 5 (B): Dokumentasi dan serah terima akses yang tertib menjaga kesinambungan serta keamanan sistem. Skor 4 (D): Praktik langsung dan penjelasan alur mentransfer pengetahuan tacit, tetapi tanpa dokumentasi tertulis informasi sulit diverifikasi dan digunakan ulang. Skor 3 (C): Daftar kata sandi tanpa konteks tidak cukup menjelaskan sistem. Skor 2 (E): Membiarkan pengganti belajar sendiri meningkatkan risiko gangguan. Skor 1 (A): Mempertahankan hak akses setelah pensiun melanggar prinsip akses sesuai tugas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9884,7 +9884,7 @@
             },
             {
               "key": "E",
-              "text": "Mendekatinya dan melapor bila sikapnya mengarah ke radikalisme"
+              "text": "Mendekatinya secara pribadi, menegaskan dampak ujaran diskriminatif, dan melapor melalui kanal resmi bila ada ancaman kekerasan yang konkret."
             }
           ],
           "answer": "E",
@@ -9895,7 +9895,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Mendekati rekan secara suportif dan melaporkan bila ada perilaku atau ancaman konkret yang mengarah pada kekerasan melindungi lingkungan kerja tanpa menilai hanya dari identitas atau keyakinan. Skor 4 (C): Percakapan pribadi dapat membuka pemahaman dan memberi kesempatan mengoreksi pernyataan yang merendahkan, tetapi belum menjelaskan tindak lanjut jika muncul ancaman nyata. Skor 3 (B): Menghormati kebebasan pandangan penting, tetapi tidak boleh digunakan untuk mengabaikan ujaran yang mengancam atau mendiskriminasi rekan. Skor 2 (D): Menjauh menghindari keterlibatan langsung, tetapi tidak membantu rekan, melindungi pihak yang ditargetkan, atau menangani risiko yang dapat diverifikasi. Skor 1 (A): Menyebarkan perubahan sikap ke rekan lain menjadi gosip, berisiko menstigma, dan tidak menggunakan jalur penanganan yang tepat.",
+          "explanation": "Skor 5 (E): Mendekati rekan secara suportif, menegaskan dampak ujaran diskriminatif, dan menggunakan kanal resmi bila muncul ancaman kekerasan konkret. Penilaian didasarkan pada perilaku dan risiko yang dapat diverifikasi, bukan identitas atau keyakinan. Skor 4 (C): Percakapan pribadi dapat membuka pemahaman, tetapi belum menetapkan batas terhadap ujaran yang merendahkan atau langkah bila ancaman muncul. Skor 3 (B): Menghormati kebebasan pandangan penting, tetapi tidak boleh mengabaikan ujaran diskriminatif atau ancaman. Skor 2 (D): Menjauh tidak melindungi pihak yang ditargetkan atau menangani risiko. Skor 1 (A): Menyebarkan perubahan sikap menjadi gosip dan berisiko menstigma.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9910,7 +9910,7 @@
           "number": 40,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda mendapati buku bacaan di perpustakaan kantor yang memuat ajakan memusuhi negara. Anda ...",
+          "question": "Anda menemukan buku di perpustakaan kantor yang memuat ajakan melakukan kekerasan terhadap kelompok masyarakat atau mendukung tindakan teror. Anda ...",
           "options": [
             {
               "key": "A",
@@ -9941,7 +9941,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Melaporkan kepada pengelola perpustakaan memungkinkan penilaian berdasarkan kebijakan koleksi dan prosedur yang sah, bukan tindakan sepihak. Skor 4 (C): Menyingkirkan buku tanpa memberi tahu pengelola dapat mencegah paparan sementara, tetapi melewati otoritas pengelolaan koleksi dan berisiko menjadi penyensoran sepihak. Skor 3 (A): Membiarkan tanpa menilai isi atau melapor mengabaikan tanggung jawab pengelolaan bahan yang mungkin melanggar kebijakan. Skor 2 (D): Membaca seluruh buku bukan langkah awal yang perlu bila menemukan materi bermasalah; penilaian harus mengikuti kebijakan dan konteks, bukan rasa ingin tahu pribadi. Skor 1 (B): Meminjamkan materi yang belum dinilai kepada rekan memperluas penyebaran sebelum pengelola menentukan tindak lanjut yang tepat.",
+          "explanation": "Skor 5 (E): Melaporkan kepada pengelola perpustakaan memungkinkan penilaian berdasarkan kebijakan koleksi dan prosedur yang sah. Skor 4 (C): Menyingkirkan buku tanpa memberi tahu pengelola dapat mencegah paparan sementara, tetapi melewati otoritas pengelolaan koleksi dan berisiko menjadi tindakan sepihak. Skor 3 (A): Membiarkan tanpa menilai atau melapor mengabaikan tanggung jawab pengelolaan bahan. Skor 2 (D): Membaca seluruh buku bukan langkah awal yang perlu; penanganan harus mengikuti kebijakan dan konteks. Skor 1 (B): Meminjamkan materi yang belum dinilai memperluas penyebaran sebelum pengelola menentukan tindak lanjut.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -10046,9 +10046,9 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TKP",
           "number": 43,
-          "topic": "Anti Radikalisme",
+          "topic": "Toleransi dan Kebangsaan",
           "difficulty": "Belum dikalibrasi",
-          "question": "Sekolah anak Anda melarang siswa merayakan hari kemerdekaan dengan alasan bid'ah. Anda ...",
+          "question": "Sekolah negeri anak Anda melarang siswa mengikuti kegiatan peringatan Hari Kemerdekaan karena perbedaan pandangan internal. Anda ...",
           "options": [
             {
               "key": "A",
@@ -10064,7 +10064,7 @@
             },
             {
               "key": "D",
-              "text": "Menyampaikan keberatan kepada sekolah dan dinas pendidikan"
+              "text": "Meminta dasar kebijakan dan menyampaikan keberatan melalui sekolah serta dinas pendidikan."
             },
             {
               "key": "E",
@@ -10079,7 +10079,7 @@
             "D": 5,
             "E": 1
           },
-          "explanation": "Skor 5 (D): Menyampaikan keberatan melalui sekolah dan dinas pendidikan membuka pemeriksaan atas kebijakan yang membatasi kegiatan kebangsaan serta mencari penyelesaian melalui jalur berwenang. Skor 4 (C): Berdiskusi dengan orang tua lain mengumpulkan pandangan dan dukungan, tetapi belum mengajukan persoalan kepada pihak yang dapat meninjau kebijakan. Skor 3 (B): Membiarkan karena kewenangan sekolah mengabaikan hak untuk meminta klarifikasi dan memastikan kebijakan sesuai aturan pendidikan. Skor 2 (A): Mendukung larangan hanya karena sekolah dianggap lebih memahami agama menyerahkan pertimbangan kebijakan kepada satu klaim tanpa memeriksa aturan atau dampaknya. Skor 1 (E): Memindahkan anak tanpa menyampaikan keberatan menghindari konflik pribadi, tetapi tidak mengoreksi kebijakan atau membantu siswa lain.",
+          "explanation": "Skor 5 (D): Meminta dasar kebijakan dan menyampaikan keberatan melalui sekolah serta dinas pendidikan membuka pemeriksaan atas kebijakan yang membatasi kegiatan kebangsaan melalui jalur berwenang. Skor 4 (C): Berdiskusi dengan orang tua lain mengumpulkan pandangan dan dukungan, tetapi belum mengajukan persoalan kepada pihak yang dapat meninjau kebijakan. Skor 3 (B): Membiarkan tanpa meminta klarifikasi mengabaikan hak untuk memahami dasar kebijakan. Skor 2 (A): Mendukung larangan hanya karena sekolah dianggap lebih memahami pandangan keagamaan menyerahkan penilaian tanpa memeriksa aturan atau dampaknya. Skor 1 (E): Memindahkan anak tanpa menyampaikan keberatan menghindari konflik tetapi tidak mengoreksi kebijakan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
