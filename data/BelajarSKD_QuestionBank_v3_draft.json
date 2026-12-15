@@ -7207,7 +7207,7 @@
             },
             {
               "key": "C",
-              "text": "Memindai KTP sesuai SOP, memverifikasi identitas, lalu mengembalikan dokumen asli"
+              "text": "Pindai KTP sesuai SOP, verifikasi identitas, kembalikan KTP"
             },
             {
               "key": "D",
@@ -7226,7 +7226,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak karena fotokopi belum tersedia meskipun SOP menyediakan pengganti. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 3 (B) — Memintanya kembali besok dengan fotokopi KTP. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.\nSkor 5 (C) — Memindai KTP asli sesuai SOP, mencocokkan identitas, lalu mengembalikan dokumen asli. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.\nSkor 4 (D) — Menjelaskan persyaratan dan menunjukkan lokasi fotokopi terdekat. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.\nSkor 2 (E) — Menyarankan anggota keluarga mengurus berkas tersebut. kurang proaktif dan masih membebankan masalah kepada pihak lain.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak karena fotokopi belum tersedia meskipun SOP menyediakan pengganti. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 3 (B) — Memintanya kembali besok dengan fotokopi KTP. menangani sebagian persoalan tanpa hasil yang paling efektif.\nSkor 5 (C) — Pindai KTP sesuai SOP, verifikasi identitas, kembalikan KTP. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.\nSkor 4 (D) — Menjelaskan persyaratan dan menunjukkan lokasi fotokopi terdekat. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.\nSkor 2 (E) — Menyarankan anggota keluarga mengurus berkas tersebut. kurang proaktif dan masih membebankan persoalan kepada pihak lain.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7272,7 +7272,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Memberi tahu nama unit yang berwenang beserta alamat dan jam layanannya. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.\nSkor 2 (B) — Menyarankannya mencari informasi sendiri di situs web pemerintah daerah. kurang proaktif dan masih membebankan masalah kepada pihak lain.\nSkor 5 (C) — Menjelaskan unit yang berwenang dan membantu menghubungkannya. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.\nSkor 1 (D) — Memproses izin tersebut agar warga tidak perlu berpindah-pindah kantor. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 3 (E) — Menerima berkas lalu meneruskannya tanpa menjelaskan apa pun kepada warga. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.",
+          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Memberi tahu nama unit yang berwenang beserta alamat dan jam layanannya. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.\nSkor 2 (B) — Menyarankannya mencari informasi sendiri di situs web pemerintah daerah. kurang proaktif dan masih membebankan persoalan kepada pihak lain.\nSkor 5 (C) — Menjelaskan unit yang berwenang dan membantu menghubungkannya. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.\nSkor 1 (D) — Memproses izin tersebut agar warga tidak perlu berpindah-pindah kantor. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 3 (E) — Menerima berkas lalu meneruskannya tanpa menjelaskan apa pun kepada warga. menangani sebagian persoalan tanpa hasil yang paling efektif.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7318,7 +7318,7 @@
             "D": 1,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Melapor ke bagian terkait dan memasang informasi tarif resmi sementara. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.\nSkor 2 (B) — Membiarkan karena memperbarui papan informasi bukan tugas Anda. kurang proaktif dan masih membebankan masalah kepada pihak lain.\nSkor 3 (C) — Memberi tahu tarif yang benar kepada setiap pemohon secara lisan. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.\nSkor 1 (D) — Memungut biaya sesuai papan lama sampai papan resmi diperbarui. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 4 (E) — Melaporkan kondisi papan informasi tersebut kepada atasan. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Melapor dan memasang pemberitahuan tarif resmi sementara. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.\nSkor 2 (B) — Membiarkan karena memperbarui papan informasi bukan tugas Anda. kurang proaktif dan masih membebankan persoalan kepada pihak lain.\nSkor 3 (C) — Memberi tahu tarif yang benar kepada setiap pemohon secara lisan. menangani sebagian persoalan tanpa hasil yang paling efektif.\nSkor 1 (D) — Memungut biaya sesuai papan lama sampai papan resmi diperbarui. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 4 (E) — Melaporkan kondisi papan informasi tersebut kepada atasan. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7364,7 +7364,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Mendahulukannya diam-diam agar tidak menimbulkan perhatian. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.\nSkor 1 (B) — Mendahulukannya dan meminta imbalan dari rekanan. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 2 (C) — Mendahulukannya semata-mata karena perintah atasan. kurang proaktif dan masih membebankan masalah kepada pihak lain.\nSkor 5 (D) — Menjelaskan aturan antrean kepada atasan, menolak pengecualian tanpa dasar, dan melayani sesuai urutan. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.\nSkor 4 (E) — Melayani rekanan setelah seluruh pemohon yang datang lebih dahulu selesai. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Mendahulukannya diam-diam agar tidak menimbulkan perhatian. menangani sebagian persoalan tanpa hasil yang paling efektif.\nSkor 1 (B) — Mendahulukannya dan meminta imbalan dari rekanan. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 2 (C) — Mendahulukannya semata-mata karena perintah atasan. kurang proaktif dan masih membebankan persoalan kepada pihak lain.\nSkor 5 (D) — Menolak pengecualian dan menegakkan urutan antrean sesuai aturan. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.\nSkor 4 (E) — Melayani rekanan setelah seluruh pemohon yang datang lebih dahulu selesai. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7410,7 +7410,7 @@
             "D": 4,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Memberi layanan segera di area aman yang dapat dijangkau dan melaporkan hambatan akses untuk diperbaiki. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.\nSkor 2 (B) — Memintanya menunggu sampai antrean sepi sebelum mencari bantuan. kurang proaktif dan masih membebankan masalah kepada pihak lain.\nSkor 1 (C) — Memintanya membawa anggota keluarga untuk mewakili pada kunjungan berikutnya. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 4 (D) — Mendatanginya dan memberi layanan di tempat yang dapat ia jangkau. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.\nSkor 3 (E) — Meminta petugas keamanan mengangkat kursi rodanya menaiki tangga. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Melayani di area aman dan melaporkan hambatan akses. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.\nSkor 2 (B) — Memintanya menunggu sampai antrean sepi sebelum mencari bantuan. kurang proaktif dan masih membebankan persoalan kepada pihak lain.\nSkor 1 (C) — Memintanya membawa anggota keluarga untuk mewakili pada kunjungan berikutnya. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 4 (D) — Mendatanginya dan memberi layanan di tempat yang dapat ia jangkau. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.\nSkor 3 (E) — Meminta petugas keamanan mengangkat kursi rodanya menaiki tangga. menangani sebagian persoalan tanpa hasil yang paling efektif.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7456,7 +7456,7 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Menyuruhnya menunggu sampai sore tanpa kepastian akan dilayani. kurang proaktif dan masih membebankan masalah kepada pihak lain.\nSkor 3 (B) — Memintanya pulang dan membuat janji temu untuk hari lain. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.\nSkor 1 (C) — Menolaknya dengan nada tinggi karena tidak mengikuti aturan. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 4 (D) — Menunjukkan cara membuat janji temu daring melalui ponselnya. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.\nSkor 5 (E) — Membantunya mendaftar daring di tempat. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.",
+          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Menyuruhnya menunggu sampai sore tanpa kepastian akan dilayani. kurang proaktif dan masih membebankan persoalan kepada pihak lain.\nSkor 3 (B) — Memintanya pulang dan membuat janji temu untuk hari lain. menangani sebagian persoalan tanpa hasil yang paling efektif.\nSkor 1 (C) — Menolaknya dengan nada tinggi karena tidak mengikuti aturan. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 4 (D) — Menunjukkan cara membuat janji temu daring melalui ponselnya. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.\nSkor 5 (E) — Membantunya mendaftar daring di tempat. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7491,7 +7491,7 @@
             },
             {
               "key": "E",
-              "text": "Tetap tenang, jelaskan keputusan, dan arahkan ke kanal pengaduan"
+              "text": "Jelaskan keputusan dengan tenang dan tawarkan kanal aduan"
             }
           ],
           "answer": "E",
@@ -7502,7 +7502,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Membentaknya agar ia tidak mengancam petugas lagi. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 3 (B) — Mengabulkan permintaannya agar masalah tidak menjadi viral. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.\nSkor 4 (C) — Menjelaskan dasar keputusan yang diambil. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.\nSkor 2 (D) — Mengancam balik akan melaporkannya atas pencemaran nama baik. kurang proaktif dan masih membebankan masalah kepada pihak lain.\nSkor 5 (E) — Tetap tenang, menjelaskan dasar keputusan, dan menawarkan kanal pengaduan. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Membentaknya agar ia tidak mengancam petugas lagi. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 3 (B) — Mengabulkan permintaannya agar masalah tidak menjadi viral. menangani sebagian persoalan tanpa hasil yang paling efektif.\nSkor 4 (C) — Menjelaskan dasar keputusan yang diambil. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.\nSkor 2 (D) — Mengancam balik akan melaporkannya atas pencemaran nama baik. kurang proaktif dan masih membebankan persoalan kepada pihak lain.\nSkor 5 (E) — Jelaskan keputusan dengan tenang dan tawarkan kanal aduan. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7548,7 +7548,7 @@
             "D": 5,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Tidak memungut biaya apa pun dari pemohon. memberi respons yang tepat, tetapi belum menyelesaikan seluruh kebutuhan atau tindak lanjut.\nSkor 2 (B) — Memungut nominal kecil karena praktik itu sudah biasa. kurang proaktif dan masih membebankan masalah kepada pihak lain.\nSkor 1 (C) — Memungut biaya lalu membaginya dengan rekan. mengabaikan hak warga atau menyimpang dari aturan dan etika pelayanan.\nSkor 5 (D) — Menolak pungutan, menjelaskan dasar layanan gratis, dan melaporkan upaya pungutan melalui kanal yang berlaku. menuntaskan kebutuhan warga dengan tetap mematuhi prosedur dan menjaga perlakuan adil.\nSkor 3 (E) — Meminta atasan memutuskan apakah pungutan boleh dilakukan. hanya menangani sebagian persoalan sehingga hasilnya belum optimal.",
+          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Tidak memungut biaya apa pun dari pemohon. memberi respons tepat, tetapi tindak lanjut atau penyelesaian belum lengkap.\nSkor 2 (B) — Memungut nominal kecil karena praktik itu sudah biasa. kurang proaktif dan masih membebankan persoalan kepada pihak lain.\nSkor 1 (C) — Memungut biaya lalu membaginya dengan rekan. mengabaikan hak warga atau menyimpang dari aturan pelayanan.\nSkor 5 (D) — Menolak pungutan, menjelaskan aturan, dan melaporkannya. menuntaskan kebutuhan warga sesuai prosedur dan menjaga keadilan layanan.\nSkor 3 (E) — Meminta atasan memutuskan apakah pungutan boleh dilakukan. menangani sebagian persoalan tanpa hasil yang paling efektif.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7594,7 +7594,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak memberikan data apa pun agar tidak ada risiko kebocoran. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 5 (B) — Memberi data terbuka dan mengarahkan sisanya lewat jalur resmi. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.\nSkor 4 (C) — Meminta surat permintaan resmi sebelum memberikan data apa pun. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.\nSkor 3 (D) — Meminta izin atasan untuk memberikan seluruh data yang diminta. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.\nSkor 2 (E) — Memberikan semua data karena sama-sama bekerja di instansi pemerintah. cenderung pasif atau menghambat kolaborasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak memberikan data apa pun agar tidak ada risiko kebocoran. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 5 (B) — Memberi data terbuka dan mengarahkan sisanya lewat jalur resmi. membangun koordinasi yang jelas dan menjaga tujuan bersama.\nSkor 4 (C) — Meminta surat permintaan resmi sebelum memberikan data apa pun. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.\nSkor 3 (D) — Meminta izin atasan untuk memberikan seluruh data yang diminta. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.\nSkor 2 (E) — Memberikan semua data karena sama-sama bekerja di instansi pemerintah. cenderung pasif atau menghambat kolaborasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7640,7 +7640,7 @@
             "D": 1,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Menyusun usulan kerja sama dan berkoordinasi dengan puskesmas. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.\nSkor 2 (B) — Menjalankan program secara mandiri seperti yang selama ini dilakukan. cenderung pasif atau menghambat kolaborasi.\nSkor 3 (C) — Menunggu pihak puskesmas yang menawarkan kerja sama lebih dulu. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.\nSkor 1 (D) — Menganggap kerja sama dengan pihak lain akan memperlambat program. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 4 (E) — Menyampaikan ide kerja sama tersebut kepada atasan secara lisan. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Menyusun usulan kerja sama dan berkoordinasi dengan puskesmas. membangun koordinasi yang jelas dan menjaga tujuan bersama.\nSkor 2 (B) — Menjalankan program secara mandiri seperti yang selama ini dilakukan. cenderung pasif atau menghambat kolaborasi.\nSkor 3 (C) — Menunggu pihak puskesmas yang menawarkan kerja sama lebih dulu. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.\nSkor 1 (D) — Menganggap kerja sama dengan pihak lain akan memperlambat program. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 4 (E) — Menyampaikan ide kerja sama tersebut kepada atasan secara lisan. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7686,7 +7686,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak karena program kebersihan sudah berjalan tanpa mereka. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 4 (B) — Menerima keterlibatan mereka dan memberikan tugas tertentu. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.\nSkor 5 (C) — Mengajak mereka berdiskusi untuk menyepakati peran. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.\nSkor 2 (D) — Menganggap keterlibatan mereka hanya akan merepotkan petugas. cenderung pasif atau menghambat kolaborasi.\nSkor 3 (E) — Meminta mereka menunggu sampai ada program khusus untuk ormas. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak karena program kebersihan sudah berjalan tanpa mereka. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 4 (B) — Menerima keterlibatan mereka dan memberikan tugas tertentu. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.\nSkor 5 (C) — Mengajak mereka berdiskusi untuk menyepakati peran. membangun koordinasi yang jelas dan menjaga tujuan bersama.\nSkor 2 (D) — Menganggap keterlibatan mereka hanya akan merepotkan petugas. cenderung pasif atau menghambat kolaborasi.\nSkor 3 (E) — Meminta mereka menunggu sampai ada program khusus untuk ormas. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7732,7 +7732,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Membuat kanal informasi rutin yang mudah diakses nelayan. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.\nSkor 4 (B) — Menyampaikan keluhan komunitas nelayan kepada pimpinan. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.\nSkor 1 (C) — Mengabaikan keluhan karena informasi sudah ada di situs web. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 2 (D) — Menyalahkan komunitas yang kurang aktif mencari informasi. cenderung pasif atau menghambat kolaborasi.\nSkor 3 (E) — Mengirimkan informasi hanya ketika ada program baru. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Membuat kanal informasi rutin yang mudah diakses nelayan. membangun koordinasi yang jelas dan menjaga tujuan bersama.\nSkor 4 (B) — Menyampaikan keluhan komunitas nelayan kepada pimpinan. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.\nSkor 1 (C) — Mengabaikan keluhan karena informasi sudah ada di situs web. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 2 (D) — Menyalahkan komunitas yang kurang aktif mencari informasi. cenderung pasif atau menghambat kolaborasi.\nSkor 3 (E) — Mengirimkan informasi hanya ketika ada program baru. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7767,7 +7767,7 @@
             },
             {
               "key": "E",
-              "text": "Menyusun notulen lalu mengirimkannya untuk dikonfirmasi"
+              "text": "Buat notulen dan minta konfirmasi"
             }
           ],
           "answer": "E",
@@ -7778,7 +7778,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Mencatat poin-poin utama rapat untuk arsip unit Anda. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.\nSkor 3 (B) — Mengandalkan rekaman rapat yang dibuat oleh panitia. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.\nSkor 1 (C) — Tidak mencatat apa pun karena sudah ada notulis resmi. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 2 (D) — Meminta rekan lain yang mencatat jalannya rapat. cenderung pasif atau menghambat kolaborasi.\nSkor 5 (E) — Menyusun notulen dan mengirimkannya untuk dikonfirmasi. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.",
+          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Mencatat poin-poin utama rapat untuk arsip unit Anda. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.\nSkor 3 (B) — Mengandalkan rekaman rapat yang dibuat oleh panitia. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.\nSkor 1 (C) — Tidak mencatat apa pun karena sudah ada notulis resmi. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 2 (D) — Meminta rekan lain yang mencatat jalannya rapat. cenderung pasif atau menghambat kolaborasi.\nSkor 5 (E) — Buat notulen dan minta konfirmasi. membangun koordinasi yang jelas dan menjaga tujuan bersama.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7824,7 +7824,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Mengikuti pendapat mayoritas anggota kelompok. cenderung pasif atau menghambat kolaborasi.\nSkor 5 (B) — Memberi ruang bagi idenya dan mengapresiasinya dalam diskusi. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.\nSkor 4 (C) — Mengajaknya berbicara tentang idenya setelah rapat selesai. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.\nSkor 1 (D) — Ikut mengabaikan idenya karena ia belum berpengalaman. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 3 (E) — Mencatat idenya untuk dipertimbangkan pada rapat berikutnya. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Mengikuti pendapat mayoritas anggota kelompok. cenderung pasif atau menghambat kolaborasi.\nSkor 5 (B) — Melibatkan dan mengapresiasi idenya dalam diskusi. membangun koordinasi yang jelas dan menjaga tujuan bersama.\nSkor 4 (C) — Mengajaknya berbicara tentang idenya setelah rapat selesai. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.\nSkor 1 (D) — Ikut mengabaikan idenya karena ia belum berpengalaman. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 3 (E) — Mencatat idenya untuk dipertimbangkan pada rapat berikutnya. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7870,7 +7870,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Memprioritaskan karena permintaan berasal dari anggota dewan. cenderung pasif atau menghambat kolaborasi.\nSkor 1 (B) — Memprioritaskan konstituennya dengan imbalan tertentu. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 4 (C) — Meneruskan permintaan tersebut kepada atasan. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.\nSkor 3 (D) — Mencatat nama konstituennya untuk diproses sesuai kriteria. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.\nSkor 5 (E) — Menjelaskan kriteria penerima dan proses seleksi yang berlaku. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.",
+          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Memprioritaskan karena permintaan berasal dari anggota dewan. cenderung pasif atau menghambat kolaborasi.\nSkor 1 (B) — Memprioritaskan konstituennya dengan imbalan tertentu. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 4 (C) — Meneruskan permintaan tersebut kepada atasan. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.\nSkor 3 (D) — Mencatat nama konstituennya untuk diproses sesuai kriteria. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.\nSkor 5 (E) — Menjelaskan kriteria dan proses seleksi bantuan. membangun koordinasi yang jelas dan menjaga tujuan bersama.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7916,7 +7916,7 @@
             "D": 4,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak agar unit Anda tetap unggul dalam penilaian. merusak kepercayaan, menyalahgunakan kewenangan, atau menutup kerja sama.\nSkor 2 (B) — Menunda karena template masih ingin Anda sempurnakan. cenderung pasif atau menghambat kolaborasi.\nSkor 5 (C) — Membagikan template beserta panduan singkat cara memakainya. membangun koordinasi yang jelas, berbagi informasi secara bertanggung jawab, dan menjaga tujuan bersama.\nSkor 4 (D) — Membagikan template tersebut tanpa penjelasan tambahan. mendukung kerja sama, tetapi belum memastikan koordinasi atau tindak lanjut berjalan tuntas.\nSkor 3 (E) — Meminta izin atasan sebelum membagikan template. menunjukkan respons terbatas tanpa menyelesaikan kebutuhan koordinasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menolak agar unit Anda tetap unggul dalam penilaian. merusak kepercayaan atau menyalahgunakan kewenangan.\nSkor 2 (B) — Menunda karena template masih ingin Anda sempurnakan. cenderung pasif atau menghambat kolaborasi.\nSkor 5 (C) — Membagikan template dengan panduan penggunaan. membangun koordinasi yang jelas dan menjaga tujuan bersama.\nSkor 4 (D) — Membagikan template tersebut tanpa penjelasan tambahan. mendukung kerja sama, tetapi tindak lanjut belum sepenuhnya dipastikan.\nSkor 3 (E) — Meminta izin atasan sebelum membagikan template. memberi respons terbatas tanpa menuntaskan kebutuhan koordinasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -7962,7 +7962,7 @@
             "D": 4,
             "E": 1
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Belajar ungkapan dasar bahasa setempat. menghormati keberagaman dan kebutuhan pihak lain sambil menjaga tujuan pelayanan atau pekerjaan.\nSkor 3 (B) — Meminta rekan setempat menerjemahkan setiap kali berbicara dengan warga. mengambil langkah sebagian yang belum sepenuhnya menjawab situasi sosial.\nSkor 2 (C) — Menghindari interaksi dengan warga yang tidak lancar berbahasa Indonesia. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 4 (D) — Berkomunikasi dengan bahasa Indonesia secara sederhana dan perlahan. menunjukkan sikap inklusif, tetapi belum memberi penyelesaian atau penyesuaian yang paling lengkap.\nSkor 1 (E) — Meminta warga selalu berbahasa Indonesia ketika berbicara dengan Anda. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Belajar ungkapan dasar bahasa setempat. menghormati keberagaman sambil menjaga tujuan pelayanan dan pekerjaan.\nSkor 3 (B) — Meminta rekan setempat menerjemahkan setiap kali berbicara dengan warga. mengambil langkah sebagian yang belum menjawab situasi sepenuhnya.\nSkor 2 (C) — Menghindari interaksi dengan warga yang tidak lancar berbahasa Indonesia. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 4 (D) — Berkomunikasi dengan bahasa Indonesia secara sederhana dan perlahan. menunjukkan sikap inklusif, tetapi belum memberi penanganan paling lengkap.\nSkor 1 (E) — Meminta warga selalu berbahasa Indonesia ketika berbicara dengan Anda. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8008,7 +8008,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Ikut bermusyawarah dan menjelaskan program terbuka. menghormati keberagaman dan kebutuhan pihak lain sambil menjaga tujuan pelayanan atau pekerjaan.\nSkor 1 (B) — Memaksa program dijalankan karena sudah ditetapkan. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 4 (C) — Menyerahkan penjelasan program kepada kepala desa. menunjukkan sikap inklusif, tetapi belum memberi penyelesaian atau penyesuaian yang paling lengkap.\nSkor 2 (D) — Menganggap musyawarah hanya akan memperlambat program. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 3 (E) — Menjalankan program tanpa musyawarah agar sesuai jadwal. mengambil langkah sebagian yang belum sepenuhnya menjawab situasi sosial.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Ikut bermusyawarah dan menjelaskan program terbuka. menghormati keberagaman sambil menjaga tujuan pelayanan dan pekerjaan.\nSkor 1 (B) — Memaksa program dijalankan karena sudah ditetapkan. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 4 (C) — Menyerahkan penjelasan program kepada kepala desa. menunjukkan sikap inklusif, tetapi belum memberi penanganan paling lengkap.\nSkor 2 (D) — Menganggap musyawarah hanya akan memperlambat program. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 3 (E) — Menjalankan program tanpa musyawarah agar sesuai jadwal. mengambil langkah sebagian yang belum menjawab situasi sepenuhnya.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8054,7 +8054,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Mengeluh karena rekan meminta penyesuaian jadwal ibadah. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 5 (B) — Menggantikannya sesuai kesepakatan dan melakukan serah terima agar layanan tetap berjalan. menghormati keberagaman dan kebutuhan pihak lain sambil menjaga tujuan pelayanan atau pekerjaan.\nSkor 4 (C) — Menggantikannya hanya jika pekerjaan pribadi sedang tidak padat. menunjukkan sikap inklusif, tetapi belum memberi penyelesaian atau penyesuaian yang paling lengkap.\nSkor 2 (D) — Menolak karena meja layanan bukan tugas Anda. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 3 (E) — Memintanya menunggu sampai antrean benar-benar sepi. mengambil langkah sebagian yang belum sepenuhnya menjawab situasi sosial.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Mengeluh karena rekan meminta penyesuaian jadwal ibadah. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 5 (B) — Menggantikan dan memastikan layanan tetap berjalan. menghormati keberagaman sambil menjaga tujuan pelayanan dan pekerjaan.\nSkor 4 (C) — Menggantikannya hanya jika pekerjaan pribadi sedang tidak padat. menunjukkan sikap inklusif, tetapi belum memberi penanganan paling lengkap.\nSkor 2 (D) — Menolak karena meja layanan bukan tugas Anda. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 3 (E) — Memintanya menunggu sampai antrean benar-benar sepi. mengambil langkah sebagian yang belum menjawab situasi sepenuhnya.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8100,7 +8100,7 @@
             "D": 5,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Diam saja karena istilah itu biasa di daerahnya. mengambil langkah sebagian yang belum sepenuhnya menjawab situasi sosial.\nSkor 4 (B) — Memberi contoh cara berbicara yang sopan. menunjukkan sikap inklusif, tetapi belum memberi penyelesaian atau penyesuaian yang paling lengkap.\nSkor 1 (C) — Melaporkannya kepada atasan tanpa berbicara dengannya. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 5 (D) — Menegurnya secara pribadi dengan santun. menghormati keberagaman dan kebutuhan pihak lain sambil menjaga tujuan pelayanan atau pekerjaan.\nSkor 2 (E) — Ikut menggunakan istilah yang sama agar akrab. kurang peka terhadap konteks budaya atau kebutuhan orang lain.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Diam saja karena istilah itu biasa di daerahnya. mengambil langkah sebagian yang belum menjawab situasi sepenuhnya.\nSkor 4 (B) — Memberi contoh cara berbicara yang sopan. menunjukkan sikap inklusif, tetapi belum memberi penanganan paling lengkap.\nSkor 1 (C) — Melaporkannya kepada atasan tanpa berbicara dengannya. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 5 (D) — Menegurnya secara pribadi dengan santun. menghormati keberagaman sambil menjaga tujuan pelayanan dan pekerjaan.\nSkor 2 (E) — Ikut menggunakan istilah yang sama agar akrab. kurang peka terhadap konteks budaya atau kebutuhan orang lain.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8146,7 +8146,7 @@
             "D": 1,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Menjadwalkan survei di wilayah lain tanpa koordinasi lebih lanjut. mengambil langkah sebagian yang belum sepenuhnya menjawab situasi sosial.\nSkor 2 (B) — Masuk diam-diam karena survei merupakan tugas kedinasan. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 5 (C) — Meminta persetujuan tetua adat, mengurus izin formal yang diwajibkan, lalu menyepakati jadwal survei. menghormati keberagaman dan kebutuhan pihak lain sambil menjaga tujuan pelayanan atau pekerjaan.\nSkor 1 (D) — Memaksa masuk hanya dengan menunjukkan surat tugas. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 4 (E) — Meminta kepala desa membantu koordinasi dan proses perizinan. menunjukkan sikap inklusif, tetapi belum memberi penyelesaian atau penyesuaian yang paling lengkap.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Menjadwalkan survei di wilayah lain tanpa koordinasi lebih lanjut. mengambil langkah sebagian yang belum menjawab situasi sepenuhnya.\nSkor 2 (B) — Masuk diam-diam karena survei merupakan tugas kedinasan. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 5 (C) — Meminta persetujuan adat dan izin formal sebelum survei. menghormati keberagaman sambil menjaga tujuan pelayanan dan pekerjaan.\nSkor 1 (D) — Memaksa masuk hanya dengan menunjukkan surat tugas. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 4 (E) — Meminta kepala desa membantu koordinasi dan proses perizinan. menunjukkan sikap inklusif, tetapi belum memberi penanganan paling lengkap.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8192,7 +8192,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Mengajak berbahasa Indonesia di forum kerja. menghormati keberagaman dan kebutuhan pihak lain sambil menjaga tujuan pelayanan atau pekerjaan.\nSkor 1 (B) — Menyindir pegawai dari daerah lain yang tidak paham. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 4 (C) — Memakai bahasa Indonesia setiap kali Anda berbicara. menunjukkan sikap inklusif, tetapi belum memberi penyelesaian atau penyesuaian yang paling lengkap.\nSkor 3 (D) — Diam saja karena mereka berasal dari daerah Anda. mengambil langkah sebagian yang belum sepenuhnya menjawab situasi sosial.\nSkor 2 (E) — Ikut berbahasa daerah agar lebih akrab. kurang peka terhadap konteks budaya atau kebutuhan orang lain.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Mengajak berbahasa Indonesia di forum kerja. menghormati keberagaman sambil menjaga tujuan pelayanan dan pekerjaan.\nSkor 1 (B) — Menyindir pegawai dari daerah lain yang tidak paham. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 4 (C) — Memakai bahasa Indonesia setiap kali Anda berbicara. menunjukkan sikap inklusif, tetapi belum memberi penanganan paling lengkap.\nSkor 3 (D) — Diam saja karena mereka berasal dari daerah Anda. mengambil langkah sebagian yang belum menjawab situasi sepenuhnya.\nSkor 2 (E) — Ikut berbahasa daerah agar lebih akrab. kurang peka terhadap konteks budaya atau kebutuhan orang lain.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8238,7 +8238,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Mengunggah foto penerima tanpa persetujuannya. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 2 (B) — Memotret penerima karena dokumentasi dianggap wajib. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 4 (C) — Mendokumentasikan barang atau kegiatan dari sudut yang tidak menampilkan penerima maupun data pengenal. menunjukkan sikap inklusif, tetapi belum memberi penyelesaian atau penyesuaian yang paling lengkap.\nSkor 3 (D) — Mengambil foto singkat tanpa izin karena hanya untuk laporan internal. mengambil langkah sebagian yang belum sepenuhnya menjawab situasi sosial.\nSkor 5 (E) — Menghormati penolakan dan memakai bukti alternatif nonidentifikasi, seperti foto penyaluran tanpa penerima serta catatan kegiatan. menghormati keberagaman dan kebutuhan pihak lain sambil menjaga tujuan pelayanan atau pekerjaan.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Mengunggah foto penerima tanpa persetujuannya. merendahkan, mengecualikan, atau mengabaikan hak pihak lain.\nSkor 2 (B) — Memotret penerima karena dokumentasi dianggap wajib. kurang peka terhadap konteks budaya atau kebutuhan orang lain.\nSkor 4 (C) — Mendokumentasikan barang atau kegiatan dari sudut yang tidak menampilkan penerima maupun data pengenal. menunjukkan sikap inklusif, tetapi belum memberi penanganan paling lengkap.\nSkor 3 (D) — Mengambil foto singkat tanpa izin karena hanya untuk laporan internal. mengambil langkah sebagian yang belum menjawab situasi sepenuhnya.\nSkor 5 (E) — Menghormati penolakan dan memakai dokumentasi nonidentifikasi. menghormati keberagaman sambil menjaga tujuan pelayanan dan pekerjaan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8284,7 +8284,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menganggap cara manual lebih teliti sehingga tidak perlu diubah. membahayakan keamanan informasi atau merusak integritas data.\nSkor 3 (B) — Merekap secara manual seperti biasa, tetapi dengan lembur. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.\nSkor 4 (C) — Mencari contoh rekap digital dari unit lain untuk dipelajari. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.\nSkor 2 (D) — Menunggu instruksi atasan sebelum mengubah cara kerja. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.\nSkor 5 (E) — Mengusulkan formulir digital dan rumus rekap otomatis. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menganggap cara manual lebih teliti sehingga tidak perlu diubah. membahayakan keamanan informasi atau merusak integritas data.\nSkor 3 (B) — Merekap secara manual seperti biasa, tetapi dengan lembur. memberi respons terbatas dan belum mengatasi akar persoalan.\nSkor 4 (C) — Mencari contoh rekap digital dari unit lain untuk dipelajari. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.\nSkor 2 (D) — Menunggu instruksi atasan sebelum mengubah cara kerja. menunda, mengabaikan risiko, atau memakai cara tidak efisien.\nSkor 5 (E) — Mengusulkan formulir digital dan rumus rekap otomatis. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8330,7 +8330,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Memakai akun instansi untuk mempromosikan usaha pribadi Anda. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (B) — Membalas komentar warganet sesuai suasana hati Anda saat itu. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.\nSkor 4 (C) — Mengunggah konten kegiatan kantor setiap kali ada acara. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.\nSkor 3 (D) — Mengunggah konten yang sedang tren agar pengikut bertambah. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.\nSkor 5 (E) — Menyusun rencana konten dan mematuhi pedoman komunikasi. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Memakai akun instansi untuk mempromosikan usaha pribadi Anda. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (B) — Membalas komentar warganet sesuai suasana hati Anda saat itu. menunda, mengabaikan risiko, atau memakai cara tidak efisien.\nSkor 4 (C) — Mengunggah konten kegiatan kantor setiap kali ada acara. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.\nSkor 3 (D) — Mengunggah konten yang sedang tren agar pengikut bertambah. memberi respons terbatas dan belum mengatasi akar persoalan.\nSkor 5 (E) — Menyusun rencana konten dan mematuhi pedoman komunikasi. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8376,7 +8376,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Menunggu beberapa hari untuk melihat apakah ponsel ditemukan. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.\nSkor 1 (B) — Merahasiakan kehilangan agar tidak mendapat teguran. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (C) — Membeli ponsel pengganti tanpa melaporkan insiden. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.\nSkor 5 (D) — Segera melapor kepada atasan dan tim TI, meminta sesi akun dicabut serta perangkat dikunci atau dihapus jarak jauh bila tersedia. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.\nSkor 4 (E) — Mencari ponsel sambil segera memberi tahu atasan atau tim TI agar pengamanan akun dapat dimulai. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Menunggu beberapa hari untuk melihat apakah ponsel ditemukan. memberi respons terbatas dan belum mengatasi akar persoalan.\nSkor 1 (B) — Merahasiakan kehilangan agar tidak mendapat teguran. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (C) — Membeli ponsel pengganti tanpa melaporkan insiden. menunda, mengabaikan risiko, atau memakai cara tidak efisien.\nSkor 5 (D) — Melapor segera agar akses akun dicabut dan perangkat dikunci. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.\nSkor 4 (E) — Mencari ponsel sambil segera memberi tahu atasan atau tim TI agar pengamanan akun dapat dimulai. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8422,7 +8422,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Membuat konten tandingan yang menyerang penyebar hoaks. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (B) — Mengabaikannya karena hoaks akan hilang dengan sendirinya. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.\nSkor 3 (C) — Membalas setiap unggahan hoaks secara pribadi. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.\nSkor 5 (D) — Menyiapkan klarifikasi berbasis data bersama humas. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.\nSkor 4 (E) — Melaporkan konten hoaks itu kepada humas. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Membuat konten tandingan yang menyerang penyebar hoaks. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (B) — Mengabaikannya karena hoaks akan hilang dengan sendirinya. menunda, mengabaikan risiko, atau memakai cara tidak efisien.\nSkor 3 (C) — Membalas setiap unggahan hoaks secara pribadi. memberi respons terbatas dan belum mengatasi akar persoalan.\nSkor 5 (D) — Menyiapkan klarifikasi berbasis data bersama humas. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.\nSkor 4 (E) — Melaporkan konten hoaks itu kepada humas. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8468,7 +8468,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Memakai angka perkiraan sendiri agar laporan cepat selesai. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.\nSkor 1 (B) — Mengarang angka untuk melengkapi bagian yang kosong. membahayakan keamanan informasi atau merusak integritas data.\nSkor 4 (C) — Mengunduh data tanpa mencantumkan sumber atau tanggal pembaruan. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.\nSkor 3 (D) — Meminta data yang sama melalui surat resmi meskipun metadata dan ketentuan penggunaan sudah tersedia. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.\nSkor 5 (E) — Memeriksa metadata, tanggal pembaruan, ketentuan penggunaan, lalu mencantumkan sumber dan tanggal akses. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.",
+          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Memakai angka perkiraan sendiri agar laporan cepat selesai. menunda, mengabaikan risiko, atau memakai cara tidak efisien.\nSkor 1 (B) — Mengarang angka untuk melengkapi bagian yang kosong. membahayakan keamanan informasi atau merusak integritas data.\nSkor 4 (C) — Mengunduh data tanpa mencantumkan sumber atau tanggal pembaruan. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.\nSkor 3 (D) — Meminta data yang sama melalui surat resmi meskipun metadata dan ketentuan penggunaan sudah tersedia. memberi respons terbatas dan belum mengatasi akar persoalan.\nSkor 5 (E) — Memeriksa metadata dan lisensi, lalu mencantumkan sumber serta tanggal akses. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8514,7 +8514,7 @@
             "D": 4,
             "E": 3
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Menunjukkan manfaat langsung bagi pekerjaan mereka dan mendampingi. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.\nSkor 1 (B) — Melaporkan rekan yang enggan kepada atasan. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (C) — Membiarkan rekan yang enggan tetap memakai cara lama. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.\nSkor 4 (D) — Memberikan pelatihan sesuai jadwal tanpa memperhatikan keengganan rekan. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.\nSkor 3 (E) — Membagikan video tutorial untuk dipelajari sendiri. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Menunjukkan manfaat langsung bagi pekerjaan mereka dan mendampingi. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.\nSkor 1 (B) — Melaporkan rekan yang enggan kepada atasan. membahayakan keamanan informasi atau merusak integritas data.\nSkor 2 (C) — Membiarkan rekan yang enggan tetap memakai cara lama. menunda, mengabaikan risiko, atau memakai cara tidak efisien.\nSkor 4 (D) — Memberikan pelatihan sesuai jadwal tanpa memperhatikan keengganan rekan. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.\nSkor 3 (E) — Membagikan video tutorial untuk dipelajari sendiri. memberi respons terbatas dan belum mengatasi akar persoalan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8560,7 +8560,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Meminta surat permohonan serta memeriksa dasar kewenangan dan otorisasi sebelum memproses permintaan. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.\nSkor 1 (B) — Menjual data survei kepada pihak luar. membahayakan keamanan informasi atau merusak integritas data.\nSkor 5 (C) — Memberikan data agregat yang telah dianonimkan setelah tujuan, kewenangan, dan prosedur akses dinyatakan sah. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.\nSkor 3 (D) — Memberikan data mentah lengkap agar penelitian lebih akurat. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.\nSkor 2 (E) — Menolak tanpa menjelaskan persyaratan atau jalur permohonan yang benar. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.",
+          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Meminta surat permohonan serta memeriksa dasar kewenangan dan otorisasi sebelum memproses permintaan. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.\nSkor 1 (B) — Menjual data survei kepada pihak luar. membahayakan keamanan informasi atau merusak integritas data.\nSkor 5 (C) — Membagikan data anonim agregat setelah otorisasi dipastikan. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.\nSkor 3 (D) — Memberikan data mentah lengkap agar penelitian lebih akurat. memberi respons terbatas dan belum mengatasi akar persoalan.\nSkor 2 (E) — Menolak tanpa menjelaskan persyaratan atau jalur permohonan yang benar. menunda, mengabaikan risiko, atau memakai cara tidak efisien.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8583,7 +8583,7 @@
             },
             {
               "key": "B",
-              "text": "Mendokumentasikan sistem dan menyerahkan akses resmi sebelum mencabut akses lama"
+              "text": "Dokumentasikan sistem, serahkan akses resmi, cabut akses lama"
             },
             {
               "key": "C",
@@ -8606,7 +8606,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Tetap menyimpan sebagian hak akses setelah pensiun. membahayakan keamanan informasi atau merusak integritas data.\nSkor 5 (B) — Mendokumentasikan konfigurasi, melakukan serah terima melalui akun individual pengganti, dan mencabut akses Anda sesuai jadwal. memanfaatkan teknologi secara efektif dengan memperhatikan keamanan, akurasi, dan akuntabilitas data.\nSkor 3 (C) — Menyerahkan daftar kata sandi akun pribadi agar pengganti dapat langsung masuk. memberi respons terbatas dan belum mengatasi akar persoalan teknologi atau data.\nSkor 4 (D) — Mengajari pengganti secara lisan tanpa dokumentasi. menggunakan pendekatan yang cukup tepat, tetapi masih ada aspek keamanan, validasi, atau tindak lanjut yang belum dipenuhi.\nSkor 2 (E) — Membiarkan pengganti mempelajari sistem sendiri setelah Anda pensiun. menunda, mengabaikan risiko, atau memakai cara yang tidak efisien.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Tetap menyimpan sebagian hak akses setelah pensiun. membahayakan keamanan informasi atau merusak integritas data.\nSkor 5 (B) — Dokumentasikan sistem, serahkan akses resmi, cabut akses lama. memperhatikan efektivitas, keamanan, akurasi, dan akuntabilitas informasi.\nSkor 3 (C) — Menyerahkan daftar kata sandi akun pribadi agar pengganti dapat langsung masuk. memberi respons terbatas dan belum mengatasi akar persoalan.\nSkor 4 (D) — Mengajari pengganti secara lisan tanpa dokumentasi. cukup tepat, tetapi masih ada aspek keamanan atau tindak lanjut yang belum dipenuhi.\nSkor 2 (E) — Membiarkan pengganti mempelajari sistem sendiri setelah Anda pensiun. menunda, mengabaikan risiko, atau memakai cara tidak efisien.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8652,7 +8652,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Berterima kasih, lalu menyampaikan pujian itu kepada tim. menunjukkan perilaku profesional, tetapi belum disertai langkah pencegahan atau tindak lanjut yang memadai.\nSkor 1 (B) — Menyatakan bahwa sebagian besar pekerjaan memang Anda lakukan. bertindak tidak jujur, tidak etis, atau merugikan rekan dan organisasi.\nSkor 5 (C) — Menyampaikan bahwa hasil itu adalah kerja seluruh tim. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan yang kuat.\nSkor 3 (D) — Menerima pujian dan diam saja. menjalankan sebagian tanggung jawab, namun belum memberi solusi yang menyeluruh.\nSkor 2 (E) — Menerima pujian dan menambahkan peran pribadi Anda. kurang kolaboratif atau menghindari tanggung jawab yang semestinya.",
+          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Berterima kasih, lalu menyampaikan pujian itu kepada tim. profesional, tetapi belum disertai pencegahan atau tindak lanjut memadai.\nSkor 1 (B) — Menyatakan bahwa sebagian besar pekerjaan memang Anda lakukan. bertindak tidak jujur atau merugikan rekan dan organisasi.\nSkor 5 (C) — Menyampaikan bahwa hasil itu adalah kerja seluruh tim. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan.\nSkor 3 (D) — Menerima pujian dan diam saja. menjalankan sebagian tanggung jawab tanpa solusi menyeluruh.\nSkor 2 (E) — Menerima pujian dan menambahkan peran pribadi Anda. kurang kolaboratif atau menghindari tanggung jawab.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8698,7 +8698,7 @@
             "D": 1,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Memintanya bertanya kepada rekan lain yang lebih senggang. menjalankan sebagian tanggung jawab, namun belum memberi solusi yang menyeluruh.\nSkor 2 (B) — Menjawab dengan nada kesal agar ia berusaha mengingat sendiri. kurang kolaboratif atau menghindari tanggung jawab yang semestinya.\nSkor 5 (C) — Menjawab dan membantunya membuat catatan panduan. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan yang kuat.\nSkor 1 (D) — Mengabaikan pertanyaannya karena sudah pernah dijelaskan. bertindak tidak jujur, tidak etis, atau merugikan rekan dan organisasi.\nSkor 4 (E) — Menjawab pertanyaannya dengan sabar setiap kali ia bertanya. menunjukkan perilaku profesional, tetapi belum disertai langkah pencegahan atau tindak lanjut yang memadai.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Memintanya bertanya kepada rekan lain yang lebih senggang. menjalankan sebagian tanggung jawab tanpa solusi menyeluruh.\nSkor 2 (B) — Menjawab dengan nada kesal agar ia berusaha mengingat sendiri. kurang kolaboratif atau menghindari tanggung jawab.\nSkor 5 (C) — Menjawab dan membantunya membuat catatan panduan. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan.\nSkor 1 (D) — Mengabaikan pertanyaannya karena sudah pernah dijelaskan. bertindak tidak jujur atau merugikan rekan dan organisasi.\nSkor 4 (E) — Menjawab pertanyaannya dengan sabar setiap kali ia bertanya. profesional, tetapi belum disertai pencegahan atau tindak lanjut memadai.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8744,7 +8744,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Meninggalkan rapat. bertindak tidak jujur, tidak etis, atau merugikan rekan dan organisasi.\nSkor 2 (B) — Membalas dengan kritik terhadap pekerjaannya. kurang kolaboratif atau menghindari tanggung jawab yang semestinya.\nSkor 3 (C) — Diam saja. menjalankan sebagian tanggung jawab, namun belum memberi solusi yang menyeluruh.\nSkor 5 (D) — Menanggapi substansi kritik dengan tenang. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan yang kuat.\nSkor 4 (E) — Mencatat kritik dan membahasnya setelah rapat. menunjukkan perilaku profesional, tetapi belum disertai langkah pencegahan atau tindak lanjut yang memadai.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Meninggalkan rapat. bertindak tidak jujur atau merugikan rekan dan organisasi.\nSkor 2 (B) — Membalas dengan kritik terhadap pekerjaannya. kurang kolaboratif atau menghindari tanggung jawab.\nSkor 3 (C) — Diam saja. menjalankan sebagian tanggung jawab tanpa solusi menyeluruh.\nSkor 5 (D) — Menanggapi substansi kritik dengan tenang. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan.\nSkor 4 (E) — Mencatat kritik dan membahasnya setelah rapat. profesional, tetapi belum disertai pencegahan atau tindak lanjut memadai.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8790,7 +8790,7 @@
             "D": 4,
             "E": 1
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Menyusun rencana pendampingan dan meluangkan waktu rutin. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan yang kuat.\nSkor 3 (B) — Memberinya bahan bacaan untuk dipelajari sendiri. menjalankan sebagian tanggung jawab, namun belum memberi solusi yang menyeluruh.\nSkor 2 (C) — Menyerahkan tugas pendampingan kepada rekan lain. kurang kolaboratif atau menghindari tanggung jawab yang semestinya.\nSkor 4 (D) — Mendampingi CPNS baru hanya ketika ia bertanya. menunjukkan perilaku profesional, tetapi belum disertai langkah pencegahan atau tindak lanjut yang memadai.\nSkor 1 (E) — Menolak menjadi mentor karena pekerjaan Anda banyak. bertindak tidak jujur, tidak etis, atau merugikan rekan dan organisasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 5 (A) — Menyusun jadwal mentoring rutin. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan.\nSkor 3 (B) — Memberinya bahan bacaan untuk dipelajari sendiri. menjalankan sebagian tanggung jawab tanpa solusi menyeluruh.\nSkor 2 (C) — Menyerahkan tugas pendampingan kepada rekan lain. kurang kolaboratif atau menghindari tanggung jawab.\nSkor 4 (D) — Mendampingi CPNS baru hanya ketika ia bertanya. profesional, tetapi belum disertai pencegahan atau tindak lanjut memadai.\nSkor 1 (E) — Menolak menjadi mentor karena pekerjaan Anda banyak. bertindak tidak jujur atau merugikan rekan dan organisasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8836,7 +8836,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Tetap mengerjakan semuanya sendiri agar target tercapai. menjalankan sebagian tanggung jawab, namun belum memberi solusi yang menyeluruh.\nSkor 4 (B) — Melaporkan kondisi tersebut kepada atasan. menunjukkan perilaku profesional, tetapi belum disertai langkah pencegahan atau tindak lanjut yang memadai.\nSkor 1 (C) — Menyatakan kepada atasan bahwa tugas itu hasil kerja Anda sendiri. bertindak tidak jujur, tidak etis, atau merugikan rekan dan organisasi.\nSkor 2 (D) — Mengeluhkan sikap anggota tim kepada rekan di unit lain. kurang kolaboratif atau menghindari tanggung jawab yang semestinya.\nSkor 5 (E) — Membahas pembagian kerja yang adil bersama tim. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan yang kuat.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Tetap mengerjakan semuanya sendiri agar target tercapai. menjalankan sebagian tanggung jawab tanpa solusi menyeluruh.\nSkor 4 (B) — Melaporkan kondisi tersebut kepada atasan. profesional, tetapi belum disertai pencegahan atau tindak lanjut memadai.\nSkor 1 (C) — Menyatakan kepada atasan bahwa tugas itu hasil kerja Anda sendiri. bertindak tidak jujur atau merugikan rekan dan organisasi.\nSkor 2 (D) — Mengeluhkan sikap anggota tim kepada rekan di unit lain. kurang kolaboratif atau menghindari tanggung jawab.\nSkor 5 (E) — Membahas pembagian kerja yang adil bersama tim. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8882,7 +8882,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Menyampaikan hanya hal positif agar rekan tidak dirugikan. menunjukkan perilaku profesional, tetapi belum disertai langkah pencegahan atau tindak lanjut yang memadai.\nSkor 5 (B) — Menyampaikan penilaian seimbang berdasarkan bukti, periode, dan kriteria yang sama serta menjaga kerahasiaan. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan yang kuat.\nSkor 3 (C) — Menolak memberi pendapat meskipun diminta dalam proses evaluasi resmi. menjalankan sebagian tanggung jawab, namun belum memberi solusi yang menyeluruh.\nSkor 2 (D) — Menyampaikan hanya kekurangan rekan agar atasan waspada. kurang kolaboratif atau menghindari tanggung jawab yang semestinya.\nSkor 1 (E) — Menjelekkan rekan agar penilaian Anda sendiri terlihat lebih baik. bertindak tidak jujur, tidak etis, atau merugikan rekan dan organisasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Menyampaikan hanya hal positif agar rekan tidak dirugikan. profesional, tetapi belum disertai pencegahan atau tindak lanjut memadai.\nSkor 5 (B) — Memberi penilaian seimbang berbasis bukti dan kriteria. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan.\nSkor 3 (C) — Menolak memberi pendapat meskipun diminta dalam proses evaluasi resmi. menjalankan sebagian tanggung jawab tanpa solusi menyeluruh.\nSkor 2 (D) — Menyampaikan hanya kekurangan rekan agar atasan waspada. kurang kolaboratif atau menghindari tanggung jawab.\nSkor 1 (E) — Menjelekkan rekan agar penilaian Anda sendiri terlihat lebih baik. bertindak tidak jujur atau merugikan rekan dan organisasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8928,7 +8928,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Menunggu hasil evaluasi dari atasan. menjalankan sebagian tanggung jawab, namun belum memberi solusi yang menyeluruh.\nSkor 5 (B) — Mengevaluasi penyebab bersama tim dan menyusun perbaikan. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan yang kuat.\nSkor 4 (C) — Bekerja lebih keras pada triwulan berikutnya. menunjukkan perilaku profesional, tetapi belum disertai langkah pencegahan atau tindak lanjut yang memadai.\nSkor 2 (D) — Menyalahkan kondisi eksternal sebagai penyebab kegagalan. kurang kolaboratif atau menghindari tanggung jawab yang semestinya.\nSkor 1 (E) — Menyalahkan anggota tim yang dianggap kurang bekerja. bertindak tidak jujur, tidak etis, atau merugikan rekan dan organisasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Menunggu hasil evaluasi dari atasan. menjalankan sebagian tanggung jawab tanpa solusi menyeluruh.\nSkor 5 (B) — Evaluasi penyebab bersama tim dan tetapkan perbaikan. menunjukkan tanggung jawab, objektivitas, kolaborasi, dan orientasi perbaikan.\nSkor 4 (C) — Bekerja lebih keras pada triwulan berikutnya. profesional, tetapi belum disertai pencegahan atau tindak lanjut memadai.\nSkor 2 (D) — Menyalahkan kondisi eksternal sebagai penyebab kegagalan. kurang kolaboratif atau menghindari tanggung jawab.\nSkor 1 (E) — Menyalahkan anggota tim yang dianggap kurang bekerja. bertindak tidak jujur atau merugikan rekan dan organisasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -8974,7 +8974,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menceritakan ancaman itu kepada rekan lain tanpa verifikasi atau menjaga kerahasiaan. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 3 (B) — Membiarkannya karena setiap orang berhak memiliki pandangan sendiri. tidak ikut memperburuk keadaan, tetapi membiarkan risiko atau diskriminasi tanpa tindak lanjut.\nSkor 4 (C) — Mengajaknya berbicara secara pribadi bila aman dan mencatat fakta ancaman yang benar-benar disampaikan. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan atau eskalasi yang diperlukan belum lengkap.\nSkor 2 (D) — Menjauhinya tanpa mengambil langkah melindungi pihak yang diancam. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 5 (E) — Mengutamakan keselamatan pihak terancam dan melaporkan ancaman konkret secara rahasia melalui mekanisme resmi. melindungi keselamatan dan kesetaraan dengan merespons perilaku konkret secara faktual, proporsional, dan melalui jalur resmi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 1 (A) — Menceritakan ancaman itu kepada rekan lain tanpa verifikasi atau menjaga kerahasiaan. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 3 (B) — Membiarkannya karena setiap orang berhak memiliki pandangan sendiri. tidak memperburuk keadaan, tetapi membiarkan risiko tanpa tindak lanjut.\nSkor 4 (C) — Mengajaknya berbicara secara pribadi bila aman dan mencatat fakta ancaman yang benar-benar disampaikan. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan belum lengkap.\nSkor 2 (D) — Menjauhinya tanpa mengambil langkah melindungi pihak yang diancam. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 5 (E) — Lindungi pihak terancam dan laporkan ancaman konkret secara rahasia. melindungi keselamatan dan kesetaraan dengan respons faktual, proporsional, dan melalui jalur resmi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9020,7 +9020,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Membiarkannya tanpa memberi tahu pengelola meskipun ajakan kekerasan dinyatakan jelas. tidak ikut memperburuk keadaan, tetapi membiarkan risiko atau diskriminasi tanpa tindak lanjut.\nSkor 1 (B) — Meminjamkan buku tersebut kepada rekan lain tanpa konteks atau laporan. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 4 (C) — Mencatat lokasi dan judul buku lalu melaporkannya kepada pengelola untuk penelaahan sesuai kebijakan koleksi. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan atau eskalasi yang diperlukan belum lengkap.\nSkor 2 (D) — Membaca seluruh buku untuk memutuskan sendiri apakah isinya harus dilarang. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 5 (E) — Melaporkan temuan secara faktual dan meminta penelaahan melalui prosedur resmi tanpa menyebarkan tuduhan. melindungi keselamatan dan kesetaraan dengan merespons perilaku konkret secara faktual, proporsional, dan melalui jalur resmi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Membiarkannya tanpa memberi tahu pengelola meskipun ajakan kekerasan dinyatakan jelas. tidak memperburuk keadaan, tetapi membiarkan risiko tanpa tindak lanjut.\nSkor 1 (B) — Meminjamkan buku tersebut kepada rekan lain tanpa konteks atau laporan. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 4 (C) — Mencatat lokasi dan judul buku lalu melaporkannya kepada pengelola untuk penelaahan sesuai kebijakan koleksi. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan belum lengkap.\nSkor 2 (D) — Membaca seluruh buku untuk memutuskan sendiri apakah isinya harus dilarang. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 5 (E) — Melaporkan temuan secara faktual dan meminta penelaahan melalui prosedur resmi tanpa menyebarkan tuduhan. melindungi keselamatan dan kesetaraan dengan respons faktual, proporsional, dan melalui jalur resmi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9066,7 +9066,7 @@
             "D": 5,
             "E": 1
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Membiarkannya tanpa memberi tahu pengelola meskipun terdapat ancaman tertulis. tidak ikut memperburuk keadaan, tetapi membiarkan risiko atau diskriminasi tanpa tindak lanjut.\nSkor 2 (B) — Menghapus grafiti sendiri sebelum pihak berwenang mendokumentasikan lokasi. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 4 (C) — Melaporkan ancaman kepada pengelola fasilitas dan membantu menjaga lokasi tetap aman. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan atau eskalasi yang diperlukan belum lengkap.\nSkor 5 (D) — Segera menghubungi aparat melalui kanal resmi, menyampaikan lokasi dan isi ancaman tanpa menyentuh bukti atau menyebarkannya. melindungi keselamatan dan kesetaraan dengan merespons perilaku konkret secara faktual, proporsional, dan melalui jalur resmi.\nSkor 1 (E) — Menyebarkan foto grafiti di media sosial agar masyarakat mengetahui temuan. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Membiarkannya tanpa memberi tahu pengelola meskipun terdapat ancaman tertulis. tidak memperburuk keadaan, tetapi membiarkan risiko tanpa tindak lanjut.\nSkor 2 (B) — Menghapus grafiti sendiri sebelum pihak berwenang mendokumentasikan lokasi. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 4 (C) — Melaporkan ancaman kepada pengelola fasilitas dan membantu menjaga lokasi tetap aman. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan belum lengkap.\nSkor 5 (D) — Laporkan ancaman konkret kepada aparat lewat kanal resmi. melindungi keselamatan dan kesetaraan dengan respons faktual, proporsional, dan melalui jalur resmi.\nSkor 1 (E) — Menyebarkan foto grafiti di media sosial agar masyarakat mengetahui temuan. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9112,7 +9112,7 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Diam saja karena tokoh itu memiliki banyak pengikut. tidak ikut memperburuk keadaan, tetapi membiarkan risiko atau diskriminasi tanpa tindak lanjut.\nSkor 2 (B) — Mendukung seruan itu karena disampaikan tokoh yang dihormati. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 1 (C) — Menyebarkan seruan tersebut agar warga mengetahui sikap tokoh itu. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 4 (D) — Tidak ikut menyebarkan seruan dan tetap melayani warga sesuai aturan. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan atau eskalasi yang diperlukan belum lengkap.\nSkor 5 (E) — Mendukung dialog, menegaskan layanan setara, dan melaporkan ancaman diskriminatif melalui mekanisme yang tepat. melindungi keselamatan dan kesetaraan dengan merespons perilaku konkret secara faktual, proporsional, dan melalui jalur resmi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 3 (A) — Diam saja karena tokoh itu memiliki banyak pengikut. tidak memperburuk keadaan, tetapi membiarkan risiko tanpa tindak lanjut.\nSkor 2 (B) — Mendukung seruan itu karena disampaikan tokoh yang dihormati. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 1 (C) — Menyebarkan seruan tersebut agar warga mengetahui sikap tokoh itu. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 4 (D) — Tidak ikut menyebarkan seruan dan tetap melayani warga sesuai aturan. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan belum lengkap.\nSkor 5 (E) — Tegakkan layanan setara dan laporkan ancaman diskriminatif. melindungi keselamatan dan kesetaraan dengan respons faktual, proporsional, dan melalui jalur resmi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9158,7 +9158,7 @@
             "D": 5,
             "E": 1
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Mendukung larangan karena sekolah dianggap paling memahami urusan keagamaan. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 3 (B) — Membiarkannya karena aturan sekolah sepenuhnya urusan internal. tidak ikut memperburuk keadaan, tetapi membiarkan risiko atau diskriminasi tanpa tindak lanjut.\nSkor 4 (C) — Berdiskusi dengan orang tua lain untuk memahami dampak larangan dan mencari penyelesaian bersama. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan atau eskalasi yang diperlukan belum lengkap.\nSkor 5 (D) — Meminta sekolah mencabut larangan diskriminatif, mendokumentasikan kebijakan, dan menghubungi dinas pendidikan bila tidak diperbaiki. melindungi keselamatan dan kesetaraan dengan merespons perilaku konkret secara faktual, proporsional, dan melalui jalur resmi.\nSkor 1 (E) — Memindahkan anak ke sekolah lain tanpa meminta klarifikasi atau memperjuangkan perlakuan setara. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.",
+          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Mendukung larangan karena sekolah dianggap paling memahami urusan keagamaan. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 3 (B) — Membiarkannya karena aturan sekolah sepenuhnya urusan internal. tidak memperburuk keadaan, tetapi membiarkan risiko tanpa tindak lanjut.\nSkor 4 (C) — Berdiskusi dengan orang tua lain untuk memahami dampak larangan dan mencari penyelesaian bersama. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan belum lengkap.\nSkor 5 (D) — Minta larangan dicabut dan eskalasi ke dinas bila perlu. melindungi keselamatan dan kesetaraan dengan respons faktual, proporsional, dan melalui jalur resmi.\nSkor 1 (E) — Memindahkan anak ke sekolah lain tanpa meminta klarifikasi atau memperjuangkan perlakuan setara. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9204,7 +9204,7 @@
             "D": 5,
             "E": 2
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Menyampaikan keberatan setelah rapat dan meminta usulan dicatat untuk ditinjau. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan atau eskalasi yang diperlukan belum lengkap.\nSkor 3 (B) — Diam karena usulan itu belum tentu disetujui. tidak ikut memperburuk keadaan, tetapi membiarkan risiko atau diskriminasi tanpa tindak lanjut.\nSkor 1 (C) — Mengajak rekan lain mendukung larangan tersebut. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 5 (D) — Menolak usulan diskriminatif saat rapat dan mengusulkan kriteria peserta yang netral serta relevan. melindungi keselamatan dan kesetaraan dengan merespons perilaku konkret secara faktual, proporsional, dan melalui jalur resmi.\nSkor 2 (E) — Mendukung usulan agar rapat cepat selesai dan tidak terjadi perdebatan. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.",
+          "explanation": "Penilaian tiap opsi:\nSkor 4 (A) — Menyampaikan keberatan setelah rapat dan meminta usulan dicatat untuk ditinjau. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan belum lengkap.\nSkor 3 (B) — Diam karena usulan itu belum tentu disetujui. tidak memperburuk keadaan, tetapi membiarkan risiko tanpa tindak lanjut.\nSkor 1 (C) — Mengajak rekan lain mendukung larangan tersebut. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 5 (D) — Tolak diskriminasi dan usulkan kriteria lomba yang netral. melindungi keselamatan dan kesetaraan dengan respons faktual, proporsional, dan melalui jalur resmi.\nSkor 2 (E) — Mendukung usulan agar rapat cepat selesai dan tidak terjadi perdebatan. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -9250,7 +9250,7 @@
             "D": 1,
             "E": 4
           },
-          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Mendukung usulan itu demi menjaga keamanan organisasi. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 3 (B) — Diam karena keputusan jabatan ada di tangan pimpinan. tidak ikut memperburuk keadaan, tetapi membiarkan risiko atau diskriminasi tanpa tindak lanjut.\nSkor 5 (C) — Menolak usulan dan mendorong seleksi jabatan berdasarkan kualifikasi, kinerja, serta kriteria merit yang transparan. melindungi keselamatan dan kesetaraan dengan merespons perilaku konkret secara faktual, proporsional, dan melalui jalur resmi.\nSkor 1 (D) — Menyebarkan usulan itu agar didukung pegawai lain. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 4 (E) — Menyampaikan keberatan secara pribadi tanpa memastikan usulan dikoreksi dalam proses resmi. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan atau eskalasi yang diperlukan belum lengkap.",
+          "explanation": "Penilaian tiap opsi:\nSkor 2 (A) — Mendukung usulan itu demi menjaga keamanan organisasi. mengabaikan dampak ancaman atau membenarkan perlakuan tidak setara.\nSkor 3 (B) — Diam karena keputusan jabatan ada di tangan pimpinan. tidak memperburuk keadaan, tetapi membiarkan risiko tanpa tindak lanjut.\nSkor 5 (C) — Tolak diskriminasi; dorong seleksi berbasis merit. melindungi keselamatan dan kesetaraan dengan respons faktual, proporsional, dan melalui jalur resmi.\nSkor 1 (D) — Menyebarkan usulan itu agar didukung pegawai lain. menyebarkan intimidasi, mendukung kekerasan, atau melakukan diskriminasi.\nSkor 4 (E) — Menyampaikan keberatan secara pribadi tanpa memastikan usulan dikoreksi dalam proses resmi. menghindari amplifikasi atau melakukan klarifikasi, tetapi perlindungan belum lengkap.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
