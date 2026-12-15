@@ -60,8 +60,11 @@ Hasil pengujian fixture:
 - [x] Inventaris 40 ID figural (10 per kelompok) dikonfirmasi dari bank kanonis.
 - [x] Pengulangan pola dan risiko representasi Unicode dicatat.
 - [x] Preview branch dicoba pada desktop dan mobile; keduanya terhalang autentikasi saat membuka latihan.
-- [ ] Redesign substansi 40 butir dan validasi independen satu-jawaban belum diterapkan ke bank kanonis.
-- [ ] Visual QA latihan pada browser desktop/mobile belum dapat diselesaikan.
-- [ ] SME review tetap wajib.
+- [x] Redesign editorial 40/40 butir figural diterapkan pada bank kanonis, ID dan kuota dipertahankan.
+- [x] Kunci A–E seimbang (8 masing-masing); lima opsi unik dan kunci cocok dengan opsi pada seluruh 40 butir.
+- [x] Koreksi Pass 12: pemisah urutan arah diubah menjadi koma agar tidak tertukar dengan glyph panah ke kanan; dua kelompok bentuk-isi/outline dikoreksi agar kunci dan penjelasan sesuai urutan atribut.
+- [x] Fixture browser diperbarui dari snapshot bank setelah koreksi.
+- [ ] Validasi independen satu-jawaban, kewajaran distraktor, dan tingkat kesulitan oleh SME tetap wajib.
+- [ ] Visual sign-off pixel-perfect belum tersedia; browser QA hanya memverifikasi render/konten dan overflow pada lebar aktual yang terukur.
 
-**Keputusan:** jangan menandai Pass 12 selesai atau mengklaim redesign/UI QA lulus. Pertahankan bank kanonis tanpa perubahan yang belum tervalidasi dan PR #46 tetap Draft. Lanjutkan redesign dalam batch terkontrol setelah spesifikasi visual dan akses halaman latihan dapat diuji.
+**Keputusan:** redesign editorial Pass 12 selesai secara internal dan lolos pemeriksaan struktural/aturan pola awal. Status tetap `perlu_tinjauan_SME`; difficulty belum dikalibrasi. PR #46 tetap Draft sampai SME review, validasi visual yang lebih presisi, dan rekonsiliasi warning editorial terselesaikan.
