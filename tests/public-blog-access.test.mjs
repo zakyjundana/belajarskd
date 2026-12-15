@@ -26,6 +26,7 @@ for (const pathname of [
   "/blog/",
   "/blog/panduan-belajar-skd-cpns-2026-dari-nol/",
   "/blog/feed.xml",
+  "/qa/figural-preview.html",
   "/sitemap.xml"
 ]) {
   test(`public content route is accessible without a session: ${pathname}`, async () => {
@@ -47,3 +48,9 @@ for (const pathname of ["/", "/assets/app.js", "/latihan"]) {
     assert.equal(destination.searchParams.get("next"), pathname);
   });
 }
+
+test("figural QA fixture script is accessible without a session", async () => {
+  const { response, nextCalled } = await requestPath("/assets/figural-preview.js");
+  assert.equal(nextCalled, true);
+  assert.equal(response.status, 200);
+});
