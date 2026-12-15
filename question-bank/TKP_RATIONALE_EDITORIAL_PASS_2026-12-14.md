@@ -187,3 +187,28 @@
 - Opsi penanganan ancaman online diperbaiki agar bukti diamankan dan pelaporan dilakukan melalui kanal resmi.
 - Tidak ada skor yang diubah.
 - Semua alasan tetap draf editorial internal; Set 08 selesai secara kelengkapan field, belum final secara substansi atau independen.
+
+## Pembaruan cakupan kanonis — 15 Desember 2026
+
+Status ini **menggantikan seluruh angka cakupan TKP yang lebih lama pada catatan di atas**.
+
+- Sumber kanonis v3 dan runtime `data/bank.json` kini memuat **450/450** item TKP dengan lima alasan skor A–E yang spesifik terhadap tindakan dan konteks (2.250 alasan).
+- Tambahan terakhir mencakup SET09-TKP-021–045 (25 item) dan SET10-TKP-001–045 (45 item): **70 item / 350 alasan A–E**.
+- Sebelumnya 380/450; sekarang **450/450**, tanpa sisa item yang memakai template alasan generik.
+- Semua 450 peta skor dipertahankan. Penulisan alasan tidak dipakai untuk membenarkan atau mengubah bobot skor.
+- Konverter dijalankan ulang dan `data/bank.json` disinkronkan dengan sumber kanonis. CI pada commit validasi terbaru: **203 tes lulus, 0 gagal**; converter reproducibility, audit bank, audit TKP, audit runtime, dan audit canonical TKP seluruhnya lulus.
+- Seluruh alasan tetap berstatus draf editorial dan seluruh item tetap `perlu_tinjauan_SME`. Kelengkapan alasan bukan bukti bahwa skor, stem, atau substansi sudah benar.
+
+### Kalibrasi yang masih perlu ditinjau
+Periksa khusus SET09-TKP-026 A, 027 B, 028 B, 030 A, 031 A, 034 B, 038 B, 040 D, 044 D, 045 B; serta SET10-TKP-004 E, 007 D, 008 E, 016 B, 018 C, 021 E, 024 D, 030 A, 038 E, 040 D, 041 A, dan 045 D. Ini adalah **flag pemeriksaan**, bukan keputusan bahwa skor harus diubah.
+
+Untuk skenario anti-radikalisme, reviewer wajib membedakan kritik damai, keyakinan pribadi, diskusi politik, dan akses terhadap materi dari ajakan kekerasan yang konkret, ancaman kredibel, perekrutan untuk kekerasan, atau hasutan diskriminasi. Istilah hukum seperti “makar” tidak boleh dipakai sebagai label otomatis tanpa memeriksa konteks dan unsur perbuatannya.
+
+### Release gates yang tetap terbuka
+1. Review manusia atas 650 penjelasan A–E TWK/TIU.
+2. Review SME atas 450 alasan dan kewajaran peta skor TKP.
+3. Blind review independen 450 item oleh sedikitnya dua reviewer; jangan buka flag internal sebelum respons ronde pertama dikunci.
+4. Rekonsiliasi 59 perbedaan skor dengan bank alternatif setelah blind review.
+5. E2E authenticated Preview dan pilot respons nyata dengan persetujuan serta perlindungan privasi.
+
+**Pertahankan PR dalam status Draft dan jangan deploy Production.**
