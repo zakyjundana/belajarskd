@@ -2433,7 +2433,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° searah jarum jam. Urutannya: ↘ → ↓ → ↙ → ← → ↖ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° searah jarum jam. Urutan arah: ↘, ↓, ↙, ←, ↖, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -7039,7 +7039,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° searah jarum jam. Urutannya: ← → ↑ → → → ↓ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° searah jarum jam. Urutan arah: ←, ↑, →, ↓, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -11690,7 +11690,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° berlawanan arah jarum jam. Urutannya: ↗ → ↑ → ↖ → ← → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° berlawanan arah jarum jam. Urutan arah: ↗, ↑, ↖, ←, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -16341,7 +16341,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° berlawanan arah jarum jam. Urutannya: ↓ → → → ↑ → ← → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° berlawanan arah jarum jam. Urutan arah: ↓, →, ↑, ←, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -16396,7 +16396,7 @@
             },
             {
               "key": "D",
-              "text": "♥♥♥♥♥♥♥♥"
+              "text": "♡♡♡♡♡♡♡♡"
             },
             {
               "key": "E",
@@ -16404,7 +16404,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Aturan jumlah: jumlah bertambah +1, +1, +2 secara berulang; bentuk berulang dalam siklus tiga. Jumlah berikutnya adalah 8. Bentuk selanjutnya adalah ♥, sehingga kelompok yang benar berisi 8 simbol tersebut.",
+          "explanation": "Jumlah bertambah +1, +1, +2 secara berulang, sehingga setelah 2, 3, 4, 6, 7 jumlah berikutnya 8. Bentuk berganti antara simbol isi dan simbol garis luar dalam siklus tiga pasangan: ⬟, ✧, ♥, ⬡, ✚, ♡. Karena itu kelompok berikutnya berisi delapan ♡.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -20992,7 +20992,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° searah jarum jam. Urutannya: ↖ → → → ↙ → ↑ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° searah jarum jam. Urutan arah: ↖, →, ↙, ↑, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -25643,7 +25643,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° berlawanan arah jarum jam. Urutannya: → → ↖ → ↓ → ↗ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° berlawanan arah jarum jam. Urutan arah: →, ↖, ↓, ↗, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -30294,7 +30294,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 45° lalu 90° searah jarum jam. Urutannya: ↙ → ← → ↑ → ↗ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 45° lalu 90° searah jarum jam. Urutan arah: ↙, ←, ↑, ↗, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -34945,7 +34945,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 90° lalu 45° searah jarum jam. Urutannya: ↑ → → → ↘ → ↙ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 90° lalu 45° searah jarum jam. Urutan arah: ↑, →, ↘, ↙, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -34996,7 +34996,7 @@
             },
             {
               "key": "C",
-              "text": "☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀"
+              "text": "☼☼☼☼☼☼☼☼☼☼☼☼☼☼☼☼☼"
             },
             {
               "key": "D",
@@ -35008,7 +35008,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Aturan jumlah: jumlah bertambah +1, +2, +3, +4, lalu +5; bentuk berulang dalam siklus tiga. Jumlah berikutnya adalah 17. Bentuk selanjutnya adalah ☀, sehingga kelompok yang benar berisi 17 simbol tersebut.",
+          "explanation": "Jumlah bertambah +1, +2, +3, +4, lalu +5, sehingga setelah 2, 3, 5, 8, 12 jumlah berikutnya 17. Bentuk berulang dalam siklus tiga pasangan: ⬟, ♡, ☀, ⬡, ♥, ☼. Karena itu kelompok berikutnya berisi tujuh belas ☼.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -39596,7 +39596,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola berputar 180° setiap tahap. Urutannya: ↘ → ↖ → ↘ → ↖ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 180° setiap tahap. Urutan arah: ↘, ↖, ↘, ↖, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -44247,7 +44247,7 @@
           "number": 32,
           "topic": "Figural – Rotasi arah",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola putaran bertambah 45° setiap tahap: 45°, 90°, 135°, lalu 180°. Urutannya: ← → ↖ → ↗ → ↓ → ... Arah berikutnya adalah ...",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola putaran bertambah 45° setiap tahap: 45°, 90°, 135°, lalu 180°. Urutan arah: ←, ↖, ↗, ↓, ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
