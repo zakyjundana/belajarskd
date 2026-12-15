@@ -10903,7 +10903,7 @@
           "number": 16,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Instansi Anda mengadakan pengadaan seragam. Produk lokal dan impor sama-sama memenuhi spesifikasi, dan harga produk lokal sedikit lebih tinggi tetapi masih wajar. Sikap yang tepat adalah ...",
+          "question": "Instansi Anda mengadakan pengadaan seragam. Produk Dalam Negeri (PDN) dan produk impor sama-sama memenuhi spesifikasi; harga PDN sedikit lebih tinggi tetapi masih wajar. Sikap yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -10927,7 +10927,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana diubah dengan Perpres 12/2021 dan perubahan kedua melalui Perpres 46/2025, khususnya Pasal 19, mengarahkan PPK menggunakan Produk Dalam Negeri dalam penyusunan spesifikasi teknis/kerangka acuan kerja dengan menyesuaikan kemampuan industri dalam negeri. Karena produk dalam negeri pada soal memenuhi spesifikasi, pengadaannya perlu diutamakan sesuai ketentuan; hal ini tidak berarti membeli tanpa batas harga atau mengabaikan spesifikasi dan proses pengadaan.",
+          "explanation": "Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana diubah, terakhir dengan Perpres 46/2025, mengatur pengutamaan Produk Dalam Negeri. Pasal 19 mengarahkan PPK menggunakan PDN dalam penyusunan spesifikasi teknis/KAK dengan memperhatikan kemampuan industri dalam negeri; ketentuan Pasal 66 mengatur kewajiban penggunaan PDN dan syarat terkait jenis produk serta TKDN/BMP. Dalam skenario ini, PDN yang memenuhi spesifikasi perlu diutamakan sesuai ketentuan, dengan tetap memperhatikan kewajaran harga, mutu, dan prinsip value for money. Pengutamaan PDN bukan berarti membeli tanpa batas harga atau mengabaikan proses pengadaan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -10936,7 +10936,7 @@
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
             "A": "Tidak tepat: harga terendah tidak selalu menjadi satu-satunya pertimbangan ketika aturan pengadaan mengatur pengutamaan produk dalam negeri.",
-            "B": "Tepat: produk lokal yang memenuhi syarat diutamakan sesuai aturan penggunaan produk dalam negeri, dengan tetap memperhatikan kewajaran harga dan mutu.",
+            "B": "Tepat: PDN yang memenuhi spesifikasi diutamakan sesuai ketentuan penggunaan produk dalam negeri, dengan tetap memperhatikan mutu dan kewajaran harga.",
             "C": "Tidak tepat: pembagian setengah-setengah tanpa kriteria tidak mengikuti tujuan pengadaan atau ketentuan PDN.",
             "D": "Tidak tepat: menunda tanpa dasar menghambat kebutuhan; harga produk lokal sudah disebut masih wajar.",
             "E": "Tidak tepat: pengutamaan produk dalam negeri bukan kewajiban membeli tanpa batas harga atau mengabaikan efisiensi."
