@@ -34,6 +34,26 @@ class ConvertBankTests(unittest.TestCase):
             self.assertIn("TIU: Figural – Rotasi arah: 10", result.stdout)
             self.assertEqual(sum(1 for item in payload["items"] if item.get("tkp") == 1), 450)
 
+    def test_tkp_classifier_matches_ai_as_a_whole_word_only(self):
+        source = json.loads(SOURCE.read_text(encoding="utf-8"))
+        target = next(
+            question
+            for question_set in source["sets"]
+            for question in question_set["questions"]
+            if question.get("section") == "TKP"
+        )
+        target["topic"] = "Pelayanan publik yang baik"
+        target_id = target["id"]
+        with tempfile.TemporaryDirectory() as temp:
+            src = Path(temp) / "source.json"
+            dst = Path(temp) / "bank.json"
+            src.write_text(json.dumps(source), encoding="utf-8")
+            result = self.run_converter(src, dst)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            payload = json.loads(dst.read_text(encoding="utf-8"))
+            item = next(item for item in payload["items"] if item["id"] == target_id)
+            self.assertEqual(item["k"], "pel")
+
     def test_unknown_section_fails_without_creating_output(self):
         source = json.loads(SOURCE.read_text(encoding="utf-8"))
         source["sets"][0]["questions"][0]["section"] = "TKA"
