@@ -11,8 +11,9 @@ Cakupan: `SKD26-SET07-TKP-001`–`SKD26-SET07-TKP-045` (45 butir)
 1. Menelaah 45 stem dan 225 opsi berdasarkan kejelasan situasi, kewenangan peran, ketepatan prosedur, relevansi kompetensi, dan kualitas distraktor.
 2. Redesign substantif pada butir prioritas: pengaduan media sosial, tanda tangan formulir, legalisasi volume besar, gratifikasi, koordinasi lintas instansi, tender, relawan bencana, aksesibilitas disabilitas, sengketa lahan, perlindungan data, keamanan siber, dan respons konten diskriminatif.
 3. Menulis alasan spesifik untuk kelima opsi pada seluruh 45 soal, dengan mengaitkan tindakan opsi, kebutuhan situasi, dan kompetensi yang diuji.
-4. Menyelaraskan peta skor dan kunci jawaban; menyeimbangkan label kunci A–E.
-5. Memeriksa ulang kelengkapan opsi, gradasi skor, sinkronisasi kunci, pembahasan, dan bias panjang opsi.
+4. Memendekkan opsi kunci yang terlalu panjang agar tidak memberi petunjuk jawaban, tanpa mengubah substansi tindakan yang dinilai.
+5. Menyelaraskan peta skor dan kunci jawaban; menyeimbangkan label kunci A–E.
+6. Memeriksa ulang kelengkapan opsi, gradasi skor, sinkronisasi kunci, pembahasan, dan bias panjang opsi.
 
 ## Reinspection struktural
 - Soal: 45/45; opsi: 225/225.
@@ -21,9 +22,9 @@ Cakupan: `SKD26-SET07-TKP-001`–`SKD26-SET07-TKP-045` (45 butir)
 - Pembahasan lima opsi: 45/45.
 - Kesalahan sinkronisasi otomatis: 0.
 - Distribusi kunci: A=9, B=9, C=9, D=9, E=9.
-- Rata-rata panjang opsi kunci: 96.8 karakter.
+- Rata-rata panjang opsi kunci: 63.5 karakter.
 - Rata-rata panjang distraktor: 67 karakter.
-- Kunci terpanjang atau seri terpanjang: 30/45.
+- Kunci terpanjang atau seri terpanjang: 2/45.
 - Topik: Pelayanan Publik (7); Jejaring Kerja (8); Sosial Budaya (8); Teknologi Informasi dan Komunikasi (7); Profesionalisme (7); Anti Radikalisme (8).
 
 ## Catatan substantif
