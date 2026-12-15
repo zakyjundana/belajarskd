@@ -26,3 +26,13 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Temuan berulang: banyak butir persentase, rasio, dan laju kerja memakai template yang sama antarbatches. Hasil hitung benar, tetapi distraktor numerik dan alasan opsi masih sering generik. Perlu redesign variasi representasi dan alasan kesalahan spesifik; jangan menganggap pengulangan angka saja sebagai variasi substantif.
 - Butir figural 032–035 diperiksa secara tekstual: rotasi arah, pertambahan jumlah, pergeseran posisi siklik, dan matriks simbol konsisten dengan kunci. QA tampilan simbol pada UI tetap harus diverifikasi di browser.
 - Status SME tetap `perlu_tinjauan_SME` untuk semua item.
+
+
+## Pass TIU-03 — Set 02 item 026–035 + Set 03 item 001–015 (30/350)
+
+- Diperiksa: silogisme berantai, memperlemah argumen, interpretasi data, rotasi arah, pola simbol, matriks figural, deret, persentase, rasio, dan laju kerja.
+- Semua hitungan dan kunci yang diperiksa konsisten pada 30 butir; tidak ada perubahan indeks kunci.
+- Lima penyempurnaan: stem deret Set 03-001–003 dibersihkan dari konteks kode registrasi yang tidak relevan; pembahasan Set 02-021 disesuaikan dengan subjek orang yang menjalani pemeriksaan; Set 02-022 diselaraskan penuh antara stem, pembahasan utama, dan pembahasan A–E.
+- Butir figural Set 01-032–035 dan Set 02-032–035 diperiksa secara tekstual; pola arah, jumlah simbol, posisi siklik, dan matriks konsisten. Render simbol di browser masih memerlukan QA visual terpisah.
+- Pola generik pada distractor numerik dan repetisi template persentase/rasio/laju tetap menjadi temuan editorial untuk pass redesign, meskipun kunci hitung benar.
+- Status SME tetap `perlu_tinjauan_SME`.
