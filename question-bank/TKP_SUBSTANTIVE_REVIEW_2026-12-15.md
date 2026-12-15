@@ -22,3 +22,12 @@ Status: berjalan; belum merupakan persetujuan SME independen.
 - Temuan khusus: TKP-01-043 opsi B sebelumnya mendapat skor 4 meski hanya menghabiskan anggaran tahun berjalan tanpa rencana keberlanjutan; opsi diubah menjadi ekspansi terbatas setelah mengecek kapasitas, tetapi belum menyiapkan pendanaan pascaproyek. TKP-01-044 opsi B diperjelas menjadi teguran dan konfirmasi tanpa eskalasi. TKP-01-045 opsi D diperjelas sebagai penjelasan standar tanpa pemeriksaan jalur prioritas sah.
 - Butir yang melibatkan keadaan darurat, akses kelompok rentan, data rahasia, dan pelaporan dugaan pungli perlu review SME untuk memastikan tidak ada skor yang mendorong tindakan di luar kewenangan atau membahayakan pemohon/pelapor.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TKP-03 — Set 02 item 016–045 (30/450)
+
+- Diperiksa: kolaborasi pengetahuan, komunikasi lintas budaya, musyawarah, dukungan ibadah, etika komunikasi, tata kelola adat, privasi dokumentasi, digitalisasi, media sosial instansi, keamanan perangkat, hoaks, data terbuka, pelatihan, pelindungan data, transfer pengetahuan, anti-diskriminasi, dan toleransi kebangsaan.
+- Sebelas butir diperjelas: opsi skor 4 pada TKP-02-018, 019, 020, 023, 026, 028, 029, dan 031; opsi/penjelasan TKP-02-039; stem TKP-02-040; serta pengelompokan TKP-02-043 ke topik Toleransi dan Kebangsaan agar pandangan keagamaan tidak otomatis disamakan dengan radikalisme.
+- TKP-02-039 sekarang mensyaratkan penilaian berdasarkan perilaku diskriminatif/ancaman kekerasan yang konkret dan dapat diverifikasi, bukan sekadar perubahan keyakinan atau menjauh dari kegiatan kantor. TKP-02-040 secara eksplisit membahas ajakan kekerasan/teror, bukan kritik terhadap negara. Ini mengurangi risiko salah menstigma pandangan damai.
+- TKP-02-043 dibingkai sebagai kebijakan sekolah negeri mengenai kegiatan kebangsaan, bukan label terhadap istilah keagamaan tertentu.
+- Skor tetap 1–5 unik per butir; tidak ada perubahan indeks skor. Status SME tetap `perlu_tinjauan_SME`.
