@@ -109,3 +109,14 @@
 ## First-pass coverage complete — limitations
 
 **300/300 TWK items across Set 01–10 have received first-pass triage.** This pass reviewed stems, keys, main explanations, and selected high-risk option/source details. It does not replace full option-by-option review, source-by-source legal verification for every claim, or SME approval. All 300 TWK items remain pending human review; all 350 TIU items also remain pending human review.
+
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 01 (30/300) — 15 Desember 2026
+
+- Dilakukan pemeriksaan seluruh 30 butir Set 01 pada level stem, ketepatan kunci, kualitas setiap distraktor, kesesuaian pembahasan utama, dan konsistensi alasan A–E.
+- Tidak ditemukan alasan yang cukup untuk mengubah indeks kunci pada 30 butir ini. Hasil ini adalah pemeriksaan editorial internal, bukan persetujuan SME independen.
+- Revisi dilakukan pada empat butir: `SKD26-SET01-TWK-004` memperjelas bahwa pemungutan suara digunakan jika mekanisme/tata tertib forum mengaturnya setelah musyawarah; `...-009` mempersempit kewajiban Bahasa Indonesia pada komunikasi resmi dan tidak memberi kesan bahasa daerah dilarang di luar forum; `...-010` memperjelas ketersediaan, kecukupan volume, dan pemenuhan ketentuan TKDN/BMP agar penerapan Perpres 46/2025 tidak digeneralisasi; `...-020` menambahkan kewajiban pemberitahuan kegagalan pelindungan data oleh pengendali data paling lambat 3 x 24 jam menurut UU 27/2022 Pasal 46.
+- Rujukan primer yang diperiksa: UU 24/2009 Pasal 33 (JDIH BPIP/peraturan.go.id); Perpres 46/2025 konsolidasi Pasal 66–67 (JDIH LKPP); UU 27/2022 Pasal 46 (JDIH Komdigi/BPK); UU 30/2014 Pasal 42–43 (JDIH Kemenkeu); Perpres 29/2014 (JDIH BPK/PANRB); UU 14/2008 Pasal 17 dan 19 (JDIH Komdigi); serta UU 20/2023 Pasal 24 (JDIH BPK/BKN).
+- Pemeriksaan kunci dan pembahasan Set 01: 30/30. Koreksi editorial substantif: 4 butir. Kunci diubah: 0. Status SME: tetap `perlu_tinjauan_SME` untuk seluruh 30 butir.
+- Temuan yang memerlukan keputusan/review ahli atau pemeriksaan konteks lebih lanjut tetap dicatat; tidak ada klaim bahwa satu pass internal menggantikan legal review atau SME independen.
