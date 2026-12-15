@@ -2437,27 +2437,27 @@
           "options": [
             {
               "key": "A",
-              "text": "↖"
-            },
-            {
-              "key": "B",
               "text": "↑"
             },
             {
-              "key": "C",
+              "key": "B",
               "text": "↗"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "→"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "↘"
+            },
+            {
+              "key": "E",
+              "text": "↓"
             }
           ],
           "answer": "A",
-          "explanation": "Urutan mengikuti pola 45° searah jarum jam. Setelah ←, penunjuk berada pada ↖.",
+          "explanation": "Setiap langkah berputar 45° searah jarum jam pada kompas delapan arah. Setelah ↖, penunjuk kembali ke ↑.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
