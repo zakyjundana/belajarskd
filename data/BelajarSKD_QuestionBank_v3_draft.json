@@ -17483,7 +17483,7 @@
             },
             {
               "key": "E",
-              "text": "Menolak dengan halus dan menghargai jamuannya"
+              "text": "Menolak dengan sopan dan menghargai jamuan"
             }
           ],
           "answer": "E",
@@ -17494,7 +17494,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Penilaian mempertimbangkan ketepatan tindakan, dampak terhadap pihak terkait, kepatuhan prosedur, dan tindak lanjut. Skor 5 (E): Menolak dengan halus dan menghargai jamuannya. Alasan: merupakan respons paling tepat untuk konteks sosial budaya karena menangani inti masalah, menjaga hak dan keselamatan pihak terkait, serta memastikan tindak lanjut. Skor 4 (B): Mengambil makanan lain yang tersedia di meja. Alasan: sudah menunjukkan tanggung jawab dan sikap konstruktif, tetapi tindak lanjutnya belum selengkap respons terbaik. Skor 3 (C): Diam saja dan tidak menyentuh makanan. Alasan: cukup aman sebagai langkah awal, tetapi masih terbatas dan belum menyelesaikan persoalan secara menyeluruh. Skor 2 (D): Menolak dengan wajah kesal. Alasan: kurang memadai karena dapat membiarkan kendala atau kebutuhan pihak terdampak tidak tertangani. Skor 1 (A): Mengkritik tuan rumah karena tidak peka. Alasan: tidak tepat karena dapat memperburuk situasi, melanggar etika atau prosedur, maupun merugikan pihak lain.",
+          "explanation": "Penilaian mempertimbangkan ketepatan tindakan, dampak terhadap pihak terkait, kepatuhan prosedur, dan tindak lanjut. Skor 5 (E): Menolak dengan sopan dan menghargai jamuan. Alasan: Respons ini paling tepat karena menyampaikan batasan pribadi dengan santun sekaligus menghormati tuan rumah. Skor 4 (B): Mengambil makanan lain yang tersedia di meja. Alasan: Respons ini menjaga hubungan dan menghindari konflik, tetapi belum menyampaikan penolakan secara jelas. Skor 3 (C): Diam saja dan tidak menyentuh makanan. Alasan: Respons ini tidak menyinggung tuan rumah, tetapi kurang komunikatif dan dapat menimbulkan salah paham. Skor 2 (D): Menolak dengan wajah kesal. Alasan: Respons ini menunjukkan ketidaknyamanan tanpa komunikasi yang menghargai tuan rumah. Skor 1 (A): Mengkritik tuan rumah karena tidak peka. Alasan: Respons ini tidak menghormati tuan rumah dan berpotensi merusak hubungan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
