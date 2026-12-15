@@ -125,7 +125,7 @@
         email: $("#loginEmail").value.trim(),
         password: $("#loginPassword").value
       }, "Login berhasil.");
-      if (result?.ok) await loadSession();
+      if (result?.ok) await loadSession({ redirectAfterLogin: true });
       else if (result?.code === "EMAIL_NOT_VERIFIED") setMessage(result.error, "error");
     });
 
@@ -245,7 +245,7 @@
       }
     }
 
-    async function loadSession() {
+    async function loadSession({ redirectAfterLogin = false } = {}) {
       try {
         const response = await fetch("/api/auth/me", { credentials: "same-origin", cache: "no-store" });
         if (!response.ok) return;
@@ -259,9 +259,10 @@
         const sectionId = location.hash === "#dashHistory" ? "dashHistory" :
           location.hash === "#learningDashboard" ? "learningDashboard" : "";
         if (sectionId) requestAnimationFrame(() => document.getElementById(sectionId)?.scrollIntoView({ behavior:"smooth", block:"start" }));
-        if (safeNext) {
+        if (redirectAfterLogin) {
+          const destination = safeNext || "/#beranda";
           try { localStorage.removeItem(pendingNextKey); } catch {}
-          location.replace(safeNext);
+          location.replace(destination);
         }
       } catch {}
     }
