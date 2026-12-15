@@ -55,7 +55,7 @@ Distribusi seimbang: 5 butir per keluarga (10 keluarga × 5 = 50). Tiap paket me
 Pemeriksaan internal memeriksa bentuk inferensi dan konsistensi kunci terhadap premis tertulis. Ini bukan bukti validasi psikometrik atau persetujuan ahli. Khusus bentuk "tepat satu dari dua kondisi", asumsi eksklusif dinyatakan eksplisit dalam premis agar tidak dibaca sebagai disjungsi inklusif.
 
 ### CI dan perbaikan converter
-Run Pass 10 `49526509730` gagal pada satu tes converter, bukan karena konten soal tidak valid: converter melaporkan 10 subkategori deret angka secara terpisah, sementara tes mengharapkan agregat induk "TIU: Numerik – Deret angka: 30". Pass 11 menyesuaikan ringkasan converter agar varian generator deret angka tetap diagregasi pada label induk. Perlu menunggu CI baru untuk membuktikan perbaikan.
+Run Pass 10 `49526509730` gagal pada satu tes converter, bukan karena konten soal tidak valid: converter melaporkan 10 subkategori deret angka secara terpisah, sementara tes mengharapkan agregat induk "TIU: Numerik – Deret angka: 30". Pass 11 menyesuaikan ringkasan converter agar varian generator deret angka tetap diagregasi pada label induk, dan memetakan modus kondisional serta disjungtif ke kategori TIU verbal. Perbaikan terverifikasi pada GitHub Actions run #535: Node.js 90/90 lulus, tes converter Python lulus, audit bank soal structural errors 0, dan audit TKP lulus. Run: https://github.com/zakyjundana/belajarskd/actions/runs/49527180730.
 
 ### Keputusan
 Pass 11 selesai sebagai redesign editorial dan pemeriksaan internal. Pertahankan PR dalam status Draft sampai CI terbaru, browser/UI QA, dan SME review diselesaikan. Tidak ada klaim bahwa soal telah disahkan BKN atau dikalibrasi psikometrik.
