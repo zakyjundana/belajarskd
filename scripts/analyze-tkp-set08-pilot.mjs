@@ -134,7 +134,13 @@ export function analyzeSet08Pilot(registry, rawRows, options = {}) {
     session.total += response.earned;
     session.items.set(response.questionId, response);
   }
-  const participantCount = new Set([...sessions.values()].map((session) => session.participantId)).size;
+  const participantSessions = new Map();
+  for (const session of sessions.values()) {
+    participantSessions.set(session.participantId, (participantSessions.get(session.participantId) || 0) + 1);
+  }
+  const repeatedParticipants = [...participantSessions.values()].filter((count) => count > 1).length;
+  if (repeatedParticipants) errors.push("Participants with more than one session: " + repeatedParticipants + "; select one pre-specified attempt per participant before calibration.");
+  const participantCount = participantSessions.size;
   const itemReports = [];
   for (const question of registry.values()) {
     const itemRows = [];
