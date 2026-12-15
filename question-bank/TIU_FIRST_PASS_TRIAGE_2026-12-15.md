@@ -99,3 +99,13 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Set 07-027 memiliki urutan unik: A Senin, E Selasa, C Rabu, B Kamis, D Jumat. Set 07-026 menyimpulkan SMP Harapan tidak dapat mencairkan dana tahap berikutnya karena belum menyerahkan laporan.
 - Figural Set 07-032–035 diperiksa secara tekstual: rotasi arah, simbol berselang-seling, pergeseran posisi, dan matriks jumlah simbol konsisten. QA render simbol di browser tetap diperlukan.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-10 — Set 08 item 021–035 + Set 09 item 001–015 (30/350)
+
+- Diperiksa: silogisme, analogi induktif, kecukupan data, silogisme tiga premis, negasi implikasi, interpretasi data, figural, deret, persentase, rasio, dan laju kerja.
+- Kunci dan hitungan 30/30 konsisten; tidak ada perubahan indeks kunci.
+- Tiga stem silogisme Set 08-021–023 diselaraskan agar relasi "akun resmi", "akses terotorisasi", dan "pengguna" terbaca langsung; dua pembahasan diperjelas. Tiga stem deret Set 09-001–003 menghapus label kode registrasi yang tidak relevan.
+- Set 08-025: pernyataan jarak 180 km dan waktu tempuh 3 jam cukup sendiri untuk memperoleh 60 km/jam; pernyataan tidak berhenti tidak menambah data numerik. Set 08-027: negasi p→q adalah p∧¬q, opsi C.
+- Figural Set 08-032–035 diperiksa tekstual: rotasi delapan arah, pola simbol berselang-seling, posisi siklik, dan matriks arah konsisten.
+- Status SME tetap `perlu_tinjauan_SME`.
