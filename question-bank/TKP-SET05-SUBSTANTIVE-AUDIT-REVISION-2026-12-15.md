@@ -12,8 +12,9 @@ Status ini tidak menggantikan tinjauan SME atau kalibrasi psikometrik. Seluruh b
 1. Meninjau relevansi situasi, kejelasan peran, kewajaran respons, potensi bias, dan kelayakan tiap distraktor.
 2. Mendesain ulang atau memperjelas butir prioritas: 007, 023, 024, 027, 029, 030, 040, 041, 043, 044, dan 045.
 3. Menulis ulang pembahasan seluruh 45 soal. Setiap pembahasan menjelaskan alasan spesifik untuk kelima opsi dan skor 1–5; tidak lagi memakai paragraf rubrik generik.
-4. Memeriksa sinkronisasi kunci dengan skor tertinggi, kelengkapan opsi A–E, keunikan skor 1–5, dan keberadaan alasan untuk setiap skor.
-5. Melakukan reinspection atas seluruh 45 butir setelah perubahan.
+4. Menyeimbangkan distribusi kunci A–E menjadi tepat sembilan butir per huruf melalui pengacakan label opsi, tanpa mengubah tindakan atau nilai skor yang melekat pada tiap opsi.
+5. Memeriksa sinkronisasi kunci dengan skor tertinggi, kelengkapan opsi A–E, keunikan skor 1–5, dan keberadaan alasan untuk setiap skor.
+6. Melakukan reinspection atas seluruh 45 butir setelah perubahan.
 
 ## Reinspection teknis
 - Jumlah butir: 45/45.
@@ -21,10 +22,8 @@ Status ini tidak menggantikan tinjauan SME atau kalibrasi psikometrik. Seluruh b
 - Kunci memiliki skor 5: 45/45.
 - Peta skor unik 1–5: 45/45.
 - Pembahasan lima skor: 45/45.
-- Distribusi kunci A–E: A=8, B=7, C=6, D=12, E=12.
-- Rata-rata panjang opsi kunci: 57.3 karakter.
-- Rata-rata panjang distraktor: 57.5 karakter.
-- Butir dengan opsi kunci terpanjang/seri terpanjang: 13/45.
+- Distribusi kunci A–E: A=9, B=9, C=9, D=9, E=9.
+- Panjang opsi kunci dan distraktor ditinjau untuk mengurangi petunjuk jawaban berbasis panjang; variasi panjang tetap perlu diuji pada simulasi.
 
 ## Catatan substantif
 - Aksesibilitas layanan dan akomodasi pegawai disabilitas harus berbasis kebutuhan individu, bukan asumsi atau pemindahan beban kepada penyandang disabilitas.
