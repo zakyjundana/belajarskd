@@ -79,3 +79,13 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - SET06-TIU-026 diperjelas bahwa tepat satu dari Kepala Bagian atau Sekretaris memimpin rapat. Tanpa batasan ini, simpulan disjungtif tidak sepenuhnya aman jika "atau" dibaca inklusif.
 - SET06-TIU-025 dihitung ulang: kedua pernyataan bersama menghasilkan umur Rina 16 tahun; masing-masing sendiri tidak cukup. SET06-TIU-027 urutan unik K-L-M-O-N; jawaban posisi ketiga M.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-08 — Set 06 item 031–035 + Set 07 item 001–025 (30/350)
+
+- Diperiksa: interpretasi data, rotasi arah, pola jumlah simbol, posisi siklik, matriks figural, deret, persentase, rasio, laju kerja, silogisme, induksi, dan kecukupan data.
+- Hitungan dan kunci 30/30 konsisten; tidak ada perubahan indeks kunci.
+- Tiga stem deret Set 07-001–003 dibersihkan dari label kode registrasi. Lima stem silogisme Set 07-019–023 dibersihkan dari awalan konteks artifisial; pembahasan modus tollens dan rantai himpunan diselaraskan.
+- Figural Set 06-032–035 diperiksa: rotasi arah, jumlah simbol, posisi siklik, dan matriks simbol konsisten. Set 07 belum mencakup butir figural pada batch ini.
+- Kecukupan data Set 07-025: pernyataan (1) saja dan (2) saja tidak cukup; gabungan memastikan n kelipatan 12 sehingga habis dibagi 6. Penalaran induktif Set 07-024 membatasi simpulan pada kondisi serupa dan tidak menggeneralisasi ke semua jenis tanah/tanaman.
+- Status SME tetap `perlu_tinjauan_SME`.
