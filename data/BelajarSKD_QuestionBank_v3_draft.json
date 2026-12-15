@@ -6455,31 +6455,31 @@
           "number": 30,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Sebagai ASN, Anda melihat konten yang mempertentangkan Pancasila dengan agama beredar di grup kantor. Sikap yang tepat adalah ...",
+          "question": "Di grup percakapan kantor, seseorang mengunggah ajakan menyerang kelompok warga yang dianggap bertentangan dengan Pancasila. Sikap yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Ikut berdebat dengan kata-kata keras agar penyebar konten tahu bahwa ia salah"
+              "text": "Membalas dengan ancaman serupa agar pengunggah jera"
             },
             {
               "key": "B",
-              "text": "Mengingatkan dengan argumen bahwa Pancasila dan agama tidak dipertentangkan, lalu melapor bila konten provokatif berlanjut"
+              "text": "Menolak ajakan kekerasan, menyimpan bukti secara aman tanpa menyebarkannya, dan melapor melalui kanal resmi"
             },
             {
               "key": "C",
-              "text": "Keluar dari grup kantor"
+              "text": "Mengabaikan unggahan karena semua pesan di grup kantor hanya pendapat pribadi"
             },
             {
               "key": "D",
-              "text": "Menyebarkan konten ke grup lain"
+              "text": "Meneruskan tangkapan layar ke grup lain agar lebih banyak orang ikut menilai"
             },
             {
               "key": "E",
-              "text": "Diam karena urusan keyakinan"
+              "text": "Menyebarkan identitas pengunggah ke media sosial agar mendapat tekanan publik"
             }
           ],
           "answer": "B",
-          "explanation": "Setia pada Pancasila termasuk nilai dasar bela negara; pendekatan argumentatif dan pelaporan proporsional.",
+          "explanation": "Perbedaan pandangan, kritik damai, atau diskusi tentang hubungan Pancasila dan agama tidak otomatis merupakan ancaman. Dalam skenario ini, masalahnya adalah ajakan eksplisit untuk menyerang kelompok warga, sehingga perlu ditolak dan ditangani secara proporsional. Simpan bukti secara aman, jangan memperluas penyebaran, dan laporkan melalui kanal internal atau pihak berwenang sesuai prosedur agar ancaman dapat dinilai. Ancaman balasan dan penyebaran identitas justru menambah risiko kekerasan serta pelanggaran privasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -6487,11 +6487,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: debat dengan kata keras dapat memperuncing konflik dan mengurangi ruang klarifikasi rasional.",
-            "B": "Tepat: argumen yang tenang dan berbasis nilai konstitusional dapat meluruskan informasi; pelaporan dilakukan bila ada pelanggaran berlanjut.",
-            "C": "Tidak cukup: keluar dari grup menghindari percakapan, tetapi tidak membantu meluruskan informasi yang beredar.",
-            "D": "Tidak tepat: meneruskan konten memperluas jangkauan materi provokatif.",
-            "E": "Tidak cukup: diam membiarkan misinformasi beredar tanpa klarifikasi yang bertanggung jawab."
+            "A": "Tidak tepat: ancaman balasan memperbesar konflik, menormalisasi kekerasan, dan dapat membahayakan pihak lain.",
+            "B": "Tepat: opsi ini menolak ajakan kekerasan, menjaga bukti tanpa memperluas propaganda, dan memakai jalur resmi untuk penilaian serta penanganan.",
+            "C": "Tidak tepat: kebebasan berpendapat melindungi kritik damai, tetapi bukan alasan mengabaikan ajakan eksplisit untuk menyerang kelompok warga.",
+            "D": "Tidak tepat: meneruskan tangkapan layar memperluas jangkauan ajakan kekerasan dan dapat memicu kepanikan atau serangan lanjutan.",
+            "E": "Tidak tepat: menyebarkan identitas pengunggah merupakan doxing dan dapat memicu intimidasi atau kekerasan di luar proses yang sah."
           }
         },
         {
