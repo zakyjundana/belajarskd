@@ -150,7 +150,10 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
                 category = classify_tkp(topic)
 
             if category is None:
-                skipped[f"{section}: {topic}"] += 1
+                # Aggregate dedicated number-series generator variants under
+                # their stable parent topic so audit summaries survive sub-pattern labels.
+                skip_topic = "Numerik – Deret angka" if section == "TIU" and "deret angka" in topic.casefold() else topic
+                skipped[f"{section}: {skip_topic}"] += 1
                 continue
 
             item: dict[str, Any] = {
