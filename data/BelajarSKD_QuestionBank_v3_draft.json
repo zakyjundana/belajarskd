@@ -36518,43 +36518,43 @@
           "number": 23,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Kantor beralih ke aplikasi persuratan elektronik, tetapi Anda terbiasa dengan surat fisik. Anda ...",
+          "question": "Kantor beralih ke aplikasi persuratan elektronik, sementara Anda terbiasa menggunakan surat fisik. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mempelajari aplikasi itu dan mulai memakainya"
+              "text": "Mempelajari aplikasi, mencoba alur kerja, dan meminta bantuan resmi bila menemui kendala"
             },
             {
               "key": "B",
-              "text": "Tetap memakai surat fisik karena lebih aman dan sudah terbiasa"
+              "text": "Mengikuti pelatihan dan mulai memakai aplikasi sesuai jadwal penerapan"
             },
             {
               "key": "C",
-              "text": "Meminta rekan yang lebih muda mengoperasikan aplikasi untuk Anda"
+              "text": "Memakai aplikasi hanya jika diminta, sambil tetap memproses surat fisik di luar sistem"
             },
             {
               "key": "D",
-              "text": "Memakai aplikasi baru sambil tetap menyimpan salinan fisik sebagai cadangan"
+              "text": "Meminta rekan yang lebih muda mengoperasikan aplikasi atas nama Anda"
             },
             {
               "key": "E",
-              "text": "Menunggu pelatihan resmi sebelum mencoba aplikasi persuratan elektronik"
+              "text": "Tetap memakai surat fisik karena cara lama terasa lebih aman"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 1,
-            "C": 2,
-            "D": 4,
-            "E": 3
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mempelajari aplikasi itu dan mulai memakainya. Skor 4: Memakai aplikasi baru sambil tetap menyimpan salinan fisik sebagai cadangan. Skor 3: Menunggu pelatihan resmi sebelum mencoba aplikasi persuratan elektronik. Skor 2: Meminta rekan yang lebih muda mengoperasikan aplikasi untuk Anda. Skor 1: Tetap memakai surat fisik karena lebih aman dan sudah terbiasa.",
+          "explanation": "Skor 5 (A): Belajar aktif dan praktik langsung mempercepat adaptasi sekaligus menjaga penggunaan sistem resmi. Skor 4 (B): Pelatihan terstruktur tepat, tetapi inisiatif praktik dapat dimulai tanpa menunggu seluruh pelatihan. Skor 3 (C): Penggunaan setengah hati menciptakan pencatatan ganda dan risiko dokumen tidak terlacak. Skor 2 (D): Mengalihkan tugas karena usia rekan bukan pengembangan kompetensi dan mengaburkan akuntabilitas. Skor 1 (E): Menolak sistem resmi menghambat transformasi dan dapat membuat surat tidak tercatat.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-024",
@@ -36564,43 +36564,43 @@
           "number": 24,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Dokumen penting hilang karena laptop rusak dan tidak ada cadangan. Anda ...",
+          "question": "Dokumen kerja penting hilang setelah laptop rusak dan ternyata tidak ada cadangan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Meminta tim TI mencoba memulihkan data dari laptop yang rusak"
+              "text": "Melapor, meminta tim TI menilai pemulihan, merekonstruksi dari sumber sah, lalu menerapkan pencadangan terjadwal"
             },
             {
               "key": "B",
-              "text": "Menyusun ulang dokumen itu dari ingatan dan catatan yang tersisa"
+              "text": "Segera meminta tim TI memeriksa kemungkinan pemulihan sebelum melakukan tindakan yang dapat menimpa data"
             },
             {
               "key": "C",
-              "text": "Memulihkan dari sumber lain dan mulai mencadangkan rutin"
+              "text": "Menyusun ulang dokumen dari catatan dan sumber resmi yang masih tersedia, lalu memvalidasi isinya"
             },
             {
               "key": "D",
-              "text": "Menyalahkan tim TI karena laptop kantor yang diberikan sudah tua"
+              "text": "Melaporkan kehilangan dan menunggu arahan tanpa melakukan langkah pemulihan"
             },
             {
               "key": "E",
-              "text": "Melaporkan bahwa dokumen hilang tanpa berupaya memulihkannya"
+              "text": "Menyalahkan tim TI tanpa mengamankan sumber data lain"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 3,
-            "C": 5,
-            "D": 1,
-            "E": 2
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memulihkan dari sumber lain dan mulai mencadangkan rutin. Skor 4: Meminta tim TI mencoba memulihkan data dari laptop yang rusak. Skor 3: Menyusun ulang dokumen itu dari ingatan dan catatan yang tersisa. Skor 2: Melaporkan bahwa dokumen hilang tanpa berupaya memulihkannya. Skor 1: Menyalahkan tim TI karena laptop kantor yang diberikan sudah tua.",
+          "explanation": "Skor 5 (A): Menggabungkan pemulihan, rekonstruksi tervalidasi, pelaporan, dan pencegahan berulang. Skor 4 (B): Pemulihan teknis menjadi prioritas yang tepat, tetapi rencana rekonstruksi dan pencegahan belum ada. Skor 3 (C): Rekonstruksi dapat membantu, namun harus diverifikasi dan diselaraskan dengan pemulihan teknis. Skor 2 (D): Pelaporan penting, tetapi sikap menunggu pasif memperlambat pemulihan. Skor 1 (E): Menyalahkan pihak lain tanpa tindakan tidak memulihkan dokumen atau mencegah kejadian serupa.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-025",
@@ -36610,43 +36610,43 @@
           "number": 25,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seorang rekan menyebarkan tangkapan layar percakapan internal kantor ke media sosial. Anda ...",
+          "question": "Rekan mengunggah tangkapan layar percakapan internal kantor ke media sosial. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengingatkannya secara pribadi bahwa itu berisiko"
+              "text": "Meminta unggahan dihentikan, menyimpan bukti seperlunya, dan melaporkan melalui kanal keamanan atau atasan sesuai tingkat risikonya"
             },
             {
               "key": "B",
-              "text": "Memintanya menghapus unggahan itu dan melaporkannya"
+              "text": "Mengingatkan rekan secara pribadi agar menghapus unggahan dan tidak membagikan informasi internal"
             },
             {
               "key": "C",
-              "text": "Membiarkannya karena percakapannya tidak terlalu penting"
+              "text": "Memeriksa klasifikasi informasi dan melaporkan kepada penanggung jawab bila ada data terbatas atau pribadi"
             },
             {
               "key": "D",
-              "text": "Ikut membagikan unggahan itu karena isinya menarik"
+              "text": "Membiarkan karena menurut Anda isi percakapan tidak terlalu penting"
             },
             {
               "key": "E",
-              "text": "Menambahkan komentar di unggahan itu untuk memperkuat isinya"
+              "text": "Ikut menyebarkan unggahan dan menambahkan komentar"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 5,
+            "A": 5,
+            "B": 4,
             "C": 3,
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memintanya menghapus unggahan itu dan melaporkannya. Skor 4: Mengingatkannya secara pribadi bahwa itu berisiko. Skor 3: Membiarkannya karena percakapannya tidak terlalu penting. Skor 2: Ikut membagikan unggahan itu karena isinya menarik. Skor 1: Menambahkan komentar di unggahan itu untuk memperkuat isinya.",
+          "explanation": "Skor 5 (A): Respons menghentikan penyebaran dan menggunakan kanal resmi dengan bukti proporsional; risiko informasi dinilai. Skor 4 (B): Peringatan langsung dapat menghentikan unggahan, tetapi belum menjamin pelaporan bila informasi sensitif telah terbuka. Skor 3 (C): Penilaian klasifikasi tepat, tetapi perlu tindakan segera untuk membatasi penyebaran. Skor 2 (D): Menganggap remeh tanpa pemeriksaan dapat membiarkan data internal tersebar. Skor 1 (E): Menyebarkan ulang memperluas paparan dan memperburuk pelanggaran.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-026",
@@ -36656,43 +36656,43 @@
           "number": 26,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Aplikasi pelaporan kinerja sering galat menjelang tenggat. Anda ...",
+          "question": "Aplikasi pelaporan kinerja sering mengalami gangguan menjelang tenggat. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menunggu sampai galat diperbaiki tanpa melapor"
+              "text": "Mencatat bukti gangguan, melapor ke dukungan teknis, dan menyampaikan kendala kepada atasan sebelum tenggat"
             },
             {
               "key": "B",
-              "text": "Mengisi lebih awal dan melaporkan galat yang ditemui"
+              "text": "Mengisi lebih awal dan menguji kelengkapan agar ada waktu memperbaiki kendala"
             },
             {
               "key": "C",
-              "text": "Tidak mengisi laporan dan menyalahkan aplikasi"
+              "text": "Mencoba kembali secara berkala tanpa mendokumentasikan atau melaporkan gangguan"
             },
             {
               "key": "D",
-              "text": "Mengisi laporan tepat pada hari tenggat seperti biasa"
+              "text": "Meminta perpanjangan tenggat tanpa menjelaskan bukti kendala"
             },
             {
               "key": "E",
-              "text": "Meminta tenggat diundur tanpa menjelaskan kendalanya"
+              "text": "Tidak mengisi laporan dan menyalahkan aplikasi"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 5,
-            "C": 1,
-            "D": 4,
-            "E": 2
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengisi lebih awal dan melaporkan galat yang ditemui. Skor 4: Mengisi laporan tepat pada hari tenggat seperti biasa. Skor 3: Menunggu sampai galat diperbaiki tanpa melapor. Skor 2: Meminta tenggat diundur tanpa menjelaskan kendalanya. Skor 1: Tidak mengisi laporan dan menyalahkan aplikasi.",
+          "explanation": "Skor 5 (A): Bukti dan eskalasi dini memungkinkan solusi teknis serta keputusan tenggat yang akuntabel. Skor 4 (B): Antisipasi membantu, tetapi gangguan sistem tetap perlu dilaporkan agar dapat ditangani. Skor 3 (C): Percobaan ulang mungkin berhasil, tetapi tanpa laporan masalah berulang dan tidak terlacak. Skor 2 (D): Permintaan tanpa bukti menyulitkan atasan menilai kendala secara adil. Skor 1 (E): Mengabaikan kewajiban pelaporan dan menyalahkan aplikasi tidak menyelesaikan masalah.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-027",
@@ -36702,43 +36702,43 @@
           "number": 27,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Kantor memasang aplikasi antrean daring, tetapi petugas loket belum siap. Anda ...",
+          "question": "Kantor akan menerapkan aplikasi antrean daring, tetapi petugas loket belum siap menggunakannya. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mempelajari aplikasi itu sendiri lebih dulu tanpa melibatkan petugas lain"
+              "text": "Mengusulkan uji coba, pelatihan berbasis tugas, prosedur bantuan, dan evaluasi sebelum penerapan penuh"
             },
             {
               "key": "B",
-              "text": "Menjalankan aplikasi dan menangani masalah ketika muncul"
+              "text": "Mempelajari aplikasi dan menyusun panduan singkat untuk dibahas bersama petugas lain"
             },
             {
               "key": "C",
-              "text": "Mengusulkan simulasi dan pendampingan sebelum peluncuran"
+              "text": "Menjalankan aplikasi pada hari peluncuran dan menangani masalah satu per satu ketika muncul"
             },
             {
               "key": "D",
-              "text": "Meminta peluncuran ditunda tanpa memberikan solusi"
+              "text": "Meminta peluncuran ditunda tanpa menyampaikan rencana kesiapan"
             },
             {
               "key": "E",
-              "text": "Menolak memakai aplikasi antrean daring di loket Anda"
+              "text": "Menolak memakai aplikasi di loket Anda"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 3,
-            "C": 5,
+            "A": 5,
+            "B": 4,
+            "C": 3,
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengusulkan simulasi dan pendampingan sebelum peluncuran. Skor 4: Mempelajari aplikasi itu sendiri lebih dulu tanpa melibatkan petugas lain. Skor 3: Menjalankan aplikasi dan menangani masalah ketika muncul. Skor 2: Meminta peluncuran ditunda tanpa memberikan solusi. Skor 1: Menolak memakai aplikasi antrean daring di loket Anda.",
+          "explanation": "Skor 5 (A): Kesiapan diuji dengan pelatihan, dukungan, dan evaluasi sehingga risiko layanan dapat dikendalikan. Skor 4 (B): Inisiatif belajar dan berbagi panduan berguna, tetapi belum mencakup uji coba dan mekanisme dukungan. Skor 3 (C): Belajar sambil berjalan dapat mengganggu antrean bila belum ada simulasi dan dukungan. Skor 2 (D): Penundaan tanpa rencana tidak membantu pengambil keputusan memperbaiki kesiapan. Skor 1 (E): Penolakan sepihak menghambat penerapan kebijakan dan kesinambungan layanan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-028",
@@ -36748,43 +36748,43 @@
           "number": 28,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rekan memakai komputer kantor untuk bermain gim saat jam kerja. Anda ...",
+          "question": "Rekan menggunakan komputer kantor untuk bermain gim saat jam kerja. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Membiarkannya karena pekerjaannya sudah selesai"
+              "text": "Mengingatkan secara pribadi, memastikan pekerjaan dan aturan penggunaan aset dipahami, lalu eskalasi bila berulang"
             },
             {
               "key": "B",
-              "text": "Mengingatkannya secara pribadi tentang aturan aset kantor"
+              "text": "Menegur secara pribadi dan mengingatkan bahwa perangkat kantor digunakan untuk tugas kedinasan"
             },
             {
               "key": "C",
-              "text": "Mengunggah fotonya ke media sosial sebagai sindiran"
+              "text": "Membiarkan jika pekerjaan rekan sudah selesai tanpa memeriksa aturan penggunaan aset"
             },
             {
               "key": "D",
-              "text": "Menegurnya di depan rekan lain agar ia malu"
+              "text": "Menegurnya di depan rekan lain agar merasa malu"
             },
             {
               "key": "E",
-              "text": "Ikut bermain gim bersamanya karena pekerjaan sedang sepi"
+              "text": "Mengunggah foto rekan ke media sosial sebagai sindiran"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 5,
-            "C": 1,
-            "D": 3,
-            "E": 2
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengingatkannya secara pribadi tentang aturan aset kantor. Skor 4: Membiarkannya karena pekerjaannya sudah selesai. Skor 3: Menegurnya di depan rekan lain agar ia malu. Skor 2: Ikut bermain gim bersamanya karena pekerjaan sedang sepi. Skor 1: Mengunggah fotonya ke media sosial sebagai sindiran.",
+          "explanation": "Skor 5 (A): Teguran proporsional dan tindak lanjut berjenjang menjaga etika serta memberi ruang koreksi. Skor 4 (B): Peringatan langsung tepat, tetapi belum menyebut penanganan bila perilaku berulang. Skor 3 (C): Beban kerja selesai tidak otomatis mengizinkan penggunaan aset untuk kegiatan pribadi. Skor 2 (D): Mempermalukan di depan umum tidak profesional dan dapat memicu konflik. Skor 1 (E): Menyebarkan foto tanpa izin mempermalukan rekan dan membuka masalah privasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-029",
@@ -36794,43 +36794,43 @@
           "number": 29,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Kantor berencana mengganti seluruh perangkat lunak dengan produk sumber terbuka. Anda ...",
+          "question": "Kantor berencana mengganti perangkat lunak kerja dengan produk sumber terbuka. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengikuti pelatihan transisi dan memberi masukan teknis"
+              "text": "Mengikuti uji kompatibilitas dan pelatihan, lalu menyampaikan temuan keamanan serta kebutuhan kerja kepada tim transisi"
             },
             {
               "key": "B",
-              "text": "Tetap memakai perangkat lunak lama secara diam-diam"
+              "text": "Mempelajari perangkat lunak pengganti dan mencoba alur kerja pada lingkungan uji yang disediakan"
             },
             {
               "key": "C",
-              "text": "Mengikuti keputusan kantor tanpa memberikan masukan"
+              "text": "Mengikuti keputusan kantor dan menunggu panduan penggunaan sebelum beralih"
             },
             {
               "key": "D",
-              "text": "Menunggu rekan lain mencobanya lebih dulu"
+              "text": "Mengeluh karena perubahan mengharuskan Anda mempelajari aplikasi baru"
             },
             {
               "key": "E",
-              "text": "Mengeluh karena harus mempelajari perangkat lunak baru"
+              "text": "Tetap memakai perangkat lunak lama secara diam-diam untuk pekerjaan resmi"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 1,
-            "C": 4,
-            "D": 3,
-            "E": 2
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengikuti pelatihan transisi dan memberi masukan teknis. Skor 4: Mengikuti keputusan kantor tanpa memberikan masukan. Skor 3: Menunggu rekan lain mencobanya lebih dulu. Skor 2: Mengeluh karena harus mempelajari perangkat lunak baru. Skor 1: Tetap memakai perangkat lunak lama secara diam-diam.",
+          "explanation": "Skor 5 (A): Uji kompatibilitas dan masukan terukur membantu transisi aman dan sesuai kebutuhan. Skor 4 (B): Belajar dan menguji adalah langkah proaktif, tetapi masukan sistematis dan aspek keamanan belum dicakup. Skor 3 (C): Mengikuti arahan menjaga kepatuhan, namun inisiatif adaptasi masih terbatas. Skor 2 (D): Keluhan tidak membantu organisasi menilai kebutuhan atau risiko migrasi. Skor 1 (E): Pemakaian diam-diam menciptakan ketidaksesuaian, risiko keamanan, dan masalah interoperabilitas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-030",
@@ -36840,43 +36840,43 @@
           "number": 30,
           "topic": "Teknologi Informasi dan Komunikasi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diminta mengamankan dokumen keuangan digital unit. Anda ...",
+          "question": "Anda ditugaskan mengamankan dokumen keuangan digital unit. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Membiarkan dokumen itu tersimpan seperti sebelumnya"
+              "text": "Menerapkan akses berbasis peran, autentikasi yang sesuai, pencadangan resmi, dan pencatatan akses"
             },
             {
               "key": "B",
-              "text": "Mengatur hak akses dan mencadangkannya di penyimpanan resmi"
+              "text": "Menyimpan dokumen di repositori resmi dengan hak akses terbatas sesuai tugas pegawai"
             },
             {
               "key": "C",
-              "text": "Menyimpannya di surel pribadi agar mudah diakses dari mana saja"
+              "text": "Memberi kata sandi pada setiap berkas tanpa mengatur siapa yang boleh mengaksesnya"
             },
             {
               "key": "D",
-              "text": "Menyimpannya di folder bersama yang dapat diakses semua pegawai"
+              "text": "Mengirim salinan ke surel pribadi agar mudah dibuka dari mana saja"
             },
             {
               "key": "E",
-              "text": "Memberi kata sandi pada setiap berkas dokumen keuangan"
+              "text": "Membiarkan pengaturan lama tanpa memeriksa siapa yang memiliki akses"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 1,
-            "B": 5,
-            "C": 2,
-            "D": 3,
-            "E": 4
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengatur hak akses dan mencadangkannya di penyimpanan resmi. Skor 4: Memberi kata sandi pada setiap berkas dokumen keuangan. Skor 3: Menyimpannya di folder bersama yang dapat diakses semua pegawai. Skor 2: Menyimpannya di surel pribadi agar mudah diakses dari mana saja. Skor 1: Membiarkan dokumen itu tersimpan seperti sebelumnya.",
+          "explanation": "Skor 5 (A): Kontrol berlapis mengamankan kerahasiaan, ketersediaan, dan jejak akses dokumen. Skor 4 (B): Repositori resmi dan pembatasan akses tepat, meski pencadangan dan audit akses perlu dipastikan. Skor 3 (C): Kata sandi berkas saja tidak mengendalikan distribusi, penyimpanan, atau hak akses secara menyeluruh. Skor 2 (D): Surel pribadi mengeluarkan data kedinasan dari kontrol organisasi dan meningkatkan risiko kebocoran. Skor 1 (E): Tidak meninjau akses membiarkan kemungkinan akses berlebih atau akun yang tidak lagi berwenang.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-031",
