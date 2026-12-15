@@ -109,3 +109,13 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Set 08-025: pernyataan jarak 180 km dan waktu tempuh 3 jam cukup sendiri untuk memperoleh 60 km/jam; pernyataan tidak berhenti tidak menambah data numerik. Set 08-027: negasi p→q adalah p∧¬q, opsi C.
 - Figural Set 08-032–035 diperiksa tekstual: rotasi delapan arah, pola simbol berselang-seling, posisi siklik, dan matriks arah konsisten.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-11 — Set 09 item 016–035 + Set 10 item 001–010 (30/350)
+
+- Diperiksa: laju kerja, silogisme, induksi, kecukupan data, implikasi berantai, ekuivalensi logika, interpretasi data, figural, deret, persentase, dan rasio.
+- Perhitungan dan kunci 30/30 konsisten; tidak ada perubahan indeks kunci.
+- Lima stem silogisme Set 09-019–023 dibersihkan dari awalan artifisial; dua pembahasan diselaraskan. Tiga stem deret Set 10-001–003 menghapus label kode registrasi yang tidak relevan.
+- Set 09-025: persamaan kuadrat memberi p=2 atau 3, syarat genap memilih p=2; gabungan cukup. Set 09-026: rantai target→insentif→pelatihan dan negasi pendanaan menghasilkan target tidak tercapai. Set 09-027: p→q ekuivalen dengan ¬p∨q.
+- Figural Set 09-032–035 diperiksa: rotasi berlawanan arah jarum jam, pertambahan simbol, posisi siklik, dan matriks bentuk konsisten.
+- Status SME tetap `perlu_tinjauan_SME`.
