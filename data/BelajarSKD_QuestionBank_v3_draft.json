@@ -212,14 +212,14 @@
             }
           ],
           "answer": "A",
-          "explanation": "Musyawarah untuk mufakat diutamakan, tetapi bila mufakat tidak tercapai, pemungutan suara sesuai aturan merupakan cara pengambilan keputusan yang sah dalam demokrasi Pancasila, asalkan didahului penyampaian alasan. Keputusan sepihak, penundaan tanpa batas, menyingkirkan pihak minoritas, dan keputusan berdasarkan sumbangan dana bertentangan dengan prinsip kerakyatan.",
+          "explanation": "Musyawarah untuk mufakat diutamakan. Jika mufakat tetap tidak tercapai setelah proses musyawarah yang patut, pemungutan suara dapat digunakan apabila tata tertib atau mekanisme pengambilan keputusan forum memang mengaturnya. Keputusan sepihak, penundaan tanpa alasan atau batas waktu, menyingkirkan pihak minoritas, dan keputusan berdasarkan besarnya sumbangan dana bertentangan dengan prinsip kerakyatan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
           "v3_change": "dikoreksi",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: setelah musyawarah dan alasan dipertimbangkan, pemungutan suara dapat dipakai sesuai tata tertib.",
+            "A": "Tepat: pemungutan suara dapat menjadi jalan setelah musyawarah jika tata tertib forum mengaturnya.",
             "B": "Tidak tepat: besarnya sumbangan bukan ukuran kepentingan publik atau legitimasi usulan.",
             "C": "Tidak tepat: keputusan pribadi kepala desa mengabaikan partisipasi dan proses musyawarah.",
             "D": "Tidak tepat: menunda tanpa alasan atau batas waktu tidak menyelesaikan perbedaan dan dapat menghambat pelayanan.",
@@ -438,11 +438,11 @@
             },
             {
               "key": "E",
-              "text": "Rapat memakai bahasa Indonesia; bahasa daerah tetap dihargai di luar forum resmi"
+              "text": "Menggunakan Bahasa Indonesia untuk komunikasi resmi; bahasa daerah tetap dihargai dalam interaksi nonresmi."
             }
           ],
           "answer": "E",
-          "explanation": "Bhinneka Tunggal Ika (UUD 1945 Pasal 36A) berarti persatuan tanpa menghapus keragaman. UU 24/2009 Pasal 33 ayat (1) mewajibkan bahasa Indonesia dalam komunikasi resmi di lingkungan kerja pemerintah. Bahasa daerah ketua kelompok mengistimewakan satu identitas, larangan total menghapus keragaman, subkelompok memisahkan anggota, dan bahasa asing tidak sesuai kedudukan bahasa negara.",
+          "explanation": "Bhinneka Tunggal Ika (UUD 1945 Pasal 36A) menegaskan persatuan dalam keberagaman. UU 24/2009 Pasal 33 ayat (1) mewajibkan Bahasa Indonesia dalam komunikasi resmi di lingkungan kerja pemerintah dan swasta. Kewajiban tersebut tidak berarti bahasa daerah dilarang dalam interaksi nonresmi. Mengutamakan bahasa daerah ketua dalam rapat resmi dapat mengistimewakan satu kelompok, sedangkan larangan total menghapus ruang penggunaan bahasa daerah.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -453,7 +453,7 @@
             "B": "Tidak tepat: memakai bahasa daerah ketua dalam forum resmi dapat mengistimewakan satu kelompok.",
             "C": "Tidak tepat: bahasa asing bukan pengganti otomatis Bahasa Indonesia sebagai bahasa negara pada komunikasi resmi.",
             "D": "Tidak tepat: larangan total menghapus ruang wajar bagi pelestarian dan penggunaan bahasa daerah.",
-            "E": "Tepat: Bahasa Indonesia menyatukan komunikasi resmi, sementara bahasa daerah tetap dihargai dalam konteks lain."
+            "E": "Tepat: Bahasa Indonesia digunakan dalam komunikasi resmi, sementara bahasa daerah tetap dihargai dalam interaksi nonresmi."
           }
         },
         {
@@ -464,7 +464,7 @@
           "number": 10,
           "topic": "Nasionalisme – Kepentingan nasional",
           "difficulty": "Sedang",
-          "question": "Panitia pengadaan membandingkan produk dalam negeri dan produk impor yang spesifikasinya setara; harga produk dalam negeri sedikit lebih tinggi. Sikap yang paling mencerminkan nasionalisme yang bertanggung jawab adalah ...",
+          "question": "Panitia pengadaan membandingkan produk dalam negeri yang tersedia, volumenya mencukupi, dan memenuhi ketentuan TKDN/BMP yang relevan dengan produk impor berspesifikasi setara; harga produk dalam negeri sedikit lebih tinggi tetapi masih wajar. Sikap yang paling mencerminkan nasionalisme yang bertanggung jawab adalah ...",
           "options": [
             {
               "key": "A",
@@ -488,7 +488,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Perpres 46/2025 yang mengubah Perpres 16/2018 mewajibkan kementerian/lembaga/pemerintah daerah menggunakan Produk Dalam Negeri (Pasal 66). Untuk produk industri, ketentuannya memakai ambang TKDN serta gabungan TKDN dan bobot manfaat perusahaan; penggunaan produk impor dimungkinkan bila produk dalam negeri tidak tersedia atau volumenya tidak mencukupi. Preferensi harga di Pasal 67 bukan berlaku untuk semua paket: ada persyaratan metode pengadaan, nilai HPS/pagu, dan ambang TKDN. Karena itu, pilihan D tepat karena mengutamakan produk dalam negeri sesuai ketentuan, bukan karena harga berapa pun harus dibayar. Nasionalisme yang bertanggung jawab juga tidak membenarkan memilih produk daerah asal panitia atau menunda pengadaan tanpa dasar.",
+          "explanation": "Perpres 16/2018 sebagaimana diubah terakhir dengan Perpres 46/2025 mewajibkan penggunaan Produk Dalam Negeri (Pasal 66), dengan ketentuan berbeda untuk produk industri dan nonindustri. Untuk produk industri, ketentuan TKDN dan Bobot Manfaat Perusahaan (BMP) perlu diperhatikan; produk impor dapat digunakan bila produk dalam negeri yang memenuhi ketentuan tidak tersedia atau volumenya tidak mencukupi. Preferensi harga Pasal 67 hanya berlaku pada metode dan ambang nilai pengadaan serta syarat TKDN tertentu, sehingga tidak boleh dianggap otomatis berlaku pada setiap paket. Dalam skenario ini, produk dalam negeri yang tersedia dan memenuhi ketentuan patut diutamakan dengan tetap menilai mutu, kewajaran harga, dan prinsip value for money.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -498,7 +498,7 @@
             "A": "Tidak tepat: memilih karena asal daerah panitia menimbulkan konflik kepentingan dan mengabaikan kebutuhan pengadaan.",
             "B": "Tidak tepat: harga termurah bukan satu-satunya ukuran ketika aturan pengadaan mengatur pengutamaan produk dalam negeri.",
             "C": "Tidak tepat: nasionalisme tidak menghapus kewajiban menilai mutu, kewajaran harga, dan ketentuan pengadaan.",
-            "D": "Tepat: produk dalam negeri diutamakan sesuai ketentuan dengan tetap memperhatikan mutu dan kewajaran harga.",
+            "D": "Tepat: produk dalam negeri yang tersedia dan memenuhi ketentuan diutamakan, dengan tetap menilai mutu, kewajaran harga, dan prinsip value for money.",
             "E": "Tidak tepat: menunda tanpa dasar dapat menghambat kebutuhan layanan; harga harus dinilai menurut aturan yang berlaku."
           }
         },
@@ -948,7 +948,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "UU 27/2022 tentang Pelindungan Data Pribadi mewajibkan pengendali data melindungi data pribadi dan menangani kegagalan pelindungan. Pegawai perlu menghentikan penyebaran dan melapor melalui kanal resmi. Meneruskan ke grup kantor memperluas penyebaran, menegur di grup publik justru menarik perhatian pada dokumen, dan diam atau hanya menghapus salinan sendiri tidak menangani insiden.",
+          "explanation": "UU 27/2022 tentang Pelindungan Data Pribadi mewajibkan pengendali data melindungi data pribadi dan menangani kegagalan pelindungan. Pegawai yang menemukan dokumen warga tersebar perlu menghentikan penyebaran, tidak membuat salinan atau meneruskannya tanpa kebutuhan penanganan yang sah, dan segera melapor melalui kanal keamanan/pengendali data. Jika peristiwa tersebut merupakan kegagalan Pelindungan Data Pribadi, Pasal 46 mewajibkan pengendali data menyampaikan pemberitahuan tertulis paling lambat 3 x 24 jam kepada subjek data pribadi dan lembaga, serta memuat data yang terungkap, waktu/cara terungkap, dan upaya penanganan/pemulihan. Meneruskan dokumen ke grup kantor memperluas paparan; menegur terbuka dapat menambah penyebaran; diam atau hanya menghapus salinan sendiri tidak menangani insiden.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -958,7 +958,7 @@
             "A": "Tidak tepat: penyebaran yang sudah terjadi tetap perlu ditangani agar tidak berlanjut dan risikonya dapat dikendalikan.",
             "B": "Tidak tepat: meneruskan dokumen memperluas paparan data pribadi dan memperbesar dampak kebocoran.",
             "C": "Tidak cukup: menghapus salinan sendiri tidak menangani sumber penyebaran atau insiden keamanan.",
-            "D": "Tepat: menghentikan distribusi dan melapor melalui kanal keamanan membantu penanganan oleh pihak berwenang.",
+            "D": "Tepat: hentikan penyebaran dan segera laporkan insiden kepada kanal keamanan/pengendali data agar penanganan dan kewajiban pemberitahuan dapat dilakukan.",
             "E": "Tidak tepat: menegur terbuka dapat memperluas perhatian pada dokumen dan menambah penyebaran data."
           }
         },
