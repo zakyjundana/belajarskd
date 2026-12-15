@@ -6045,7 +6045,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Jumlah berkas = 25% × 320 = 80.",
+          "explanation": "Langkah hitung: 25% = 25/100 = 1/4. Jadi banyak berkas yang diperiksa ulang = 320 × 1/4 = 320 ÷ 4 = 80 berkas. Kunci B benar karena hasil perhitungan tepat 80. Evaluasi distraktor: A (75) terlalu rendah 5 berkas; C (93) terlalu tinggi 13 berkas; D (87) terlalu tinggi 7 berkas; E (68) terlalu rendah 12 berkas. Tidak satu pun angka tersebut merupakan hasil 25% dari 320. Pemeriksaan balik: 80 ÷ 320 = 0,25 = 25%.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -15425,7 +15425,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Jumlah berkas = 35% × 400 = 140.",
+          "explanation": "Langkah hitung: 35% = 35/100 = 0,35. Banyak berkas yang diperiksa ulang = 400 × 0,35 = 140 berkas. Cara lain: 10% dari 400 = 40, sehingga 30% = 120 dan 5% = 20; total 35% = 120 + 20 = 140. Kunci E benar. Evaluasi distraktor: A (135) kurang 5; B (147) lebih 7; C (153) lebih 13; D (128) kurang 12. Semua merupakan nilai yang tidak sama dengan 35% dari 400. Pemeriksaan balik: 140 ÷ 400 = 0,35 = 35%.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -24649,7 +24649,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Jumlah berkas = 25% × 388 = 97.",
+          "explanation": "Langkah hitung: 25% sama dengan seperempat. Maka 388 × 25/100 = 388 ÷ 4 = 97 berkas. Kunci E benar. Evaluasi distraktor: A (110) lebih 13; B (104) lebih 7; C (92) kurang 5; D (85) kurang 12. Nilai-nilai tersebut tidak memenuhi seperempat dari 388. Pemeriksaan balik: 97 × 4 = 388, sehingga 97 adalah tepat 25% dari jumlah awal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -43253,7 +43253,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Jumlah berkas = 25% × 456 = 114.",
+          "explanation": "Langkah hitung: 25% = 1/4, sehingga 456 × 25/100 = 456 ÷ 4 = 114 berkas. Kunci B benar. Evaluasi distraktor: A (102) kurang 12; C (109) kurang 5; D (127) lebih 13; E (121) lebih 7. Tidak ada angka tersebut yang sama dengan seperempat dari 456. Pemeriksaan balik: 114 × 4 = 456, jadi 114 merupakan tepat 25% dari total berkas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
