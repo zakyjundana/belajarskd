@@ -34,3 +34,16 @@ Audit awal seluruh 300 soal TWK dari 10 paket. Ini adalah **pre-SME triage** ber
 
 ## Lampiran
 Lihat `TWK-PRE-SME-TRIAGE-PASS-21A.csv` untuk daftar 300 soal dan indikator awal per butir.
+
+
+## Temuan tambahan — pengulangan pola stem
+Ditemukan 7 kelompok stem identik lintas paket pada subtopik bahasa/ejaan. Ini belum tentu duplikasi soal penuh karena opsi dapat berbeda, tetapi menunjukkan variasi konstruksi soal perlu ditingkatkan:
+- "Kelompok kata berikut yang seluruhnya baku adalah ...": 3 butir.
+- "Semua kata dalam kelompok berikut sudah ditulis dalam bentuk baku, yaitu ...": 4 butir.
+- "Penulisan huruf kapital yang tepat terdapat pada kalimat ...": 6 butir.
+- "Penggunaan tanda koma yang tepat terdapat pada kalimat ...": 3 butir.
+- "Penulisan kata yang tepat terdapat pada kalimat ...": 2 butir.
+- "Kalimat berikut yang efektif adalah ...": 8 butir.
+- "Deretan kata yang seluruhnya sesuai KBBI adalah ...": 3 butir.
+
+Tindak lanjut: cek apakah opsi dan kompetensi yang diuji benar-benar berbeda. Jika hanya mengganti kata/kalimat pada pola identik, lakukan redesign untuk memperkaya variasi konteks dan mengurangi efek hafalan pola.
