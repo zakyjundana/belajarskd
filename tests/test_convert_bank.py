@@ -26,9 +26,12 @@ class ConvertBankTests(unittest.TestCase):
             self.assertEqual(payload["version"], "3.0.0-draft")
             self.assertEqual(payload["status"], "draft_requires_SME_review")
             self.assertEqual(len(payload["items"]), 1030)
-            self.assertIn("1100 soal diperiksa", result.stdout)
-            self.assertIn("TIU: TIU:Numerik – Deret angka: 30", result.stdout)
-            self.assertIn("TIU: TIU:Figural", result.stdout)
+            self.assertIn("1100 diperiksa.", result.stdout)
+            self.assertIn("TIU: Numerik – Deret angka: 30", result.stdout)
+            self.assertIn("TIU: Figural – Matriks simbol: 10", result.stdout)
+            self.assertIn("TIU: Figural – Pertambahan jumlah: 10", result.stdout)
+            self.assertIn("TIU: Figural – Pola posisi: 10", result.stdout)
+            self.assertIn("TIU: Figural – Rotasi arah: 10", result.stdout)
             self.assertEqual(sum(1 for item in payload["items"] if item.get("tkp") == 1), 450)
 
     def test_unknown_section_fails_without_creating_output(self):
