@@ -1430,7 +1430,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 01, tentukan angka berikutnya pada deret 5, 9, 13, 17, 21, ...",
+          "question": "Tentukan suku berikutnya pada deret 5, 9, 13, 17, 21, ...",
           "options": [
             {
               "key": "A",
@@ -1476,7 +1476,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 01, tentukan angka berikutnya pada deret 4, 8, 16, 32, 64, ...",
+          "question": "Tentukan suku berikutnya pada deret 4, 8, 16, 32, 64, ...",
           "options": [
             {
               "key": "A",
@@ -1522,7 +1522,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 01, tentukan angka berikutnya pada deret 6, 9, 15, 18, 24, ...",
+          "question": "Tentukan suku berikutnya pada deret 6, 9, 15, 18, 24, ...",
           "options": [
             {
               "key": "A",
@@ -2120,7 +2120,7 @@
           "number": 16,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Tim A menyelesaikan pekerjaan dalam 4 hari dan tim B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa lama pekerjaan selesai?",
+          "question": "Tim A menyelesaikan pekerjaan dalam 4 hari dan tim B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa lama pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
           "options": [
             {
               "key": "A",
