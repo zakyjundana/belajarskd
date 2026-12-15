@@ -203,3 +203,12 @@
 - Seluruh 30 butir Set 07 diperiksa pada level stem, kunci, distraktor, pembahasan utama, dan alasan A–E.
 - Dua klarifikasi dilakukan: `SKD26-SET07-TWK-015` diperbaiki agar kosmopolitanisme tidak didefinisikan secara terlalu sederhana sebagai penghapusan ikatan kebangsaan; `...-024` diperjelas bahwa diskon merupakan penawaran khusus kepada petugas, bukan diskon umum yang dapat termasuk pengecualian tertentu dalam aturan gratifikasi.
 - Pemeriksaan substantif Set 07: 30/30. Revisi: 2 butir. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
+
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 10 (30/300) — 15 Desember 2026
+
+- Pemeriksaan editorial internal 30 butir Set 10 meliputi sistem ketatanegaraan, APBN/APBD, bahasa, sejarah, integritas, bela negara, dan kesiapsiagaan.
+- Tidak ditemukan alasan substantif yang cukup untuk mengubah stem, opsi, pembahasan, atau kunci. Kunci 30/30 dipertahankan; tidak ada perubahan data bank pada batch ini.
+- Rujukan yang diperiksa/diperhatikan: Pasal 6A, 17, 22C, 25A, dan 31 UUD 1945; EYD V/KBBI; Keppres 316/1959 untuk Hari Ibu; Resolusi PBB 58/4 untuk Hari Antikorupsi; UU Tipikor Pasal 12 huruf e; UU 23/2019; serta UU 24/2009 untuk simbol negara.
+- Seluruh 10 set TWK (300 butir) telah melalui pemeriksaan editorial internal. Status `perlu_tinjauan_SME` tidak diubah: pemeriksaan ini bukan validasi ahli independen. Berikutnya lakukan konsolidasi, validasi kesesuaian source-runtime, dan tandai temuan yang tetap perlu SME.
