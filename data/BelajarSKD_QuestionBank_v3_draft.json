@@ -25938,7 +25938,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Tetap menerima dan memproses permohonan sesuai SOP meskipun penyelesaiannya melewati jam tutup."
+              "text": "Tetap memproses permohonan sesuai SOP meski melewati jam tutup."
             },
             {
               "key": "B",
@@ -25965,7 +25965,7 @@
             "A": 5,
             "E": 3
           },
-          "explanation": "Skor 5: Opsi A (Tetap menerima dan memproses permohonan sesuai SOP meskipun penyelesaiannya melewati jam tutup.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Memeriksa kelengkapan awal dan menjelaskan tahapan lanjutan bila proses tidak selesai hari ini.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Memberinya nomor antrean pertama untuk layanan besok pagi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Memintanya kembali besok karena waktu layanan hari ini hampir habis) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi C (Berkemas dan menutup loket karena jam layanan sudah hampir berakhir) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+          "explanation": "Skor 5: Opsi A (Tetap memproses permohonan sesuai SOP meski melewati jam tutup.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Memeriksa kelengkapan awal dan menjelaskan tahapan lanjutan bila proses tidak selesai hari ini.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Memberinya nomor antrean pertama untuk layanan besok pagi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Memintanya kembali besok karena waktu layanan hari ini hampir habis) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi C (Berkemas dan menutup loket karena jam layanan sudah hampir berakhir) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26036,7 +26036,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menolak pemberian data saat ini, menjelaskan perlindungan data, dan menunjukkan prosedur permintaan yang sah."
+              "text": "Menolak akses tanpa otorisasi dan menjelaskan jalur permintaan data yang sah."
             },
             {
               "key": "B",
@@ -26063,7 +26063,7 @@
             "E": 1,
             "A": 5
           },
-          "explanation": "Skor 5: Opsi A (Menolak pemberian data saat ini, menjelaskan perlindungan data, dan menunjukkan prosedur permintaan yang sah.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi C (Meminta surat kuasa atau dasar kewenangan yang sah sebelum memproses permintaan data.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi B (Memberikan sebagian data yang dianggap tidak terlalu sensitif) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi D (Memberikan data tersebut karena ia mengaku masih kerabat dekat) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi E (Memberikan data tersebut asalkan ia bersedia memberikan imbalan) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+          "explanation": "Skor 5: Opsi A (Menolak akses tanpa otorisasi dan menjelaskan jalur permintaan data yang sah.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi C (Meminta surat kuasa atau dasar kewenangan yang sah sebelum memproses permintaan data.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi B (Memberikan sebagian data yang dianggap tidak terlalu sensitif) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi D (Memberikan data tersebut karena ia mengaku masih kerabat dekat) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi E (Memberikan data tersebut asalkan ia bersedia memberikan imbalan) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26134,7 +26134,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menerima pengaduan secara profesional, menjaga kerahasiaan identitas, dan meneruskannya melalui kanal berwenang."
+              "text": "Menerima laporan, menjaga kerahasiaan, dan meneruskannya ke kanal berwenang."
             },
             {
               "key": "B",
@@ -26161,7 +26161,7 @@
             "D": 4,
             "E": 3
           },
-          "explanation": "Skor 5: Opsi A (Menerima pengaduan secara profesional, menjaga kerahasiaan identitas, dan meneruskannya melalui kanal berwenang.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Menjelaskan kanal pengaduan resmi dan cara menggunakannya tanpa menghalangi pelapor.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Menyarankannya berbicara langsung dengan atasan agar cepat selesai) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Membujuknya agar tidak mengadu demi menjaga nama baik kantor) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi B (Memberi tahu atasan identitas warga yang akan mengadukannya) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+          "explanation": "Skor 5: Opsi A (Menerima laporan, menjaga kerahasiaan, dan meneruskannya ke kanal berwenang.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Menjelaskan kanal pengaduan resmi dan cara menggunakannya tanpa menghalangi pelapor.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Menyarankannya berbicara langsung dengan atasan agar cepat selesai) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Membujuknya agar tidak mengadu demi menjaga nama baik kantor) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi B (Memberi tahu atasan identitas warga yang akan mengadukannya) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26183,7 +26183,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menggunakan bahasa Indonesia yang sederhana dan mengupayakan bantuan penerjemah resmi bila diperlukan."
+              "text": "Memakai bahasa sederhana dan mengupayakan penerjemah resmi bila diperlukan."
             },
             {
               "key": "B",
@@ -26210,7 +26210,7 @@
             "D": 3,
             "E": 4
           },
-          "explanation": "Skor 5: Opsi A (Menggunakan bahasa Indonesia yang sederhana dan mengupayakan bantuan penerjemah resmi bila diperlukan.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi E (Mengandalkan aplikasi penerjemah otomatis untuk semua informasi tanpa memeriksa ketepatannya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi D (Meminta anggota keluarga menerjemahkan seluruh data pribadi tanpa memastikan persetujuan warga.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Menggunakan bahasa asing sepenuhnya meskipun Anda tidak menguasainya dengan baik.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi B (Menolak melayani sampai warga dapat memahami seluruh istilah dalam bahasa Indonesia.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+          "explanation": "Skor 5: Opsi A (Memakai bahasa sederhana dan mengupayakan penerjemah resmi bila diperlukan.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi E (Mengandalkan aplikasi penerjemah otomatis untuk semua informasi tanpa memeriksa ketepatannya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi D (Meminta anggota keluarga menerjemahkan seluruh data pribadi tanpa memastikan persetujuan warga.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Menggunakan bahasa asing sepenuhnya meskipun Anda tidak menguasainya dengan baik.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi B (Menolak melayani sampai warga dapat memahami seluruh istilah dalam bahasa Indonesia.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26232,7 +26232,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengecek ke pengelola dan mengusulkan jadwal piket pengaduan"
+              "text": "Mengecek pengelola dan mengusulkan jadwal piket pengaduan."
             },
             {
               "key": "B",
@@ -26259,7 +26259,7 @@
             "D": 4,
             "E": 1
           },
-          "explanation": "Skor 5: Opsi A (Mengecek ke pengelola dan mengusulkan jadwal piket pengaduan) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Mencatat keluhan tersebut dan meneruskannya kepada atasan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi B (Memberikan nomor lain yang aktif kepada warga tersebut) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Mengatakan bahwa nomor pengaduan memang sering sibuk) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi E (Mengabaikan keluhan karena bukan Anda yang bertugas menjawab) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+          "explanation": "Skor 5: Opsi A (Mengecek pengelola dan mengusulkan jadwal piket pengaduan.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Mencatat keluhan tersebut dan meneruskannya kepada atasan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi B (Memberikan nomor lain yang aktif kepada warga tersebut) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Mengatakan bahwa nomor pengaduan memang sering sibuk) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi E (Mengabaikan keluhan karena bukan Anda yang bertugas menjawab) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26281,7 +26281,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menjalankan piket sesuai jadwal, mengatur alur antrean, dan memastikan kebutuhan layanan sore siap ditangani."
+              "text": "Menjalankan piket, menata antrean, dan menyiapkan layanan sore."
             },
             {
               "key": "B",
@@ -26308,7 +26308,7 @@
             "A": 5,
             "E": 3
           },
-          "explanation": "Skor 5: Opsi A (Menjalankan piket sesuai jadwal, mengatur alur antrean, dan memastikan kebutuhan layanan sore siap ditangani.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi C (Menjalankan piket sesuai jadwal yang ditetapkan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Bertukar jadwal dengan rekan tanpa memberi tahu atasan) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Datang piket, tetapi pulang lebih awal jika antrean sepi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi D (Tidak datang piket karena jam tersebut di luar jam kerja biasa) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+          "explanation": "Skor 5: Opsi A (Menjalankan piket, menata antrean, dan menyiapkan layanan sore.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi C (Menjalankan piket sesuai jadwal yang ditetapkan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Bertukar jadwal dengan rekan tanpa memberi tahu atasan) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Datang piket, tetapi pulang lebih awal jika antrean sepi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi D (Tidak datang piket karena jam tersebut di luar jam kerja biasa) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26575,23 +26575,23 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengumpulkan kontak dari arsip kantor yang sudah ada"
+              "text": "Mengumpulkan kontak dari arsip kantor tanpa memeriksa apakah masih aktif atau relevan."
             },
             {
               "key": "B",
-              "text": "Menyusun daftar kontak kedinasan beserta peran, kebutuhan koordinasi, dan batas penggunaan datanya."
+              "text": "Menyusun kontak kedinasan, peran, dan kebutuhan koordinasinya."
             },
             {
               "key": "C",
-              "text": "Meminta rekan memberikan kontak yang mereka miliki"
+              "text": "Meminta rekan membagikan kontak pribadi yang mereka miliki untuk dimasukkan ke daftar."
             },
             {
               "key": "D",
-              "text": "Membuat daftar seadanya karena dapat diperbarui nanti"
+              "text": "Membuat daftar kontak seadanya dan berencana memperbaruinya setelah program berjalan."
             },
             {
               "key": "E",
-              "text": "Menunda pembuatan daftar sampai program dimulai"
+              "text": "Menunda penyusunan daftar sampai kegiatan program benar-benar dimulai."
             }
           ],
           "answer": "B",
@@ -26602,7 +26602,7 @@
             "B": 5,
             "E": 1
           },
-          "explanation": "Skor 5: Opsi B (Menyusun daftar kontak kedinasan beserta peran, kebutuhan koordinasi, dan batas penggunaan datanya.) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi A (Mengumpulkan kontak dari arsip kantor yang sudah ada) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi C (Meminta rekan memberikan kontak yang mereka miliki) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi D (Membuat daftar seadanya karena dapat diperbarui nanti) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi E (Menunda pembuatan daftar sampai program dimulai) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+          "explanation": "Skor 5: Opsi B (Menyusun kontak kedinasan, peran, dan kebutuhan koordinasinya.) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi A (Mengumpulkan kontak dari arsip kantor tanpa memeriksa apakah masih aktif atau relevan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi C (Meminta rekan membagikan kontak pribadi yang mereka miliki untuk dimasukkan ke daftar.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi D (Membuat daftar kontak seadanya dan berencana memperbaruinya setelah program berjalan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi E (Menunda penyusunan daftar sampai kegiatan program benar-benar dimulai.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26726,7 +26726,7 @@
             },
             {
               "key": "B",
-              "text": "Menemui tokoh setempat, meminta maaf atas pengalaman sebelumnya, dan mendengar masukan untuk memperbaiki pendekatan."
+              "text": "Menemui tokoh, meminta maaf, dan mendengar masukan sebelum penyuluhan."
             },
             {
               "key": "C",
@@ -26749,7 +26749,7 @@
             "D": 4,
             "E": 3
           },
-          "explanation": "Skor 5: Opsi B (Menemui tokoh setempat, meminta maaf atas pengalaman sebelumnya, dan mendengar masukan untuk memperbaiki pendekatan.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi D (Menjelaskan manfaat penyuluhan langsung kepada warga tanpa membahas pengalaman sebelumnya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi E (Tetap mengadakan penyuluhan bagi warga yang bersedia hadir tanpa menindaklanjuti keberatan warga lain.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi A (Menunda kegiatan tanpa menghubungi warga atau mencari tahu penyebab penolakan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi C (Menganggap warga desa tersebut memang sulit menerima program pemerintah.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+          "explanation": "Skor 5: Opsi B (Menemui tokoh, meminta maaf, dan mendengar masukan sebelum penyuluhan.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi D (Menjelaskan manfaat penyuluhan langsung kepada warga tanpa membahas pengalaman sebelumnya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi E (Tetap mengadakan penyuluhan bagi warga yang bersedia hadir tanpa menindaklanjuti keberatan warga lain.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi A (Menunda kegiatan tanpa menghubungi warga atau mencari tahu penyebab penolakan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi C (Menganggap warga desa tersebut memang sulit menerima program pemerintah.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26877,7 +26877,7 @@
             },
             {
               "key": "C",
-              "text": "Mengusulkan ketentuan yang netral dan akomodasi wajar agar pakaian keagamaan tidak dilarang tanpa dasar yang sah."
+              "text": "Mengusulkan aturan netral dan akomodasi wajar tanpa larangan yang tak berdasar."
             },
             {
               "key": "D",
@@ -26896,7 +26896,7 @@
             "C": 5,
             "E": 1
           },
-          "explanation": "Skor 5: Opsi C (Mengusulkan ketentuan yang netral dan akomodasi wajar agar pakaian keagamaan tidak dilarang tanpa dasar yang sah.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi B (Meminta dasar aturan dan alasan larangan tersebut sebelum keputusan diberlakukan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi A (Mengikuti keputusan panitia karena sudah ditetapkan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi D (Menolak ikut lomba tanpa menyampaikan masukan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi E (Mendukung larangan agar seluruh peserta tampak seragam.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+          "explanation": "Skor 5: Opsi C (Mengusulkan aturan netral dan akomodasi wajar tanpa larangan yang tak berdasar.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi B (Meminta dasar aturan dan alasan larangan tersebut sebelum keputusan diberlakukan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi A (Mengikuti keputusan panitia karena sudah ditetapkan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi D (Menolak ikut lomba tanpa menyampaikan masukan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi E (Mendukung larangan agar seluruh peserta tampak seragam.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -26967,23 +26967,23 @@
           "options": [
             {
               "key": "A",
-              "text": "Membantu menyelesaikan pekerjaannya saat ia terlambat"
+              "text": "Membantu tugas rekan setiap kali terlambat tanpa membahas pengaturan kerja ke depan."
             },
             {
               "key": "B",
-              "text": "Menyindirnya di depan rekan lain"
+              "text": "Menyindir keterlambatannya di depan rekan lain agar ia segera mengubah kebiasaan."
             },
             {
               "key": "C",
-              "text": "Mendukung pengajuan pengaturan jam kerja fleksibel sesuai kebijakan kepegawaian, kebutuhan pengasuhan, dan target layanan."
+              "text": "Mengusulkan jam fleksibel sesuai aturan dan target layanan."
             },
             {
               "key": "D",
-              "text": "Memaklumi keterlambatannya tanpa berkomentar"
+              "text": "Memaklumi keterlambatannya tanpa membicarakan dampaknya pada pembagian pekerjaan."
             },
             {
               "key": "E",
-              "text": "Mengeluhkan keterlambatannya kepada atasan"
+              "text": "Mengeluhkan keterlambatannya kepada atasan tanpa membahas pilihan penyesuaian kerja."
             }
           ],
           "answer": "C",
@@ -26994,7 +26994,7 @@
             "C": 5,
             "E": 2
           },
-          "explanation": "Skor 5: Opsi C (Mendukung pengajuan pengaturan jam kerja fleksibel sesuai kebijakan kepegawaian, kebutuhan pengasuhan, dan target layanan.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi D (Memaklumi keterlambatannya tanpa berkomentar) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi A (Membantu menyelesaikan pekerjaannya saat ia terlambat) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi E (Mengeluhkan keterlambatannya kepada atasan) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi B (Menyindirnya di depan rekan lain) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+          "explanation": "Skor 5: Opsi C (Mengusulkan jam fleksibel sesuai aturan dan target layanan.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi D (Memaklumi keterlambatannya tanpa membicarakan dampaknya pada pembagian pekerjaan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi A (Membantu tugas rekan setiap kali terlambat tanpa membahas pengaturan kerja ke depan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi E (Mengeluhkan keterlambatannya kepada atasan tanpa membahas pilihan penyesuaian kerja.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi B (Menyindir keterlambatannya di depan rekan lain agar ia segera mengubah kebiasaan.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27024,7 +27024,7 @@
             },
             {
               "key": "C",
-              "text": "Meminta kriteria dan rekap penilaian dibuka, lalu mengajukan keberatan melalui prosedur bila ditemukan ketidaksesuaian."
+              "text": "Meminta rekap dan kriteria, lalu mengajukan keberatan jika ada bukti."
             },
             {
               "key": "D",
@@ -27043,7 +27043,7 @@
             "D": 3,
             "E": 4
           },
-          "explanation": "Skor 5: Opsi C (Meminta kriteria dan rekap penilaian dibuka, lalu mengajukan keberatan melalui prosedur bila ditemukan ketidaksesuaian.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi E (Menanyakan kriteria penilaian kepada panitia tanpa meminta peninjauan hasil.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi D (Diam karena hasil lomba tidak memengaruhi tugas utama.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi B (Mengeluhkan dugaan keberpihakan di belakang panitia.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi A (Memboikot seluruh lomba berikutnya tanpa meminta klarifikasi.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+          "explanation": "Skor 5: Opsi C (Meminta rekap dan kriteria, lalu mengajukan keberatan jika ada bukti.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi E (Menanyakan kriteria penilaian kepada panitia tanpa meminta peninjauan hasil.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi D (Diam karena hasil lomba tidak memengaruhi tugas utama.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi B (Mengeluhkan dugaan keberpihakan di belakang panitia.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi A (Memboikot seluruh lomba berikutnya tanpa meminta klarifikasi.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27073,7 +27073,7 @@
             },
             {
               "key": "C",
-              "text": "Membuat panduan bergambar, menyediakan pendampingan, dan menjaga alternatif layanan bagi warga yang belum dapat memakai aplikasi."
+              "text": "Membuat panduan bergambar, mendampingi warga, dan menyediakan alternatif layanan."
             },
             {
               "key": "D",
@@ -27092,7 +27092,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Skor 5: Opsi C (Membuat panduan bergambar, menyediakan pendampingan, dan menjaga alternatif layanan bagi warga yang belum dapat memakai aplikasi.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi A (Menjelaskan cara memakai aplikasi setiap kali ada lansia yang bertanya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi B (Menyarankan lansia meminta bantuan keluarga untuk memakai aplikasi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi D (Menerima permohonan lansia secara manual tanpa mengenalkan aplikasi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Menganggap lansia memang tidak perlu menggunakan aplikasi tersebut) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+          "explanation": "Skor 5: Opsi C (Membuat panduan bergambar, mendampingi warga, dan menyediakan alternatif layanan.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi A (Menjelaskan cara memakai aplikasi setiap kali ada lansia yang bertanya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi B (Menyarankan lansia meminta bantuan keluarga untuk memakai aplikasi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi D (Menerima permohonan lansia secara manual tanpa mengenalkan aplikasi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Menganggap lansia memang tidak perlu menggunakan aplikasi tersebut) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27163,19 +27163,19 @@
           "options": [
             {
               "key": "A",
-              "text": "Memakai kecerdasan buatan dan langsung menyerahkan hasilnya kepada atasan"
+              "text": "Memakai AI untuk membuat draf lalu langsung menyerahkannya tanpa memeriksa isinya."
             },
             {
               "key": "B",
-              "text": "Memasukkan seluruh data rahasia agar draf yang dihasilkan lebih lengkap"
+              "text": "Memasukkan data rahasia ke layanan AI umum agar draf laporan lebih lengkap."
             },
             {
               "key": "C",
-              "text": "Menggunakan alat AI yang disetujui instansi tanpa memasukkan data rahasia, lalu memeriksa fakta, konteks, dan hasil sebelum diserahkan."
+              "text": "Memakai AI resmi tanpa data rahasia, lalu memeriksa hasilnya."
             },
             {
               "key": "D",
-              "text": "Menolak memakainya karena tidak percaya pada hasil kecerdasan buatan"
+              "text": "Menolak seluruh penggunaan AI tanpa memeriksa kebijakan atau alat yang disetujui instansi."
             },
             {
               "key": "E",
@@ -27190,7 +27190,7 @@
             "E": 1,
             "C": 5
           },
-          "explanation": "Skor 5: Opsi C (Menggunakan alat AI yang disetujui instansi tanpa memasukkan data rahasia, lalu memeriksa fakta, konteks, dan hasil sebelum diserahkan.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi A (Memakai kecerdasan buatan dan langsung menyerahkan hasilnya kepada atasan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi D (Menolak memakainya karena tidak percaya pada hasil kecerdasan buatan) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi B (Memasukkan seluruh data rahasia agar draf yang dihasilkan lebih lengkap) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Meminta rekan memakai kecerdasan buatan dan mengakui hasilnya sebagai karya Anda) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+          "explanation": "Skor 5: Opsi C (Memakai AI resmi tanpa data rahasia, lalu memeriksa hasilnya.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi A (Memakai AI untuk membuat draf lalu langsung menyerahkannya tanpa memeriksa isinya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi D (Menolak seluruh penggunaan AI tanpa memeriksa kebijakan atau alat yang disetujui instansi.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi B (Memasukkan data rahasia ke layanan AI umum agar draf laporan lebih lengkap.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Meminta rekan memakai kecerdasan buatan dan mengakui hasilnya sebagai karya Anda) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27261,23 +27261,23 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyarankan warga mengecek folder spam di surelnya"
+              "text": "Menyarankan warga mengecek folder spam sebelum petugas memeriksa sistem notifikasi."
             },
             {
               "key": "B",
-              "text": "Memberi tahu status layanannya secara langsung tanpa memeriksa penyebabnya"
+              "text": "Memberi tahu status layanan tanpa memeriksa mengapa notifikasi tidak diterima warga."
             },
             {
               "key": "C",
-              "text": "Mengabaikan keluhannya karena statusnya dapat dicek di situs"
+              "text": "Mengabaikan keluhan karena status layanan sebenarnya dapat dilihat melalui situs kantor."
             },
             {
               "key": "D",
-              "text": "Memeriksa status layanan dan data kontak, mengirim ulang notifikasi melalui sistem resmi, serta melaporkan gangguan bila ditemukan."
+              "text": "Memeriksa status dan kontak, mengirim ulang notifikasi, lalu melapor bila terganggu."
             },
             {
               "key": "E",
-              "text": "Mengatakan bahwa notifikasi bukan tanggung jawab Anda"
+              "text": "Mengatakan notifikasi bukan tanggung jawab Anda dan meminta warga menghubungi unit lain."
             }
           ],
           "answer": "D",
@@ -27288,7 +27288,7 @@
             "D": 5,
             "E": 2
           },
-          "explanation": "Skor 5: Opsi D (Memeriksa status layanan dan data kontak, mengirim ulang notifikasi melalui sistem resmi, serta melaporkan gangguan bila ditemukan.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi B (Memberi tahu status layanannya secara langsung tanpa memeriksa penyebabnya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi A (Menyarankan warga mengecek folder spam di surelnya) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi E (Mengatakan bahwa notifikasi bukan tanggung jawab Anda) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi C (Mengabaikan keluhannya karena statusnya dapat dicek di situs) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+          "explanation": "Skor 5: Opsi D (Memeriksa status dan kontak, mengirim ulang notifikasi, lalu melapor bila terganggu.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi B (Memberi tahu status layanan tanpa memeriksa mengapa notifikasi tidak diterima warga.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi A (Menyarankan warga mengecek folder spam sebelum petugas memeriksa sistem notifikasi.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi E (Mengatakan notifikasi bukan tanggung jawab Anda dan meminta warga menghubungi unit lain.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi C (Mengabaikan keluhan karena status layanan sebenarnya dapat dilihat melalui situs kantor.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27310,7 +27310,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengunduh rekaman itu untuk disimpan sebagai cadangan"
+              "text": "Mengunduh rekaman ke perangkat sendiri agar tersedia salinan jika berkas dihapus."
             },
             {
               "key": "B",
@@ -27318,15 +27318,15 @@
             },
             {
               "key": "C",
-              "text": "Membiarkannya karena folder itu hanya dapat dibuka pegawai"
+              "text": "Membiarkan rekaman tetap terbuka karena folder tersebut hanya dapat diakses pegawai."
             },
             {
               "key": "D",
-              "text": "Membatasi akses segera, menjaga bukti atau log yang relevan, dan melapor kepada pengelola keamanan informasi."
+              "text": "Membatasi akses, menjaga log, dan melapor ke pengelola keamanan."
             },
             {
               "key": "E",
-              "text": "Membagikan rekaman itu kepada rekan yang tidak ikut rapat"
+              "text": "Membagikan rekaman kepada rekan yang tidak menghadiri rapat agar mereka mengetahui isinya."
             }
           ],
           "answer": "D",
@@ -27337,7 +27337,7 @@
             "C": 3,
             "E": 1
           },
-          "explanation": "Skor 5: Opsi D (Membatasi akses segera, menjaga bukti atau log yang relevan, dan melapor kepada pengelola keamanan informasi.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi B (Memberi tahu pengelola folder bersama tentang rekaman tersebut) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi C (Membiarkannya karena folder itu hanya dapat dibuka pegawai) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi A (Mengunduh rekaman itu untuk disimpan sebagai cadangan) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Membagikan rekaman itu kepada rekan yang tidak ikut rapat) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+          "explanation": "Skor 5: Opsi D (Membatasi akses, menjaga log, dan melapor ke pengelola keamanan.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi B (Memberi tahu pengelola folder bersama tentang rekaman tersebut) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi C (Membiarkan rekaman tetap terbuka karena folder tersebut hanya dapat diakses pegawai.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi A (Mengunduh rekaman ke perangkat sendiri agar tersedia salinan jika berkas dihapus.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Membagikan rekaman kepada rekan yang tidak menghadiri rapat agar mereka mengetahui isinya.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27359,23 +27359,23 @@
           "options": [
             {
               "key": "A",
-              "text": "Memakai waktu luang untuk urusan pribadi"
+              "text": "Memakai waktu yang tersedia untuk urusan pribadi karena sebagian tugas sudah otomatis."
             },
             {
               "key": "B",
-              "text": "Menunggu tugas baru dari atasan"
+              "text": "Menunggu instruksi baru dari atasan sebelum mengambil inisiatif mengerjakan hal lain."
             },
             {
               "key": "C",
-              "text": "Menolak sistem itu karena mengurangi peran Anda"
+              "text": "Menolak penggunaan sistem karena merasa otomasi akan mengurangi peran pekerjaan Anda."
             },
             {
               "key": "D",
-              "text": "Menyepakati prioritas baru dengan atasan dan mengalihkan waktu yang tersedia ke analisis atau perbaikan proses bernilai tambah."
+              "text": "Menyepakati prioritas baru dan beralih ke tugas analisis bernilai tambah."
             },
             {
               "key": "E",
-              "text": "Bekerja seperti biasa tanpa mengubah cara kerja"
+              "text": "Melanjutkan pola kerja lama tanpa mengevaluasi tugas yang kini dapat diotomatisasi."
             }
           ],
           "answer": "D",
@@ -27386,7 +27386,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Skor 5: Opsi D (Menyepakati prioritas baru dengan atasan dan mengalihkan waktu yang tersedia ke analisis atau perbaikan proses bernilai tambah.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi E (Bekerja seperti biasa tanpa mengubah cara kerja) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi B (Menunggu tugas baru dari atasan) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi A (Memakai waktu luang untuk urusan pribadi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi C (Menolak sistem itu karena mengurangi peran Anda) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+          "explanation": "Skor 5: Opsi D (Menyepakati prioritas baru dan beralih ke tugas analisis bernilai tambah.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi E (Melanjutkan pola kerja lama tanpa mengevaluasi tugas yang kini dapat diotomatisasi.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi B (Menunggu instruksi baru dari atasan sebelum mengambil inisiatif mengerjakan hal lain.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi A (Memakai waktu yang tersedia untuk urusan pribadi karena sebagian tugas sudah otomatis.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi C (Menolak penggunaan sistem karena merasa otomasi akan mengurangi peran pekerjaan Anda.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27567,7 +27567,7 @@
             },
             {
               "key": "D",
-              "text": "Mencatat fakta yang Anda ketahui secara sah dan melaporkannya melalui kanal pengawasan internal."
+              "text": "Mencatat fakta dan melapor melalui kanal pengawasan internal."
             },
             {
               "key": "E",
@@ -27582,7 +27582,7 @@
             "C": 1,
             "E": 4
           },
-          "explanation": "Skor 5: Opsi D (Mencatat fakta yang Anda ketahui secara sah dan melaporkannya melalui kanal pengawasan internal.) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi E (Menegur secara pribadi lalu menganggap masalah selesai tanpa tindak lanjut.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi A (Membiarkannya karena pemeriksaan perjalanan dinas bukan tugas Anda.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi B (Ikut membuat bukti serupa karena praktik itu dianggap biasa.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi C (Meminta bagian dari kelebihan biaya perjalanan dinas tersebut.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+          "explanation": "Skor 5: Opsi D (Mencatat fakta dan melapor melalui kanal pengawasan internal.) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi E (Menegur secara pribadi lalu menganggap masalah selesai tanpa tindak lanjut.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi A (Membiarkannya karena pemeriksaan perjalanan dinas bukan tugas Anda.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi B (Ikut membuat bukti serupa karena praktik itu dianggap biasa.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi C (Meminta bagian dari kelebihan biaya perjalanan dinas tersebut.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27702,23 +27702,23 @@
           "options": [
             {
               "key": "A",
-              "text": "Meminta agar lama tugas di lapangan dikurangi"
+              "text": "Meminta agar durasi tugas dipersingkat tanpa mengajukan alasan keselamatan atau kebutuhan lapangan."
             },
             {
               "key": "B",
-              "text": "Menjalankan tugas lapangan sesuai surat tugas"
+              "text": "Menjalankan tugas sesuai surat tugas tanpa menyiapkan kebutuhan khusus lokasi terpencil."
             },
             {
               "key": "C",
-              "text": "Meminta rekan lain menggantikan Anda ke daerah terpencil"
+              "text": "Meminta rekan menggantikan tugas lapangan agar Anda tidak perlu pergi ke lokasi tersebut."
             },
             {
               "key": "D",
-              "text": "Menolak tugas karena lokasinya terlalu jauh"
+              "text": "Menolak penugasan karena perjalanan ke lokasi terpencil dianggap terlalu merepotkan."
             },
             {
               "key": "E",
-              "text": "Mempelajari surat tugas, menyiapkan kebutuhan keselamatan dan logistik, lalu menjalankan tugas dengan sungguh-sungguh."
+              "text": "Menyiapkan keselamatan dan logistik, lalu menjalankan tugas lapangan."
             }
           ],
           "answer": "E",
@@ -27729,7 +27729,7 @@
             "C": 2,
             "D": 1
           },
-          "explanation": "Skor 5: Opsi E (Mempelajari surat tugas, menyiapkan kebutuhan keselamatan dan logistik, lalu menjalankan tugas dengan sungguh-sungguh.) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi B (Menjalankan tugas lapangan sesuai surat tugas) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi A (Meminta agar lama tugas di lapangan dikurangi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi C (Meminta rekan lain menggantikan Anda ke daerah terpencil) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi D (Menolak tugas karena lokasinya terlalu jauh) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+          "explanation": "Skor 5: Opsi E (Menyiapkan keselamatan dan logistik, lalu menjalankan tugas lapangan.) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi B (Menjalankan tugas sesuai surat tugas tanpa menyiapkan kebutuhan khusus lokasi terpencil.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi A (Meminta agar durasi tugas dipersingkat tanpa mengajukan alasan keselamatan atau kebutuhan lapangan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi C (Meminta rekan menggantikan tugas lapangan agar Anda tidak perlu pergi ke lokasi tersebut.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi D (Menolak penugasan karena perjalanan ke lokasi terpencil dianggap terlalu merepotkan.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27800,11 +27800,11 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengabaikan pesan dan tidak melakukan tindakan lain meski ajakan kekerasan terus disebarkan."
+              "text": "Mengabaikan pesan tanpa melaporkan meski ajakan kekerasan terus disebarkan."
             },
             {
               "key": "B",
-              "text": "Bergabung dan aktif berdiskusi untuk mengetahui sudut pandang anggota."
+              "text": "Bergabung dan aktif berdiskusi untuk mengetahui sudut pandang anggota grup."
             },
             {
               "key": "C",
@@ -27812,11 +27812,11 @@
             },
             {
               "key": "D",
-              "text": "Menolak ajakan tanpa ikut menyebarkan materi tersebut."
+              "text": "Menolak ajakan bergabung tanpa ikut menyebarkan materi tersebut."
             },
             {
               "key": "E",
-              "text": "Menolak ajakan, menyimpan informasi seperlunya tanpa menyebarkannya, dan melaporkan konten kekerasan melalui kanal yang tepat."
+              "text": "Menolak, tidak menyebarkan konten, dan melaporkan ajakan kekerasan."
             }
           ],
           "answer": "E",
@@ -27827,7 +27827,7 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Skor 5: Opsi E (Menolak ajakan, menyimpan informasi seperlunya tanpa menyebarkannya, dan melaporkan konten kekerasan melalui kanal yang tepat.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi D (Menolak ajakan tanpa ikut menyebarkan materi tersebut.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Mengabaikan pesan dan tidak melakukan tindakan lain meski ajakan kekerasan terus disebarkan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi C (Bergabung sebentar untuk mengumpulkan sendiri informasi dari dalam grup.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi B (Bergabung dan aktif berdiskusi untuk mengetahui sudut pandang anggota.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+          "explanation": "Skor 5: Opsi E (Menolak, tidak menyebarkan konten, dan melaporkan ajakan kekerasan.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi D (Menolak ajakan bergabung tanpa ikut menyebarkan materi tersebut.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Mengabaikan pesan tanpa melaporkan meski ajakan kekerasan terus disebarkan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi C (Bergabung sebentar untuk mengumpulkan sendiri informasi dari dalam grup.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi B (Bergabung dan aktif berdiskusi untuk mengetahui sudut pandang anggota grup.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -27902,7 +27902,7 @@
             },
             {
               "key": "B",
-              "text": "Mengingatkannya bahwa ajakan melakukan kekerasan membahayakan orang lain dan melanggar hukum."
+              "text": "Mengingatkan bahwa ajakan kekerasan membahayakan orang lain dan melanggar hukum."
             },
             {
               "key": "C",
@@ -27914,7 +27914,7 @@
             },
             {
               "key": "E",
-              "text": "Mengajaknya berbicara secara tenang, menyampaikan keberatan atas ajakan kekerasan, dan melaporkan indikasi ancaman melalui jalur berwenang."
+              "text": "Menolak ajakan kekerasan, berbicara dengan rekan, dan melapor bila ada ancaman."
             }
           ],
           "answer": "E",
@@ -27925,7 +27925,7 @@
             "C": 3,
             "D": 2
           },
-          "explanation": "Skor 5: Opsi E (Mengajaknya berbicara secara tenang, menyampaikan keberatan atas ajakan kekerasan, dan melaporkan indikasi ancaman melalui jalur berwenang.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Mengingatkannya bahwa ajakan melakukan kekerasan membahayakan orang lain dan melanggar hukum.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi C (Membiarkannya karena ia hanya membagikan pendapat pribadi.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Mendengarkan dan menyebarkan ulang materi itu agar rekan lain dapat menilainya.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi A (Mendukung pandangannya karena ia mengaku memahami situasi di luar negeri.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+          "explanation": "Skor 5: Opsi E (Menolak ajakan kekerasan, berbicara dengan rekan, dan melapor bila ada ancaman.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Mengingatkan bahwa ajakan kekerasan membahayakan orang lain dan melanggar hukum.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi C (Membiarkannya karena ia hanya membagikan pendapat pribadi.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Mendengarkan dan menyebarkan ulang materi itu agar rekan lain dapat menilainya.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi A (Mendukung pandangannya karena ia mengaku memahami situasi di luar negeri.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -28061,7 +28061,7 @@
             },
             {
               "key": "E",
-              "text": "Meminta atribut dilepas dan melaporkan kejadian melalui atasan atau jalur yang berwenang."
+              "text": "Meminta atribut dilepas dan melapor melalui atasan."
             }
           ],
           "answer": "E",
@@ -28072,7 +28072,7 @@
             "E": 5,
             "D": 2
           },
-          "explanation": "Skor 5: Opsi E (Meminta atribut dilepas dan melaporkan kejadian melalui atasan atau jalur yang berwenang.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Mengingatkannya bahwa penggunaan atribut tersebut tidak sesuai ketentuan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Membiarkannya karena kendaraan tersebut biasa dipakai rekan itu.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Memotret dan menyebarkannya di media sosial agar mendapat perhatian.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi C (Mendukungnya karena dianggap sebagai bentuk ekspresi pribadi.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+          "explanation": "Skor 5: Opsi E (Meminta atribut dilepas dan melapor melalui atasan.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Mengingatkannya bahwa penggunaan atribut tersebut tidak sesuai ketentuan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Membiarkannya karena kendaraan tersebut biasa dipakai rekan itu.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Memotret dan menyebarkannya di media sosial agar mendapat perhatian.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi C (Mendukungnya karena dianggap sebagai bentuk ekspresi pribadi.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -28094,11 +28094,11 @@
           "options": [
             {
               "key": "A",
-              "text": "Diam karena proses seleksi bukan tugas utama Anda."
+              "text": "Diam karena proses seleksi bukan tugas utama Anda meski melihat kriteria diskriminatif."
             },
             {
               "key": "B",
-              "text": "Mengusulkan pelamar dari kelompok keyakinan Anda sendiri."
+              "text": "Mengusulkan pelamar dari kelompok keyakinan Anda sendiri untuk mengimbangi usulan."
             },
             {
               "key": "C",
@@ -28106,11 +28106,11 @@
             },
             {
               "key": "D",
-              "text": "Mendukung usulan agar lingkungan kerja lebih seragam."
+              "text": "Mendukung usulan agar lingkungan kerja memiliki latar keyakinan yang seragam."
             },
             {
               "key": "E",
-              "text": "Menolak diskriminasi dan mendorong seleksi terbuka berdasarkan kompetensi serta persyaratan jabatan."
+              "text": "Menolak diskriminasi dan mendorong seleksi berbasis kompetensi."
             }
           ],
           "answer": "E",
@@ -28121,7 +28121,7 @@
             "C": 4,
             "D": 2
           },
-          "explanation": "Skor 5: Opsi E (Menolak diskriminasi dan mendorong seleksi terbuka berdasarkan kompetensi serta persyaratan jabatan.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi C (Menyampaikan keberatan kepada panitia dan meminta kriteria seleksi diperiksa.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Diam karena proses seleksi bukan tugas utama Anda.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Mendukung usulan agar lingkungan kerja lebih seragam.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi B (Mengusulkan pelamar dari kelompok keyakinan Anda sendiri.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+          "explanation": "Skor 5: Opsi E (Menolak diskriminasi dan mendorong seleksi berbasis kompetensi.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi C (Menyampaikan keberatan kepada panitia dan meminta kriteria seleksi diperiksa.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Diam karena proses seleksi bukan tugas utama Anda meski melihat kriteria diskriminatif.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Mendukung usulan agar lingkungan kerja memiliki latar keyakinan yang seragam.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi B (Mengusulkan pelamar dari kelompok keyakinan Anda sendiri untuk mengimbangi usulan.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
