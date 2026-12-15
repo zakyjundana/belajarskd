@@ -159,3 +159,15 @@ test("TWK anti-violence item distinguishes peaceful discussion from explicit att
   assert.equal(runtime.p, escapeHtml(question.explanation));
   assert.deepEqual(runtime.option_explanations, question.option_explanations);
 });
+
+test("TWK Set 05 historical and constitutional explanations are complete", () => {
+  const triad = get("SKD26-SET05-TWK-013");
+  assert.match(triad.explanation, /Douwes Dekker/);
+  assert.match(triad.explanation, /Tjipto Mangoenkoesoemo/);
+  assert.match(triad.explanation, /Soewardi Soerjaningrat/);
+  assert.equal(compactGet("SKD26-SET05-TWK-013").p, escapeHtml(triad.explanation));
+
+  const polri = get("SKD26-SET05-TWK-025");
+  assert.match(polri.explanation, /melindungi, mengayomi, melayani masyarakat, dan menegakkan hukum/);
+  assert.equal(compactGet("SKD26-SET05-TWK-025").p, escapeHtml(polri.explanation));
+});
