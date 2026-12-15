@@ -609,7 +609,7 @@ async function syncProgressNow(){
     const when=remote.updatedAt?new Date(remote.updatedAt).toLocaleString('id-ID'):'belum ada perubahan';
     setProgressSyncStatus('Progres akun sudah terbaru · '+when,false);
    }
-   if(!location.hash||location.hash==='#beranda')home();
+   if(!location.hash||location.hash==='#beranda')home();else if(location.hash==='#riwayat')historyDashboard();
    return;
   }
   throw new Error('Progress changed on another device');
