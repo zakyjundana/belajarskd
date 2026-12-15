@@ -12,3 +12,13 @@ Status: berjalan; belum merupakan persetujuan SME independen.
 - TKP-008: skor B yang sebelumnya terlalu tinggi untuk preferensi pimpinan tanpa analisis diturunkan; opsi A/C diperjelas sebagai pengumpulan data berbatas waktu dan musyawarah tanpa kriteria.
 - Temuan untuk tindak lanjut: beberapa opsi skor 4 di TKP-007, 009, 011, 012, 017, 018, 020, 021, 022, 023, 026, dan 027 masih perlu diuji kewajarannya oleh reviewer perilaku/SME. Skor 4 tidak boleh diberikan hanya karena opsi tampak aktif bila tindakan masih mengabaikan standar, akuntabilitas, atau pengguna.
 - Tidak ada perubahan skala skor 1–5 selain kalibrasi TKP-008; tidak ada perubahan format data. Skor tetap perlu validasi ahli dan pengujian konsistensi antarpenilai.
+
+
+## Pass TKP-02 — Set 01 item 031–045 + Set 02 item 001–015 (30/450)
+
+- Diperiksa: pelayanan kelompok rentan, diagnosis gangguan, negosiasi sumber daya, prosedur darurat, inovasi, keselamatan, transfer pengetahuan, perspektif kelompok, mutu data, etika AI, pengaduan, aset, keberlanjutan, dan jejaring lintas instansi.
+- Semua butir memiliki lima opsi dan skor unik 1–5; tidak ada butir yang kehilangan salah satu skor.
+- Tujuh belas opsi skor 4 diperjelas agar benar-benar menggambarkan respons parsial yang kompeten, bukan respons yang jelas melanggar prosedur atau tidak bertanggung jawab. Perubahan pada Set 01-031–045 dan Set 02-001, 004, 009–011; pembahasan diselaraskan untuk menghindari skor tinggi pada tindakan yang tidak masuk akal.
+- Temuan khusus: TKP-01-043 opsi B sebelumnya mendapat skor 4 meski hanya menghabiskan anggaran tahun berjalan tanpa rencana keberlanjutan; opsi diubah menjadi ekspansi terbatas setelah mengecek kapasitas, tetapi belum menyiapkan pendanaan pascaproyek. TKP-01-044 opsi B diperjelas menjadi teguran dan konfirmasi tanpa eskalasi. TKP-01-045 opsi D diperjelas sebagai penjelasan standar tanpa pemeriksaan jalur prioritas sah.
+- Butir yang melibatkan keadaan darurat, akses kelompok rentan, data rahasia, dan pelaporan dugaan pungli perlu review SME untuk memastikan tidak ada skor yang mendorong tindakan di luar kewenangan atau membahayakan pemohon/pelapor.
+- Status SME tetap `perlu_tinjauan_SME`.
