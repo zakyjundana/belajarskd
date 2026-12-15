@@ -1926,11 +1926,11 @@
           "options": [
             {
               "key": "A",
-              "text": "Semua berkas layanan termasuk dokumen terverifikasi"
+              "text": "Sebagian berkas layanan termasuk dokumen terverifikasi"
             },
             {
               "key": "B",
-              "text": "Sebagian berkas layanan termasuk dokumen terverifikasi"
+              "text": "Semua berkas layanan termasuk dokumen terverifikasi"
             },
             {
               "key": "C",
@@ -1945,7 +1945,7 @@
               "text": "Tidak ada berkas layanan yang termasuk dokumen terverifikasi"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "explanation": "Premis kedua menyatakan ada sebagian berkas layanan yang merupakan arsip digital. Karena semua arsip digital termasuk dokumen terverifikasi, bagian berkas layanan tersebut pasti termasuk dokumen terverifikasi. Tidak ada dasar untuk menyimpulkan bahwa seluruh berkas layanan termasuk dokumen terverifikasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -2008,11 +2008,11 @@
             },
             {
               "key": "B",
-              "text": "Sebagian berkas layanan tidak termasuk arsip digital"
+              "text": "Tidak satu pun berkas layanan termasuk dokumen terverifikasi"
             },
             {
               "key": "C",
-              "text": "Tidak satu pun berkas layanan termasuk dokumen terverifikasi"
+              "text": "Sebagian berkas layanan tidak termasuk arsip digital"
             },
             {
               "key": "D",
@@ -2023,7 +2023,7 @@
               "text": "Semua dokumen terverifikasi termasuk arsip digital"
             }
           ],
-          "answer": "B",
+          "answer": "C",
           "explanation": "Karena seluruh arsip digital berada di dalam kelompok dokumen terverifikasi, sesuatu yang berada di luar kelompok dokumen terverifikasi tidak mungkin termasuk arsip digital. Premis menyebut sebagian berkas layanan berada di luar dokumen terverifikasi; bagian itu pasti bukan arsip digital.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -2047,22 +2047,22 @@
             },
             {
               "key": "B",
-              "text": "Sebagian berkas layanan tidak memiliki sifat dokumen terverifikasi"
-            },
-            {
-              "key": "C",
               "text": "Tidak ada arsip digital yang termasuk berkas layanan"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Semua dokumen terverifikasi termasuk berkas layanan"
+            },
+            {
+              "key": "D",
+              "text": "Sebagian berkas layanan tidak memiliki sifat dokumen terverifikasi"
             },
             {
               "key": "E",
               "text": "Sebagian berkas layanan memiliki sifat dokumen terverifikasi"
             }
           ],
-          "answer": "B",
+          "answer": "D",
           "explanation": "Ada sebagian arsip digital yang tidak memiliki sifat dokumen terverifikasi. Karena semua arsip digital termasuk kelompok berkas layanan, bagian tersebut juga merupakan anggota berkas layanan. Jadi sebagian berkas layanan tidak memiliki sifat dokumen terverifikasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -2090,18 +2090,18 @@
             },
             {
               "key": "C",
-              "text": "dokumen terverifikasi tidak ditunda"
-            },
-            {
-              "key": "D",
               "text": "Kedua kondisi tidak terjadi"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Tidak dapat diketahui apakah arsip digital disetujui"
+            },
+            {
+              "key": "E",
+              "text": "dokumen terverifikasi tidak ditunda"
             }
           ],
-          "answer": "C",
+          "answer": "E",
           "explanation": "Premis menyatakan tepat satu dari dua kondisi terjadi. Karena arsip digital disetujui, kondisi kedua tidak terjadi; jadi dokumen terverifikasi tidak ditunda.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -6532,15 +6532,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Semua analis data termasuk pegawai unit"
+              "text": "Sebagian analis data termasuk pegawai unit"
             },
             {
               "key": "B",
-              "text": "Tidak ada analis data yang termasuk pegawai unit"
+              "text": "Semua analis data termasuk pegawai unit"
             },
             {
               "key": "C",
-              "text": "Sebagian analis data termasuk pegawai unit"
+              "text": "Tidak ada analis data yang termasuk pegawai unit"
             },
             {
               "key": "D",
@@ -6551,7 +6551,7 @@
               "text": "Sebagian pegawai unit bukan petugas evaluasi"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "explanation": "Ada sebagian analis data yang memiliki sifat petugas evaluasi. Karena semua yang memiliki sifat petugas evaluasi termasuk kelompok pegawai unit, bagian analis data tersebut juga termasuk pegawai unit. Premis tidak menyatakan bahwa seluruh analis data termasuk pegawai unit.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -6575,11 +6575,11 @@
             },
             {
               "key": "B",
-              "text": "Semua pegawai unit termasuk analis data"
+              "text": "Tidak satu pun analis data termasuk pegawai unit"
             },
             {
               "key": "C",
-              "text": "Tidak satu pun analis data termasuk pegawai unit"
+              "text": "Semua pegawai unit termasuk analis data"
             },
             {
               "key": "D",
@@ -6590,7 +6590,7 @@
               "text": "Hubungan analis data dan pegawai unit tidak dapat disimpulkan"
             }
           ],
-          "answer": "C",
+          "answer": "B",
           "explanation": "Setiap analis data termasuk petugas evaluasi, sedangkan kelompok petugas evaluasi tidak beririsan dengan pegawai unit. Maka tidak ada analis data yang termasuk pegawai unit.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -6618,18 +6618,18 @@
             },
             {
               "key": "C",
-              "text": "Semua analis data mengikuti prosedur"
+              "text": "analis data mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
             },
             {
               "key": "D",
-              "text": "analis data mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
+              "text": "Semua analis data mengikuti prosedur"
             },
             {
               "key": "E",
               "text": "Pencatatan petugas evaluasi membuktikan prosedur dilanggar"
             }
           ],
-          "answer": "D",
+          "answer": "C",
           "explanation": "Dari P → Q dan Q, P tidak otomatis mengikuti. petugas evaluasi dapat tercatat karena sebab lain. Jadi analis data mungkin mengikuti prosedur, tetapi hal itu tidak dapat dipastikan (kekeliruan mengafirmasi konsekuen).",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -6696,18 +6696,18 @@
             },
             {
               "key": "C",
-              "text": "Tidak satu pun pegawai unit termasuk petugas evaluasi"
-            },
-            {
-              "key": "D",
               "text": "Sebagian analis data bukan pegawai unit"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Hubungan pegawai unit dan petugas evaluasi tidak dapat ditentukan"
+            },
+            {
+              "key": "E",
+              "text": "Tidak satu pun pegawai unit termasuk petugas evaluasi"
             }
           ],
-          "answer": "C",
+          "answer": "E",
           "explanation": "Semua pegawai unit berada dalam kelompok analis data, sedangkan kelompok analis data tidak beririsan dengan petugas evaluasi. Karena itu, tidak satu pun pegawai unit termasuk petugas evaluasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -11183,11 +11183,11 @@
           "options": [
             {
               "key": "A",
-              "text": "Semua pengajuan tidak memiliki sifat dokumen lengkap"
+              "text": "Sebagian pengajuan tidak memiliki sifat dokumen lengkap"
             },
             {
               "key": "B",
-              "text": "Sebagian pengajuan tidak memiliki sifat dokumen lengkap"
+              "text": "Semua pengajuan tidak memiliki sifat dokumen lengkap"
             },
             {
               "key": "C",
@@ -11202,7 +11202,7 @@
               "text": "Sebagian pengajuan memiliki sifat dokumen lengkap"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "explanation": "Ada sebagian proposal layak yang tidak memiliki sifat dokumen lengkap. Karena semua proposal layak termasuk kelompok pengajuan, bagian tersebut juga merupakan anggota pengajuan. Jadi sebagian pengajuan tidak memiliki sifat dokumen lengkap.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -11226,11 +11226,11 @@
             },
             {
               "key": "B",
-              "text": "dokumen lengkap ditunda"
+              "text": "dokumen lengkap tidak ditunda"
             },
             {
               "key": "C",
-              "text": "dokumen lengkap tidak ditunda"
+              "text": "dokumen lengkap ditunda"
             },
             {
               "key": "D",
@@ -11241,7 +11241,7 @@
               "text": "Tidak dapat diketahui apakah proposal layak disetujui"
             }
           ],
-          "answer": "C",
+          "answer": "B",
           "explanation": "Premis menyatakan tepat satu dari dua kondisi terjadi. Karena proposal layak disetujui, kondisi kedua tidak terjadi; jadi dokumen lengkap tidak ditunda.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -11265,11 +11265,11 @@
             },
             {
               "key": "B",
-              "text": "Sebagian pengajuan termasuk dokumen lengkap"
+              "text": "Sebagian proposal layak bukan dokumen lengkap"
             },
             {
               "key": "C",
-              "text": "Sebagian proposal layak bukan dokumen lengkap"
+              "text": "Sebagian pengajuan termasuk dokumen lengkap"
             },
             {
               "key": "D",
@@ -11280,7 +11280,7 @@
               "text": "Tidak ada pengajuan yang termasuk dokumen lengkap"
             }
           ],
-          "answer": "B",
+          "answer": "C",
           "explanation": "Premis kedua menyatakan ada sebagian pengajuan yang merupakan proposal layak. Karena semua proposal layak termasuk dokumen lengkap, bagian pengajuan tersebut pasti termasuk dokumen lengkap. Tidak ada dasar untuk menyimpulkan bahwa seluruh pengajuan termasuk dokumen lengkap.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -11304,22 +11304,22 @@
             },
             {
               "key": "B",
-              "text": "proposal layak belum lolos pemeriksaan"
-            },
-            {
-              "key": "C",
               "text": "Semua proposal layak gagal memenuhi syarat"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "dokumen lengkap hanya dapat diterbitkan tanpa pemeriksaan"
+            },
+            {
+              "key": "D",
+              "text": "proposal layak belum lolos pemeriksaan"
             },
             {
               "key": "E",
               "text": "Tidak ada hubungan antara pemeriksaan dan penerbitan dokumen lengkap"
             }
           ],
-          "answer": "B",
+          "answer": "D",
           "explanation": "Bentuk logikanya adalah jika P maka Q. Diketahui bukan Q, sehingga dengan modus tollens dapat disimpulkan bukan P: proposal layak tersebut belum lolos pemeriksaan. Tidak dapat disimpulkan bahwa semua proposal layak gagal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -11343,22 +11343,22 @@
             },
             {
               "key": "B",
-              "text": "Sebagian pengajuan tidak termasuk proposal layak"
-            },
-            {
-              "key": "C",
               "text": "Tidak satu pun pengajuan termasuk dokumen lengkap"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Sebagian proposal layak termasuk pengajuan"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Semua dokumen lengkap termasuk proposal layak"
+            },
+            {
+              "key": "E",
+              "text": "Sebagian pengajuan tidak termasuk proposal layak"
             }
           ],
-          "answer": "B",
+          "answer": "E",
           "explanation": "Karena seluruh proposal layak berada di dalam kelompok dokumen lengkap, sesuatu yang berada di luar kelompok dokumen lengkap tidak mungkin termasuk proposal layak. Premis menyebut sebagian pengajuan berada di luar dokumen lengkap; bagian itu pasti bukan proposal layak.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -15834,26 +15834,26 @@
           "options": [
             {
               "key": "A",
-              "text": "Ya, karena semua sensor aktif termasuk perangkat terpantau"
+              "text": "Tidak dapat dipastikan dari kedua premis"
             },
             {
               "key": "B",
-              "text": "Ya, karena sebagian perangkat terpantau termasuk alat ukur"
+              "text": "Ya, karena semua sensor aktif termasuk perangkat terpantau"
             },
             {
               "key": "C",
-              "text": "Tidak, karena kedua kelompok pasti terpisah"
+              "text": "Ya, karena sebagian perangkat terpantau termasuk alat ukur"
             },
             {
               "key": "D",
-              "text": "Tidak dapat dipastikan dari kedua premis"
+              "text": "Tidak, karena kedua kelompok pasti terpisah"
             },
             {
               "key": "E",
               "text": "Pasti tidak ada sensor aktif yang merupakan alat ukur"
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "explanation": "Sebagian anggota perangkat terpantau yang termasuk alat ukur belum tentu berasal dari kelompok sensor aktif. Kedua premis tidak memastikan adanya irisan antara sensor aktif dan alat ukur; kesimpulan tersebut tidak dapat dipastikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -15877,11 +15877,11 @@
             },
             {
               "key": "B",
-              "text": "Semua perangkat terpantau merupakan alat ukur"
+              "text": "Tidak satu pun alat ukur termasuk perangkat terpantau"
             },
             {
               "key": "C",
-              "text": "Tidak satu pun alat ukur termasuk perangkat terpantau"
+              "text": "Semua perangkat terpantau merupakan alat ukur"
             },
             {
               "key": "D",
@@ -15892,7 +15892,7 @@
               "text": "Hubungan alat ukur dan perangkat terpantau tidak dapat ditentukan"
             }
           ],
-          "answer": "C",
+          "answer": "B",
           "explanation": "Semua alat ukur berada dalam kelompok sensor aktif, sedangkan kelompok sensor aktif tidak beririsan dengan perangkat terpantau. Karena itu, tidak satu pun alat ukur termasuk perangkat terpantau.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -15959,18 +15959,18 @@
             },
             {
               "key": "C",
-              "text": "Tidak satu pun sensor aktif termasuk alat ukur"
+              "text": "Sebagian perangkat terpantau bukan sensor aktif"
             },
             {
               "key": "D",
-              "text": "Sebagian perangkat terpantau bukan sensor aktif"
+              "text": "Tidak satu pun sensor aktif termasuk alat ukur"
             },
             {
               "key": "E",
               "text": "Hubungan sensor aktif dan alat ukur tidak dapat disimpulkan"
             }
           ],
-          "answer": "C",
+          "answer": "D",
           "explanation": "Setiap sensor aktif termasuk perangkat terpantau, sedangkan kelompok perangkat terpantau tidak beririsan dengan alat ukur. Maka tidak ada sensor aktif yang termasuk alat ukur.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -16002,14 +16002,14 @@
             },
             {
               "key": "D",
-              "text": "sensor aktif mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
+              "text": "Pencatatan perangkat terpantau membuktikan prosedur dilanggar"
             },
             {
               "key": "E",
-              "text": "Pencatatan perangkat terpantau membuktikan prosedur dilanggar"
+              "text": "sensor aktif mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
             }
           ],
-          "answer": "D",
+          "answer": "E",
           "explanation": "Dari P → Q dan Q, P tidak otomatis mengikuti. perangkat terpantau dapat tercatat karena sebab lain. Jadi sensor aktif mungkin mengikuti prosedur, tetapi hal itu tidak dapat dipastikan (kekeliruan mengafirmasi konsekuen).",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -20485,11 +20485,11 @@
           "options": [
             {
               "key": "A",
-              "text": "peserta tersertifikasi pasti lolos pemeriksaan"
+              "text": "peserta tersertifikasi belum lolos pemeriksaan"
             },
             {
               "key": "B",
-              "text": "peserta tersertifikasi belum lolos pemeriksaan"
+              "text": "peserta tersertifikasi pasti lolos pemeriksaan"
             },
             {
               "key": "C",
@@ -20504,7 +20504,7 @@
               "text": "Tidak ada hubungan antara pemeriksaan dan penerbitan pelatihan lanjutan"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "explanation": "Bentuk logikanya adalah jika P maka Q. Diketahui bukan Q, sehingga dengan modus tollens dapat disimpulkan bukan P: peserta tersertifikasi tersebut belum lolos pemeriksaan. Tidak dapat disimpulkan bahwa semua peserta tersertifikasi gagal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -20567,11 +20567,11 @@
             },
             {
               "key": "B",
-              "text": "Sebagian pegawai tidak memiliki sifat pelatihan lanjutan"
+              "text": "Tidak ada peserta tersertifikasi yang termasuk pegawai"
             },
             {
               "key": "C",
-              "text": "Tidak ada peserta tersertifikasi yang termasuk pegawai"
+              "text": "Sebagian pegawai tidak memiliki sifat pelatihan lanjutan"
             },
             {
               "key": "D",
@@ -20582,7 +20582,7 @@
               "text": "Sebagian pegawai memiliki sifat pelatihan lanjutan"
             }
           ],
-          "answer": "B",
+          "answer": "C",
           "explanation": "Ada sebagian peserta tersertifikasi yang tidak memiliki sifat pelatihan lanjutan. Karena semua peserta tersertifikasi termasuk kelompok pegawai, bagian tersebut juga merupakan anggota pegawai. Jadi sebagian pegawai tidak memiliki sifat pelatihan lanjutan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -20610,18 +20610,18 @@
             },
             {
               "key": "C",
-              "text": "pelatihan lanjutan tidak ditunda"
+              "text": "Kedua kondisi tidak terjadi"
             },
             {
               "key": "D",
-              "text": "Kedua kondisi tidak terjadi"
+              "text": "pelatihan lanjutan tidak ditunda"
             },
             {
               "key": "E",
               "text": "Tidak dapat diketahui apakah peserta tersertifikasi disetujui"
             }
           ],
-          "answer": "C",
+          "answer": "D",
           "explanation": "Premis menyatakan tepat satu dari dua kondisi terjadi. Karena peserta tersertifikasi disetujui, kondisi kedua tidak terjadi; jadi pelatihan lanjutan tidak ditunda.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -20645,22 +20645,22 @@
             },
             {
               "key": "B",
-              "text": "Sebagian pegawai termasuk pelatihan lanjutan"
-            },
-            {
-              "key": "C",
               "text": "Sebagian peserta tersertifikasi bukan pelatihan lanjutan"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Semua pelatihan lanjutan termasuk pegawai"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Tidak ada pegawai yang termasuk pelatihan lanjutan"
+            },
+            {
+              "key": "E",
+              "text": "Sebagian pegawai termasuk pelatihan lanjutan"
             }
           ],
-          "answer": "B",
+          "answer": "E",
           "explanation": "Premis kedua menyatakan ada sebagian pegawai yang merupakan peserta tersertifikasi. Karena semua peserta tersertifikasi termasuk pelatihan lanjutan, bagian pegawai tersebut pasti termasuk pelatihan lanjutan. Tidak ada dasar untuk menyimpulkan bahwa seluruh pegawai termasuk pelatihan lanjutan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -25136,15 +25136,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Sebagian produk lokal termasuk komoditas"
+              "text": "Tidak satu pun produk lokal termasuk komoditas"
             },
             {
               "key": "B",
-              "text": "Semua komoditas termasuk produk lokal"
+              "text": "Sebagian produk lokal termasuk komoditas"
             },
             {
               "key": "C",
-              "text": "Tidak satu pun produk lokal termasuk komoditas"
+              "text": "Semua komoditas termasuk produk lokal"
             },
             {
               "key": "D",
@@ -25155,7 +25155,7 @@
               "text": "Hubungan produk lokal dan komoditas tidak dapat disimpulkan"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "explanation": "Setiap produk lokal termasuk barang berstandar, sedangkan kelompok barang berstandar tidak beririsan dengan komoditas. Maka tidak ada produk lokal yang termasuk komoditas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -25179,22 +25179,22 @@
             },
             {
               "key": "B",
-              "text": "produk lokal pasti tidak mengikuti prosedur"
+              "text": "produk lokal mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
             },
             {
               "key": "C",
-              "text": "Semua produk lokal mengikuti prosedur"
+              "text": "produk lokal pasti tidak mengikuti prosedur"
             },
             {
               "key": "D",
-              "text": "produk lokal mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
+              "text": "Semua produk lokal mengikuti prosedur"
             },
             {
               "key": "E",
               "text": "Pencatatan barang berstandar membuktikan prosedur dilanggar"
             }
           ],
-          "answer": "D",
+          "answer": "B",
           "explanation": "Dari P → Q dan Q, P tidak otomatis mengikuti. barang berstandar dapat tercatat karena sebab lain. Jadi produk lokal mungkin mengikuti prosedur, tetapi hal itu tidak dapat dipastikan (kekeliruan mengafirmasi konsekuen).",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -25222,18 +25222,18 @@
             },
             {
               "key": "C",
-              "text": "Tidak, karena kedua kelompok pasti terpisah"
+              "text": "Tidak dapat dipastikan dari kedua premis"
             },
             {
               "key": "D",
-              "text": "Tidak dapat dipastikan dari kedua premis"
+              "text": "Tidak, karena kedua kelompok pasti terpisah"
             },
             {
               "key": "E",
               "text": "Pasti tidak ada produk lokal yang merupakan komoditas"
             }
           ],
-          "answer": "D",
+          "answer": "C",
           "explanation": "Sebagian anggota barang berstandar yang termasuk komoditas belum tentu berasal dari kelompok produk lokal. Kedua premis tidak memastikan adanya irisan antara produk lokal dan komoditas; kesimpulan tersebut tidak dapat dipastikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -25261,18 +25261,18 @@
             },
             {
               "key": "C",
-              "text": "Tidak satu pun komoditas termasuk barang berstandar"
+              "text": "Sebagian produk lokal bukan komoditas"
             },
             {
               "key": "D",
-              "text": "Sebagian produk lokal bukan komoditas"
+              "text": "Tidak satu pun komoditas termasuk barang berstandar"
             },
             {
               "key": "E",
               "text": "Hubungan komoditas dan barang berstandar tidak dapat ditentukan"
             }
           ],
-          "answer": "C",
+          "answer": "D",
           "explanation": "Semua komoditas berada dalam kelompok produk lokal, sedangkan kelompok produk lokal tidak beririsan dengan barang berstandar. Karena itu, tidak satu pun komoditas termasuk barang berstandar.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -25300,18 +25300,18 @@
             },
             {
               "key": "C",
-              "text": "Sebagian produk lokal termasuk komoditas"
-            },
-            {
-              "key": "D",
               "text": "Semua komoditas termasuk produk lokal"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Sebagian komoditas bukan barang berstandar"
+            },
+            {
+              "key": "E",
+              "text": "Sebagian produk lokal termasuk komoditas"
             }
           ],
-          "answer": "C",
+          "answer": "E",
           "explanation": "Ada sebagian produk lokal yang memiliki sifat barang berstandar. Karena semua yang memiliki sifat barang berstandar termasuk kelompok komoditas, bagian produk lokal tersebut juga termasuk komoditas. Premis tidak menyatakan bahwa seluruh produk lokal termasuk komoditas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -29787,15 +29787,15 @@
           "options": [
             {
               "key": "A",
-              "text": "laporan audit dan temuan terdokumentasi sama-sama terjadi"
+              "text": "temuan terdokumentasi tidak ditunda"
             },
             {
               "key": "B",
-              "text": "temuan terdokumentasi ditunda"
+              "text": "laporan audit dan temuan terdokumentasi sama-sama terjadi"
             },
             {
               "key": "C",
-              "text": "temuan terdokumentasi tidak ditunda"
+              "text": "temuan terdokumentasi ditunda"
             },
             {
               "key": "D",
@@ -29806,7 +29806,7 @@
               "text": "Tidak dapat diketahui apakah laporan audit disetujui"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "explanation": "Premis menyatakan tepat satu dari dua kondisi terjadi. Karena laporan audit disetujui, kondisi kedua tidak terjadi; jadi temuan terdokumentasi tidak ditunda.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -29869,11 +29869,11 @@
             },
             {
               "key": "B",
-              "text": "laporan audit belum lolos pemeriksaan"
+              "text": "Semua laporan audit gagal memenuhi syarat"
             },
             {
               "key": "C",
-              "text": "Semua laporan audit gagal memenuhi syarat"
+              "text": "laporan audit belum lolos pemeriksaan"
             },
             {
               "key": "D",
@@ -29884,7 +29884,7 @@
               "text": "Tidak ada hubungan antara pemeriksaan dan penerbitan temuan terdokumentasi"
             }
           ],
-          "answer": "B",
+          "answer": "C",
           "explanation": "Bentuk logikanya adalah jika P maka Q. Diketahui bukan Q, sehingga dengan modus tollens dapat disimpulkan bukan P: laporan audit tersebut belum lolos pemeriksaan. Tidak dapat disimpulkan bahwa semua laporan audit gagal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -29908,22 +29908,22 @@
             },
             {
               "key": "B",
-              "text": "Sebagian hasil pemeriksaan tidak termasuk laporan audit"
-            },
-            {
-              "key": "C",
               "text": "Tidak satu pun hasil pemeriksaan termasuk temuan terdokumentasi"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Sebagian laporan audit termasuk hasil pemeriksaan"
+            },
+            {
+              "key": "D",
+              "text": "Sebagian hasil pemeriksaan tidak termasuk laporan audit"
             },
             {
               "key": "E",
               "text": "Semua temuan terdokumentasi termasuk laporan audit"
             }
           ],
-          "answer": "B",
+          "answer": "D",
           "explanation": "Karena seluruh laporan audit berada di dalam kelompok temuan terdokumentasi, sesuatu yang berada di luar kelompok temuan terdokumentasi tidak mungkin termasuk laporan audit. Premis menyebut sebagian hasil pemeriksaan berada di luar temuan terdokumentasi; bagian itu pasti bukan laporan audit.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -29947,22 +29947,22 @@
             },
             {
               "key": "B",
-              "text": "Sebagian hasil pemeriksaan tidak memiliki sifat temuan terdokumentasi"
-            },
-            {
-              "key": "C",
               "text": "Tidak ada laporan audit yang termasuk hasil pemeriksaan"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Semua temuan terdokumentasi termasuk hasil pemeriksaan"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Sebagian hasil pemeriksaan memiliki sifat temuan terdokumentasi"
+            },
+            {
+              "key": "E",
+              "text": "Sebagian hasil pemeriksaan tidak memiliki sifat temuan terdokumentasi"
             }
           ],
-          "answer": "B",
+          "answer": "E",
           "explanation": "Ada sebagian laporan audit yang tidak memiliki sifat temuan terdokumentasi. Karena semua laporan audit termasuk kelompok hasil pemeriksaan, bagian tersebut juga merupakan anggota hasil pemeriksaan. Jadi sebagian hasil pemeriksaan tidak memiliki sifat temuan terdokumentasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -34438,15 +34438,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Sebagian pengguna termasuk akses terotorisasi"
+              "text": "Tidak satu pun pengguna termasuk akses terotorisasi"
             },
             {
               "key": "B",
-              "text": "Semua akses terotorisasi merupakan pengguna"
+              "text": "Sebagian pengguna termasuk akses terotorisasi"
             },
             {
               "key": "C",
-              "text": "Tidak satu pun pengguna termasuk akses terotorisasi"
+              "text": "Semua akses terotorisasi merupakan pengguna"
             },
             {
               "key": "D",
@@ -34457,7 +34457,7 @@
               "text": "Hubungan pengguna dan akses terotorisasi tidak dapat ditentukan"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "explanation": "Semua pengguna berada dalam kelompok akun resmi, sedangkan kelompok akun resmi tidak beririsan dengan akses terotorisasi. Karena itu, tidak satu pun pengguna termasuk akses terotorisasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -34481,11 +34481,11 @@
             },
             {
               "key": "B",
-              "text": "Tidak ada akun resmi yang termasuk pengguna"
+              "text": "Sebagian akun resmi termasuk pengguna"
             },
             {
               "key": "C",
-              "text": "Sebagian akun resmi termasuk pengguna"
+              "text": "Tidak ada akun resmi yang termasuk pengguna"
             },
             {
               "key": "D",
@@ -34496,7 +34496,7 @@
               "text": "Sebagian pengguna bukan akses terotorisasi"
             }
           ],
-          "answer": "C",
+          "answer": "B",
           "explanation": "Ada sebagian akun resmi yang memiliki sifat akses terotorisasi. Karena semua yang memiliki sifat akses terotorisasi termasuk kelompok pengguna, bagian akun resmi tersebut juga termasuk pengguna. Premis tidak menyatakan bahwa seluruh akun resmi termasuk pengguna.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -34606,14 +34606,14 @@
             },
             {
               "key": "D",
-              "text": "Tidak dapat dipastikan dari kedua premis"
+              "text": "Pasti tidak ada akun resmi yang merupakan pengguna"
             },
             {
               "key": "E",
-              "text": "Pasti tidak ada akun resmi yang merupakan pengguna"
+              "text": "Tidak dapat dipastikan dari kedua premis"
             }
           ],
-          "answer": "D",
+          "answer": "E",
           "explanation": "Sebagian anggota akses terotorisasi yang termasuk pengguna belum tentu berasal dari kelompok akun resmi. Kedua premis tidak memastikan adanya irisan antara akun resmi dan pengguna; kesimpulan tersebut tidak dapat dipastikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -39089,11 +39089,11 @@
           "options": [
             {
               "key": "A",
-              "text": "Semua rencana kerja bukan program prioritas"
+              "text": "Sebagian rencana kerja tidak termasuk program prioritas"
             },
             {
               "key": "B",
-              "text": "Sebagian rencana kerja tidak termasuk program prioritas"
+              "text": "Semua rencana kerja bukan program prioritas"
             },
             {
               "key": "C",
@@ -39108,7 +39108,7 @@
               "text": "Semua kegiatan terukur termasuk program prioritas"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "explanation": "Karena seluruh program prioritas berada di dalam kelompok kegiatan terukur, sesuatu yang berada di luar kelompok kegiatan terukur tidak mungkin termasuk program prioritas. Premis menyebut sebagian rencana kerja berada di luar kegiatan terukur; bagian itu pasti bukan program prioritas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -39210,22 +39210,22 @@
             },
             {
               "key": "B",
-              "text": "Sebagian rencana kerja termasuk kegiatan terukur"
-            },
-            {
-              "key": "C",
               "text": "Sebagian program prioritas bukan kegiatan terukur"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Semua kegiatan terukur termasuk rencana kerja"
+            },
+            {
+              "key": "D",
+              "text": "Sebagian rencana kerja termasuk kegiatan terukur"
             },
             {
               "key": "E",
               "text": "Tidak ada rencana kerja yang termasuk kegiatan terukur"
             }
           ],
-          "answer": "B",
+          "answer": "D",
           "explanation": "Premis kedua menyatakan ada sebagian rencana kerja yang merupakan program prioritas. Karena semua program prioritas termasuk kegiatan terukur, bagian rencana kerja tersebut pasti termasuk kegiatan terukur. Tidak ada dasar untuk menyimpulkan bahwa seluruh rencana kerja termasuk kegiatan terukur.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -39249,22 +39249,22 @@
             },
             {
               "key": "B",
-              "text": "program prioritas belum lolos pemeriksaan"
-            },
-            {
-              "key": "C",
               "text": "Semua program prioritas gagal memenuhi syarat"
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "kegiatan terukur hanya dapat diterbitkan tanpa pemeriksaan"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Tidak ada hubungan antara pemeriksaan dan penerbitan kegiatan terukur"
+            },
+            {
+              "key": "E",
+              "text": "program prioritas belum lolos pemeriksaan"
             }
           ],
-          "answer": "B",
+          "answer": "E",
           "explanation": "Bentuk logikanya adalah jika P maka Q. Diketahui bukan Q, sehingga dengan modus tollens dapat disimpulkan bukan P: program prioritas tersebut belum lolos pemeriksaan. Tidak dapat disimpulkan bahwa semua program prioritas gagal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -43740,26 +43740,26 @@
           "options": [
             {
               "key": "A",
-              "text": "peta risiko pasti mengikuti prosedur"
+              "text": "peta risiko mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
             },
             {
               "key": "B",
-              "text": "peta risiko pasti tidak mengikuti prosedur"
+              "text": "peta risiko pasti mengikuti prosedur"
             },
             {
               "key": "C",
-              "text": "Semua peta risiko mengikuti prosedur"
+              "text": "peta risiko pasti tidak mengikuti prosedur"
             },
             {
               "key": "D",
-              "text": "peta risiko mungkin mengikuti prosedur, tetapi tidak dapat dipastikan"
+              "text": "Semua peta risiko mengikuti prosedur"
             },
             {
               "key": "E",
               "text": "Pencatatan bahaya teridentifikasi membuktikan prosedur dilanggar"
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "explanation": "Dari P → Q dan Q, P tidak otomatis mengikuti. bahaya teridentifikasi dapat tercatat karena sebab lain. Jadi peta risiko mungkin mengikuti prosedur, tetapi hal itu tidak dapat dipastikan (kekeliruan mengafirmasi konsekuen).",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -43783,22 +43783,22 @@
             },
             {
               "key": "B",
-              "text": "Ya, karena sebagian bahaya teridentifikasi termasuk lokasi kerja"
+              "text": "Tidak dapat dipastikan dari kedua premis"
             },
             {
               "key": "C",
-              "text": "Tidak, karena kedua kelompok pasti terpisah"
+              "text": "Ya, karena sebagian bahaya teridentifikasi termasuk lokasi kerja"
             },
             {
               "key": "D",
-              "text": "Tidak dapat dipastikan dari kedua premis"
+              "text": "Tidak, karena kedua kelompok pasti terpisah"
             },
             {
               "key": "E",
               "text": "Pasti tidak ada peta risiko yang merupakan lokasi kerja"
             }
           ],
-          "answer": "D",
+          "answer": "B",
           "explanation": "Sebagian anggota bahaya teridentifikasi yang termasuk lokasi kerja belum tentu berasal dari kelompok peta risiko. Kedua premis tidak memastikan adanya irisan antara peta risiko dan lokasi kerja; kesimpulan tersebut tidak dapat dipastikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -43865,18 +43865,18 @@
             },
             {
               "key": "C",
-              "text": "Sebagian peta risiko termasuk lokasi kerja"
+              "text": "Semua lokasi kerja termasuk peta risiko"
             },
             {
               "key": "D",
-              "text": "Semua lokasi kerja termasuk peta risiko"
+              "text": "Sebagian peta risiko termasuk lokasi kerja"
             },
             {
               "key": "E",
               "text": "Sebagian lokasi kerja bukan bahaya teridentifikasi"
             }
           ],
-          "answer": "C",
+          "answer": "D",
           "explanation": "Ada sebagian peta risiko yang memiliki sifat bahaya teridentifikasi. Karena semua yang memiliki sifat bahaya teridentifikasi termasuk kelompok lokasi kerja, bagian peta risiko tersebut juga termasuk lokasi kerja. Premis tidak menyatakan bahwa seluruh peta risiko termasuk lokasi kerja.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
@@ -43904,18 +43904,18 @@
             },
             {
               "key": "C",
-              "text": "Tidak satu pun peta risiko termasuk lokasi kerja"
-            },
-            {
-              "key": "D",
               "text": "Sebagian bahaya teridentifikasi bukan peta risiko"
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Hubungan peta risiko dan lokasi kerja tidak dapat disimpulkan"
+            },
+            {
+              "key": "E",
+              "text": "Tidak satu pun peta risiko termasuk lokasi kerja"
             }
           ],
-          "answer": "C",
+          "answer": "E",
           "explanation": "Setiap peta risiko termasuk bahaya teridentifikasi, sedangkan kelompok bahaya teridentifikasi tidak beririsan dengan lokasi kerja. Maka tidak ada peta risiko yang termasuk lokasi kerja.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
