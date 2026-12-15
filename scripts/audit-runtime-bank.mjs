@@ -283,7 +283,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   console.log("Canonical source items omitted from compact bank: " + report.missingFromCompactCount);
   console.log("Structural errors: " + report.errors.length);
   for (const error of report.errors) console.error("ERROR: " + error);
-  console.log("Release blockers: 417 canonical TKP items still lack five explicit score rationales; the 70 fixed deret/figural items are included in generator pools while dynamic generation remains available. Score-quality and human review remain open.");
+  console.log("Release blockers: " + report.tkpItemsWithoutCanonicalRationales + " canonical TKP items still lack five explicit score rationales; 59 same-text score conflicts, SME review, independent rubric review, and authenticated Preview gates remain open. The 70 fixed deret/figural items are included in generator pools while dynamic generation remains available.");
   if (report.errors.length) process.exitCode = 1;
   
 }
