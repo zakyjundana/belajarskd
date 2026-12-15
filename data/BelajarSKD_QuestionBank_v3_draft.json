@@ -35828,43 +35828,43 @@
           "number": 8,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda bertemu pejabat instansi lain dalam seminar yang bidangnya berkaitan dengan pekerjaan Anda. Anda ...",
+          "question": "Anda bertemu pejabat instansi lain dalam seminar yang bidangnya berkaitan dengan pekerjaan Anda. Apa tindakan paling tepat?",
           "options": [
             {
               "key": "A",
-              "text": "Menunggu ia menyapa lebih dulu agar tidak terkesan mencari muka"
+              "text": "Menggali bidang kerja dan kebutuhan bersama, lalu menawarkan tindak lanjut melalui kanal kedinasan"
             },
             {
               "key": "B",
-              "text": "Meminta bantuan pribadi kepadanya untuk urusan keluarga Anda"
+              "text": "Berkenalan dan bertukar kontak profesional untuk komunikasi bila diperlukan"
             },
             {
               "key": "C",
-              "text": "Berkenalan dan bertukar kartu nama untuk keperluan di kemudian hari"
+              "text": "Langsung meminta pejabat tersebut membantu urusan pribadi Anda"
             },
             {
               "key": "D",
-              "text": "Berkenalan dan menindaklanjuti peluang kerja sama"
+              "text": "Menunggu ia memulai percakapan agar tidak dianggap mencari muka"
             },
             {
               "key": "E",
-              "text": "Mengabaikannya karena seminar diadakan untuk mendengarkan materi"
+              "text": "Mengabaikannya karena tujuan seminar hanya mendengarkan materi"
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "scoring": {
-            "A": 3,
-            "B": 1,
-            "C": 4,
-            "D": 5,
+            "A": 5,
+            "B": 4,
+            "C": 1,
+            "D": 3,
             "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Berkenalan dan menindaklanjuti peluang kerja sama. Skor 4: Berkenalan dan bertukar kartu nama untuk keperluan di kemudian hari. Skor 3: Menunggu ia menyapa lebih dulu agar tidak terkesan mencari muka. Skor 2: Mengabaikannya karena seminar diadakan untuk mendengarkan materi. Skor 1: Meminta bantuan pribadi kepadanya untuk urusan keluarga Anda.",
+          "explanation": "Skor 5 (A): Membangun relasi berbasis kebutuhan organisasi dan tindak lanjut relevan. Skor 4 (B): Kontak profesional berguna, tetapi belum mengidentifikasi peluang kolaborasi konkret. Skor 1 (C): Memakai relasi kedinasan untuk kepentingan pribadi menciptakan konflik kepentingan. Skor 3 (D): Sikap pasif mengurangi peluang jejaring, meski tidak merugikan langsung. Skor 2 (E): Kesempatan membangun jejaring kerja dilewatkan tanpa alasan relevan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-009",
@@ -35874,43 +35874,43 @@
           "number": 9,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Dalam rapat koordinasi, instansi lain menyampaikan data yang berbeda dengan data unit Anda. Anda ...",
+          "question": "Dalam rapat koordinasi, instansi lain menyampaikan angka berbeda dari data unit Anda. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengusulkan verifikasi bersama atas sumber kedua data"
+              "text": "Mengusulkan rekonsiliasi dengan membandingkan definisi, periode, dan sumber kedua data"
             },
             {
               "key": "B",
-              "text": "Menyatakan dengan tegas bahwa data instansi lain tersebut salah"
+              "text": "Memaparkan data unit sendiri beserta sumber dan metode pengumpulannya"
             },
             {
               "key": "C",
-              "text": "Mengikuti data instansi lain agar rapat berjalan lancar"
+              "text": "Memakai angka instansi lain agar rapat segera selesai"
             },
             {
               "key": "D",
-              "text": "Menyampaikan data unit Anda beserta sumber dan metode pengumpulannya"
+              "text": "Menyatakan data instansi lain salah sebelum memeriksa metodologinya"
             },
             {
               "key": "E",
-              "text": "Diam saja dan tetap memakai data unit sendiri setelah rapat"
+              "text": "Tetap memakai data unit sendiri setelah rapat tanpa mengklarifikasi perbedaan"
             }
           ],
           "answer": "A",
           "scoring": {
             "A": 5,
-            "B": 2,
-            "C": 3,
-            "D": 4,
-            "E": 1
+            "B": 4,
+            "C": 2,
+            "D": 1,
+            "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengusulkan verifikasi bersama atas sumber kedua data. Skor 4: Menyampaikan data unit Anda beserta sumber dan metode pengumpulannya. Skor 3: Mengikuti data instansi lain agar rapat berjalan lancar. Skor 2: Menyatakan dengan tegas bahwa data instansi lain tersebut salah. Skor 1: Diam saja dan tetap memakai data unit sendiri setelah rapat.",
+          "explanation": "Skor 5 (A): Menguji penyebab perbedaan secara kolaboratif menghasilkan dasar data yang dapat dipertanggungjawabkan. Skor 4 (B): Transparan mengenai data sendiri, tetapi belum menyelesaikan perbedaan antarsumber. Skor 2 (C): Mengutamakan kelancaran rapat daripada akurasi dapat menghasilkan keputusan keliru. Skor 1 (D): Menuduh tanpa verifikasi merusak kerja sama dan belum tentu benar. Skor 3 (E): Mempertahankan data sendiri tanpa rekonsiliasi membiarkan inkonsistensi tetap ada.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-010",
@@ -35920,43 +35920,43 @@
           "number": 10,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda menerima permintaan kolaborasi riset dari perguruan tinggi. Anda ...",
+          "question": "Perguruan tinggi mengajukan kolaborasi riset yang relevan dengan tugas unit Anda. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Meminta pihak perguruan tinggi menghubungi bagian humas"
+              "text": "Menelaah tujuan, manfaat, risiko data, dan kewenangan, lalu memproses melalui mekanisme resmi"
             },
             {
               "key": "B",
-              "text": "Meneruskan permintaan kolaborasi tersebut kepada atasan"
+              "text": "Meneruskan proposal kepada atasan atau unit kerja sama dengan ringkasan awal"
             },
             {
               "key": "C",
-              "text": "Menelaah manfaatnya dan memprosesnya sesuai mekanisme kerja sama"
+              "text": "Meminta pihak kampus menghubungi humas tanpa memeriksa mekanisme unit"
             },
             {
               "key": "D",
-              "text": "Menyetujui sendiri tanpa sepengetahuan instansi agar cepat"
+              "text": "Menolak karena riset pasti menambah beban kerja"
             },
             {
               "key": "E",
-              "text": "Menolak karena kegiatan riset akan menambah beban kerja unit"
+              "text": "Menyetujui kerja sama dan menjanjikan akses data tanpa persetujuan instansi"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 3,
+            "A": 5,
             "B": 4,
-            "C": 5,
-            "D": 1,
-            "E": 2
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menelaah manfaatnya dan memprosesnya sesuai mekanisme kerja sama. Skor 4: Meneruskan permintaan kolaborasi tersebut kepada atasan. Skor 3: Meminta pihak perguruan tinggi menghubungi bagian humas. Skor 2: Menolak karena kegiatan riset akan menambah beban kerja unit. Skor 1: Menyetujui sendiri tanpa sepengetahuan instansi agar cepat.",
+          "explanation": "Skor 5 (A): Telaah substantif dan kepatuhan prosedur menjaga manfaat, kewenangan, serta keamanan data. Skor 4 (B): Eskalasi tepat, tetapi belum ada telaah awal yang membantu pengambil keputusan. Skor 3 (C): Rujukan bisa tepat, tetapi pengalihan tanpa pemeriksaan mekanisme dapat memutar proses. Skor 2 (D): Penolakan didasarkan asumsi beban, bukan analisis manfaat atau kapasitas. Skor 1 (E): Komitmen sepihak dan janji akses data melampaui kewenangan serta berisiko melanggar perlindungan data.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-011",
@@ -35966,43 +35966,43 @@
           "number": 11,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seorang anggota tim dari unit lain memiliki gaya kerja yang sangat berbeda dengan Anda. Anda ...",
+          "question": "Anggota tim lintas unit memiliki gaya kerja berbeda dan perbedaan itu menghambat koordinasi. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menyesuaikan diri sepenuhnya dengan gaya kerjanya"
+              "text": "Menyepakati tujuan, pembagian peran, tenggat, dan cara komunikasi yang dapat diterima bersama"
             },
             {
               "key": "B",
-              "text": "Memaksakan gaya kerja Anda karena lebih efektif"
+              "text": "Membicarakan perbedaan secara langsung dan mencari penyesuaian"
             },
             {
               "key": "C",
-              "text": "Mengeluhkan gaya kerjanya kepada ketua tim"
+              "text": "Mengubah pembagian tugas agar interaksi langsung dapat dihindari"
             },
             {
               "key": "D",
-              "text": "Membicarakan cara kerja yang dapat diterima bersama"
+              "text": "Mengeluhkan gaya kerjanya kepada ketua tim tanpa lebih dulu membahasnya"
             },
             {
               "key": "E",
-              "text": "Membagi tugas agar tidak perlu bekerja langsung dengannya"
+              "text": "Memaksakan metode Anda karena merasa paling efisien"
             }
           ],
-          "answer": "D",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 1,
-            "C": 2,
-            "D": 5,
-            "E": 3
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Membicarakan cara kerja yang dapat diterima bersama. Skor 4: Menyesuaikan diri sepenuhnya dengan gaya kerjanya. Skor 3: Membagi tugas agar tidak perlu bekerja langsung dengannya. Skor 2: Mengeluhkan gaya kerjanya kepada ketua tim. Skor 1: Memaksakan gaya kerja Anda karena lebih efektif.",
+          "explanation": "Skor 5 (A): Kesepakatan operasional membuat perbedaan gaya kerja terkelola dan kinerja dapat diukur. Skor 4 (B): Dialog terbuka konstruktif, tetapi perlu diterjemahkan menjadi kesepakatan kerja yang jelas. Skor 3 (C): Mengurangi friksi sementara, namun akar masalah koordinasi belum diselesaikan. Skor 2 (D): Eskalasi prematur dapat memperkeruh hubungan dan tidak memberi kesempatan penyelesaian langsung. Skor 1 (E): Pemaksaan sepihak mengabaikan kontribusi anggota dan merusak kolaborasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-012",
@@ -36012,43 +36012,43 @@
           "number": 12,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Unit Anda mendapat bantuan relawan kampus untuk kegiatan vaksinasi. Anda ...",
+          "question": "Unit Anda menerima bantuan relawan mahasiswa untuk kegiatan vaksinasi. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menolak bantuan relawan karena dikhawatirkan merepotkan"
+              "text": "Memastikan tugas sesuai kompetensi dan aturan, memberi briefing keselamatan, pendampingan, serta jalur eskalasi"
             },
             {
               "key": "B",
-              "text": "Memberikan tugas yang tidak ingin dikerjakan oleh pegawai"
+              "text": "Membagi tugas operasional sesuai arahan penanggung jawab dan menjelaskan batas peran"
             },
             {
               "key": "C",
-              "text": "Memberi pengarahan, pendampingan, dan apresiasi"
+              "text": "Meminta relawan memilih sendiri pekerjaan yang ingin dilakukan"
             },
             {
               "key": "D",
-              "text": "Membagikan tugas kepada relawan sesuai kebutuhan lapangan"
+              "text": "Menyerahkan tugas yang tidak disukai pegawai kepada relawan tanpa pengarahan"
             },
             {
               "key": "E",
-              "text": "Membiarkan relawan mencari sendiri tugas yang dapat dikerjakan"
+              "text": "Menolak semua relawan tanpa menilai kebutuhan dan kapasitas kegiatan"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 1,
-            "B": 2,
-            "C": 5,
-            "D": 4,
+            "A": 5,
+            "B": 4,
+            "C": 2,
+            "D": 1,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memberi pengarahan, pendampingan, dan apresiasi. Skor 4: Membagikan tugas kepada relawan sesuai kebutuhan lapangan. Skor 3: Membiarkan relawan mencari sendiri tugas yang dapat dikerjakan. Skor 2: Memberikan tugas yang tidak ingin dikerjakan oleh pegawai. Skor 1: Menolak bantuan relawan karena dikhawatirkan merepotkan.",
+          "explanation": "Skor 5 (A): Pengelolaan relawan mencakup kompetensi, keselamatan, supervisi, dan batas kewenangan. Skor 4 (B): Pembagian tugas membantu, tetapi briefing, supervisi, dan eskalasi belum dipastikan. Skor 2 (C): Kebebasan tanpa arahan berisiko menimbulkan tugas tidak sesuai kompetensi atau prosedur. Skor 1 (D): Pelimpahan tanpa pengarahan mengeksploitasi relawan dan berisiko pada keselamatan layanan. Skor 3 (E): Penolakan menyeluruh menghilangkan dukungan potensial tanpa penilaian kebutuhan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-013",
@@ -36058,43 +36058,43 @@
           "number": 13,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Kepala unit lain meminta tim Anda membantu kegiatan mendadak, sementara atasan Anda sedang cuti. Anda ...",
+          "question": "Kepala unit lain meminta bantuan mendadak ketika atasan langsung Anda sedang cuti. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Membantu dengan anggota tim yang sedang tidak sibuk"
+              "text": "Memeriksa delegasi kewenangan pelaksana harian dan kapasitas tim sebelum menyepakati dukungan"
             },
             {
               "key": "B",
-              "text": "Menolak permintaan karena atasan sedang tidak ada"
+              "text": "Menghubungi pejabat pelaksana harian untuk meminta arahan dan menyampaikan dampak pada pekerjaan unit"
             },
             {
               "key": "C",
-              "text": "Meminta izin pelaksana harian, lalu membantu sesuai kapasitas"
+              "text": "Mengirim pegawai yang tersedia tanpa memeriksa prioritas dan kewenangan"
             },
             {
               "key": "D",
-              "text": "Menunggu atasan kembali dari cuti sebelum memutuskan"
+              "text": "Menunda semua keputusan sampai atasan langsung kembali"
             },
             {
               "key": "E",
-              "text": "Menyanggupi semua permintaan tanpa melihat beban tim"
+              "text": "Menolak karena atasan langsung sedang cuti"
             }
           ],
-          "answer": "C",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 2,
-            "C": 5,
-            "D": 3,
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Meminta izin pelaksana harian, lalu membantu sesuai kapasitas. Skor 4: Membantu dengan anggota tim yang sedang tidak sibuk. Skor 3: Menunggu atasan kembali dari cuti sebelum memutuskan. Skor 2: Menolak permintaan karena atasan sedang tidak ada. Skor 1: Menyanggupi semua permintaan tanpa melihat beban tim.",
+          "explanation": "Skor 5 (A): Memastikan otorisasi dan kapasitas menjaga respons cepat tetap akuntabel. Skor 4 (B): Konsultasi tepat dan transparan; penilaian kapasitas serta bentuk dukungan perlu dituntaskan. Skor 3 (C): Niat membantu ada, tetapi tanpa cek prioritas dan otorisasi dapat mengganggu tugas utama. Skor 2 (D): Menunggu atasan kembali dapat menghambat kebutuhan mendesak padahal ada mekanisme pelaksana harian. Skor 1 (E): Penolakan otomatis mengabaikan tata kelola delegasi dan kebutuhan lintas unit.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-014",
@@ -36104,43 +36104,43 @@
           "number": 14,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Tim Anda terdiri atas pegawai dari generasi berbeda yang sering berselisih soal cara kerja. Anda ...",
+          "question": "Tim Anda terdiri atas pegawai lintas generasi yang berselisih mengenai cara menyelesaikan pekerjaan. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengikuti cara kerja pegawai senior karena lebih berpengalaman"
+              "text": "Memfasilitasi pembahasan berbasis kebutuhan tugas, menguji cara kerja, lalu menyepakati standar bersama"
             },
             {
               "key": "B",
-              "text": "Membagi tugas berdasarkan kelompok usia pegawai"
+              "text": "Meminta tiap anggota menjelaskan alasan dan dampak cara kerjanya sebelum menentukan pendekatan"
             },
             {
               "key": "C",
-              "text": "Membiarkan mereka menyelesaikan perselisihan sendiri"
+              "text": "Membagi pekerjaan berdasarkan usia agar anggota tidak perlu berdebat"
             },
             {
               "key": "D",
-              "text": "Memihak kelompok yang sependapat dengan Anda"
+              "text": "Mengikuti cara pegawai paling senior tanpa membandingkan efektivitasnya"
             },
             {
               "key": "E",
-              "text": "Memfasilitasi diskusi tentang kelebihan cara kerja tiap generasi"
+              "text": "Mendukung kelompok yang paling dekat dengan pandangan Anda"
             }
           ],
-          "answer": "E",
+          "answer": "A",
           "scoring": {
-            "A": 3,
+            "A": 5,
             "B": 4,
             "C": 2,
-            "D": 1,
-            "E": 5
+            "D": 3,
+            "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memfasilitasi diskusi tentang kelebihan cara kerja tiap generasi. Skor 4: Membagi tugas berdasarkan kelompok usia pegawai. Skor 3: Mengikuti cara kerja pegawai senior karena lebih berpengalaman. Skor 2: Membiarkan mereka menyelesaikan perselisihan sendiri. Skor 1: Memihak kelompok yang sependapat dengan Anda.",
+          "explanation": "Skor 5 (A): Keputusan berbasis kebutuhan tugas menghindari stereotip generasi dan menghasilkan standar bersama. Skor 4 (B): Mendengar alasan memperkaya keputusan, tetapi belum menjamin kesepakatan dan uji pendekatan. Skor 2 (C): Pembagian berdasarkan usia memperkuat stereotip dan menghambat pengembangan kompetensi. Skor 3 (D): Pengalaman senior bernilai, tetapi senioritas saja bukan bukti metode paling efektif. Skor 1 (E): Memihak berdasarkan kedekatan memperdalam konflik dan mengabaikan tujuan tim.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-015",
@@ -36150,43 +36150,43 @@
           "number": 15,
           "topic": "Jejaring Kerja",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diminta menjalin kerja sama dengan pelaku UMKM untuk pameran daerah. Anda ...",
+          "question": "Anda ditugaskan menjaring pelaku UMKM untuk pameran daerah dengan peserta beragam. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Mengirimkan undangan kepada asosiasi UMKM daerah"
+              "text": "Menyusun kriteria terbuka, menjangkau sentra dan asosiasi UMKM, lalu memberi informasi pendaftaran setara"
             },
             {
               "key": "B",
-              "text": "Mendatangi sentra UMKM dan menyepakati dukungan yang dibutuhkan"
+              "text": "Mengirim undangan kepada asosiasi UMKM dan meminta mereka menyebarkan informasi"
             },
             {
               "key": "C",
-              "text": "Mengundang hanya pelaku UMKM yang sudah dikenal"
+              "text": "Mengumumkan pameran melalui media sosial kantor saja"
             },
             {
               "key": "D",
-              "text": "Mengumumkan pameran melalui media sosial kantor"
+              "text": "Mengundang pelaku UMKM yang sudah dikenal karena koordinasi lebih mudah"
             },
             {
               "key": "E",
-              "text": "Menunggu pelaku UMKM mendaftar sendiri"
+              "text": "Menunggu pendaftaran masuk tanpa melakukan penjangkauan"
             }
           ],
-          "answer": "B",
+          "answer": "A",
           "scoring": {
-            "A": 4,
-            "B": 5,
-            "C": 2,
-            "D": 3,
+            "A": 5,
+            "B": 4,
+            "C": 3,
+            "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mendatangi sentra UMKM dan menyepakati dukungan yang dibutuhkan. Skor 4: Mengirimkan undangan kepada asosiasi UMKM daerah. Skor 3: Mengumumkan pameran melalui media sosial kantor. Skor 2: Mengundang hanya pelaku UMKM yang sudah dikenal. Skor 1: Menunggu pelaku UMKM mendaftar sendiri.",
+          "explanation": "Skor 5 (A): Penjangkauan beragam dan kriteria terbuka memperluas akses sekaligus menjaga transparansi. Skor 4 (B): Asosiasi menjadi kanal efektif, tetapi jangkauan bisa terbatas pada anggotanya. Skor 3 (C): Pengumuman terbuka membantu, namun tidak menjangkau pelaku yang akses digitalnya terbatas. Skor 2 (D): Memilih kenalan menimbulkan kesan favoritisme dan membatasi kesempatan. Skor 1 (E): Menunggu pasif membuat akses bergantung pada informasi yang mungkin tidak tersebar merata.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "direvisi melalui audit substantif Set 08",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
+          "review_note": "Revisi editorial internal; tetap memerlukan review SME independen dan kalibrasi empiris."
         },
         {
           "id": "SKD26-SET08-TKP-016",
