@@ -31,3 +31,12 @@ Status: berjalan; belum merupakan persetujuan SME independen.
 - TKP-02-039 sekarang mensyaratkan penilaian berdasarkan perilaku diskriminatif/ancaman kekerasan yang konkret dan dapat diverifikasi, bukan sekadar perubahan keyakinan atau menjauh dari kegiatan kantor. TKP-02-040 secara eksplisit membahas ajakan kekerasan/teror, bukan kritik terhadap negara. Ini mengurangi risiko salah menstigma pandangan damai.
 - TKP-02-043 dibingkai sebagai kebijakan sekolah negeri mengenai kegiatan kebangsaan, bukan label terhadap istilah keagamaan tertentu.
 - Skor tetap 1–5 unik per butir; tidak ada perubahan indeks skor. Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TKP-04 — Set 03 item 001–030 (30/450)
+
+- Diperiksa: antrean manual, akses bahasa, fokus layanan, penjelasan keputusan, disinformasi, privasi layar, koreksi informasi salah, empati, koordinasi lintas unit, dokumentasi rapat, pelibatan warga, toleransi, moderasi konten, keamanan digital, dan pengelolaan umpan balik.
+- Empat opsi skor 4 diperjelas: TKP-03-007 (koreksi disiapkan tetapi warga belum segera dihubungi), TKP-03-016 (dukungan sosial belum menghentikan ejekan), TKP-03-019 (dukungan langsung belum mengubah norma tim), TKP-03-025 (moderasi komentar tanpa respons substantif). Skor tetap 1–5.
+- TKP-03-006 menempatkan tindakan merampas ponsel sebagai respons terburuk karena melampaui kewenangan; tindakan tepat adalah mengamankan layar, meminta penghapusan melalui cara sah, dan melaporkan insiden.
+- TKP-03-023 menekankan undangan rapat bagi seluruh warga sebagai perbaikan sistemik; undangan pribadi saja belum menjamin partisipasi setara.
+- Skor tetap unik 1–5 per item. Status SME tetap `perlu_tinjauan_SME`.
