@@ -13514,7 +13514,7 @@
             },
             {
               "key": "D",
-              "text": "Meralat informasi tersebut jika warga itu kembali bertanya"
+              "text": "Mencatat koreksi dan menyiapkan informasi yang benar, tetapi menunggu konfirmasi atasan sebelum menghubungi warga."
             },
             {
               "key": "E",
@@ -13529,7 +13529,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Skor 5 (A): Menghubungi warga, meralat informasi, dan meminta maaf memperbaiki dampak langsung serta menunjukkan akuntabilitas. Skor 4 (D): Meralat hanya bila warga bertanya membiarkan mereka mengambil keputusan berdasarkan informasi salah dan tidak proaktif. Skor 3 (B): Memberi tahu rekan mencegah kesalahan internal, tetapi belum mengoreksi informasi yang sudah diterima warga. Skor 2 (E): Membiarkan karena kejadian berlalu mempertahankan kesalahan yang mungkin memengaruhi keputusan atau hak warga. Skor 1 (C): Menyalahkan sumber tanpa memperbaiki informasi mengalihkan tanggung jawab dan tidak menyelesaikan dampak layanan.",
+          "explanation": "Skor 5 (A): Menghubungi warga, meralat informasi, dan meminta maaf memperbaiki dampak langsung serta menunjukkan akuntabilitas. Skor 4 (D): Menyiapkan koreksi dan meminta konfirmasi atasan menunjukkan kehati-hatian, tetapi menunda pemberitahuan kepada warga yang sudah menerima informasi salah. Skor 3 (B): Memberi tahu rekan mencegah kesalahan internal, tetapi belum mengoreksi informasi yang diterima warga. Skor 2 (E): Membiarkan karena kejadian berlalu mempertahankan informasi salah. Skor 1 (C): Menyalahkan sumber tanpa memperbaiki informasi mengalihkan tanggung jawab.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -13924,7 +13924,7 @@
             },
             {
               "key": "C",
-              "text": "Berteman dengan rekan baru tersebut dan menyambutnya dengan ramah"
+              "text": "Menyambut dan mengajak rekan baru bergabung dalam kegiatan tim, tetapi belum menanggapi ejekan yang terjadi."
             },
             {
               "key": "D",
@@ -13943,7 +13943,7 @@
             "D": 1,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Mengajak rekan berhenti menertawakan logatnya menetapkan batas yang jelas terhadap ejekan dan mendukung lingkungan kerja saling menghormati. Skor 4 (C): Menyambut dan berteman membantu rekan baru merasa diterima, tetapi belum menanggapi ejekan yang terjadi di lingkungan kerja. Skor 3 (B): Tidak ikut tertawa mencegah dukungan langsung pada ejekan, tetapi diam tanpa menegur belum membantu menghentikan perilaku kelompok. Skor 2 (A): Ikut tertawa meski sedikit ikut menormalkan ejekan terhadap logat dan membiarkan rekan baru menjadi sasaran. Skor 1 (D): Menirukan logat untuk bercanda mengulang perilaku yang merendahkan dan berisiko memperkuat stereotip.",
+          "explanation": "Skor 5 (E): Mengajak rekan berhenti menertawakan logat menetapkan batas jelas terhadap ejekan. Skor 4 (C): Menyambut dan mengajak rekan baru bergabung membantu rasa diterima, tetapi belum menghentikan ejekan di lingkungan kerja. Skor 3 (B): Tidak ikut tertawa mencegah dukungan langsung, tetapi diam belum menghentikan perilaku kelompok. Skor 2 (A): Ikut tertawa menormalkan ejekan. Skor 1 (D): Menirukan logat untuk bercanda mengulang perilaku yang merendahkan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14062,7 +14062,7 @@
             },
             {
               "key": "C",
-              "text": "Bersikap biasa kepadanya tanpa melakukan hal lain"
+              "text": "Mengajak rekan tersebut bekerja sama pada tugas rutin dan menegur halus jika muncul perlakuan tidak adil, tetapi belum mengajak tim membangun interaksi setara."
             },
             {
               "key": "D",
@@ -14081,7 +14081,7 @@
             "D": 5,
             "E": 3
           },
-          "explanation": "Skor 5 (D): Bersikap adil dan bekerja sama atas dasar tugas serta perilaku profesional menolak pengucilan dan menjaga standar kerja yang sama. Skor 4 (C): Bersikap biasa menjaga interaksi profesional, tetapi belum menunjukkan dukungan aktif untuk mengembalikan kerja sama yang setara. Skor 3 (E): Menjaga jarak demi menghindari penilaian rekan tetap ikut melanggengkan pengucilan, meski tidak menyerang secara langsung. Skor 2 (A): Ikut menjauhi karena tekanan kelompok memperkuat pengucilan yang tidak didasarkan pada perilaku atau kinerja pegawai. Skor 1 (B): Menyebarkan cerita keluarga melanggar privasi dan dapat memperluas stigma serta diskriminasi.",
+          "explanation": "Skor 5 (D): Bersikap adil dan bekerja sama berdasarkan tugas serta perilaku profesional menolak pengucilan. Skor 4 (C): Mengajak bekerja sama dan menegur perlakuan tidak adil menunjukkan dukungan aktif, tetapi belum membangun norma tim yang setara. Skor 3 (E): Menjaga jarak demi menghindari penilaian rekan tetap melanggengkan pengucilan. Skor 2 (A): Ikut menjauhi memperkuat pengucilan. Skor 1 (B): Menyebarkan cerita keluarga melanggar privasi dan memperluas stigma.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -14330,7 +14330,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Membiarkan komentar tersebut tanpa memberikan tanggapan apa pun"
+              "text": "Membatasi interaksi dan meminta moderator meninjau komentar, tetapi belum menyiapkan jawaban substantif bila komentar memuat keluhan yang sah."
             },
             {
               "key": "B",
@@ -14357,7 +14357,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Skor 5 (C): Menanggapi substansi keluhan dengan sopan memberi klarifikasi atau jalur penyelesaian sambil menjaga profesionalisme, sepanjang komentar memang memuat keluhan substantif. Skor 4 (A): Tidak merespons dapat mencegah amplifikasi komentar yang hanya provokatif, tetapi belum memeriksa apakah ada keluhan substantif yang perlu dijawab. Skor 3 (D): Menyembunyikan komentar dapat mengurangi paparan, tetapi perlu mengikuti kebijakan moderasi dan tidak boleh menghilangkan kritik yang sah. Skor 2 (E): Membalas dengan nada yang sama memperbesar pertikaian dan mengurangi kepercayaan pada kanal instansi. Skor 1 (B): Memblokir lalu menyindir di unggahan berikutnya membalas secara personal dan memperbesar konflik, bukan mengelola kanal resmi.",
+          "explanation": "Skor 5 (C): Menanggapi substansi keluhan dengan sopan memberi klarifikasi dan jalur penyelesaian. Skor 4 (A): Membatasi interaksi dan meminta moderator meninjau dapat mencegah eskalasi, tetapi belum memastikan keluhan substantif ditangani. Skor 3 (D): Menyembunyikan komentar perlu mengikuti kebijakan moderasi dan tidak boleh menghapus kritik yang sah. Skor 2 (E): Membalas dengan nada sama memperbesar pertikaian. Skor 1 (B): Memblokir lalu menyindir secara personal memperbesar konflik.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
