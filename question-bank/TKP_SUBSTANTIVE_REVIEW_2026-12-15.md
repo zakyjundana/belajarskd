@@ -59,3 +59,11 @@ Status: berjalan; belum merupakan persetujuan SME independen.
 - TKP-04-040 dipindah ke Kerja Sama dan Inklusi karena fokusnya penolakan bekerja sama lintas latar belakang, bukan tindakan kekerasan/ekstremisme. TKP-04-043 dipindah ke Toleransi dan Keragaman karena isu utamanya pengucilan berbasis keyakinan, bukan radikalisme.
 - TKP-04-041 memperjelas ajakan kekerasan terhadap kelompok lain; TKP-04-042 pembahasannya dikoreksi agar skor 5 benar-benar merujuk opsi E (lapor ke platform dan aparat), sedangkan skor 4 merujuk opsi A (platform saja).
 - Skor 1–5 tetap unik per butir setelah koreksi. Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TKP-07 — Set 05 item 001–030 (30/450)
+
+- Diperiksa: aksesibilitas layanan tunarungu/lansia, empati, privasi kontak, FAQ, tindak lanjut pengawas, integritas dokumen, survei kepuasan, batas relasi mitra, kolaborasi antardaerah, kerja sama komunitas, budaya, duka, diskriminasi gender, konflik sosial, dan keamanan digital.
+- Satu pembahasan dikoreksi secara substansial: TKP-05-007 sebelumnya menukar alasan opsi E/C/D sehingga skor 3, 2, dan 1 tidak cocok dengan tindakan yang dijelaskan. Opsi E diubah menjadi pemeriksaan mekanisme koreksi/penerbitan ulang yang sah; penjelasan kini konsisten: A5, B4, E3, C2, D1.
+- Pemeriksaan khusus: TKP-05-023 menuntut akomodasi kerja pegawai tunanetra berdasarkan kebutuhan individual dan kompetensi, bukan asumsi; TKP-05-024 mengutamakan isolasi jaringan dan pelaporan insiden malware; TKP-05-027 menekankan migrasi awan bertahap setelah klasifikasi dan pengaturan hak akses.
+- Skor 1–5 tetap unik untuk semua butir; status SME tetap `perlu_tinjauan_SME`.
