@@ -89,3 +89,13 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Figural Set 06-032–035 diperiksa: rotasi arah, jumlah simbol, posisi siklik, dan matriks simbol konsisten. Set 07 belum mencakup butir figural pada batch ini.
 - Kecukupan data Set 07-025: pernyataan (1) saja dan (2) saja tidak cukup; gabungan memastikan n kelipatan 12 sehingga habis dibagi 6. Penalaran induktif Set 07-024 membatasi simpulan pada kondisi serupa dan tidak menggeneralisasi ke semua jenis tanah/tanaman.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-09 — Set 07 item 026–035 + Set 08 item 001–020 (30/350)
+
+- Diperiksa: implikasi bertingkat, penjadwalan, interpretasi data, rotasi arah, pertambahan simbol, pola posisi, matriks figural, deret, persentase, rasio, laju kerja, dan silogisme.
+- Kunci dan hitungan 30/30 konsisten; tidak ada perubahan indeks kunci.
+- Tiga stem deret Set 08-001–003 dibersihkan dari label kode registrasi. Dua stem silogisme Set 08-019/020 dibersihkan dari awalan konteks artifisial.
+- Set 07-027 memiliki urutan unik: A Senin, E Selasa, C Rabu, B Kamis, D Jumat. Set 07-026 menyimpulkan SMP Harapan tidak dapat mencairkan dana tahap berikutnya karena belum menyerahkan laporan.
+- Figural Set 07-032–035 diperiksa secara tekstual: rotasi arah, simbol berselang-seling, pergeseran posisi, dan matriks jumlah simbol konsisten. QA render simbol di browser tetap diperlukan.
+- Status SME tetap `perlu_tinjauan_SME`.
