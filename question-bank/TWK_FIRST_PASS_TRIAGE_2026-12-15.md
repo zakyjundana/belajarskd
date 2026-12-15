@@ -24,7 +24,7 @@
 
 - 60/300 TWK items received first-pass triage.
 - No answer-key changes were made in this pass.
-- The four corrections above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
+- The substantive changes above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
 - All items remain `perlu_tinjauan_SME`; this is not a sign-off.
 
 ## Official / primary references checked
