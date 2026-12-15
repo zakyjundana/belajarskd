@@ -32,24 +32,28 @@ Stimulus dan opsi saat ini disimpan sebagai string Unicode biasa. Ini rentan pad
 - Opsi perlu dibedakan secara visual dan semantik; jangan memakai glyph yang hanya berbeda tipis atau tidak tersedia pada font umum.
 - Label difficulty tidak boleh dianggap terkalibrasi hanya dari penilaian editorial.
 
-## 3. Browser/UI QA — bukti dan batasan
+## 3. Browser/UI QA — fixture publik terisolasi
 
-Preview branch yang diperiksa:
-`https://qa-tiu-audit-pass-01.belajarskd.pages.dev`
+Halaman QA khusus dibuat pada `qa/figural-preview.html` dengan JavaScript terpisah `assets/figural-preview.js`. Halaman memuat snapshot 40 butir dari bank kanonis, kontrol filter kelompok, pemilihan opsi (state visual lokal), dan toggle pembahasan. Tidak menyimpan jawaban atau progres. Route dan asset dimasukkan ke allowlist publik secara exact-match; halaman diberi `noindex,nofollow` dan tidak membuka route aplikasi belajar.
 
-| Pemeriksaan | Desktop | Mobile |
-|---|---|---|
-| Viewport yang diminta | 1440×1000 | 390×844 |
-| HTTP response | 200 | 200 |
-| Halaman yang benar-benar dirender | `/account?next=/latihan` | `/account?next=/latihan` |
-| Status | Terhalang autentikasi | Terhalang autentikasi |
+Preview: `https://qa-tiu-audit-pass-01.belajarskd.pages.dev/qa/figural-preview.html`
 
-Akses ke `/latihan` dialihkan ke halaman akun pada kedua viewport. Dengan demikian:
-- Respons halaman akun dan metadata viewport teramati.
-- **Belum ada bukti** bahwa halaman latihan figural, opsi, glyph, matriks, atau kontrol jawaban berhasil dirender.
-- Tidak ada klaim bahwa visual QA desktop/mobile untuk latihan telah lulus.
+Hasil pemeriksaan browser:
+- Desktop: HTTP 200; 40 item fixture tampil; indikator halaman melaporkan tidak ada overflow horizontal pada viewport terukur 1905 px.
+- Mobile: HTTP 200; 40 item fixture tampil; indikator halaman melaporkan tidak ada overflow horizontal pada viewport terukur 360 px.
+- Kedua mode menampilkan empat kelompok stimulus, opsi A–E, kunci, dan pembahasan pada hasil ekstraksi halaman.
+- Catatan: runner browser tidak mempertahankan persis dimensi viewport yang diminta (1440×1000 dan 390×844); yang terbaca oleh halaman masing-masing 1905 px dan 360 px. Karena itu bukti ini mengonfirmasi layout responsif pada ukuran desktop/mobile yang terukur, bukan pengujian pixel-perfect tepat pada dimensi permintaan.
+- Screenshot dihasilkan oleh runner, tetapi tidak dapat diperiksa secara visual dalam sesi ini. Klaim QA dibatasi pada status HTTP, konten yang dirender/terekstrak, dan indikator overflow dari halaman.
 
-Diperlukan sesi browser yang sudah terautentikasi atau preview QA khusus yang menyediakan halaman latihan tanpa membuka data akun. Setelah itu uji minimal: seluruh empat tipe stimulus, opsi, pemilihan jawaban, pembahasan, overflow horizontal, line wrapping, dan keterbacaan glyph pada kedua viewport.
+## 4. Browser/UI QA — bukti dan batasan
+
+Halaman `/latihan` tetap berada di balik autentikasi. Untuk menguji visual stimulus tanpa membuka fitur akun, dibuat fixture publik terbatas `qa/figural-preview.html` yang berisi snapshot 40 butir, pilihan opsi, dan pembahasan. Route fixture serta satu asset JS diberi allowlist exact-match; tidak ada route aplikasi utama yang dibuka.
+
+Hasil pengujian fixture:
+- Desktop: HTTP 200; 40 butir tampil; halaman melaporkan tidak ada overflow horizontal pada lebar terukur 1905 px.
+- Mobile: HTTP 200; 40 butir tampil; halaman melaporkan tidak ada overflow horizontal pada lebar terukur 360 px.
+- Opsi, simbol Unicode, matriks teks, kunci, dan pembahasan berhasil diekstrak pada kedua mode.
+- Runner tidak mempertahankan viewport yang diminta persis (1440×1000 dan 390×844), dan screenshot tidak dapat diperiksa visual dalam sesi ini. Hasil ini merupakan responsive/content QA, bukan pixel-perfect visual sign-off.
 
 ## 4. Keputusan Pass 12
 
