@@ -2394,31 +2394,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 160 berkas, unit B 122 berkas, dan unit C 102 berkas. Berapa total berkas yang selesai?",
+     "question": "Rekap tiga jenis layanan: Layanan P—40 permohonan, 34 selesai; Layanan Q—50 permohonan, 45 selesai; Layanan R—30 permohonan, 24 selesai. Berapa total permohonan yang belum selesai?",
      "options": [
       {
        "key": "A",
-       "text": "397"
+       "text": "15"
       },
       {
        "key": "B",
-       "text": "391"
+       "text": "16"
       },
       {
        "key": "C",
-       "text": "379"
+       "text": "17"
       },
       {
        "key": "D",
-       "text": "384"
+       "text": "18"
       },
       {
        "key": "E",
-       "text": "372"
+       "text": "19"
       }
      ],
-     "answer": "D",
-     "explanation": "Total = 160 + 122 + 102 = 384 berkas.",
+     "answer": "C",
+     "explanation": "Belum selesai: P = 40 − 34 = 6; Q = 50 − 45 = 5; R = 30 − 24 = 6. Total = 6 + 5 + 6 = 17 permohonan.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -7000,31 +7000,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 167 berkas, unit B 127 berkas, dan unit C 105 berkas. Berapa total berkas yang selesai?",
+     "question": "Tabel jumlah dokumen yang diperiksa: Senin 48, Selasa 56, Rabu 64, Kamis 72. Jika pola kenaikan harian berlanjut secara tetap, berapa dokumen yang diperkirakan diperiksa pada Jumat?",
      "options": [
       {
        "key": "A",
-       "text": "412"
+       "text": "76"
       },
       {
        "key": "B",
-       "text": "387"
+       "text": "78"
       },
       {
        "key": "C",
-       "text": "406"
+       "text": "80"
       },
       {
        "key": "D",
-       "text": "399"
+       "text": "82"
       },
       {
        "key": "E",
-       "text": "394"
+       "text": "84"
       }
      ],
-     "answer": "D",
-     "explanation": "Total = 167 + 127 + 105 = 399 berkas.",
+     "answer": "C",
+     "explanation": "Jumlah dokumen bertambah 8 setiap hari: 48, 56, 64, 72. Perkiraan Jumat = 72 + 8 = 80 dokumen.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -11651,31 +11651,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 174 berkas, unit B 132 berkas, dan unit C 108 berkas. Berapa total berkas yang selesai?",
+     "question": "Sebuah kantor memiliki 3 kelompok pegawai. Kelompok A terdiri atas 12 orang dengan rata-rata 8 berkas per orang; Kelompok B 10 orang dengan rata-rata 9 berkas; Kelompok C 8 orang dengan rata-rata 10 berkas. Berapa total berkas yang diselesaikan ketiga kelompok?",
      "options": [
       {
        "key": "A",
-       "text": "421"
+       "text": "264"
       },
       {
        "key": "B",
-       "text": "414"
+       "text": "266"
       },
       {
        "key": "C",
-       "text": "409"
+       "text": "272"
       },
       {
        "key": "D",
-       "text": "427"
+       "text": "276"
       },
       {
        "key": "E",
-       "text": "402"
+       "text": "280"
       }
      ],
-     "answer": "B",
-     "explanation": "Total = 174 + 132 + 108 = 414 berkas.",
+     "answer": "D",
+     "explanation": "Kelompok A = 12 × 8 = 96; B = 10 × 9 = 90; C = 8 × 10 = 80. Total = 96 + 90 + 80 = 266 berkas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -16302,31 +16302,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 181 berkas, unit B 137 berkas, dan unit C 111 berkas. Berapa total berkas yang selesai?",
+     "question": "Perbandingan jumlah berkas yang diproses Unit A dan Unit B adalah 5 : 4. Jika Unit A memproses 250 berkas, berapa berkas yang diproses Unit B?",
      "options": [
       {
        "key": "A",
-       "text": "436"
+       "text": "180"
       },
       {
        "key": "B",
-       "text": "424"
+       "text": "190"
       },
       {
        "key": "C",
-       "text": "442"
+       "text": "200"
       },
       {
        "key": "D",
-       "text": "417"
+       "text": "210"
       },
       {
        "key": "E",
-       "text": "429"
+       "text": "220"
       }
      ],
-     "answer": "E",
-     "explanation": "Total = 181 + 137 + 111 = 429 berkas.",
+     "answer": "C",
+     "explanation": "Jika 5 bagian = 250, maka 1 bagian = 50. Unit B = 4 × 50 = 200 berkas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -20953,31 +20953,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 188 berkas, unit B 142 berkas, dan unit C 114 berkas. Berapa total berkas yang selesai?",
+     "question": "Data pemakaian listrik kantor selama tiga bulan: Januari 1.200 kWh, Februari 1.080 kWh, dan Maret 1.080 kWh. Berapa persentase penurunan pemakaian dari Januari ke Februari?",
      "options": [
       {
        "key": "A",
-       "text": "432"
+       "text": "5%"
       },
       {
        "key": "B",
-       "text": "457"
+       "text": "8%"
       },
       {
        "key": "C",
-       "text": "444"
+       "text": "10%"
       },
       {
        "key": "D",
-       "text": "451"
+       "text": "12%"
       },
       {
        "key": "E",
-       "text": "439"
+       "text": "15%"
       }
      ],
      "answer": "C",
-     "explanation": "Total = 188 + 142 + 114 = 444 berkas.",
+     "explanation": "Penurunan = 1.200 − 1.080 = 120 kWh. Persentase penurunan = 120 ÷ 1.200 × 100% = 10%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -25604,31 +25604,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 195 berkas, unit B 147 berkas, dan unit C 117 berkas. Berapa total berkas yang selesai?",
+     "question": "Tabel pengiriman: Kurir A mengirim 72 paket dalam 6 jam; Kurir B 90 paket dalam 9 jam; Kurir C 80 paket dalam 8 jam. Kurir dengan rata-rata pengiriman per jam tertinggi adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "466"
+       "text": "Kurir A"
       },
       {
        "key": "B",
-       "text": "454"
+       "text": "Kurir B"
       },
       {
        "key": "C",
-       "text": "472"
+       "text": "Kurir C"
       },
       {
        "key": "D",
-       "text": "459"
+       "text": "A dan B sama"
       },
       {
        "key": "E",
-       "text": "447"
+       "text": "Ketiganya sama"
       }
      ],
-     "answer": "D",
-     "explanation": "Total = 195 + 147 + 117 = 459 berkas.",
+     "answer": "A",
+     "explanation": "A = 72 ÷ 6 = 12 paket/jam; B = 90 ÷ 9 = 10; C = 80 ÷ 8 = 10. Kurir A memiliki rata-rata tertinggi.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -30255,31 +30255,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 202 berkas, unit B 152 berkas, dan unit C 120 berkas. Berapa total berkas yang selesai?",
+     "question": "Dalam survei 200 pengguna, 120 memilih layanan daring, 50 memilih layanan tatap muka, dan sisanya memilih layanan melalui telepon. Berapa jumlah pengguna yang memilih layanan melalui telepon?",
      "options": [
       {
        "key": "A",
-       "text": "481"
+       "text": "20"
       },
       {
        "key": "B",
-       "text": "469"
+       "text": "25"
       },
       {
        "key": "C",
-       "text": "474"
+       "text": "30"
       },
       {
        "key": "D",
-       "text": "487"
+       "text": "35"
       },
       {
        "key": "E",
-       "text": "462"
+       "text": "40"
       }
      ],
      "answer": "C",
-     "explanation": "Total = 202 + 152 + 120 = 474 berkas.",
+     "explanation": "Jumlah pengguna layanan telepon = 200 − 120 − 50 = 30 pengguna.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -34906,31 +34906,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 209 berkas, unit B 157 berkas, dan unit C 123 berkas. Berapa total berkas yang selesai?",
+     "question": "Rekap anggaran (juta rupiah): program A pagu 100 dan realisasi 80; program B pagu 150 dan realisasi 135; program C pagu 50 dan realisasi 45. Berapa total persentase realisasi terhadap total pagu?",
      "options": [
       {
        "key": "A",
-       "text": "484"
+       "text": "80%"
       },
       {
        "key": "B",
-       "text": "502"
+       "text": "83,33%"
       },
       {
        "key": "C",
-       "text": "496"
+       "text": "85%"
       },
       {
        "key": "D",
-       "text": "489"
+       "text": "86,67%"
       },
       {
        "key": "E",
-       "text": "477"
+       "text": "90%"
       }
      ],
      "answer": "D",
-     "explanation": "Total = 209 + 157 + 123 = 489 berkas.",
+     "explanation": "Total pagu = 100 + 150 + 50 = 300. Total realisasi = 80 + 135 + 45 = 260. Persentase realisasi = 260 ÷ 300 × 100% = 86,67%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -39557,31 +39557,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 216 berkas, unit B 162 berkas, dan unit C 126 berkas. Berapa total berkas yang selesai?",
+     "question": "Jumlah permohonan yang diterima tiga cabang adalah 120, 150, dan 180. Cabang pertama menyelesaikan 90 permohonan, cabang kedua 120, dan cabang ketiga 153. Cabang dengan persentase penyelesaian tertinggi adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "504"
+       "text": "Cabang pertama"
       },
       {
        "key": "B",
-       "text": "511"
+       "text": "Cabang kedua"
       },
       {
        "key": "C",
-       "text": "492"
+       "text": "Cabang ketiga"
       },
       {
        "key": "D",
-       "text": "499"
+       "text": "Cabang pertama dan kedua"
       },
       {
        "key": "E",
-       "text": "517"
+       "text": "Ketiganya sama"
       }
      ],
-     "answer": "A",
-     "explanation": "Total = 216 + 162 + 126 = 504 berkas.",
+     "answer": "C",
+     "explanation": "Cabang pertama = 90/120 = 75%; kedua = 120/150 = 80%; ketiga = 153/180 = 85%. Persentase tertinggi adalah cabang ketiga.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -44208,31 +44208,31 @@
      "number": 31,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 223 berkas, unit B 167 berkas, dan unit C 129 berkas. Berapa total berkas yang selesai?",
+     "question": "Sebuah tim menyelesaikan 45 berkas pada hari pertama, 54 pada hari kedua, dan 63 pada hari ketiga. Jika target total selama tiga hari adalah 180 berkas, berapa berkas lagi yang harus diselesaikan untuk mencapai target?",
      "options": [
       {
        "key": "A",
-       "text": "532"
+       "text": "12"
       },
       {
        "key": "B",
-       "text": "514"
+       "text": "15"
       },
       {
        "key": "C",
-       "text": "519"
+       "text": "18"
       },
       {
        "key": "D",
-       "text": "507"
+       "text": "21"
       },
       {
        "key": "E",
-       "text": "526"
+       "text": "24"
       }
      ],
      "answer": "C",
-     "explanation": "Total = 223 + 167 + 129 = 519 berkas.",
+     "explanation": "Total yang telah selesai = 45 + 54 + 63 = 162 berkas. Kekurangan terhadap target = 180 − 162 = 18 berkas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
