@@ -356,7 +356,7 @@ function inst(raw){if(!raw)return null;
  if(raw.gen){const item={...raw.gen(),k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):generatedNumericRationale(item,v)]));return item}
  const base={k:raw.k,q:raw.q,p:raw.p||'',raw,id:raw.id||null,difficulty:raw.difficulty||null,topic:raw.topic||null};
  if(raw.tkp){
-  if(raw.id?.startsWith('SKD26-SET08-TKP-')&&(!Array.isArray(raw.scores)||raw.scores.length!==5))throw new Error('Set 08 TKP item missing explicit option scores: '+raw.id);
+  if(raw.id?.startsWith('SKD26-SET08-TKP-')&&(!Array.isArray(raw.scores)||raw.scores.length!==5||!raw.score_rationales||[...L].some(letter=>typeof raw.score_rationales[letter]!=='string'||!raw.score_rationales[letter].trim())))throw new Error('Set 08 TKP item missing explicit scores or A-E rationales: '+raw.id);
   const idx=shuf([0,1,2,3,4]);
   return{...base,tkp:1,o:idx.map(i=>raw.o[i]),w:idx.map(i=>Array.isArray(raw.scores)?raw.scores[i]:5-i),optionIndexes:idx};
  }
