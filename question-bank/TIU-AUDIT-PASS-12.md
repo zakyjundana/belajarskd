@@ -52,13 +52,13 @@ Fixture memuat snapshot 40 butir kanonis, filter kelompok, pilihan opsi lokal, s
 | Indikator overflow horizontal | Tidak ada | Tidak ada |
 | Lebar viewport terukur oleh halaman | 1905 px | 360 px |
 
-Runner tidak mempertahankan dimensi permintaan secara persis (1440×1000 dan 390×844); yang terukur adalah 1905 px dan 360 px. Screenshot berhasil dibuat, tetapi tidak dapat diperiksa visual dalam sesi ini. Karena itu hasil di atas adalah content/responsive QA, bukan pixel-perfect sign-off, pengujian interaksi lengkap, atau konfirmasi glyph identik di semua perangkat.
+Runner tidak mempertahankan dimensi permintaan secara persis (1440×1000 dan 390×844); yang terukur adalah 1905 px dan 360 px. Screenshot berhasil dibuat, tetapi tidak dapat diperiksa visual dalam sesi ini. Karena itu hasil di atas adalah content/responsive QA, bukan pixel-perfect sign-off, pengujian interaksi lengkap, atau konfirmasi glyph identik di semua perangkat. Pemeriksaan ulang pada deployment final setelah fixture disinkronkan memastikan konten redesign terbaru sudah tampil di kedua viewport.
 
 ## 5. CI dan keputusan
 
 - Node.js tests pada run terbaru yang telah selesai: 93/93 lulus.
 - Converter test sempat gagal karena label subtopik figural berubah dan tidak cocok dengan taksonomi yang diharapkan. Label kanonis dipulihkan tanpa mengurangi variasi isi; run setelah koreksi: sukses.
-- Run terakhir untuk snapshot fixture masih perlu dipastikan selesai sebelum PR diperbarui sebagai fully green.
+- Run [49530255465](https://github.com/zakyjundana/belajarskd/actions/runs/49530255465) pada commit fixture final: **success**. Run [49530034092](https://github.com/zakyjundana/belajarskd/actions/runs/49530034092) untuk laporan Pass 12 juga **success**.
 
 ### Gate
 
