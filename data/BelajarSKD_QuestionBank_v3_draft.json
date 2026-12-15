@@ -23730,7 +23730,7 @@
             },
             {
               "key": "E",
-              "text": "Meminta persetujuan atasan untuk mengubah tanggal surat itu"
+              "text": "Memeriksa kepada atasan apakah tersedia mekanisme koreksi atau penerbitan ulang yang sah."
             }
           ],
           "answer": "A",
@@ -23741,7 +23741,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Skor 5 (A): Menolak perubahan tanggal dan menjelaskan mekanisme keterlambatan yang sah menjaga keakuratan dokumen serta memberi pemohon pilihan prosedural. Skor 4 (B): Menolak dengan sopan mencegah pemalsuan, tetapi tanpa menjelaskan jalur yang sah pemohon belum tahu cara menyelesaikan kebutuhannya. Skor 3 (E): Mengubah tanggal demi imbalan merupakan pemalsuan dan penyalahgunaan jabatan untuk keuntungan pribadi. Skor 2 (C): Meminta persetujuan atasan untuk mengubah tanggal tidak menghilangkan kewajiban menjaga catatan yang benar; persetujuan tidak membenarkan pemalsuan. Skor 1 (D): Mengubah tanggal karena kasihan memanipulasi dokumen dan memberi perlakuan tidak setara kepada pemohon lain.",
+          "explanation": "Skor 5 (A): Menolak perubahan tanggal dan menjelaskan mekanisme keterlambatan yang sah menjaga keakuratan dokumen serta memberi pemohon pilihan prosedural. Skor 4 (B): Menolak dengan sopan mencegah pemalsuan, tetapi tanpa menjelaskan jalur yang sah pemohon belum tahu cara menyelesaikan kebutuhannya. Skor 3 (E): Memeriksa mekanisme koreksi atau penerbitan ulang kepada atasan menunjukkan kehati-hatian, tetapi belum memberi penjelasan langsung kepada pemohon. Skor 2 (C): Mengubah tanggal karena kasihan tetap memanipulasi dokumen dan memberi perlakuan tidak setara. Skor 1 (D): Mengubah tanggal demi imbalan merupakan pemalsuan dan penyalahgunaan jabatan untuk keuntungan pribadi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
