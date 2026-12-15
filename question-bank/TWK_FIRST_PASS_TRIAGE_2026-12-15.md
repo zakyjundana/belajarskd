@@ -146,3 +146,12 @@
 - `SKD26-SET03-TWK-016` diganti karena mengulang pola pengadaan produk dalam negeri yang sudah muncul di Set 01; butir baru menguji makna politik luar negeri bebas aktif dan membedakannya dari sikap pasif maupun ketergantungan pada negara lain.
 - `SKD26-SET03-TWK-023` diperjelas karena pernyataan mutlak bahwa semua sisa konsumsi tidak boleh dibawa pulang belum cukup ditopang konteks atau aturan yang disebut. Stem dan pembahasan kini menekankan arahan penanggung jawab, ketentuan instansi, keamanan pangan, dan pencatatan sebelum pemanfaatan/penyaluran.
 - Pemeriksaan substantif Set 03: 30/30. Revisi: 2 butir. Kunci berubah: 1 butir pengganti (`...-016` menjadi C; `...-023` tetap A). Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
+
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 05 (30/300) — 15 Desember 2026
+
+- Pemeriksaan editorial internal 30 butir Set 05 meliputi akurasi pasal konstitusi, ketepatan sejarah, ejaan/kata baku, integritas, bela negara, kejelasan stem, kualitas distraktor, dan pembahasan.
+- Tidak ditemukan kebutuhan perubahan substansi yang cukup kuat pada batch ini. Kunci 30/30 dipertahankan; tidak ada perubahan opsi maupun pembahasan pada data bank.
+- Catatan pemantauan: `SKD26-SET05-TWK-020` secara tepat membatasi Perpres 87/2016 sebagai dasar historis pembentukan Satgas Saber Pungli dan menyebut pencabutannya oleh Perpres 49/2025; jangan menampilkan Perpres 87/2016 seolah masih berlaku. `...-018` juga sudah membatasi penerapan hukum pada maksud dan konteks, bukan menganggap setiap meme otomatis tindak pidana.
+- Status SME tetap `perlu_tinjauan_SME`. Hasil ini merupakan pemeriksaan editorial internal, bukan validasi ahli hukum/sejarah atau persetujuan SME independen.
