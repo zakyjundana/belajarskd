@@ -32032,7 +32032,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 07, tentukan angka berikutnya pada deret 11, 15, 19, 23, 27, ...",
+          "question": "Tentukan suku berikutnya pada deret 11, 15, 19, 23, 27, ...",
           "options": [
             {
               "key": "A",
@@ -32078,7 +32078,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 07, tentukan angka berikutnya pada deret 5, 10, 20, 40, 80, ...",
+          "question": "Tentukan suku berikutnya pada deret 5, 10, 20, 40, 80, ...",
           "options": [
             {
               "key": "A",
@@ -32124,7 +32124,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 07, tentukan angka berikutnya pada deret 12, 15, 21, 24, 30, ...",
+          "question": "Tentukan suku berikutnya pada deret 12, 15, 21, 24, 30, ...",
           "options": [
             {
               "key": "A",
@@ -32860,7 +32860,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Semua laporan audit memenuhi kriteria temuan terdokumentasi. Sebagian hasil pemeriksaan termasuk laporan audit. Kesimpulan yang pasti adalah...",
+          "question": "Semua laporan audit memenuhi kriteria temuan terdokumentasi. Sebagian hasil pemeriksaan termasuk laporan audit. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -32906,7 +32906,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Tidak ada laporan audit yang termasuk temuan terdokumentasi. Semua hasil pemeriksaan termasuk laporan audit. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada laporan audit yang termasuk temuan terdokumentasi. Semua hasil pemeriksaan termasuk laporan audit. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -32952,7 +32952,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Jika suatu laporan audit telah diperiksa, maka temuan terdokumentasi diterbitkan. Pada kasus ini temuan terdokumentasi tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Jika sebuah laporan audit telah diperiksa, maka temuan hasil pemeriksaannya diterbitkan. Dalam kasus ini, temuan tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -32976,7 +32976,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena temuan hasil pemeriksaan tidak diterbitkan, laporan audit tersebut belum diperiksa, berdasarkan hubungan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -32987,7 +32987,7 @@
             "B": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
             "C": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
             "D": "Tidak tepat: premis secara eksplisit menghubungkan pemeriksaan dengan penerbitan laporan; menyebut keduanya tidak berkaitan bertentangan dengan hubungan itu.",
-            "E": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa."
+            "E": "Tepat: jika pemeriksaan diikuti penerbitan temuan, tetapi temuan tidak diterbitkan, maka berdasarkan modus tollens laporan audit tersebut belum diperiksa."
           }
         },
         {
@@ -32998,7 +32998,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Sebagian laporan audit memiliki karakteristik temuan terdokumentasi. Semua hal yang memiliki karakteristik temuan terdokumentasi juga memenuhi kriteria hasil pemeriksaan. Kesimpulannya...",
+          "question": "Sebagian laporan audit juga merupakan temuan terdokumentasi. Semua temuan terdokumentasi memenuhi kriteria hasil pemeriksaan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -33022,7 +33022,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian laporan audit memiliki karakteristik temuan terdokumentasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian laporan audit juga merupakan temuan terdokumentasi. Semua temuan terdokumentasi memenuhi kriteria hasil pemeriksaan. Karena itu, sebagian laporan audit memenuhi kriteria hasil pemeriksaan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -33031,7 +33031,7 @@
           "option_explanations": {
             "A": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”, bukan klaim negatif pada opsi ini.",
             "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan laporan audit dengan hasil pemeriksaan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh hasil pemeriksaan termasuk laporan audit. Kesimpulan yang sah adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
-            "C": "Tepat: Sebagian laporan audit memiliki karakteristik temuan terdokumentasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "C": "Tepat: sebagian laporan audit merupakan temuan terdokumentasi, dan semua temuan terdokumentasi memenuhi kriteria hasil pemeriksaan; jadi sebagian laporan audit memenuhi kriteria hasil pemeriksaan.",
             "D": "Premis hanya menjamin hubungan itu pada sebagian anggota laporan audit. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
             "E": "Premis sudah menjamin keberadaan sebagian anggota laporan audit yang hasil pemeriksaan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”."
           }
@@ -33044,7 +33044,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Semua laporan audit termasuk kelompok temuan terdokumentasi. Sebagian hasil pemeriksaan tidak termasuk kelompok temuan terdokumentasi. Kesimpulan yang pasti adalah...",
+          "question": "Semua laporan audit termasuk kelompok temuan terdokumentasi. Sebagian hasil pemeriksaan tidak termasuk kelompok temuan terdokumentasi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
