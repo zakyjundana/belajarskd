@@ -49,3 +49,27 @@
 - `excluded`: reuse is prohibited, permission is unavailable, or rights are incompatible with the planned release.
 
 This audit does not constitute legal advice or a guarantee that any item is free of third-party rights.
+
+
+## Additional source files located in the project Library
+
+The earlier generic reference to an uploaded PDF can now be narrowed to these available source documents:
+
+- `soal TWK CPNS.pdf` — 31 pages.
+- `soal TKP CPNS PDF.pdf` — 48 pages.
+
+A sample read of the opening pages confirms that these are not merely syllabus documents: they contain complete questions, answer options, answer keys, and explanations. Some TWK items also contain news/article excerpts attributed in the PDF to third-party publishers such as Kompas, CNN Indonesia, and Kumparan. Therefore, the PDFs must be treated as source material with rights that require separate review, not as automatically reusable content.
+
+The Batch 01 source-policy statement says the uploaded PDF was used only for competency coverage, reasoning patterns, and explanation detail, with new wording, scenarios, data, options, and explanations. That statement is consistent with a possible `reference_only` workflow, but a full comparison against the PDF pages is still required before clearing any item.
+
+A search for several sampled exact phrases from the opening pages of the PDFs did not find those phrases in the GitHub default-branch code search results. This is only a narrow sample check; it is not a complete similarity or plagiarism audit and does not establish clearance for the full bank.
+
+The separate user-uploaded files previously associated with the larger question-bank workflow included `convert_bank.py`, `bank.json`, and a ZIP revision. The prior workflow notes do not identify the external sources behind those 1,100 questions or establish whether the ZIP/JSON content is original, adapted, or reproduced. Those files therefore remain **pending provenance review** and must not be treated as reusable/open content until their source history is established.
+
+## Source-document handling decision
+
+- Do not copy the source PDFs, their question text, answer keys, or explanations into an open content bundle unless redistribution rights are confirmed.
+- Use source PDFs for factual/competency reference only where the work is independently authored and does not reproduce protected expression.
+- If a question is substantially copied or adapted from a source with unclear permissions, exclude it from the reusable release or obtain permission.
+- Keep attribution to the original news publisher when a factual excerpt is used, and verify whether the excerpt itself may be reproduced.
+- The current audit does not yet compare all 1,100 questions against the source PDFs or establish rights for the larger `bank.json` dataset.
