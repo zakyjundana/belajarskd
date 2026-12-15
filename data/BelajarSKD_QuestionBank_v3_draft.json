@@ -31938,7 +31938,7 @@
           "number": 29,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Petani di daerah Anda beralih menanam komoditas impor karena harga sesaat, padahal daerah itu lumbung pangan. Langkah yang tepat sebagai penyuluh adalah ...",
+          "question": "Petani di daerah Anda beralih dari tanaman pangan pokok ke komoditas nonpangan bernilai tinggi karena harga jualnya sedang naik, padahal daerah itu merupakan lumbung pangan. Langkah yang tepat sebagai penyuluh adalah ...",
           "options": [
             {
               "key": "A",
@@ -31962,7 +31962,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Ketahanan pangan bagian dari ketahanan nasional; edukasi lebih tepat daripada larangan.",
+          "explanation": "Ketahanan pangan merupakan bagian dari ketahanan nasional, tetapi keputusan pola tanam tetap mempertimbangkan hak dan kondisi ekonomi petani. Penyuluh sebaiknya menyampaikan data risiko pasar, kebutuhan pangan, kondisi tanah dan air, serta mendorong diversifikasi atau keseimbangan tanaman pangan secara partisipatif. Larangan sepihak atau penyitaan lahan bukan kewenangan penyuluh dan tidak menyelesaikan risiko ekonomi petani.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -31974,7 +31974,7 @@
             "B": "Tidak tepat: melarang komoditas secara sepihak mengabaikan hak petani dan dinamika harga serta pasar.",
             "C": "Tidak tepat: mendukung peralihan tanpa analisis tidak membantu petani memahami risiko pasar dan ketersediaan pangan.",
             "D": "Tidak tepat: menyita lahan merupakan tindakan sewenang-wenang dan bukan kewenangan penyuluh.",
-            "E": "Tepat: memberi informasi risiko pasar dan mendorong diversifikasi atau keseimbangan komoditas membantu keputusan petani berbasis data."
+            "E": "Tepat: informasi risiko pasar dan pendampingan diversifikasi membantu petani menimbang pendapatan sekaligus keberlanjutan produksi pangan."
           }
         },
         {
