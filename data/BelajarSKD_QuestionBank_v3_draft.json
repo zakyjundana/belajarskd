@@ -2316,31 +2316,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 138 berkas, unit B 104 berkas, dan unit C 86 berkas. Berapa total berkas yang selesai?",
+     "question": "Sebuah kantor mencatat target dan realisasi penyelesaian berkas berikut: Unit A 200 berkas dan 180 selesai; Unit B 180 berkas dan 171 selesai; Unit C 240 berkas dan 192 selesai; Unit D 160 berkas dan 144 selesai. Unit dengan persentase pencapaian target tertinggi adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "328"
+       "text": "Unit A"
       },
       {
        "key": "B",
-       "text": "341"
+       "text": "Unit B"
       },
       {
        "key": "C",
-       "text": "316"
+       "text": "Unit C"
       },
       {
        "key": "D",
-       "text": "323"
+       "text": "Unit D"
       },
       {
        "key": "E",
-       "text": "335"
+       "text": "Unit A dan D"
       }
      ],
-     "answer": "A",
-     "explanation": "Total = 138 + 104 + 86 = 328 berkas.",
+     "answer": "B",
+     "explanation": "Persentase pencapaian: A = 180/200 × 100% = 90%; B = 171/180 × 100% = 95%; C = 192/240 × 100% = 80%; D = 144/160 × 100% = 90%. Persentase tertinggi adalah Unit B, yaitu 95%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -6922,31 +6922,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 145 berkas, unit B 109 berkas, dan unit C 89 berkas. Berapa total berkas yang selesai?",
+     "question": "Gudang memiliki 450 unit perlengkapan pada awal bulan. Selama bulan tersebut diterima 120 unit tambahan dan 385 unit didistribusikan. Jika tidak ada perubahan stok lain, berapa unit perlengkapan yang tersisa?",
      "options": [
       {
        "key": "A",
-       "text": "356"
+       "text": "165"
       },
       {
        "key": "B",
-       "text": "338"
+       "text": "175"
       },
       {
        "key": "C",
-       "text": "331"
+       "text": "185"
       },
       {
        "key": "D",
-       "text": "350"
+       "text": "195"
       },
       {
        "key": "E",
-       "text": "343"
+       "text": "205"
       }
      ],
-     "answer": "E",
-     "explanation": "Total = 145 + 109 + 89 = 343 berkas.",
+     "answer": "C",
+     "explanation": "Stok akhir = stok awal + barang masuk − barang keluar = 450 + 120 − 385 = 185 unit.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -11573,31 +11573,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 152 berkas, unit B 114 berkas, dan unit C 92 berkas. Berapa total berkas yang selesai?",
+     "question": "Dari 240 responden survei layanan, 174 orang menyatakan puas. Berapa persentase responden yang menyatakan puas?",
      "options": [
       {
        "key": "A",
-       "text": "358"
+       "text": "67,5%"
       },
       {
        "key": "B",
-       "text": "371"
+       "text": "70%"
       },
       {
        "key": "C",
-       "text": "346"
+       "text": "72,5%"
       },
       {
        "key": "D",
-       "text": "353"
+       "text": "75%"
       },
       {
        "key": "E",
-       "text": "365"
+       "text": "77,5%"
       }
      ],
-     "answer": "A",
-     "explanation": "Total = 152 + 114 + 92 = 358 berkas.",
+     "answer": "C",
+     "explanation": "Persentase puas = 174 ÷ 240 × 100% = 72,5%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -16224,31 +16224,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 159 berkas, unit B 119 berkas, dan unit C 95 berkas. Berapa total berkas yang selesai?",
+     "question": "Anggaran kegiatan dibagi untuk pelatihan sebesar Rp48 juta, pemeliharaan Rp36 juta, dan operasional Rp16 juta. Berapa perbandingan anggaran pelatihan terhadap operasional dalam bentuk paling sederhana?",
      "options": [
       {
        "key": "A",
-       "text": "386"
+       "text": "2 : 1"
       },
       {
        "key": "B",
-       "text": "361"
+       "text": "3 : 1"
       },
       {
        "key": "C",
-       "text": "380"
+       "text": "3 : 2"
       },
       {
        "key": "D",
-       "text": "368"
+       "text": "4 : 1"
       },
       {
        "key": "E",
-       "text": "373"
+       "text": "4 : 3"
       }
      ],
-     "answer": "E",
-     "explanation": "Total = 159 + 119 + 95 = 373 berkas.",
+     "answer": "B",
+     "explanation": "Perbandingan 48 : 16 disederhanakan dengan membagi kedua nilai dengan 16, sehingga menjadi 3 : 1.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -20875,31 +20875,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 166 berkas, unit B 124 berkas, dan unit C 98 berkas. Berapa total berkas yang selesai?",
+     "question": "Jumlah permohonan layanan tercatat 320 pada Januari, 360 pada Februari, dan 405 pada Maret. Berapa persentase kenaikan jumlah permohonan dari Februari ke Maret?",
      "options": [
       {
        "key": "A",
-       "text": "376"
+       "text": "10%"
       },
       {
        "key": "B",
-       "text": "395"
+       "text": "11,25%"
       },
       {
        "key": "C",
-       "text": "388"
+       "text": "12,5%"
       },
       {
        "key": "D",
-       "text": "383"
+       "text": "13,5%"
       },
       {
        "key": "E",
-       "text": "401"
+       "text": "15%"
       }
      ],
      "answer": "C",
-     "explanation": "Total = 166 + 124 + 98 = 388 berkas.",
+     "explanation": "Kenaikan = 405 − 360 = 45 permohonan. Persentase kenaikan = 45 ÷ 360 × 100% = 12,5%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -25526,31 +25526,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 173 berkas, unit B 129 berkas, dan unit C 101 berkas. Berapa total berkas yang selesai?",
+     "question": "Dalam satu hari, petugas menyelesaikan 60 konsultasi dengan total waktu pelayanan 420 menit. Berapa rata-rata waktu yang digunakan untuk setiap konsultasi?",
      "options": [
       {
        "key": "A",
-       "text": "403"
+       "text": "5 menit"
       },
       {
        "key": "B",
-       "text": "391"
+       "text": "6 menit"
       },
       {
        "key": "C",
-       "text": "410"
+       "text": "7 menit"
       },
       {
        "key": "D",
-       "text": "416"
+       "text": "8 menit"
       },
       {
        "key": "E",
-       "text": "398"
+       "text": "9 menit"
       }
      ],
-     "answer": "A",
-     "explanation": "Total = 173 + 129 + 101 = 403 berkas.",
+     "answer": "C",
+     "explanation": "Rata-rata waktu per konsultasi = 420 ÷ 60 = 7 menit.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -30177,31 +30177,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 180 berkas, unit B 134 berkas, dan unit C 104 berkas. Berapa total berkas yang selesai?",
+     "question": "Sebuah pelatihan diikuti 45 peserta yang terbagi dalam tiga kelompok: administrasi 12 orang, pelayanan 18 orang, dan pengelolaan data 15 orang. Berapa persentase peserta dari kelompok pelayanan?",
      "options": [
       {
        "key": "A",
-       "text": "413"
+       "text": "30%"
       },
       {
        "key": "B",
-       "text": "431"
+       "text": "35%"
       },
       {
        "key": "C",
-       "text": "406"
+       "text": "40%"
       },
       {
        "key": "D",
-       "text": "418"
+       "text": "45%"
       },
       {
        "key": "E",
-       "text": "425"
+       "text": "50%"
       }
      ],
-     "answer": "D",
-     "explanation": "Total = 180 + 134 + 104 = 418 berkas.",
+     "answer": "C",
+     "explanation": "Persentase kelompok pelayanan = 18 ÷ 45 × 100% = 40%.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -34828,31 +34828,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 187 berkas, unit B 139 berkas, dan unit C 107 berkas. Berapa total berkas yang selesai?",
+     "question": "Dalam sehari, 5 mesin di Unit A menghasilkan 450 dokumen, sedangkan 8 mesin di Unit B menghasilkan 680 dokumen. Berapa selisih rata-rata produktivitas per mesin antara Unit A dan Unit B?",
      "options": [
       {
        "key": "A",
-       "text": "446"
+       "text": "3 dokumen"
       },
       {
        "key": "B",
-       "text": "433"
+       "text": "5 dokumen"
       },
       {
        "key": "C",
-       "text": "440"
+       "text": "7 dokumen"
       },
       {
        "key": "D",
-       "text": "428"
+       "text": "10 dokumen"
       },
       {
        "key": "E",
-       "text": "421"
+       "text": "15 dokumen"
       }
      ],
      "answer": "B",
-     "explanation": "Total = 187 + 139 + 107 = 433 berkas.",
+     "explanation": "Produktivitas Unit A = 450 ÷ 5 = 90 dokumen per mesin. Unit B = 680 ÷ 8 = 85 dokumen per mesin. Selisih = 90 − 85 = 5 dokumen per mesin.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -39479,31 +39479,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 194 berkas, unit B 144 berkas, dan unit C 110 berkas. Berapa total berkas yang selesai?",
+     "question": "Rekap penyelesaian permohonan pada dua bulan menunjukkan data berikut: Januari—diterima 500 dan selesai 425; Februari—diterima 480 dan selesai 432. Pernyataan yang benar berdasarkan data tersebut adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "436"
+       "text": "Jumlah selesai Januari lebih banyak 7 berkas daripada Februari"
       },
       {
        "key": "B",
-       "text": "443"
+       "text": "Persentase penyelesaian Januari lebih tinggi 5 poin persentase daripada Februari"
       },
       {
        "key": "C",
-       "text": "448"
+       "text": "Persentase penyelesaian Februari adalah 90% dan lebih tinggi daripada Januari"
       },
       {
        "key": "D",
-       "text": "455"
+       "text": "Jumlah permohonan diterima Februari lebih banyak daripada Januari"
       },
       {
        "key": "E",
-       "text": "461"
+       "text": "Kedua bulan memiliki persentase penyelesaian yang sama"
       }
      ],
      "answer": "C",
-     "explanation": "Total = 194 + 144 + 110 = 448 berkas.",
+     "explanation": "Januari: 425 ÷ 500 × 100% = 85%. Februari: 432 ÷ 480 × 100% = 90%. Jadi persentase penyelesaian Februari adalah 90% dan lebih tinggi 5 poin persentase daripada Januari.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
@@ -44130,31 +44130,31 @@
      "number": 29,
      "topic": "Numerik – Interpretasi data",
      "difficulty": "Sedang",
-     "question": "Unit A menyelesaikan 201 berkas, unit B 149 berkas, dan unit C 113 berkas. Berapa total berkas yang selesai?",
+     "question": "Sebuah unit mencatat jumlah layanan selesai: Januari 150, Februari 165, dan Maret 160. Kesimpulan yang paling tepat berdasarkan data tersebut adalah ...",
      "options": [
       {
        "key": "A",
-       "text": "458"
+       "text": "Jumlah layanan selalu meningkat setiap bulan"
       },
       {
        "key": "B",
-       "text": "470"
+       "text": "Jumlah layanan Maret 10 lebih banyak daripada Januari"
       },
       {
        "key": "C",
-       "text": "451"
+       "text": "Jumlah layanan tertinggi terjadi pada Februari"
       },
       {
        "key": "D",
-       "text": "463"
+       "text": "Penurunan Februari ke Maret sebesar 10%"
       },
       {
        "key": "E",
-       "text": "476"
+       "text": "Jumlah layanan Januari dan Maret sama"
       }
      ],
-     "answer": "D",
-     "explanation": "Total = 201 + 149 + 113 = 463 berkas.",
+     "answer": "C",
+     "explanation": "Nilai tertinggi adalah 165 layanan pada Februari. Jumlah pada Maret turun 5 layanan dibanding Februari, tetapi masih 10 layanan lebih tinggi daripada Januari.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
