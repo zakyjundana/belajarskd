@@ -609,7 +609,7 @@ async function syncProgressNow(){
     const when=remote.updatedAt?new Date(remote.updatedAt).toLocaleString('id-ID'):'belum ada perubahan';
     setProgressSyncStatus('Progres akun sudah terbaru · '+when,false);
    }
-   if(!location.hash||location.hash==='#beranda')home();
+   if(!location.hash||location.hash==='#beranda')home();else if(location.hash==='#riwayat')historyDashboard();
    return;
   }
   throw new Error('Progress changed on another device');
@@ -649,6 +649,17 @@ function scheduleProgressSync(delay){
  progressSyncTimer=setTimeout(()=>syncProgressNow(),Number.isFinite(delay)?delay:1200);
 }
 addEventListener('online',()=>scheduleProgressSync(300));
+// Refresh account progress when a user returns to this device or restores a tab.
+// This lets another device's latest saved work appear without requiring logout/login.
+addEventListener('focus',()=>scheduleProgressSync(350));
+addEventListener('pageshow',()=>scheduleProgressSync(350));
+document.addEventListener('visibilitychange',()=>{
+ if(document.visibilityState==='visible')scheduleProgressSync(350);
+});
+// Keep an active session reasonably fresh when the same account is learning elsewhere.
+setInterval(()=>{
+ if(document.visibilityState==='visible')scheduleProgressSync(0);
+},60000);
 async function rec(k,score,max){
  const increment=deviceId=>{
   ST_BY_DEVICE=cleanDeviceStats(LS.get('skd26.practiceStatsByDevice',{}));
