@@ -49685,7 +49685,7 @@
             "D": 2,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Ikut menyukseskan acara sambil menghormati perbedaan. Skor 4: Membantu persiapan acara bila panitia meminta bantuan. Skor 3: Hadir sebentar untuk menunjukkan rasa hormat. Skor 2: Tidak hadir tanpa memberikan alasan kepada panitia. Skor 1: Mengkritik acara keagamaan tersebut di grup kantor.",
+          "explanation": "Skor 5 (B): Mendukung acara sambil menghormati perbedaan dapat membantu pelaksanaan tanpa memaksa pegawai lain mengikuti ritual atau mengabaikan kebutuhan mereka.\nSkor 4 (E): Membantu persiapan atas permintaan panitia memberi kontribusi praktis, tetapi belum tentu menangani aspek inklusivitas atau akomodasi bagi pegawai lain.\nSkor 3 (A): Hadir sebentar menunjukkan penghormatan, tetapi belum jelas apakah kehadiran bersifat sukarela dan belum membantu memastikan acara inklusif bagi pegawai berbeda keyakinan.\nSkor 2 (D): Tidak hadir tanpa memberi alasan dapat dipahami sebagai pilihan pribadi, tetapi tidak membantu panitia mengatur partisipasi atau memastikan tidak ada tekanan.\nSkor 1 (C): Mengkritik acara keagamaan di grup kantor tanpa dialog berisiko merendahkan keyakinan rekan dan memperuncing suasana kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -49731,7 +49731,7 @@
             "D": 3,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengusulkan menu yang dapat dinikmati semua pegawai. Skor 4: Menyampaikan masukan kepada panitia setelah acara selesai. Skor 3: Membawa makanan sendiri untuk rekan yang tidak dapat makan. Skor 2: Membiarkannya karena acara itu hanya diadakan sekali. Skor 1: Menertawakan pegawai yang memilih tidak ikut makan.",
+          "explanation": "Skor 5 (B): Mengusulkan menu yang dapat dinikmati semua pegawai memperluas partisipasi tanpa meminta siapa pun melanggar keyakinan atau kebutuhan makan.\nSkor 4 (E): Memberi masukan setelah acara dapat membantu perbaikan berikutnya, tetapi kebutuhan peserta pada acara saat ini belum tertangani.\nSkor 3 (D): Membawa makanan sendiri membantu satu atau beberapa rekan secara langsung, tetapi tidak memperbaiki pengaturan acara agar semua peserta terakomodasi.\nSkor 2 (A): Membiarkan menu yang mengecualikan sebagian pegawai mengabaikan kebutuhan akomodasi yang dapat direncanakan dan membuat partisipasi tidak setara.\nSkor 1 (C): Menertawakan pegawai yang tidak dapat makan merupakan tindakan merendahkan dan memperkuat eksklusi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -49777,7 +49777,7 @@
             "D": 5,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Ikut aktif dan mengajak rekan berpartisipasi. Skor 4: Mengikuti kegiatan gotong royong sampai selesai. Skor 3: Mengikuti kegiatan sebentar, lalu kembali ke meja kerja. Skor 2: Tidak ikut karena sedang ada pekerjaan yang lebih mendesak. Skor 1: Mengkritik kegiatan tersebut sebagai pemborosan waktu kerja.",
+          "explanation": "Skor 5 (D): Berpartisipasi aktif sekaligus mengajak rekan menjelaskan manfaat kegiatan membangun teladan dan mendorong kerja bersama tanpa memaksa.\nSkor 4 (A): Ikut sampai selesai memberi teladan dan kontribusi nyata, tetapi belum mengajak rekan yang enggan memahami tujuan kegiatan bersama.\nSkor 3 (E): Berpartisipasi sebentar menunjukkan dukungan, tetapi kontribusi terbatas dan belum membantu mengatasi keengganan tim.\nSkor 2 (C): Tidak ikut dapat dibenarkan bila tugas mendesak benar-benar prioritas, tetapi alasan dan koordinasi perlu disampaikan agar tidak dianggap menghindar.\nSkor 1 (B): Menyebut gotong royong sebagai pemborosan tanpa menilai tujuan kegiatan menghambat solidaritas dan merendahkan kontribusi kolektif.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -49823,7 +49823,7 @@
             "D": 2,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memeriksa data penerima dan menjelaskan kriterianya. Skor 4: Menyampaikan keluhan warga tersebut kepada atasan. Skor 3: Meminta warga bersabar menunggu program berikutnya. Skor 2: Menganggap keluhan itu tidak memiliki dasar. Skor 1: Menyalahkan warga kampung tersebut karena sering mengeluh.",
+          "explanation": "Skor 5 (B): Memeriksa data penerima lalu menjelaskan kriteria menggunakan bukti dan transparansi untuk menguji keluhan serta memberi kepastian kepada warga.\nSkor 4 (E): Meneruskan keluhan kepada atasan membuka jalur eskalasi, tetapi belum melakukan verifikasi atau memberi penjelasan awal kepada warga.\nSkor 3 (A): Meminta warga bersabar tanpa memeriksa data tidak menjawab dugaan ketidakadilan dan dapat memperpanjang ketidakpercayaan.\nSkor 2 (D): Menganggap keluhan tidak berdasar sebelum memeriksa data menutup kesempatan menemukan kesalahan atau bias dalam penyaluran bantuan.\nSkor 1 (C): Menyalahkan warga karena mengeluh mengabaikan hak menyampaikan pengaduan dan dapat memperkuat rasa diperlakukan tidak adil.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -49869,7 +49869,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Duduk bersama semua dan mengajak berbaur. Skor 4: Duduk bersama kelompok pegawai yang dijauhi. Skor 3: Makan sendiri di meja kerja. Skor 2: Ikut memisahkan diri bersama kelompok Anda. Skor 1: Membuat lelucon tentang kelompok yang dijauhi.",
+          "explanation": "Skor 5 (B): Duduk bersama semua pegawai dan mengajak berbaur menunjukkan inklusi melalui tindakan nyata tanpa menjadikan kelompok tertentu tontonan.\nSkor 4 (C): Bergabung dengan kelompok yang dijauhi dapat menunjukkan solidaritas, tetapi belum mengajak anggota lain menghentikan pola pemisahan.\nSkor 3 (A): Makan sendiri menghindari konflik langsung, tetapi tidak menantang pola pengucilan atau membangun interaksi setara.\nSkor 2 (D): Ikut memisahkan diri memperkuat pengucilan dan menormalkan perlakuan berdasarkan identitas kelompok.\nSkor 1 (E): Membuat lelucon tentang kelompok yang dijauhi mempermalukan mereka dan memperkuat prasangka.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -49915,7 +49915,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menghormati mekanisme itu selama tidak melanggar hukum. Skor 4: Mengikuti proses musyawarah adat sebagai pengamat. Skor 3: Menyarankan agar semua konflik diselesaikan lewat jalur hukum. Skor 2: Mengabaikan hasil musyawarah adat tersebut. Skor 1: Melarang warga mengadakan musyawarah adat.",
+          "explanation": "Skor 5 (C): Menghormati musyawarah adat selama tidak bertentangan dengan hukum mengakui kearifan lokal sekaligus menjaga perlindungan hak dan aturan yang berlaku.\nSkor 4 (A): Mengamati musyawarah membantu memahami konteks, tetapi belum menunjukkan dukungan terhadap mekanisme penyelesaian lokal yang sah.\nSkor 3 (E): Menyarankan jalur hukum dapat tepat untuk perkara yang memerlukan kewenangan formal, tetapi tidak semua konflik ringan harus mengabaikan mekanisme adat yang sesuai hukum.\nSkor 2 (B): Mengabaikan hasil musyawarah tanpa menilai proses atau kesesuaiannya dengan hukum dapat merusak kepercayaan dan mengabaikan mekanisme komunitas.\nSkor 1 (D): Melarang musyawarah adat secara menyeluruh mengabaikan ruang bagi penyelesaian komunitas yang sah dan proporsional.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -49961,7 +49961,7 @@
             "D": 2,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mengusulkan giliran memimpin berbasis kompetensi. Skor 4: Menawarkan kesempatan presentasi Anda kepadanya. Skor 3: Menyampaikan hal tersebut kepada atasan. Skor 2: Membiarkannya karena sudah menjadi kebiasaan tim. Skor 1: Menganggap ia memang kurang mampu memimpin.",
+          "explanation": "Skor 5 (B): Mengusulkan giliran presentasi berdasarkan kompetensi membuka kesempatan yang adil dengan tetap mempertimbangkan kemampuan dan kebutuhan pekerjaan.\nSkor 4 (C): Menawarkan kesempatan Anda membantu rekan, tetapi keputusan individual belum tentu memperbaiki pola pembagian kesempatan yang tidak setara.\nSkor 3 (A): Menyampaikan masalah kepada atasan dapat memulai koreksi, tetapi belum mengusulkan cara pembagian kesempatan yang objektif dan berkelanjutan.\nSkor 2 (D): Membiarkan kebiasaan tanpa evaluasi mempertahankan hambatan dan dapat terus membatasi pengembangan pegawai perempuan.\nSkor 1 (E): Menganggap rekan kurang mampu tanpa penilaian berbasis kinerja merupakan stereotip yang menghambat kesempatan secara tidak adil.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50007,7 +50007,7 @@
             "D": 1,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Membantunya mengajukan atur ulang kata sandi ke admin. Skor 4: Menyarankannya menghubungi admin sistem tanpa membantu lebih lanjut. Skor 3: Login dengan akun Anda dan membiarkannya bekerja sebentar di sana. Skor 2: Memberikan kata sandi, lalu menggantinya setelah ia selesai bekerja. Skor 1: Memberikan kata sandi Anda karena ia rekan satu tim yang dipercaya.",
+          "explanation": "Skor 5 (E): Membantu mengajukan reset melalui admin resmi memulihkan akses tanpa berbagi kredensial dan mempertahankan jejak audit.\nSkor 4 (A): Mengarahkan ke admin adalah langkah aman, tetapi belum membantu rekan memahami proses pemulihan akses atau memastikan permintaannya tersampaikan.\nSkor 3 (B): Login dengan akun sendiri lalu membiarkan orang lain bekerja mengaburkan identitas pengguna, jejak audit, dan pertanggungjawaban tindakan.\nSkor 2 (C): Memberikan kata sandi meski akan diganti kemudian tetap membuka akses tidak sah selama periode penggunaan dan membahayakan akun.\nSkor 1 (D): Memberikan kata sandi karena percaya kepada rekan tidak menghapus kewajiban menjaga kredensial dan kontrol akses pribadi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50053,7 +50053,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memakai sistem dengan jujur dan mengingatkan rekan. Skor 4: Memakai sistem dengan jujur tanpa ikut mengomentari rekan lain. Skor 3: Melaporkan rekan yang memalsukan lokasi tanpa berbicara dengan mereka. Skor 2: Mencari tahu caranya untuk berjaga-jaga jika suatu saat diperlukan. Skor 1: Ikut memalsukan lokasi karena banyak rekan lain juga melakukannya.",
+          "explanation": "Skor 5 (B): Tetap jujur sekaligus mengingatkan rekan mencegah pelanggaran dengan cara proporsional; bila berlanjut, gunakan mekanisme pelaporan yang berlaku.\nSkor 4 (A): Menggunakan sistem dengan jujur menjaga kepatuhan pribadi, tetapi diam saat mengetahui praktik pemalsuan dapat membiarkan penyalahgunaan berlanjut.\nSkor 3 (D): Melaporkan tanpa mencoba klarifikasi dapat tepat bila ada bukti atau risiko, tetapi untuk pelanggaran yang belum jelas perlu memastikan fakta dan mengikuti kanal yang proporsional.\nSkor 2 (E): Mempelajari cara memalsukan lokasi meningkatkan risiko penyalahgunaan dan bukan langkah pencegahan yang dapat dibenarkan.\nSkor 1 (C): Ikut memalsukan lokasi karena orang lain melakukannya tetap merupakan ketidakjujuran dan merusak akurasi catatan kehadiran.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50099,7 +50099,7 @@
             "D": 5,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mempelajari aplikasi desain sederhana dan meminta masukan. Skor 4: Membuat infografis sederhana sesuai kemampuan Anda. Skor 3: Meminta rekan yang mahir untuk membuatkannya. Skor 2: Menyalin infografis milik instansi lain dan mengganti logonya. Skor 1: Menolak tugas karena bukan keahlian Anda.",
+          "explanation": "Skor 5 (D): Mempelajari aplikasi yang sesuai lalu meminta masukan meningkatkan kompetensi sekaligus menjaga kualitas dan ketepatan informasi.\nSkor 4 (A): Membuat infografis sederhana menunjukkan kemauan menyelesaikan tugas, tetapi belum meningkatkan kemampuan atau meminta umpan balik untuk memastikan akurasi dan kualitas.\nSkor 3 (C): Meminta rekan membuat seluruh pekerjaan dapat menghasilkan materi, tetapi tidak mengembangkan kemampuan sendiri dan dapat memindahkan beban tanpa koordinasi.\nSkor 2 (B): Menyalin karya instansi lain dan mengganti logo melanggar atribusi atau hak penggunaan serta berisiko menyebarkan informasi yang tidak sesuai.\nSkor 1 (E): Menolak hanya karena belum mahir menghindari kesempatan belajar dan tidak menawarkan alternatif penyelesaian.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50145,7 +50145,7 @@
             "D": 5,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mempromosikan kanal itu dan memastikan pengaduan cepat dijawab. Skor 4: Menempel informasi kanal pengaduan di ruang tunggu kantor. Skor 3: Menunggu warga mengetahui keberadaan kanal itu dengan sendirinya. Skor 2: Menganggap sedikitnya pengaduan berarti layanan sudah baik. Skor 1: Mengusulkan kanal itu ditutup karena dianggap tidak bermanfaat.",
+          "explanation": "Skor 5 (D): Mempromosikan kanal sekaligus memastikan aduan ditangani cepat membangun akses dan kepercayaan melalui tindak lanjut nyata.\nSkor 4 (A): Memasang informasi di ruang tunggu meningkatkan keterlihatan kanal, tetapi belum memastikan warga memahami cara pakai atau menerima respons setelah mengadu.\nSkor 3 (E): Menunggu warga menemukan kanal sendiri bersifat pasif dan mempertahankan rendahnya pengetahuan masyarakat.\nSkor 2 (C): Menganggap sedikit pengaduan sebagai bukti layanan baik keliru karena rendahnya penggunaan dapat disebabkan kurangnya informasi, akses, atau kepercayaan.\nSkor 1 (B): Menutup kanal karena sedikit digunakan menghilangkan sarana pengaduan tanpa mencari penyebab rendahnya penggunaan atau memperbaiki akses.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50191,7 +50191,7 @@
             "D": 3,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Segera melapor dan meminta penerima menghapus surel. Skor 4: Meminta penerima menghapus surel tanpa melaporkannya kepada atasan. Skor 3: Menarik kembali surel itu jika fiturnya tersedia, lalu melupakannya. Skor 2: Membiarkannya karena penerima mungkin tidak membuka surel tersebut. Skor 1: Menyembunyikan kesalahan itu agar tidak ditegur atasan.",
+          "explanation": "Skor 5 (A): Segera melapor dan meminta penerima menghapus surel mengaktifkan penanganan insiden, membatasi paparan, dan memberi instansi kesempatan menilai dampak serta kewajiban tindak lanjut.\nSkor 4 (E): Meminta penerima menghapus tanpa memberi tahu atasan dapat mengurangi paparan, tetapi menghilangkan koordinasi, pencatatan insiden, dan penilaian dampak.\nSkor 3 (D): Menarik kembali surel bila tersedia dapat mengurangi paparan, tetapi fitur recall tidak menjamin pesan sudah tidak terbaca atau tersimpan; insiden tetap harus dilaporkan.\nSkor 2 (B): Menganggap penerima tidak akan membuka surel tanpa melapor membiarkan insiden data sensitif tidak ditangani dan menghilangkan kesempatan mitigasi.\nSkor 1 (C): Menyembunyikan kesalahan menghambat respons keamanan, memperbesar risiko, dan melanggar akuntabilitas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50237,7 +50237,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menolak memberi kode dan melapor ke tim TI resmi. Skor 4: Menanyakan nama dan unit penelepon lebih dulu sebelum memutuskan. Skor 3: Mengakhiri telepon tanpa melaporkannya kepada siapa pun. Skor 2: Memberikan kode karena penelepon tampak memahami sistem kantor. Skor 1: Memberikan kode setelah penelepon menyebut nama atasan Anda.",
+          "explanation": "Skor 5 (B): Menolak membagikan OTP dan menghubungi tim TI melalui kanal resmi mencegah pengambilalihan akun serta memungkinkan pemeriksaan percobaan penipuan.\nSkor 4 (A): Meminta identitas penelepon sebelum memutuskan belum memverifikasi bahwa ia benar-benar petugas; nama dan unit dapat dipalsukan.\nSkor 3 (E): Mengakhiri telepon menghindari pengungkapan kode, tetapi tidak memberi tahu tim keamanan sehingga upaya penipuan mungkin berlanjut ke pegawai lain.\nSkor 2 (C): Memberi kode karena penelepon terdengar memahami sistem tetap menyerahkan faktor autentikasi kepada pihak yang belum diverifikasi.\nSkor 1 (D): Menyebut nama atasan bukan bukti identitas; memberikan OTP membuka akses tidak sah meski penelepon mengetahui informasi internal.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50283,7 +50283,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menghubungi tim TI siaga dan mengumumkan gangguan. Skor 4: Menghubungi tim TI siaga tanpa mengumumkan gangguan kepada warga. Skor 3: Mencatat gangguan itu untuk dilaporkan keesokan harinya. Skor 2: Mematikan ponsel karena sedang hari libur. Skor 1: Mengabaikan gangguan karena warga dapat mencoba lagi besok.",
+          "explanation": "Skor 5 (C): Menghubungi tim siaga sekaligus mengumumkan gangguan memberi respons teknis dan informasi publik yang jelas agar warga dapat mengambil langkah berikutnya.\nSkor 4 (B): Menghubungi tim siaga mengikuti jalur teknis yang tepat, tetapi tidak memberi informasi kepada warga sehingga mereka tidak mengetahui status layanan atau alternatif.\nSkor 3 (E): Mencatat untuk dilaporkan esok hari menjaga jejak, tetapi menunda eskalasi ketika petugas piket dan tim siaga seharusnya dapat dihubungi.\nSkor 2 (A): Mematikan ponsel mengabaikan tanggung jawab piket dan membuat gangguan tidak tertangani selama warga membutuhkan layanan.\nSkor 1 (D): Mengabaikan gangguan menunda pemulihan dan membiarkan warga menghadapi kegagalan layanan tanpa informasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -50329,7 +50329,7 @@
             "D": 1,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Tetap bekerja profesional dan melapor bila ada fitnah. Skor 4: Meminta warga menghapus video tersebut dengan sopan. Skor 3: Membiarkannya karena merekam di ruang publik tidak dilarang. Skor 2: Merampas ponsel warga agar video tidak tersebar. Skor 1: Membalas unggahan video itu di media sosial.",
+          "explanation": "Skor 5 (C): Tetap melayani secara profesional menjaga mutu layanan; melapor bila ada fitnah atau penyalahgunaan memberi respons proporsional tanpa menghalangi kritik atau dokumentasi yang sah.\nSkor 4 (A): Meminta penghapusan dengan sopan dapat menyelesaikan persoalan privasi tertentu, tetapi perekaman di ruang publik tidak otomatis melanggar hukum; perlu menilai konteks, isi, dan data pihak lain.\nSkor 3 (E): Membiarkan perekaman yang sah menghormati hak warga, tetapi bila video memuat data pribadi, gangguan layanan, atau fitnah tetap perlu ditangani melalui prosedur yang tepat.\nSkor 2 (B): Merampas ponsel melampaui kewenangan dan dapat memicu konflik atau pelanggaran hak warga.\nSkor 1 (D): Membalas di media sosial berisiko memperbesar konflik dan membuka informasi kedinasan atau pribadi tanpa penyelesaian resmi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
