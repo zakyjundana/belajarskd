@@ -372,3 +372,17 @@ Pemeriksaan ulang sumber kanonis pada head PR #37 menemukan status yang lebih ba
 - Semua 650 penjelasan objektif TWK/TIU tetap tersedia secara struktural, tetapi belum selesai ditinjau manusia secara substantif.
 
 Dengan demikian, angka **217/450** pada bagian historis di atas tidak lagi menggambarkan head PR saat ini. Release gate TKP tetap terbuka sampai 90 item tersebut mendapat alasan kontekstual, lalu diperiksa terhadap skor dan konteksnya. Review independen 450 item dan rekonsiliasi 59 konflik juga tetap menunggu reviewer eksternal.
+
+## Pembaruan final TKP — 15 Desember 2026
+
+Pembaruan ini **menggantikan angka TKP pada bagian-bagian sebelumnya**; catatan lama dipertahankan sebagai riwayat audit.
+
+- Kelengkapan alasan skor spesifik: **450/450 TKP**, lima alasan per item (2.250 total), baik pada sumber kanonis v3 maupun runtime `data/bank.json`.
+- 70 item terakhir yang sebelumnya belum memiliki alasan spesifik telah dilengkapi: SET09-TKP-021–045 dan SET10-TKP-001–045.
+- Peta skor eksplisit tetap 450/450 dan tidak diubah saat penulisan alasan.
+- Validasi commit `c214fcd`: **203/203 automated tests passed**; converter reproducibility dan seluruh audit bank/TKP/runtime/canonical lulus. Sesudahnya, audit runtime diperbarui agar jumlah gap dihitung dinamis, bukan angka lama yang hard-coded.
+- Semua alasan tetap draft editorial; seluruh 450 item tetap perlu tinjauan SME. Belum ada penilaian reviewer independen yang diterima.
+- **59 perbedaan skor** pada 171 teks opsi yang cocok dengan bank alternatif tetap menunggu rekonsiliasi blind review. Bank alternatif bukan kunci resmi dan tidak dipakai sebagai sumber kebenaran.
+- Review independen, E2E authenticated Preview, dan pilot psikometrik dengan respons nyata masih menjadi release gates.
+
+Dengan demikian, tidak ada lagi kekurangan **kelengkapan** alasan skor TKP. Yang tersisa adalah **validasi kualitas dan kewajaran skor**, bukan penulisan alasan yang belum ada.
