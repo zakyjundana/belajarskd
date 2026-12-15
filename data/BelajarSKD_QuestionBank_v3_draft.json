@@ -16065,7 +16065,7 @@
      "number": 25,
      "topic": "Kecukupan data",
      "difficulty": "Belum dikalibrasi",
-     "question": "Berapakah jumlah siswa di kelas itu?\n(1) Jika siswa berbaris lima-lima, tersisa 2 orang.\n(2) Jumlah siswa antara 30 dan 40 orang.",
+     "question": "Berapakah jumlah siswa di kelas itu?\n(1) Jika siswa berbaris lima-lima, tersisa 2 orang.\n(2) Jumlah siswa lebih dari 30 dan kurang dari 40 orang.",
      "options": [
       {
        "key": "A",
@@ -44271,7 +44271,7 @@
       }
      ],
      "answer": "A",
-     "explanation": "Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →.",
+     "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "PASS",
