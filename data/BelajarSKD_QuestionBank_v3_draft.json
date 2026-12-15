@@ -5844,7 +5844,7 @@
           "number": 17,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda bertugas di daerah perbatasan. Di pasar lokal, warga melakukan jual-beli antarpenduduk untuk kebutuhan sehari-hari di dalam wilayah Indonesia; transaksi tersebut bukan bagian dari perdagangan internasional. Sebagian warga menggunakan mata uang negara tetangga. Langkah yang paling tepat adalah ...",
+          "question": "Anda bertugas di daerah perbatasan. Di pasar lokal, seluruh transaksi jual-belinya berlangsung di dalam wilayah Indonesia, antarpenduduk untuk kebutuhan sehari-hari dan bukan bagian dari perdagangan internasional. Sebagian warga menggunakan mata uang negara tetangga. Langkah yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -5868,7 +5868,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "UU 7/2011 Pasal 21 mewajibkan penggunaan Rupiah untuk transaksi yang mempunyai tujuan pembayaran di wilayah NKRI, dengan pengecualian yang ditentukan undang-undang. PBI 17/3/PBI/2015 Pasal 2 dan Pasal 4 menegaskan kewajiban tersebut untuk transaksi tunai maupun nontunai serta mengecualikan antara lain transaksi perdagangan internasional. Karena skenario secara tegas menyebut jual-beli domestik antarpenduduk dan bukan perdagangan internasional, langkah tepat ialah mendukung sosialisasi dan kemudahan akses Rupiah. Larangan berdagang lintas batas, pelaporan langsung tanpa edukasi, pembiaran, atau penyitaan mata uang bukan respons yang proporsional.",
+          "explanation": "UU 7/2011 Pasal 21 mewajibkan penggunaan Rupiah untuk transaksi yang mempunyai tujuan pembayaran di wilayah NKRI, dengan pengecualian yang ditentukan undang-undang. PBI 17/3/PBI/2015 Pasal 2 dan Pasal 4 menegaskan kewajiban tersebut untuk transaksi tunai maupun nontunai serta mengecualikan antara lain transaksi perdagangan internasional. Karena skenario secara tegas menyebut transaksi jual-beli lokal domestik antarpenduduk yang bukan transaksi perdagangan internasional, langkah tepat ialah mendukung sosialisasi dan kemudahan akses Rupiah. Larangan berdagang lintas batas, pelaporan langsung tanpa edukasi, pembiaran, atau penyitaan mata uang bukan respons yang proporsional.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5878,7 +5878,7 @@
           "option_explanations": {
             "A": "Tidak tepat: larangan total berdagang dengan negara tetangga berlebihan dan tidak menyelesaikan isu penggunaan Rupiah pada transaksi domestik.",
             "B": "Tidak tepat: langsung melaporkan warga sebagai pelanggar tanpa edukasi mengabaikan pendekatan pembinaan yang proporsional.",
-            "C": "Tepat: untuk transaksi domestik yang tidak termasuk pengecualian, penggunaan Rupiah diwajibkan; sosialisasi dan akses Rupiah membantu kepatuhan tanpa menghambat kegiatan ekonomi.",
+            "C": "Tepat: untuk transaksi jual-beli lokal domestik yang tidak termasuk pengecualian, penggunaan Rupiah diwajibkan; sosialisasi dan akses Rupiah membantu kepatuhan tanpa menghambat kegiatan ekonomi.",
             "D": "Tidak tepat: membiarkan kebiasaan tanpa edukasi mengabaikan ketentuan penggunaan Rupiah yang berlaku.",
             "E": "Tidak tepat: penyitaan mata uang tanpa kewenangan dan prosedur bukan respons yang patut."
           }
@@ -5962,7 +5962,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Pasal 12C ayat (2) UU 31/1999 sebagaimana diubah dengan UU 20/2001 menetapkan bahwa penerima yang melaporkan gratifikasi kepada KPK paling lambat 30 hari kerja sejak tanggal penerimaan memperoleh ketentuan pengecualian sebagaimana diatur dalam Pasal 12C. PerKPK 1/2026 mengubah mekanisme pelaporan dalam PerKPK 2/2019, termasuk kewajiban melaporkan gratifikasi dengan pengecualian tertentu; soal ini secara khusus menanyakan pelaporan langsung kepada KPK menurut tenggat dalam UU Tipikor. Pelaporan melalui UPG memiliki tenggat internal yang berbeda, sehingga jalur pelaporan perlu dibedakan.",
+          "explanation": "Pasal 12C ayat (2) UU 31/1999 sebagaimana diubah dengan UU 20/2001 menetapkan bahwa penerima yang melaporkan gratifikasi kepada KPK paling lambat 30 hari kerja sejak tanggal penerimaan memperoleh ketentuan pengecualian sebagaimana diatur dalam Pasal 12C. Surat Edaran KPK 2/2026 menegaskan batas tersebut dalam penjabaran tata cara pelaporan gratifikasi. PerKPK 1/2026 mengubah mekanisme pelaporan dalam PerKPK 2/2019, termasuk kewajiban melaporkan gratifikasi dengan pengecualian tertentu; soal ini secara khusus menanyakan pelaporan langsung kepada KPK menurut tenggat dalam UU Tipikor. Pelaporan melalui UPG memiliki tenggat internal yang berbeda, sehingga jalur pelaporan perlu dibedakan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -6205,11 +6205,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: teguran pribadi saja tidak cukup untuk menangani dugaan kecurangan berulang yang sudah memiliki bukti awal; gunakan kanal pemeriksaan resmi.",
+            "A": "Tepat: mencatat temuan secara faktual dan melaporkannya melalui kanal resmi menjaga proses pemeriksaan tertelusur dan tidak menyebarkan tuduhan.",
             "B": "Tidak tepat: membawa dugaan ke media sebelum pemeriksaan resmi berisiko merusak proses dan privasi.",
             "C": "Tidak tepat: menyebarkan tuduhan di grup kantor memperluas informasi yang belum diputuskan dan bukan mekanisme penanganan.",
             "D": "Tidak tepat: pembiaran membuat pencatatan yang diduga fiktif terus berlangsung.",
-            "E": "Tidak tepat: melapor melalui kanal resmi lebih tepat daripada menyebarkan dugaan ke media."
+            "E": "Tidak tepat: konfrontasi di depan umum dapat memicu konflik dan belum memberi bukti kepada mekanisme pemeriksaan yang berwenang."
           }
         },
         {
@@ -8147,7 +8147,7 @@
             "D": 4,
             "E": 2
           },
-          "explanation": "Skor 5 (C): Memindai KTP asli jika SOP membolehkan menyelesaikan kebutuhan tanpa perjalanan tambahan dan tetap mematuhi prosedur. Skor 4 (A): Menjelaskan syarat dan memeriksa dokumen asli menunjukkan kehati-hatian, tetapi belum memeriksa apakah pemindaian di loket diperbolehkan. Skor 3 (B): Meminta kembali besok menunda layanan tanpa mengecek alternatif. Skor 2 (E): Mengalihkan urusan ke keluarga membebankan proses kepada pihak lain. Skor 1 (D): Menolak otomatis tanpa memeriksa opsi yang diizinkan.",
+          "explanation": "Skor 5 (C): Memindai KTP asli jika SOP membolehkan menyelesaikan kebutuhan tanpa perjalanan tambahan dan tetap mematuhi prosedur. Skor 4 (D): Menjelaskan syarat dengan sabar dan menunjukkan lokasi fotokopi terdekat memberi bantuan yang jelas, meski tidak memastikan apakah loket dapat memindai dokumen. Skor 3 (B): Meminta kembali besok menunda layanan tanpa mengecek alternatif. Skor 2 (E): Mengalihkan urusan ke keluarga membebankan proses kepada pihak lain. Skor 1 (A): Menjelaskan syarat dan memeriksa dokumen asli menunjukkan kehati-hatian, tetapi masih belum memeriksa apakah pemindaian di loket diperbolehkan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -10926,7 +10926,7 @@
               "text": "Selalu mendukung negara yang memiliki hubungan dagang terbesar"
             }
           ],
-          "answer": "C",
+          "answer": "B",
           "explanation": "Politik luar negeri bebas aktif berarti Indonesia tidak mengikatkan diri secara otomatis pada kekuatan atau blok tertentu, tetapi tetap aktif berperan dalam mewujudkan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Bebas bukan berarti pasif atau tanpa prinsip; aktif bukan berarti mengikuti kepentingan negara lain.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
@@ -10936,8 +10936,8 @@
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
             "A": "Tidak tepat: bebas aktif tidak berarti menolak kerja sama internasional; Indonesia dapat bekerja sama sambil menjaga kemandirian sikap.",
-            "B": "Tidak tepat: mengikuti keputusan negara besar menghilangkan kebebasan menentukan sikap berdasarkan kepentingan nasional.",
-            "C": "Tepat: Indonesia menentukan sikap secara mandiri dan aktif berkontribusi pada perdamaian dunia.",
+            "B": "Tepat: Indonesia menentukan sikap secara mandiri dan aktif berkontribusi pada perdamaian dunia.",
+            "C": "Tidak tepat: mengikuti keputusan negara besar menghilangkan kebebasan menentukan sikap berdasarkan kepentingan nasional.",
             "D": "Tidak tepat: sikap bebas aktif tidak berarti pasif atau tidak peduli pada persoalan internasional.",
             "E": "Tidak tepat: hubungan dagang tidak menjadi satu-satunya dasar menentukan sikap politik luar negeri."
           }

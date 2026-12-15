@@ -16,7 +16,7 @@ test("all Anti Radikalisme questions map to the Anti Radikalisme pool", async ()
   );
   const byId = new Map(bank.items.map((item) => [item.id, item]));
 
-  assert.equal(radicalism.length, 67);
+  assert.equal(radicalism.length, 62);
   for (const question of radicalism) {
     assert.equal(byId.get(question.id)?.k, "rad", question.id);
   }

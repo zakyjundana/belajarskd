@@ -26,6 +26,11 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Verify canonical bank converter is reproducible
         run: |
           python3 tools/convert_bank.py data/BelajarSKD_QuestionBank_v3_draft.json /tmp/belajarskd-bank.json
@@ -33,6 +38,9 @@ jobs:
 
       - name: Run unit tests
         run: npm test
+
+      - name: Test question bank converter
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
 
       - name: Audit question banks
         run: npm run audit:questions

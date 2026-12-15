@@ -24,11 +24,11 @@ test("canonical v3 has 450 five-level source explanations", () => {
 
 test("same-text option comparison records the canonical-versus-alternative score disagreements", () => {
   assert.equal(report.normalizedStemMatchesWithAlternative, 45);
-  assert.equal(report.matchedOptionTextsWithAlternative, 171);
+  assert.equal(report.matchedOptionTextsWithAlternative, 160);
   assert.equal(report.scoreAgreementsOnMatchedTexts, 112);
-  assert.equal(report.scoreDisagreementsOnMatchedTexts, 59);
-  assert.equal(report.agreementPercent, 65.5);
-  assert.equal(report.disagreementBySet.SET01.disagreed, 59);
+  assert.equal(report.scoreDisagreementsOnMatchedTexts, 48);
+  assert.equal(report.agreementPercent, 70);
+  assert.equal(report.disagreementBySet.SET01.disagreed, 48);
 });
 
 test("canonical repeated option text never receives conflicting internal scores", () => {
