@@ -17542,7 +17542,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Semua sensor aktif memenuhi kriteria perangkat terpantau. Sebagian alat ukur termasuk sensor aktif. Kesimpulan yang pasti adalah...",
+          "question": "Semua sensor aktif memenuhi kriteria perangkat terpantau. Sebagian alat ukur termasuk sensor aktif. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -17588,7 +17588,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Tidak ada sensor aktif yang termasuk perangkat terpantau. Semua alat ukur termasuk sensor aktif. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada sensor aktif yang termasuk perangkat terpantau. Semua alat ukur termasuk sensor aktif. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -17634,7 +17634,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Jika suatu sensor aktif telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan sensor aktif tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Jika sebuah sensor aktif telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -17658,7 +17658,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, sensor aktif belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, sensor aktif tersebut belum diperiksa, berdasarkan hubungan yang dinyatakan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -17668,7 +17668,7 @@
             "A": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
             "B": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
             "C": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
-            "D": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
+            "D": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; sensor aktif tersebut belum diperiksa.",
             "E": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan."
           }
         },
@@ -17680,7 +17680,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Sebagian sensor aktif memiliki karakteristik perangkat terpantau. Semua hal yang memiliki karakteristik perangkat terpantau juga memenuhi kriteria alat ukur. Kesimpulannya...",
+          "question": "Sebagian sensor aktif juga termasuk perangkat terpantau. Semua perangkat terpantau memenuhi kriteria alat ukur. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -17704,7 +17704,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Sebagian sensor aktif memiliki karakteristik perangkat terpantau, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian sensor aktif juga termasuk perangkat terpantau. Semua perangkat terpantau memenuhi kriteria alat ukur. Karena itu, sebagian sensor aktif memenuhi kriteria alat ukur.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -17715,7 +17715,7 @@
             "B": "Premis hanya menjamin hubungan itu pada sebagian anggota sensor aktif. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
             "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”, bukan klaim negatif pada opsi ini.",
             "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan sensor aktif dengan alat ukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh alat ukur termasuk sensor aktif. Kesimpulan yang sah adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
-            "E": "Tepat: Sebagian sensor aktif memiliki karakteristik perangkat terpantau, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C."
+            "E": "Tepat: sebagian sensor aktif termasuk perangkat terpantau, dan semua perangkat terpantau memenuhi kriteria alat ukur; jadi sebagian sensor aktif memenuhi kriteria alat ukur."
           }
         },
         {
@@ -17726,7 +17726,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Semua sensor aktif termasuk kelompok perangkat terpantau. Sebagian alat ukur tidak termasuk kelompok perangkat terpantau. Kesimpulan yang pasti adalah...",
+          "question": "Semua sensor aktif termasuk perangkat terpantau. Sebagian alat ukur tidak termasuk perangkat terpantau. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -21820,7 +21820,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 05, tentukan angka berikutnya pada deret 9, 17, 25, 33, 41, ...",
+          "question": "Tentukan suku berikutnya pada deret 9, 17, 25, 33, 41, ...",
           "options": [
             {
               "key": "A",
@@ -21866,7 +21866,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 05, tentukan angka berikutnya pada deret 3, 6, 12, 24, 48, ...",
+          "question": "Tentukan suku berikutnya pada deret 3, 6, 12, 24, 48, ...",
           "options": [
             {
               "key": "A",
@@ -21912,7 +21912,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 05, tentukan angka berikutnya pada deret 10, 14, 20, 24, 30, ...",
+          "question": "Tentukan suku berikutnya pada deret 10, 14, 20, 24, 30, ...",
           "options": [
             {
               "key": "A",
