@@ -40,3 +40,12 @@ Status: berjalan; belum merupakan persetujuan SME independen.
 - TKP-03-006 menempatkan tindakan merampas ponsel sebagai respons terburuk karena melampaui kewenangan; tindakan tepat adalah mengamankan layar, meminta penghapusan melalui cara sah, dan melaporkan insiden.
 - TKP-03-023 menekankan undangan rapat bagi seluruh warga sebagai perbaikan sistemik; undangan pribadi saja belum menjamin partisipasi setara.
 - Skor tetap unik 1–5 per item. Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TKP-05 — Set 03 item 031–045 + Set 04 item 001–015 (30/450)
+
+- Diperiksa: manajemen waktu/kelelahan, keterlambatan tugas, tanggung jawab tambahan, komunikasi kabar buruk, surel di luar jam kerja, produktivitas WFH, anti-kekerasan, integritas informasi, pelayanan, koordinasi mitra, dan konflik kepentingan.
+- Sepuluh opsi skor 4 diperjelas menjadi respons parsial yang masih bertanggung jawab pada TKP-03-031/032/033/035/037/038 serta TKP-04-010/015; pembahasan diselaraskan.
+- TKP-03-039 diubah dari ajakan ideologi alternatif yang bisa merupakan ekspresi politik damai menjadi ajakan eksplisit melakukan serangan kekerasan. TKP-03-045 juga difokuskan pada ajakan kekerasan terhadap warga dan perusakan fasilitas, bukan sekadar kritik terhadap legitimasi negara. TKP-03-043 dipindah ke topik Literasi Digital dan Integritas Informasi karena isu utamanya video manipulatif, bukan radikalisme.
+- TKP-03-044 dipindah ke Kepatuhan Hukum dan Etika serta diubah menjadi konflik atas aturan keselamatan kerja; perbedaan pandangan pribadi atau keyakinan tidak otomatis dilabeli radikalisme.
+- Skor tetap unik 1–5 per butir. Status SME tetap `perlu_tinjauan_SME`.
