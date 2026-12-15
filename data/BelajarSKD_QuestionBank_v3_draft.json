@@ -43889,7 +43889,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melayani ibu hamil lewat jalur prioritas dan menjelaskannya kepada pria itu. Skor 4: Bertanya kepada pria tersebut apakah ia bersedia didahului. Skor 3: Tetap melayani sesuai urutan kedatangan agar adil bagi semua pemohon. Skor 2: Meminta keduanya menunggu sampai atasan memutuskan siapa yang didahulukan. Skor 1: Mendahulukan pemohon yang sudah Anda kenal agar urusannya cepat selesai.",
+          "explanation": "Skor 5 (B): Memakai jalur prioritas yang memang ditetapkan kantor memenuhi kebutuhan layanan ibu hamil sekaligus memberi penjelasan kepada pemohon lain sehingga keputusan transparan dan tidak bergantung pada kedekatan pribadi. Skor 4 (C): Meminta persetujuan pemohon yang datang lebih dulu menunjukkan komunikasi dan kesediaan menghormati antrean, tetapi menjadikan hak atas layanan prioritas bergantung pada persetujuan pemohon lain, bukan pada kebijakan kantor. Skor 3 (E): Mengikuti urutan kedatangan menjaga konsistensi antrean, tetapi mengabaikan kebijakan prioritas yang secara eksplisit berlaku bagi ibu hamil. Skor 2 (D): Menunda kedua layanan untuk menunggu keputusan atasan tidak diperlukan ketika kebijakan prioritas sudah tersedia; langkah ini memperlambat layanan dan tidak memberi kepastian. Skor 1 (A): Mendahulukan kenalan merupakan favoritisme yang menyimpang dari urutan dan kebijakan prioritas serta merugikan pemohon lain.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -43935,7 +43935,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memberi status setelah verifikasi identitas dan mengenalkan cek daring. Skor 4: Memberikan informasi status berkas melalui telepon. Skor 3: Memintanya mengecek sendiri secara daring karena fasilitasnya sudah tersedia. Skor 2: Memintanya datang langsung ke kantor untuk menanyakan status berkasnya. Skor 1: Menutup telepon karena sedang sibuk melayani pemohon yang datang langsung.",
+          "explanation": "Skor 5 (E): Verifikasi identitas lebih dulu melindungi kerahasiaan data pemohon. Setelah itu petugas tetap menjawab kebutuhan saat ini dan mengenalkan kanal daring agar akses berikutnya lebih mudah. Skor 4 (C): Memberikan status melalui telepon menjawab kebutuhan pemohon, tetapi tanpa verifikasi identitas dapat membuka informasi kepada pihak yang tidak berhak. Skor 3 (D): Mengarahkannya ke layanan daring memanfaatkan kanal yang tersedia, tetapi tidak membantu pemohon memperoleh status saat ini dan mengasumsikan ia mampu mengakses kanal tersebut. Skor 2 (B): Meminta pemohon datang langsung menambah waktu dan biaya perjalanan untuk informasi yang dapat diperoleh melalui kanal jarak jauh. Skor 1 (A): Menutup telepon tanpa memberi alternatif mengabaikan kebutuhan informasi pemohon dan menghentikan komunikasi layanan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -43981,7 +43981,7 @@
             "D": 2,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Mempersilakannya ke ruang nyaman sambil memproses berkasnya. Skor 4: Mempercepat layanannya agar ia dan anaknya dapat segera pulang. Skor 3: Melayaninya sesuai urutan antrean seperti pemohon lain. Skor 2: Memintanya menenangkan anak di luar ruangan terlebih dahulu. Skor 1: Menegurnya karena tangisan anak mengganggu pemohon lain di ruang tunggu.",
+          "explanation": "Skor 5 (E): Memindahkan pemohon ke ruang yang lebih nyaman sambil tetap memproses berkas mengakomodasi kondisi anak tanpa menghentikan layanan atau mengabaikan kebutuhan pemohon. Skor 4 (C): Mempercepat proses dapat mengurangi waktu tunggu keluarga, tetapi tidak memastikan proses tetap teliti dan tidak mengatasi kenyamanan anak selama menunggu. Skor 3 (A): Mempertahankan urutan antrean konsisten dan tidak diskriminatif, tetapi tidak menawarkan penyesuaian sederhana untuk kondisi keluarga yang sedang membutuhkan ruang lebih nyaman. Skor 2 (D): Meminta pemohon keluar untuk menenangkan anak memindahkan beban kepada warga dan berpotensi membuatnya kehilangan posisi atau akses layanan. Skor 1 (B): Menegur pemohon karena anak menangis tidak menyelesaikan gangguan dan berisiko mempermalukan warga, alih-alih membantu situasi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -44027,7 +44027,7 @@
             "D": 4,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Tetap tenang, menjaga jarak, dan meminta bantuan petugas keamanan. Skor 4: Memintanya kembali ketika kondisinya sudah lebih baik. Skor 3: Melayaninya seperti biasa agar ia segera pergi dari kantor. Skor 2: Membalas teriakannya agar ia sadar sedang berada di kantor pemerintah. Skor 1: Mengusirnya dengan kasar agar tidak mengganggu warga lainnya.",
+          "explanation": "Skor 5 (B): Tetap tenang, menjaga jarak, dan meminta bantuan keamanan mengutamakan keselamatan petugas serta pengunjung tanpa memperuncing perilaku agresif. Skor 4 (D): Meminta warga kembali saat kondisinya lebih baik dapat mencegah interaksi yang tidak aman, tetapi belum mengelola risiko langsung di ruang layanan atau memastikan bantuan keamanan tersedia. Skor 3 (C): Tetap melayani seperti biasa berupaya menjaga kesinambungan layanan, tetapi mengabaikan risiko keselamatan ketika warga sedang mabuk dan berteriak. Skor 2 (A): Membalas teriakan meningkatkan eskalasi dan tidak membantu mengendalikan situasi secara profesional. Skor 1 (E): Mengusir dengan kasar berisiko memicu kekerasan dan membahayakan warga lain maupun petugas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -44073,7 +44073,7 @@
             "D": 3,
             "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melapor ke bagian sarana dan memakai kipas yang tersedia. Skor 4: Melaporkan keluhan tersebut kepada bagian sarana dan prasarana. Skor 3: Meminta warga bersabar karena layanan akan segera selesai. Skor 2: Mengatakan bahwa kondisi ruang tunggu di luar kewenangan Anda. Skor 1: Mengabaikan keluhan karena semua warga juga merasakan hal yang sama.",
+          "explanation": "Skor 5 (B): Melapor kepada pengelola sarana sekaligus memakai kipas yang tersedia menggabungkan tindak lanjut perbaikan dengan mitigasi langsung bagi warga yang sedang menunggu. Skor 4 (C): Melaporkan keluhan ke bagian sarana menempatkan masalah pada pihak yang berwenang, tetapi belum memberi solusi sementara bagi warga saat itu. Skor 3 (D): Meminta warga bersabar memberi respons verbal, tetapi tidak mengurangi panas atau meneruskan keluhan kepada pihak yang dapat memperbaikinya. Skor 2 (E): Menyatakan masalah di luar kewenangan melepaskan tanggung jawab untuk meneruskan keluhan atau mencari bantuan dari unit terkait. Skor 1 (A): Mengabaikan keluhan karena dialami semua orang menormalisasi kondisi yang mengganggu dan tidak melakukan tindakan perbaikan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -44119,7 +44119,7 @@
             "D": 4,
             "E": 5
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Melaporkan duplikasi dan memperbaikinya sesuai prosedur. Skor 4: Menghapus salah satu data tanpa membuat catatan perubahan. Skor 3: Membiarkannya sampai ditemukan dalam pemeriksaan berkala. Skor 2: Meminta warga yang bersangkutan untuk mendaftar ulang dari awal. Skor 1: Menyembunyikan kesalahan itu agar tidak memengaruhi penilaian kinerja.",
+          "explanation": "Skor 5 (E): Melaporkan duplikasi lalu memperbaikinya sesuai prosedur menjaga transparansi, akurasi data, dan jejak penanganan kesalahan. Skor 4 (D): Menghapus salah satu data dapat menghilangkan duplikasi, tetapi tanpa catatan perubahan tidak ada jejak audit untuk memastikan data mana yang dipertahankan dan mengapa. Skor 3 (B): Membiarkan sampai pemeriksaan berkala berarti tidak menyembunyikan kesalahan, tetapi menunda koreksi dan membiarkan data ganda terus berpotensi memengaruhi layanan. Skor 2 (C): Meminta warga mendaftar ulang membebankan akibat kesalahan petugas kepada warga dan berisiko menambah duplikasi baru. Skor 1 (A): Menyembunyikan kesalahan demi penilaian kinerja mengutamakan kepentingan pribadi dan menghalangi koreksi data.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -44165,7 +44165,7 @@
             "D": 5,
             "E": 2
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Membacakan isi dokumen, memastikan ia paham, lalu memandu tanda tangan. Skor 4: Membacakan pokok-pokok isi dokumen secara singkat. Skor 3: Memintanya datang kembali bersama pendamping. Skor 2: Menandatangani dokumen itu atas nama pemohon. Skor 1: Menolak memproses karena ia tidak dapat membaca dokumen.",
+          "explanation": "Skor 5 (D): Membacakan isi dokumen secara utuh, memastikan pemohon memahami, lalu memandu tanda tangan menjaga aksesibilitas sekaligus memastikan persetujuan diberikan dengan pemahaman. Skor 4 (A): Membacakan pokok-pokok isi membantu akses informasi, tetapi ringkasan dapat melewatkan ketentuan penting yang perlu dipahami sebelum dokumen ditandatangani. Skor 3 (B): Meminta pendamping dapat menjadi dukungan tambahan, tetapi mewajibkan pemohon kembali tanpa mencoba akomodasi yang tersedia menunda layanan dan mengurangi kemandirian. Skor 2 (E): Menandatangani atas nama pemohon tanpa dasar kewenangan atau persetujuan yang sah menggantikan tindakan hukum pemohon dan merusak keabsahan proses. Skor 1 (C): Menolak layanan hanya karena pemohon tunanetra merupakan perlakuan diskriminatif dan tidak berupaya menyediakan akomodasi yang layak.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -44211,7 +44211,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Menanyakan kendalanya dan menyepakati cara koordinasi. Skor 4: Mengirim notulen kepadanya setiap rapat selesai agar ia tetap mengikuti. Skor 3: Melaporkan ketidakhadirannya kepada ketua tim untuk ditindaklanjuti. Skor 2: Mengerjakan bagiannya sendiri tanpa memberi tahu agar target tercapai. Skor 1: Mengeluhkan sikapnya kepada anggota tim yang lain di luar rapat.",
+          "explanation": "Skor 5 (D): Menanyakan kendala kehadiran dan menyepakati cara koordinasi menangani penyebab masalah serta membangun komitmen kerja lintas unit. Skor 4 (E): Mengirim notulen menjaga anggota tetap memperoleh informasi, tetapi tidak menggali alasan ketidakhadiran atau memastikan kontribusi dan koordinasi dua arah. Skor 3 (B): Melaporkan ketidakhadiran kepada ketua tim menyediakan jalur eskalasi, tetapi dilakukan sebelum mencoba klarifikasi dan mencari solusi langsung. Skor 2 (A): Mengerjakan bagian rekan secara diam-diam mungkin menjaga progres sesaat, tetapi menyembunyikan masalah koordinasi dan membuat pembagian tanggung jawab tidak jelas. Skor 1 (C): Mengeluhkan rekan kepada anggota lain menyebarkan masalah tanpa penyelesaian dan dapat merusak kepercayaan tim.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -44257,7 +44257,7 @@
             "D": 3,
             "E": 1
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Memahami peran tiap anggota dan menyepakati cara kerja. Skor 4: Mengikuti seluruh arahan dari ketua kelompok kerja. Skor 3: Bekerja sesuai keahlian Anda tanpa banyak berkoordinasi dengan anggota lain. Skor 2: Menunggu diberi tugas oleh anggota yang lebih senior. Skor 1: Menolak bergabung karena tidak sesuai dengan bidang keahlian Anda.",
+          "explanation": "Skor 5 (B): Memahami kontribusi tiap profesi dan menyepakati cara kerja sejak awal membangun koordinasi, pembagian peran, serta tujuan bersama. Skor 4 (C): Mengikuti arahan ketua membantu menjaga keselarasan tim, tetapi belum menunjukkan pemahaman aktif atas peran anggota atau kesepakatan lintas profesi. Skor 3 (D): Bekerja sesuai keahlian memberi kontribusi profesional, tetapi koordinasi yang minim berisiko membuat hasil antaranggota tidak terintegrasi. Skor 2 (A): Menunggu tugas dari anggota senior bersikap pasif dan menjadikan senioritas sebagai dasar pembagian peran, bukan kebutuhan pekerjaan. Skor 1 (E): Menolak bergabung hanya karena kelompok lintas profesi berada di luar bidang sendiri menutup peluang kolaborasi dan kontribusi sesuai keahlian.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -44303,7 +44303,7 @@
             "D": 2,
             "E": 4
           },
-          "explanation": "Rubrik: tindakan yang menyelesaikan masalah sesuai aturan dan etika ASN mendapat skor tertinggi; tindakan aman tetapi kurang tuntas mendapat skor menengah; tindakan yang melanggar aturan, diskriminatif, atau merugikan pihak lain mendapat skor terendah. Skor 5: Tetap membantu dan menyampaikan harapan kerja sama dua arah. Skor 4: Tetap membantunya, tetapi hanya untuk hal yang benar-benar perlu. Skor 3: Menolak membantunya dengan alasan sedang banyak pekerjaan. Skor 2: Membalas sikapnya dengan tidak membantu saat ia membutuhkan. Skor 1: Membicarakan sikapnya yang tidak adil kepada rekan-rekan lain.",
+          "explanation": "Skor 5 (A): Tetap membantu sambil menyampaikan harapan kerja sama dua arah menjaga orientasi kolaborasi sekaligus membahas ketimpangan secara langsung dan konstruktif. Skor 4 (E): Membatasi bantuan pada hal yang benar-benar perlu masih memberi dukungan, tetapi belum mengomunikasikan masalah timbal balik atau memperbaiki pola kerja sama. Skor 3 (C): Menolak dengan alasan beban kerja dapat menjadi batas kapasitas yang sah, tetapi tanpa dialog tentang pola bantuan tidak menyelesaikan ketimpangan hubungan kerja. Skor 2 (D): Membalas dengan tidak membantu mengubah masalah menjadi tindakan saling membalas dan memperburuk kolaborasi. Skor 1 (B): Membicarakan rekan kepada orang lain memperluas konflik dan tidak memberi kesempatan untuk menyelesaikan persoalan secara langsung.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
