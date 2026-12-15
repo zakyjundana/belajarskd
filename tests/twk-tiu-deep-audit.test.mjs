@@ -171,3 +171,21 @@ test("TWK Set 05 historical and constitutional explanations are complete", () =>
   assert.match(polri.explanation, /melindungi, mengayomi, melayani masyarakat, dan menegakkan hukum/);
   assert.equal(compactGet("SKD26-SET05-TWK-025").p, escapeHtml(polri.explanation));
 });
+
+test("TWK Set 06 protects proportionality in KIK, queue fairness, and anti-violence items", () => {
+  const kik = get("SKD26-SET06-TWK-016");
+  assert.match(kik.explanation, /Kekayaan Intelektual Komunal/);
+  assert.match(kik.explanation, /tidak otomatis membuktikan pelanggaran/);
+  assert.equal(compactGet("SKD26-SET06-TWK-016").p, escapeHtml(kik.explanation));
+
+  const queue = get("SKD26-SET06-TWK-022");
+  assert.match(queue.explanation, /adil dan tidak memberi keistimewaan/);
+  assert.equal(compactGet("SKD26-SET06-TWK-022").p, escapeHtml(queue.explanation));
+
+  const armed = get("SKD26-SET06-TWK-029");
+  assert.match(armed.question, /menyerang aparat pemerintah/);
+  assert.match(armed.explanation, /bukan sekadar perbedaan keyakinan atau kritik/);
+  assert.match(armed.option_explanations.B, /kanal resmi yang aman/);
+  assert.equal(compactGet("SKD26-SET06-TWK-029").q, escapeHtml(armed.question));
+  assert.deepEqual(compactGet("SKD26-SET06-TWK-029").option_explanations, armed.option_explanations);
+});
