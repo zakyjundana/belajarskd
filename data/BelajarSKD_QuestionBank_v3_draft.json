@@ -37312,26 +37312,26 @@
             },
             {
               "key": "C",
-              "text": "Ajak dialog hormat dan rujuk persoalan khusus kepada pejabat kepegawaian."
+              "text": "Jelaskan aturan kedinasan dan tanyakan kebutuhan akomodasi melalui mekanisme resmi."
             },
             {
               "key": "D",
-              "text": "Jelaskan aturan kedinasan dan tanyakan kebutuhan akomodasi melalui mekanisme resmi."
+              "text": "Ajak dialog hormat dan rujuk persoalan khusus kepada pejabat kepegawaian."
             },
             {
               "key": "E",
               "text": "Menghormati keyakinannya dan tidak mempermalukannya, sambil menyerahkan penilaian kewajiban kepada atasan berwenang"
             }
           ],
-          "answer": "D",
+          "answer": "C",
           "scoring": {
             "A": 2,
             "B": 1,
-            "C": 4,
-            "D": 5,
+            "C": 5,
+            "D": 4,
             "E": 3
           },
-          "explanation": "Skor 5 (D): Menjelaskan ketentuan, mendengar kebutuhan akomodasi, dan memprosesnya secara resmi menjaga kewajiban tanpa merendahkan keyakinan. Skor 4 (C): Dialog hormat dan rujukan tepat, tetapi belum secara aktif menggali kebutuhan akomodasi. Skor 3 (E): Menghindari pemaksaan pribadi baik, tetapi belum membantu menyelesaikan persoalan kewajiban kedinasan. Skor 2 (A): Dukungan tanpa memeriksa aturan dapat mendorong pelanggaran kewajiban. Skor 1 (B): Ikut tidak hadir berarti mengabaikan kewajiban sendiri dan tidak menyelesaikan masalah rekan.",
+          "explanation": "Skor 5 (C): Menjelaskan ketentuan, mendengar kebutuhan akomodasi, dan memprosesnya secara resmi menjaga kewajiban tanpa merendahkan keyakinan. Skor 4 (D): Dialog hormat dan rujukan tepat, tetapi belum secara aktif menggali kebutuhan akomodasi. Skor 3 (E): Menghindari pemaksaan pribadi baik, tetapi belum membantu menyelesaikan persoalan kewajiban kedinasan. Skor 2 (A): Dukungan tanpa memeriksa aturan dapat mendorong pelanggaran kewajiban. Skor 1 (B): Ikut tidak hadir berarti mengabaikan kewajiban sendiri dan tidak menyelesaikan masalah rekan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "direvisi melalui audit substantif Set 08",
