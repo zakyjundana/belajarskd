@@ -68,3 +68,14 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Pemeriksaan khusus: kecukupan data lingkaran menghasilkan luas 154 cm² dari masing-masing pernyataan (kunci D); silogisme tiga premis relawan menghasilkan kewajiban pemeriksaan awal; penempatan enam petugas menghasilkan Q di loket 5; figural Set 05-032–035 konsisten secara tekstual.
 - Temuan variasi: Set 05 masih mengelompokkan 4 persentase, 5 rasio, 4 laju kerja, dan 5 silogisme berturut-turut dengan pola serupa. Akurasi hitungan benar, tetapi perlu redesign variasi dan distraktor agar tidak hanya mengganti angka/nama objek.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-07 — Set 06 item 001–030 (30/350)
+
+- Diperiksa: deret, persentase, rasio, laju kerja, silogisme, induksi, kecukupan data, silogisme tiga premis, dan penalaran analitis.
+- Perhitungan dan kunci diverifikasi pada seluruh 30 butir; tidak ada perubahan indeks kunci.
+- Tiga stem deret dibersihkan dari label kode registrasi. Lima stem silogisme disederhanakan dari pola "Dalam pemeriksaan logika untuk konteks..."; penjelasan modus tollens dan rantai himpunan diselaraskan.
+- Empat soal rasio SET06-TIU-010–013 semula memakai rasio setara (3:3, 4:4, 5:5, 6:6) yang semuanya hanya membagi dua total. Keempatnya didiversifikasi menjadi 2:3, 3:5, 2:5, dan 5:7; hitungan, opsi, dan alasan A–E diperbarui. Indeks kunci tetap E/B/B/D.
+- SET06-TIU-026 diperjelas bahwa tepat satu dari Kepala Bagian atau Sekretaris memimpin rapat. Tanpa batasan ini, simpulan disjungtif tidak sepenuhnya aman jika "atau" dibaca inklusif.
+- SET06-TIU-025 dihitung ulang: kedua pernyataan bersama menghasilkan umur Rina 16 tahun; masing-masing sendiri tidak cukup. SET06-TIU-027 urutan unik K-L-M-O-N; jawaban posisi ketiga M.
+- Status SME tetap `perlu_tinjauan_SME`.
