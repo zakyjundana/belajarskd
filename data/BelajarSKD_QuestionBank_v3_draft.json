@@ -26245,7 +26245,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Perlindungan budaya dilakukan melalui jalur hukum dan dokumentasi, bukan serangan atau balasan yang melanggar hukum.",
+          "explanation": "Motif batik yang diwariskan komunitas dapat didokumentasikan dan dicatat sebagai Kekayaan Intelektual Komunal (KIK) melalui instansi berwenang. Dokumentasi asal-usul, komunitas pemangku, dan bukti penggunaan membantu menilai bentuk perlindungan yang tersedia; penggunaan motif tradisional tidak otomatis membuktikan pelanggaran hak cipta atau merek. Karena itu, dukung pendataan dan konsultasi resmi, bukan tiruan balasan, boikot kebangsaan, atau persekusi daring.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -26527,7 +26527,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Perintah yang melanggar asas persamaan perlakuan tidak wajib diikuti.",
+          "explanation": "Pelayanan publik wajib dilakukan secara adil dan tidak memberi keistimewaan karena hubungan pribadi. Jelaskan standar antrean dan tetap layani sesuai urutan; bila tekanan berlanjut, dokumentasikan dan eskalasikan melalui mekanisme pengawasan. Perintah atasan tidak membenarkan perlakuan diskriminatif atau penyalahgunaan kewenangan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -26832,7 +26832,7 @@
           "number": 29,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diajak bergabung dengan kelompok yang melatih anggotanya memakai senjata untuk 'mempertahankan agama' dari pemerintah. Sikap yang tepat adalah ...",
+          "question": "Anda diajak bergabung dengan kelompok bersenjata yang mengajak anggotanya menyerang aparat pemerintah dengan alasan mempertahankan agama. Sikap yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -26856,7 +26856,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Kelompok bersenjata ilegal mengancam keamanan negara; penolakan dan pelaporan adalah langkah tepat.",
+          "explanation": "Ajakan menyerang aparat dengan senjata merupakan indikasi kekerasan konkret, bukan sekadar perbedaan keyakinan atau kritik terhadap pemerintah. Tolak keterlibatan, jangan ikut latihan atau menyebarkan propaganda, dan laporkan melalui kanal resmi yang aman agar pihak berwenang dapat menilai ancaman. Hindari konfrontasi langsung atau tindakan main hakim sendiri.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -26864,11 +26864,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: ajakan menilai bersama tanpa pelaporan formal dapat memperluas paparan dan belum memastikan informasi sampai ke pihak berwenang.",
-            "B": "Tepat: menolak ajakan dan melaporkan rencana pelatihan kekerasan bersenjata kepada aparat berwenang membantu pencegahan risiko keselamatan dan hukum.",
-            "C": "Tidak cukup: menolak bergabung penting, tetapi tanpa pelaporan ancaman konkret mungkin tidak tertangani.",
-            "D": "Tidak cukup: kekhawatiran keselamatan dapat dipahami; gunakan kanal pelaporan aman/rahasia yang tersedia, bukan membiarkan rencana kekerasan.",
-            "E": "Tidak tepat: bergabung walau tidak berlatih dapat memberi dukungan atau legitimasi kepada kelompok yang merencanakan kekerasan."
+            "A": "Mengajak teman menilai bersama tidak menghentikan perekrutan atau melaporkan ancaman; pembicaraan yang meluas juga dapat menyebarkan informasi sensitif.",
+            "B": "Tepat: menolak keterlibatan dan melapor melalui kanal resmi yang aman memungkinkan ancaman kekerasan dinilai oleh pihak berwenang tanpa konfrontasi pribadi.",
+            "C": "Menolak bergabung mencegah keterlibatan diri, tetapi tidak memberi tahu pihak yang berwenang tentang ajakan menyerang yang konkret.",
+            "D": "Kekhawatiran keselamatan dapat dipahami; gunakan kanal pelaporan resmi yang aman atau mekanisme perlindungan, bukan membiarkan ancaman tanpa informasi.",
+            "E": "Bergabung tetap memberi dukungan dan legitimasi kepada kelompok bersenjata, meskipun tidak ikut latihan."
           }
         },
         {
