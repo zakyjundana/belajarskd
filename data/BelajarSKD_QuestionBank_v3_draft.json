@@ -5531,7 +5531,7 @@
             },
             {
               "key": "D",
-              "text": "Pelayanan dimulai jam 08.00 WIB."
+              "text": "Pelayanan dimulai pukul 08.00 Wib."
             },
             {
               "key": "E",
@@ -5539,7 +5539,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Kata 'pukul' menyatakan waktu; 'jam' menyatakan jangka waktu. Jam dan menit dipisahkan dengan tanda titik.",
+          "explanation": "Penulisan waktu pada kalimat formal menggunakan kata 'pukul', angka jam dan menit dipisahkan dengan tanda titik, serta singkatan zona waktu ditulis dengan huruf kapital seluruhnya. Karena itu, bentuk 'pukul 08.00 WIB' pada opsi E paling tepat. Opsi lain menggunakan singkatan yang tidak baku dalam konteks ini, tanda titik dua, atau kapitalisasi singkatan zona waktu yang keliru.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5547,10 +5547,10 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: singkatan 'pk.' bukan bentuk penulisan waktu yang diminta pada opsi baku ini.",
-            "B": "Tidak tepat: penulisan waktu pada format yang digunakan di soal memakai tanda titik antara jam dan menit.",
+            "A": "Tidak tepat: singkatan 'pk.' bukan bentuk yang digunakan dalam penulisan formal pada soal ini.",
+            "B": "Tidak tepat: format waktu dalam kaidah ejaan bahasa Indonesia menggunakan tanda titik antara jam dan menit.",
             "C": "Tidak tepat: singkatan WIB harus ditulis dengan huruf kapital seluruhnya, bukan 'Wib'.",
-            "D": "Tidak tepat: 'jam' menyatakan jangka waktu; untuk menunjukkan waktu tertentu digunakan 'pukul'.",
+            "D": "Tidak tepat: singkatan zona waktu ditulis 'WIB' dengan huruf kapital seluruhnya.",
             "E": "Tepat: 'pukul' menyatakan waktu tertentu, angka jam-menit dipisahkan titik, dan WIB ditulis kapital."
           }
         },
@@ -5703,7 +5703,7 @@
           "number": 14,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pengakuan kedaulatan Indonesia oleh Belanda sebagai hasil Konferensi Meja Bundar terjadi pada ...",
+          "question": "Penyerahan kedaulatan oleh Belanda kepada Republik Indonesia Serikat (RIS) sebagai hasil Konferensi Meja Bundar berlangsung pada ...",
           "options": [
             {
               "key": "A",
@@ -5727,7 +5727,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "KMB di Den Haag (Agustus–November 1949) menghasilkan penyerahan kedaulatan oleh Belanda kepada Republik Indonesia Serikat pada 27 Desember 1949.",
+          "explanation": "Konferensi Meja Bundar di Den Haag berlangsung pada 1949 dan menghasilkan penyerahan kedaulatan oleh Belanda kepada Republik Indonesia Serikat (RIS) pada 27 Desember 1949. Penyebutan RIS penting agar soal tidak menyederhanakan bentuk negara yang menerima penyerahan kedaulatan pada tanggal tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5844,7 +5844,7 @@
           "number": 17,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda bertugas di daerah perbatasan. Di pasar lokal yang seluruh transaksi jual-belinya berlangsung di dalam wilayah Indonesia, sebagian warga menggunakan mata uang negara tetangga. Langkah yang paling tepat adalah ...",
+          "question": "Anda bertugas di daerah perbatasan. Di pasar lokal, warga melakukan jual-beli antarpenduduk untuk kebutuhan sehari-hari di dalam wilayah Indonesia; transaksi tersebut bukan bagian dari perdagangan internasional. Sebagian warga menggunakan mata uang negara tetangga. Langkah yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -5868,7 +5868,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "UU 7/2011 tentang Mata Uang mewajibkan penggunaan Rupiah dalam transaksi di wilayah NKRI. Pelaksanaan teritorialnya ditegaskan dalam PBI 17/3/PBI/2015: setiap pihak wajib menggunakan Rupiah untuk transaksi tunai dan nontunai di dalam negeri, dengan pengecualian yang antara lain mencakup transaksi perdagangan internasional. Karena skenario menyebut jual-beli lokal yang berlangsung sepenuhnya di wilayah Indonesia—bukan transaksi perdagangan internasional—langkah tepat ialah mendukung sosialisasi dan akses terhadap Rupiah. Larangan berdagang lintas batas, pelaporan langsung tanpa edukasi, pembiaran, atau penyitaan mata uang tidak tepat.",
+          "explanation": "UU 7/2011 Pasal 21 mewajibkan penggunaan Rupiah untuk transaksi yang mempunyai tujuan pembayaran di wilayah NKRI, dengan pengecualian yang ditentukan undang-undang. PBI 17/3/PBI/2015 Pasal 2 dan Pasal 4 menegaskan kewajiban tersebut untuk transaksi tunai maupun nontunai serta mengecualikan antara lain transaksi perdagangan internasional. Karena skenario secara tegas menyebut jual-beli domestik antarpenduduk dan bukan perdagangan internasional, langkah tepat ialah mendukung sosialisasi dan kemudahan akses Rupiah. Larangan berdagang lintas batas, pelaporan langsung tanpa edukasi, pembiaran, atau penyitaan mata uang bukan respons yang proporsional.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5876,10 +5876,10 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: larangan total berdagang dengan negara tetangga berlebihan dan tidak menyelesaikan isu penggunaan rupiah.",
+            "A": "Tidak tepat: larangan total berdagang dengan negara tetangga berlebihan dan tidak menyelesaikan isu penggunaan Rupiah pada transaksi domestik.",
             "B": "Tidak tepat: langsung melaporkan warga sebagai pelanggar tanpa edukasi mengabaikan pendekatan pembinaan yang proporsional.",
-            "C": "Tepat: untuk transaksi jual-beli lokal yang berlangsung sepenuhnya di wilayah Indonesia, kewajiban penggunaan Rupiah berlaku. Sosialisasi dan akses Rupiah membantu kepatuhan tanpa menghambat kegiatan ekonomi warga perbatasan.",
-            "D": "Tidak tepat: membiarkan kebiasaan tanpa edukasi mengabaikan ketentuan penggunaan rupiah yang berlaku.",
+            "C": "Tepat: untuk transaksi domestik yang tidak termasuk pengecualian, penggunaan Rupiah diwajibkan; sosialisasi dan akses Rupiah membantu kepatuhan tanpa menghambat kegiatan ekonomi.",
+            "D": "Tidak tepat: membiarkan kebiasaan tanpa edukasi mengabaikan ketentuan penggunaan Rupiah yang berlaku.",
             "E": "Tidak tepat: penyitaan mata uang tanpa kewenangan dan prosedur bukan respons yang patut."
           }
         },
@@ -5938,7 +5938,7 @@
           "number": 19,
           "topic": "Integritas",
           "difficulty": "Belum dikalibrasi",
-          "question": "Penerimaan gratifikasi oleh pegawai negeri wajib dilaporkan kepada KPK paling lambat ...",
+          "question": "Bagi pegawai negeri atau penyelenggara negara yang menerima gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugas, batas paling lambat untuk melaporkannya langsung kepada KPK agar ketentuan Pasal 12C UU Tipikor berlaku adalah ...",
           "options": [
             {
               "key": "A",
@@ -5962,7 +5962,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Pasal 12C ayat (2) UU 31/1999 sebagaimana diubah dengan UU 20/2001 menetapkan pelaporan gratifikasi kepada KPK paling lambat 30 hari kerja sejak tanggal penerimaan. Ketentuan teknis pelaporan telah diperbarui melalui PerKPK 1/2026 yang mengubah PerKPK 2/2019. Surat Edaran KPK 2/2026 juga menegaskan kembali batas waktu 30 hari kerja. Karena itu, jawaban yang tepat adalah 30 hari kerja sejak diterima.",
+          "explanation": "Pasal 12C ayat (2) UU 31/1999 sebagaimana diubah dengan UU 20/2001 menetapkan bahwa penerima yang melaporkan gratifikasi kepada KPK paling lambat 30 hari kerja sejak tanggal penerimaan memperoleh ketentuan pengecualian sebagaimana diatur dalam Pasal 12C. PerKPK 1/2026 mengubah mekanisme pelaporan dalam PerKPK 2/2019, termasuk kewajiban melaporkan gratifikasi dengan pengecualian tertentu; soal ini secara khusus menanyakan pelaporan langsung kepada KPK menurut tenggat dalam UU Tipikor. Pelaporan melalui UPG memiliki tenggat internal yang berbeda, sehingga jalur pelaporan perlu dibedakan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -5970,11 +5970,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tepat: Pasal 12C ayat (2) UU Tipikor menetapkan batas pelaporan gratifikasi kepada KPK paling lambat 30 hari kerja sejak diterima.",
-            "B": "Tidak tepat: satu tahun melampaui batas waktu pelaporan yang ditetapkan undang-undang.",
-            "C": "Tidak tepat: tujuh hari kerja bukan batas waktu umum yang disebut Pasal 12C ayat (2).",
-            "D": "Tidak tepat: empat belas hari kalender bukan jangka waktu yang dirumuskan Pasal 12C ayat (2).",
-            "E": "Tidak tepat: tiga bulan terlalu lama dibandingkan batas 30 hari kerja sejak penerimaan."
+            "A": "Tepat: tenggat dalam Pasal 12C ayat (2) untuk pelaporan kepada KPK adalah paling lambat 30 hari kerja sejak penerimaan.",
+            "B": "Tidak tepat: satu tahun melampaui tenggat undang-undang.",
+            "C": "Tidak tepat: tujuh hari kerja bukan tenggat umum dalam Pasal 12C ayat (2).",
+            "D": "Tidak tepat: empat belas hari kalender bukan tenggat yang dirumuskan Pasal 12C ayat (2).",
+            "E": "Tidak tepat: tiga bulan lebih lama daripada tenggat 30 hari kerja."
           }
         },
         {
@@ -6173,31 +6173,31 @@
           "number": 24,
           "topic": "Integritas",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda menemukan rekan sering mencantumkan lembur fiktif. Langkah pertama yang paling tepat adalah ...",
+          "question": "Anda menemukan indikasi bahwa rekan kerja berulang kali mengajukan klaim lembur yang tidak sesuai dengan catatan tugas. Tindakan paling tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Menegurnya secara pribadi dan melapor bila tidak berubah"
+              "text": "Memeriksa fakta melalui data yang boleh diakses dan melaporkan indikasi tersebut melalui atasan atau kanal pengawasan internal"
             },
             {
               "key": "B",
-              "text": "Langsung melaporkannya ke media agar kecurangan lembur di kantor diketahui publik"
+              "text": "Membawanya ke media agar kecurangan lembur di kantor diketahui publik"
             },
             {
               "key": "C",
-              "text": "Menyebarkan di grup kantor"
+              "text": "Menyebarkan dugaan tersebut ke grup kantor agar rekan lain ikut mengawasi"
             },
             {
               "key": "D",
-              "text": "Membiarkannya"
+              "text": "Membiarkannya karena pengawasan lembur merupakan urusan atasan"
             },
             {
               "key": "E",
-              "text": "Langsung melaporkannya ke media"
+              "text": "Mengonfrontasi rekan di depan umum dan menuntut pengakuan"
             }
           ],
           "answer": "A",
-          "explanation": "Teguran pribadi lalu eskalasi bertahap adalah langkah proporsional.",
+          "explanation": "Dugaan klaim lembur fiktif perlu ditangani berbasis fakta dan melalui mekanisme yang berwenang. Pegawai sebaiknya memeriksa informasi yang memang boleh diakses, menjaga kerahasiaan, dan menyampaikan indikasi melalui atasan atau kanal pengawasan internal. Teguran personal tidak selalu tepat sebagai langkah pertama karena dapat memicu konflik atau mengganggu pemeriksaan; menyebarkan tuduhan ke grup atau media juga berisiko melanggar privasi dan merusak proses.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -6205,11 +6205,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tepat: sebagai langkah awal yang proporsional: teguran pribadi memberi kesempatan menghentikan perilaku, dengan eskalasi bila berlanjut atau berdampak serius.",
-            "B": "Tidak tepat: membawa dugaan ke media sebelum pemeriksaan internal berisiko mempermalukan pihak dan mengganggu penanganan.",
-            "C": "Tidak tepat: menyebarkan di grup kantor memperluas tuduhan dan tidak menyelesaikan dugaan pelanggaran.",
-            "D": "Tidak tepat: membiarkan lembur fiktif merugikan integritas pencatatan dan penggunaan anggaran.",
-            "E": "Tidak tepat: langsung ke media tanpa menggunakan jalur pelaporan yang tersedia bukan langkah awal yang proporsional."
+            "A": "Tepat: pemeriksaan terbatas pada data yang sah diakses dan pelaporan melalui kanal internal menjaga akuntabilitas tanpa menyebarkan tuduhan.",
+            "B": "Tidak tepat: membawa dugaan ke media sebelum pemeriksaan resmi berisiko mengganggu penanganan dan merugikan pihak terkait.",
+            "C": "Tidak tepat: menyebarkan dugaan ke grup kantor memperluas tuduhan tanpa proses verifikasi.",
+            "D": "Tidak tepat: membiarkan indikasi yang berulang mengabaikan tanggung jawab menjaga integritas pencatatan.",
+            "E": "Tidak tepat: konfrontasi publik dapat memicu konflik dan mengganggu pemeriksaan."
           }
         },
         {
@@ -6314,31 +6314,31 @@
           "number": 27,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Informasi bencana yang belum terverifikasi tersebar di grup warga dan memicu kepanikan. Tindakan yang paling mencerminkan bela negara adalah ...",
+          "question": "Di kawasan pesisir, warga diajak mengikuti pelatihan kesiapsiagaan bencana dan memahami jalur evakuasi. Bentuk partisipasi yang paling mencerminkan bela negara nonfisik adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Keluar dari grup"
+              "text": "Menunggu bencana terjadi sebelum mencari tahu lokasi pengungsian"
             },
             {
               "key": "B",
-              "text": "Meminta admin menghapus semua informasi bencana"
+              "text": "Mengikuti pelatihan resmi, memahami jalur evakuasi, dan membantu sesuai koordinasi petugas"
             },
             {
               "key": "C",
-              "text": "Memeriksa kanal resmi lalu membagikan klarifikasi di grup"
+              "text": "Menyimpan informasi titik kumpul hanya untuk keluarga sendiri"
             },
             {
               "key": "D",
-              "text": "Mendatangi lokasi untuk memastikan sendiri"
+              "text": "Mengambil alih komando evakuasi tanpa berkoordinasi dengan petugas"
             },
             {
               "key": "E",
-              "text": "Meneruskan pesan itu dengan tambahan keterangan 'belum pasti' agar warga tetap waspada"
+              "text": "Menyebarkan perkiraan waktu bencana yang belum terverifikasi"
             }
           ],
-          "answer": "C",
-          "explanation": "Melawan hoaks dengan informasi yang benar adalah bela negara nonfisik.",
+          "answer": "B",
+          "explanation": "Bela negara nonfisik dapat diwujudkan melalui kesiapsiagaan, kepedulian terhadap keselamatan masyarakat, dan partisipasi yang bertanggung jawab. Mengikuti pelatihan resmi, memahami jalur evakuasi, serta membantu sesuai koordinasi petugas memperkuat ketahanan masyarakat. Menunggu hingga bencana terjadi, menahan informasi penting, mengambil alih komando tanpa kewenangan, atau menyebarkan perkiraan yang tidak terverifikasi justru meningkatkan risiko.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -6346,11 +6346,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak cukup: keluar dari grup tidak menghentikan penyebaran atau membantu warga mendapat informasi terverifikasi.",
-            "B": "Tidak tepat: menghapus seluruh informasi juga dapat menghilangkan peringatan dan klarifikasi resmi.",
-            "C": "Tepat: memeriksa kanal resmi lalu menyampaikan klarifikasi melawan hoaks tanpa memperluas kepanikan.",
-            "D": "Tidak tepat: mendatangi lokasi sendiri tanpa koordinasi dapat membahayakan diri dan mengganggu penanganan.",
-            "E": "Tidak tepat: meneruskan pesan dengan label belum pasti tetap menyebarkan rumor."
+            "A": "Tidak tepat: menunggu bencana terjadi membuat warga tidak siap dan dapat memperbesar risiko keselamatan.",
+            "B": "Tepat: pelatihan, pemahaman jalur evakuasi, dan bantuan yang terkoordinasi merupakan partisipasi kesiapsiagaan yang bertanggung jawab.",
+            "C": "Tidak tepat: informasi keselamatan perlu disampaikan melalui kanal yang tepat agar seluruh warga dapat bersiap.",
+            "D": "Tidak tepat: pengambilalihan komando tanpa koordinasi dapat mengganggu penanganan dan membahayakan warga.",
+            "E": "Tidak tepat: perkiraan yang belum terverifikasi dapat memicu kepanikan dan mengganggu arahan resmi."
           }
         },
         {
@@ -6408,7 +6408,7 @@
           "number": 29,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda melihat rekan kerja sering menyebarkan konten yang meremehkan simbol-simbol negara. Sikap yang tepat adalah ...",
+          "question": "Rekan kerja mengunggah ajakan untuk merusak Bendera Merah Putih saat upacara kantor. Sikap yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -6432,7 +6432,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Teguran personal adalah langkah awal yang proporsional untuk menumbuhkan kesadaran.",
+          "explanation": "Menghormati simbol negara merupakan bagian dari kesadaran kebangsaan. Ajakan konkret untuk merusak Bendera Merah Putih berbeda dari kritik damai terhadap kebijakan atau ekspresi pendapat yang sah. Respons yang tepat ialah menolak ajakan, mengingatkan secara proporsional, dan menggunakan mekanisme internal yang berwenang bila terdapat ancaman atau rencana tindakan nyata; penghinaan balasan dan penyebaran konten justru memperburuk situasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -6440,11 +6440,11 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tidak tepat: membiarkan konten merendahkan simbol negara tanpa respons tidak membangun kesadaran atau penghormatan.",
-            "B": "Tidak proporsional sebagai langkah awal: pelaporan langsung ke polisi tanpa memahami konteks dapat mengeskalasi persoalan.",
-            "C": "Tidak tepat: mengejek di depan umum mempermalukan rekan dan berpotensi menimbulkan konflik baru.",
-            "D": "Tidak tepat: ikut menyebarkan konten memperluas tindakan yang meremehkan simbol negara.",
-            "E": "Tepat: teguran pribadi yang menjelaskan makna simbol negara merupakan langkah pembinaan yang santun dan proporsional."
+            "A": "Tidak tepat: membiarkan ajakan konkret tanpa respons tidak membantu menjaga ketertiban dan penghormatan terhadap simbol negara.",
+            "B": "Tidak tepat: melaporkan ke polisi tanpa menilai konteks atau menggunakan mekanisme yang sesuai dapat menjadi eskalasi yang tidak proporsional.",
+            "C": "Tidak tepat: mengejek di depan umum mempermalukan rekan dan dapat memicu konflik baru.",
+            "D": "Tidak tepat: kebebasan berekspresi melindungi kritik damai, tetapi tidak berarti ajakan melakukan perusakan harus diabaikan.",
+            "E": "Tepat: menolak ajakan, mengingatkan secara proporsional, dan melaporkan rencana nyata melalui mekanisme yang berwenang menjaga keselamatan dan penghormatan simbol negara."
           }
         },
         {
