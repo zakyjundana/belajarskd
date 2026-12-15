@@ -1243,8 +1243,8 @@
               "text": "50"
             }
           ],
-          "answer": "E",
-          "explanation": "Selisih antarsuku bertambah tetap 2. Selisihnya berturut-turut 3, 5, 7, 9, 11. Setelah suku terakhir 37, tambahkan selisih berikutnya 13, sehingga diperoleh 50.",
+          "answer": "A",
+          "explanation": "Selisih antarsuku adalah 3, 5, 7, 9. Selisih tersebut bertambah tetap, sehingga selisih berikutnya adalah 11. Tambahkan 11 pada suku terakhir 26: 26 + 11 = 37.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -15190,8 +15190,8 @@
               "text": "72"
             }
           ],
-          "answer": "E",
-          "explanation": "Selisih antarsuku bertambah tetap 3. Selisihnya berturut-turut 4, 7, 10, 13, 16. Setelah suku terakhir 53, tambahkan selisih berikutnya 19, sehingga diperoleh 72.",
+          "answer": "A",
+          "explanation": "Selisih antarsuku adalah 4, 7, 10, 13. Selisih tersebut bertambah tetap, sehingga selisih berikutnya adalah 16. Tambahkan 16 pada suku terakhir 37: 37 + 16 = 53.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -29182,8 +29182,8 @@
               "text": "94"
             }
           ],
-          "answer": "E",
-          "explanation": "Selisih antarsuku bertambah tetap 4. Selisihnya berturut-turut 5, 9, 13, 17, 21. Setelah suku terakhir 69, tambahkan selisih berikutnya 25, sehingga diperoleh 94.",
+          "answer": "A",
+          "explanation": "Selisih antarsuku adalah 5, 9, 13, 17. Selisih tersebut bertambah tetap, sehingga selisih berikutnya adalah 21. Tambahkan 21 pada suku terakhir 48: 48 + 21 = 69.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
