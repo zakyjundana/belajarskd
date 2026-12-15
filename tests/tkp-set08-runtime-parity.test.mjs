@@ -12,7 +12,7 @@ const runtimeById = new Map(runtime.items.map((item) => [item.id, item]));
 
 function parseScoreRationales(explanation) {
   const notes = {};
-  const pattern = /Skor\\s+([1-5])\\s*\\(([A-E])\\)\\s*:\\s*([\\s\\S]*?)(?=\\s*Skor\\s+[1-5]\\s*\\([A-E]\\)\\s*:|$)/g;
+  const pattern = /Skor\s+([1-5])\s*\(([A-E])\)\s*:\s*([\s\S]*?)(?=\s*Skor\s+[1-5]\s*\([A-E]\)\s*:|$)/g;
   let match;
   while ((match = pattern.exec(explanation))) notes[match[2]] = match[3].trim();
   return notes;
@@ -41,11 +41,11 @@ test("Set 08 canonical source and browser-import bank contain the same 45 TKP it
 });
 
 test("Set 08 browser loader rejects missing or malformed explicit score maps and rationales", () => {
-  assert.match(app, /fetch\\('\/data\/bank\\.json'/);
-  assert.match(app, /x\\.id\\.startsWith\\('SKD26-SET08-TKP-'\\)/);
-  assert.match(app, /scores\\.length!==5\\|\\|scores\\.some\\(\\(score,index\\)=>score!==index\\+1\\)/);
-  assert.match(app, /!notes\\|\\|\\[\\.\\.\\.L\\]\\.some\\(letter=>typeof notes\\[letter\\]!=='string'\\|\\|!notes\\[letter\\]\\.trim\\(\\)\\)/);
-  assert.match(app, /raw\\.id\\?\\.startsWith\\('SKD26-SET08-TKP-'\\)/);
+  assert.ok(app.includes("fetch('/data/bank.json'"));
+  assert.ok(app.includes("x.id.startsWith('SKD26-SET08-TKP-')"));
+  assert.ok(app.includes("scores.length!==5||scores.some((score,index)=>score!==index+1)"));
+  assert.ok(app.includes("!notes||[...L].some(letter=>typeof notes[letter]!=='string'||!notes[letter].trim())"));
+  assert.ok(app.includes("raw.id?.startsWith('SKD26-SET08-TKP-')"));
 });
 
 test("option shuffling preserves each Set 08 option's score and rationale association", () => {
