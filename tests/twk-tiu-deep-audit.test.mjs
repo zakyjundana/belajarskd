@@ -220,3 +220,12 @@ test("TWK Set 08 explains AMDAL scope, integrity, and cross-border recruitment r
   assert.match(recruitment.explanation, /BP2MI, Disnaker/);
   assert.equal(compactGet("SKD26-SET08-TWK-027").p, escapeHtml(recruitment.explanation));
 });
+
+test("TWK Set 09 Pancasila naming explanation separates the 1945 speech from the 2016 commemoration", () => {
+  const question = get("SKD26-SET09-TWK-005");
+  assert.equal(question.answer, "C");
+  assert.match(question.explanation, /Soekarno/);
+  assert.match(question.explanation, /sidang BPUPKI pada 1 Juni 1945/);
+  assert.match(question.explanation, /Keppres Nomor 24 Tahun 2016/);
+  assert.equal(compactGet("SKD26-SET09-TWK-005").p, escapeHtml(question.explanation));
+});
