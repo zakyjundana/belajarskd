@@ -187,3 +187,12 @@
 - Tidak ditemukan kebutuhan perubahan substantif pada batch ini. Kunci 30/30 dipertahankan; tidak ada perubahan data bank.
 - Pemeriksaan regulasi mencakup Perpres 63/2019 Pasal 28–29 untuk Bahasa Indonesia dan penerjemah dalam komunikasi resmi dengan lembaga negara asing; PP 22/2021 untuk AMDAL/persetujuan lingkungan; UU 28/1999 untuk nepotisme; UU 23/2019 untuk nilai bela negara dan komponen cadangan; serta UU 34/2004 sebagaimana diubah UU 3/2025 untuk TNI.
 - Catatan: status wajib AMDAL ditentukan oleh karakteristik kegiatan, skala, dan dampak; jangan menggeneralisasi bahwa semua investasi wajib AMDAL. Status SME seluruh butir tetap `perlu_tinjauan_SME`.
+
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 09 (30/300) — 15 Desember 2026
+
+- Pemeriksaan editorial internal terhadap 30 butir Set 09 mencakup perubahan UUD, fungsi lembaga negara, bahasa, sejarah, integritas, dan bela negara.
+- Tidak ditemukan alasan substantif yang cukup untuk mengubah stem, opsi, pembahasan, atau kunci pada batch ini. Kunci 30/30 dipertahankan.
+- Rujukan yang dicek/diperhatikan: Pasal 37 UUD 1945; Pasal 20A; Pasal 18; Pasal 29; Keppres 24/2016; Deklarasi Djuanda; UU 37/2008 tentang Ombudsman; UU Tipikor Pasal 12B–12C dan PerKPK 1/2026; Keppres 28/2006 tentang Hari Bela Negara; serta ketentuan penggunaan Bahasa Indonesia pada konteks resmi.
+- Status SME tetap `perlu_tinjauan_SME`; pemeriksaan internal tidak menggantikan verifikasi ahli atas tanggal/peristiwa sejarah dan regulasi yang berlaku.
