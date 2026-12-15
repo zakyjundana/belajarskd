@@ -2431,37 +2431,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↑, ↗, →, ↘, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° searah jarum jam. Urutannya: ↘ → ↓ → ↙ → ← → ↖ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "↙"
+              "text": "↖"
             },
             {
               "key": "B",
-              "text": "→"
+              "text": "↑"
             },
             {
               "key": "C",
-              "text": "↘"
+              "text": "↗"
             },
             {
               "key": "D",
-              "text": "↔"
+              "text": "→"
             },
             {
               "key": "E",
-              "text": "↓"
+              "text": "↘"
             }
           ],
-          "answer": "E",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓.",
+          "answer": "A",
+          "explanation": "Urutan mengikuti pola 45° searah jarum jam. Setelah ←, penunjuk berada pada ↖.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -2470,37 +2470,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ●, ○○, ●●●, ○○○○, ●●●●●, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n●   |   □□□   |   ●●●●●   |   □□□□□□□   |   ●●●●●●●●●   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "○○○○○○"
+              "text": "□□□□□□□□□□□"
             },
             {
               "key": "B",
-              "text": "●●●●"
+              "text": "□□□□□□□□□□"
             },
             {
               "key": "C",
-              "text": "++++++"
+              "text": "□□□□□□□□□□□□"
             },
             {
               "key": "D",
-              "text": "●●●●●●"
+              "text": "●●●●●●●●●●●"
             },
             {
               "key": "E",
-              "text": "○○○○○"
+              "text": "●●●●●●●●●●●●"
             }
           ],
           "answer": "A",
-          "explanation": "Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○.",
+          "explanation": "Aturan jumlah: jumlah bertambah 2 setiap tahap dan bentuk berganti. Jumlah berikutnya adalah 11. Bentuk selanjutnya adalah □, sehingga kelompok yang benar berisi 11 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -2509,37 +2509,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ●○○○ → ○●○○ → ○○●○ → ○○○● → ●○○○ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A dan B maju satu posisi searah jarum jam. Urutannya:\nA · · B · · · ·  →  · A · · B · · ·  →  · · A · · B · ·  →  · · · A · · B ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "○○●○"
+              "text": "· · · · A · · B"
             },
             {
               "key": "B",
-              "text": "○○○○"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "C",
-              "text": "○○○●"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "D",
-              "text": "○●○○"
+              "text": "A · · · B · · ·"
             },
             {
               "key": "E",
-              "text": "●○○○"
+              "text": "A · · · · B · ·"
             }
           ],
-          "answer": "D",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ●○○○, posisi berikutnya ○●○○.",
+          "answer": "A",
+          "explanation": "Dari susunan terakhir, A berpindah 1 posisi dan B berpindah 1 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 5 dan B adalah 8; susunannya · · · · A · · B.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -2548,9 +2548,9 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ○  ◐\n○  ◐  ●\n◐  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ○   ▲\n○   ▲   ●\n▲   ●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
@@ -2558,27 +2558,27 @@
             },
             {
               "key": "B",
-              "text": "◐"
-            },
-            {
-              "key": "C",
               "text": "●"
             },
             {
+              "key": "C",
+              "text": "▲"
+            },
+            {
               "key": "D",
-              "text": "◑"
+              "text": "■"
             },
             {
               "key": "E",
-              "text": "◒"
+              "text": "◆"
             }
           ],
           "answer": "A",
-          "explanation": "Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○.",
+          "explanation": "Setiap baris bergeser satu posisi ke kiri secara siklik. Baris ketiga menjadi ▲, ●, ○.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -7037,37 +7037,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↗, →, ↘, ↓, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° searah jarum jam. Urutannya: ← → ↑ → → → ↓ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "↔"
+              "text": "↑"
             },
             {
               "key": "B",
-              "text": "↓"
+              "text": "←"
             },
             {
               "key": "C",
-              "text": "↙"
+              "text": "↗"
             },
             {
               "key": "D",
-              "text": "←"
+              "text": "→"
             },
             {
               "key": "E",
               "text": "↘"
             }
           ],
-          "answer": "C",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙.",
+          "answer": "B",
+          "explanation": "Urutan mengikuti pola 90° searah jarum jam. Setelah ↓, penunjuk berada pada ←.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -7076,37 +7076,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ■, □□, ■■■, □□□□, ■■■■■, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n▲   |   ◇◇   |   ▲▲▲▲   |   ◇◇◇◇◇   |   ▲▲▲▲▲▲▲   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "■■■■■■"
+              "text": "◇◇◇◇◇◇◇"
             },
             {
               "key": "B",
-              "text": "++++++"
+              "text": "◇◇◇◇◇◇◇◇"
             },
             {
               "key": "C",
-              "text": "■■■■"
+              "text": "◇◇◇◇◇◇◇◇◇"
             },
             {
               "key": "D",
-              "text": "□□□□□"
+              "text": "▲▲▲▲▲▲▲▲"
             },
             {
               "key": "E",
-              "text": "□□□□□□"
+              "text": "▲▲▲▲▲▲▲▲▲"
             }
           ],
-          "answer": "E",
-          "explanation": "Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □.",
+          "answer": "B",
+          "explanation": "Aturan jumlah: jumlah bertambah +1 dan +2 secara bergantian; bentuk juga berganti. Jumlah berikutnya adalah 8. Bentuk selanjutnya adalah ◇, sehingga kelompok yang benar berisi 8 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -7115,37 +7115,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ■□□□ → □■□□ → □□■□ → □□□■ → ■□□□ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju dua posisi, B tetap. Urutannya:\n· A · · B · · ·  →  · · · A B · · ·  →  · · · · B A · ·  →  · · · · B · · A  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "■□□□"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "B",
-              "text": "□□□□"
+              "text": "· A · · B · · ·"
             },
             {
               "key": "C",
-              "text": "□□□■"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "D",
-              "text": "□□■□"
+              "text": "A · · B · · · ·"
             },
             {
               "key": "E",
-              "text": "□■□□"
+              "text": "A · · · B · · ·"
             }
           ],
-          "answer": "E",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ■□□□, posisi berikutnya □■□□.",
+          "answer": "B",
+          "explanation": "Dari susunan terakhir, A berpindah 2 posisi dan B berpindah 0 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 2 dan B adalah 5; susunannya · A · · B · · ·.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -7154,37 +7154,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n○  ◐  ●\n◐  ●  ○\n●  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n■   ▲   ○\n▲   ○   ■\n○   ■   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◐"
+              "text": "■"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "▲"
             },
             {
               "key": "C",
-              "text": "◒"
-            },
-            {
-              "key": "D",
               "text": "○"
             },
             {
+              "key": "D",
+              "text": "□"
+            },
+            {
               "key": "E",
-              "text": "●"
+              "text": "◆"
             }
           ],
-          "answer": "A",
-          "explanation": "Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐.",
+          "answer": "B",
+          "explanation": "Setiap baris bergeser satu posisi ke kiri secara siklik. Baris ketiga menjadi ○, ■, ▲.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11688,37 +11688,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 45° berlawanan arah jarum jam. Urutannya: ↗ → ↑ → ↖ → ← → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "←"
+              "text": "↑"
             },
             {
               "key": "B",
-              "text": "↔"
+              "text": "↗"
             },
             {
               "key": "C",
-              "text": "↖"
+              "text": "↙"
             },
             {
               "key": "D",
-              "text": "↓"
+              "text": "→"
             },
             {
               "key": "E",
-              "text": "↙"
+              "text": "↘"
             }
           ],
-          "answer": "A",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←.",
+          "answer": "C",
+          "explanation": "Urutan mengikuti pola 45° berlawanan arah jarum jam. Setelah ←, penunjuk berada pada ↙.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11727,37 +11727,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ▲, △△, ▲▲▲, △△△△, ▲▲▲▲▲, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n★   |   ▷▷   |   ★★★★   |   ▷▷▷▷▷▷▷▷   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "△△△△△"
+              "text": "★★★★★★★★★★★★★★★"
             },
             {
               "key": "B",
-              "text": "++++++"
+              "text": "★★★★★★★★★★★★★★★★★"
             },
             {
               "key": "C",
-              "text": "▲▲▲▲"
+              "text": "★★★★★★★★★★★★★★★★"
             },
             {
               "key": "D",
-              "text": "△△△△△△"
+              "text": "▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷"
             },
             {
               "key": "E",
-              "text": "▲▲▲▲▲▲"
+              "text": "▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷"
             }
           ],
-          "answer": "D",
-          "explanation": "Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △.",
+          "answer": "C",
+          "explanation": "Aturan jumlah: jumlah selalu menjadi dua kali kelompok sebelumnya; bentuk berganti. Jumlah berikutnya adalah 16. Bentuk selanjutnya adalah ★, sehingga kelompok yang benar berisi 16 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11766,37 +11766,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ▲△△△ → △▲△△ → △△▲△ → △△△▲ → ▲△△△ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju satu posisi searah jarum jam dan B satu posisi berlawanan arah. Urutannya:\n· · A · · B · ·  →  · · · A B · · ·  →  · · · B A · · ·  →  · · B · · A · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "▲△△△"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "B",
-              "text": "△△△△"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "C",
-              "text": "△▲△△"
+              "text": "· B · · · · A ·"
             },
             {
               "key": "D",
-              "text": "△△▲△"
+              "text": "A · · B · · · ·"
             },
             {
               "key": "E",
-              "text": "△△△▲"
+              "text": "A · · · B · · ·"
             }
           ],
           "answer": "C",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▲△△△, posisi berikutnya △▲△△.",
+          "explanation": "Dari susunan terakhir, A berpindah 1 posisi dan B berpindah -1 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 7 dan B adalah 2; susunannya · B · · · · A ·.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11805,21 +11805,21 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n◐  ●  ○\n●  ○  ◐\n○  ◐  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n◆   ●   □\n●   □   ◆\n□   ◆   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◐"
+              "text": "◆"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "□"
             },
             {
               "key": "C",
-              "text": "◒"
+              "text": "●"
             },
             {
               "key": "D",
@@ -11827,15 +11827,15 @@
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "▲"
             }
           ],
-          "answer": "E",
-          "explanation": "Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●.",
+          "answer": "C",
+          "explanation": "Setiap baris bergeser satu posisi ke kiri secara siklik. Baris ketiga menjadi □, ◆, ●.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -16339,37 +16339,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↘, ↓, ↙, ←, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 90° berlawanan arah jarum jam. Urutannya: ↓ → → → ↑ → ← → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "↖"
-            },
-            {
-              "key": "B",
-              "text": "↔"
-            },
-            {
-              "key": "C",
-              "text": "←"
-            },
-            {
-              "key": "D",
               "text": "↑"
             },
             {
+              "key": "B",
+              "text": "↗"
+            },
+            {
+              "key": "C",
+              "text": "→"
+            },
+            {
+              "key": "D",
+              "text": "↓"
+            },
+            {
               "key": "E",
-              "text": "↙"
+              "text": "↘"
             }
           ],
-          "answer": "A",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖.",
+          "answer": "D",
+          "explanation": "Urutan mengikuti pola 90° berlawanan arah jarum jam. Setelah ←, penunjuk berada pada ↓.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -16378,37 +16378,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ◆, ◇◇, ◆◆◆, ◇◇◇◇, ◆◆◆◆◆, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n⬟⬟   |   ✧✧✧   |   ♥♥♥♥   |   ⬡⬡⬡⬡⬡⬡   |   ✚✚✚✚✚✚✚   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "++++++"
+              "text": "♥♥♥♥♥♥♥"
             },
             {
               "key": "B",
-              "text": "◆◆◆◆"
+              "text": "♥♥♥♥♥♥♥♥♥"
             },
             {
               "key": "C",
-              "text": "◆◆◆◆◆◆"
+              "text": "⬡⬡⬡⬡⬡⬡⬡⬡"
             },
             {
               "key": "D",
-              "text": "◇◇◇◇◇"
+              "text": "♥♥♥♥♥♥♥♥"
             },
             {
               "key": "E",
-              "text": "◇◇◇◇◇◇"
+              "text": "⬡⬡⬡⬡⬡⬡⬡⬡⬡"
             }
           ],
-          "answer": "E",
-          "explanation": "Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇.",
+          "answer": "D",
+          "explanation": "Aturan jumlah: jumlah bertambah +1, +1, +2 secara berulang; bentuk berulang dalam siklus tiga. Jumlah berikutnya adalah 8. Bentuk selanjutnya adalah ♥, sehingga kelompok yang benar berisi 8 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -16417,37 +16417,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ◆◇◇◇ → ◇◆◇◇ → ◇◇◆◇ → ◇◇◇◆ → ◆◇◇◇ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju tiga posisi dan B maju satu posisi searah jarum jam. Urutannya:\n· · · A · · B ·  →  · · · · · · A B  →  B A · · · · · ·  →  · B · · A · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◇◇◇◇"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "B",
-              "text": "◇◇◆◇"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "C",
-              "text": "◇◇◇◆"
+              "text": "A · · B · · · ·"
             },
             {
               "key": "D",
-              "text": "◇◆◇◇"
+              "text": "· · B · · · · A"
             },
             {
               "key": "E",
-              "text": "◆◇◇◇"
+              "text": "A · · · B · · ·"
             }
           ],
           "answer": "D",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ◆◇◇◇, posisi berikutnya ◇◆◇◇.",
+          "explanation": "Dari susunan terakhir, A berpindah 3 posisi dan B berpindah 1 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 8 dan B adalah 3; susunannya · · B · · · · A.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -16456,37 +16456,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ◐  ○\n◐  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n↑   ↗   →\n↗   →   ↘\n→   ↘   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◐"
+              "text": "←"
             },
             {
               "key": "B",
-              "text": "○"
+              "text": "↖"
             },
             {
               "key": "C",
-              "text": "◑"
+              "text": "↑"
             },
             {
               "key": "D",
-              "text": "◒"
+              "text": "↓"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "↔"
             }
           ],
-          "answer": "A",
-          "explanation": "Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐.",
+          "answer": "D",
+          "explanation": "Arah pada setiap baris berputar 45° searah jarum jam dari kiri ke kanan. Sel kosong setelah → dan ↘ adalah ↓.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -20990,13 +20990,13 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↓, ↙, ←, ↖, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° searah jarum jam. Urutannya: ↖ → → → ↙ → ↑ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "←"
+              "text": "↑"
             },
             {
               "key": "B",
@@ -21004,23 +21004,23 @@
             },
             {
               "key": "C",
-              "text": "↖"
+              "text": "→"
             },
             {
               "key": "D",
-              "text": "↔"
+              "text": "↓"
             },
             {
               "key": "E",
-              "text": "↑"
+              "text": "↘"
             }
           ],
           "answer": "E",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑.",
+          "explanation": "Urutan mengikuti pola 135° searah jarum jam. Setelah ↑, penunjuk berada pada ↘.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -21029,37 +21029,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ★, ☆☆, ★★★, ☆☆☆☆, ★★★★★, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n●   |   △△△   |   ●●●●●●   |   △△△△△△△△△△   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "★★★★"
+              "text": "●●●●●●●●●●●●●●"
             },
             {
               "key": "B",
-              "text": "☆☆☆☆☆☆"
+              "text": "●●●●●●●●●●●●●●●●"
             },
             {
               "key": "C",
-              "text": "★★★★★★"
+              "text": "△△△△△△△△△△△△△△△"
             },
             {
               "key": "D",
-              "text": "++++++"
+              "text": "△△△△△△△△△△△△△△△△"
             },
             {
               "key": "E",
-              "text": "☆☆☆☆☆"
+              "text": "●●●●●●●●●●●●●●●"
             }
           ],
-          "answer": "B",
-          "explanation": "Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆.",
+          "answer": "E",
+          "explanation": "Aturan jumlah: jumlah bertambah +2, +3, +4, lalu +5; bentuk berganti. Jumlah berikutnya adalah 15. Bentuk selanjutnya adalah ●, sehingga kelompok yang benar berisi 15 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -21068,37 +21068,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ★☆☆☆ → ☆★☆☆ → ☆☆★☆ → ☆☆☆★ → ★☆☆☆ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A bergerak satu posisi berlawanan arah dan B satu posisi searah jarum jam. Urutannya:\n· · · · A · · B  →  B · · A · · · ·  →  · B A · · · · ·  →  · A B · · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "☆☆☆★"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "B",
-              "text": "☆☆★☆"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "C",
-              "text": "★☆☆☆"
+              "text": "A · · · B · · ·"
             },
             {
               "key": "D",
-              "text": "☆☆☆☆"
+              "text": "A · · · · B · ·"
             },
             {
               "key": "E",
-              "text": "☆★☆☆"
+              "text": "A · · B · · · ·"
             }
           ],
           "answer": "E",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ★☆☆☆, posisi berikutnya ☆★☆☆.",
+          "explanation": "Dari susunan terakhir, A berpindah -1 posisi dan B berpindah 1 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 1 dan B adalah 4; susunannya A · · B · · · ·.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -21107,37 +21107,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n○  ●  ◐\n●  ◐  ○\n◐  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ○   ●\n○   ●   ○\n●   ○   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◑"
-            },
-            {
-              "key": "B",
               "text": "○"
             },
             {
+              "key": "B",
+              "text": "◐"
+            },
+            {
               "key": "C",
-              "text": "●"
+              "text": "■"
             },
             {
               "key": "D",
-              "text": "◒"
+              "text": "□"
             },
             {
               "key": "E",
-              "text": "◐"
+              "text": "●"
             }
           ],
-          "answer": "C",
-          "explanation": "Setiap baris dan setiap kolom memuat ○, ●, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ○, kolom ketiga sudah memuat ◐ dan ○, sehingga sel kosong adalah ●.",
+          "answer": "E",
+          "explanation": "Pola bergantian seperti papan catur: simbol pada sel bertetangga horizontal atau vertikal selalu berbeda. Sel kanan bawah kembali ●.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25641,17 +25641,17 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↙, ←, ↖, ↑, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola 135° berlawanan arah jarum jam. Urutannya: → → ↖ → ↓ → ↗ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "→"
+              "text": "←"
             },
             {
               "key": "B",
-              "text": "↔"
+              "text": "↑"
             },
             {
               "key": "C",
@@ -25659,19 +25659,19 @@
             },
             {
               "key": "D",
-              "text": "↑"
+              "text": "→"
             },
             {
               "key": "E",
-              "text": "↖"
+              "text": "↘"
             }
           ],
-          "answer": "C",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗.",
+          "answer": "A",
+          "explanation": "Urutan mengikuti pola 135° berlawanan arah jarum jam. Setelah ↗, penunjuk berada pada ←.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25680,37 +25680,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ⬟, ⬡⬡, ⬟⬟⬟, ⬡⬡⬡⬡, ⬟⬟⬟⬟⬟, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n■■   |   ☆☆☆☆☆   |   ■■■■■■■■   |   ☆☆☆☆☆☆☆☆☆☆☆   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "⬟⬟⬟⬟⬟⬟"
+              "text": "■■■■■■■■■■■■■■"
             },
             {
               "key": "B",
-              "text": "⬟⬟⬟⬟"
+              "text": "■■■■■■■■■■■■■"
             },
             {
               "key": "C",
-              "text": "++++++"
+              "text": "■■■■■■■■■■■■■■■"
             },
             {
               "key": "D",
-              "text": "⬡⬡⬡⬡⬡"
+              "text": "☆☆☆☆☆☆☆☆☆☆☆☆☆☆"
             },
             {
               "key": "E",
-              "text": "⬡⬡⬡⬡⬡⬡"
+              "text": "☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆"
             }
           ],
-          "answer": "E",
-          "explanation": "Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡.",
+          "answer": "A",
+          "explanation": "Aturan jumlah: jumlah bertambah 3 setiap tahap dan bentuk berganti. Jumlah berikutnya adalah 14. Bentuk selanjutnya adalah ■, sehingga kelompok yang benar berisi 14 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25719,37 +25719,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ⬟⬡⬡⬡ → ⬡⬟⬡⬡ → ⬡⬡⬟⬡ → ⬡⬡⬡⬟ → ⬟⬡⬡⬡ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju dua posisi searah dan B dua posisi berlawanan arah. Urutannya:\nB · · · · A · ·  →  · · · · · · B A  →  · A · · B · · ·  →  · · B A · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "⬡⬡⬡⬟"
+              "text": "B · · · · A · ·"
             },
             {
               "key": "B",
-              "text": "⬡⬡⬡⬡"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "C",
-              "text": "⬡⬟⬡⬡"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "D",
-              "text": "⬟⬡⬡⬡"
+              "text": "A · · B · · · ·"
             },
             {
               "key": "E",
-              "text": "⬡⬡⬟⬡"
+              "text": "A · · · B · · ·"
             }
           ],
-          "answer": "C",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ⬟⬡⬡⬡, posisi berikutnya ⬡⬟⬡⬡.",
+          "answer": "A",
+          "explanation": "Dari susunan terakhir, A berpindah 2 posisi dan B berpindah -2 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 6 dan B adalah 1; susunannya B · · · · A · ·.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25758,37 +25758,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n◐  ○  ●\n○  ●  ◐\n●  ◐  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ●●   ●●●\n●●   ●●●   ●●●●\n●●●   ●●●●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "●"
+              "text": "●●●●●"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "●●●●"
             },
             {
               "key": "C",
-              "text": "◒"
+              "text": "●●●●●●"
             },
             {
               "key": "D",
-              "text": "◐"
+              "text": "○○○○○"
             },
             {
               "key": "E",
-              "text": "○"
+              "text": "▲▲▲▲▲"
             }
           ],
-          "answer": "E",
-          "explanation": "Setiap baris dan setiap kolom memuat ◐, ○, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ◐, kolom ketiga sudah memuat ● dan ◐, sehingga sel kosong adalah ○.",
+          "answer": "A",
+          "explanation": "Jumlah titik bertambah satu saat bergerak ke kanan dan juga bertambah satu saat bergerak ke bawah. Sel kanan bawah berisi lima titik.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -30292,9 +30292,9 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ←, ↖, ↑, ↗, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 45° lalu 90° searah jarum jam. Urutannya: ↙ → ← → ↑ → ↗ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
@@ -30302,11 +30302,11 @@
             },
             {
               "key": "B",
-              "text": "↔"
+              "text": "↘"
             },
             {
               "key": "C",
-              "text": "↘"
+              "text": "↗"
             },
             {
               "key": "D",
@@ -30314,15 +30314,15 @@
             },
             {
               "key": "E",
-              "text": "↗"
+              "text": "↓"
             }
           ],
-          "answer": "D",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →.",
+          "answer": "B",
+          "explanation": "Urutan mengikuti pola bergantian 45° lalu 90° searah jarum jam. Setelah ↗, penunjuk berada pada ↘.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -30331,37 +30331,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ♥, ♡♡, ♥♥♥, ♡♡♡♡, ♥♥♥♥♥, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n◆   |   ▷▷▷▷   |   ◆◆◆◆◆◆◆◆◆   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "♥♥♥♥"
+              "text": "▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷"
             },
             {
               "key": "B",
-              "text": "♥♥♥♥♥♥"
+              "text": "▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷"
             },
             {
               "key": "C",
-              "text": "♡♡♡♡♡"
+              "text": "▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷▷"
             },
             {
               "key": "D",
-              "text": "♡♡♡♡♡♡"
+              "text": "◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆"
             },
             {
               "key": "E",
-              "text": "++++++"
+              "text": "◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆◆"
             }
           ],
-          "answer": "D",
-          "explanation": "Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡.",
+          "answer": "B",
+          "explanation": "Aturan jumlah: jumlah merupakan kuadrat 1², 2², 3², lalu 4²; bentuk berganti. Jumlah berikutnya adalah 16. Bentuk selanjutnya adalah ▷, sehingga kelompok yang benar berisi 16 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -30370,37 +30370,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ♥♡♡♡ → ♡♥♡♡ → ♡♡♥♡ → ♡♡♡♥ → ♥♡♡♡ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju tiga posisi searah dan B satu posisi berlawanan arah. Urutannya:\n· B · · · · A ·  →  B A · · · · · ·  →  · · · · A · · B  →  · · · · · · B A  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "♡♡♡♥"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "B",
-              "text": "♡♡♥♡"
+              "text": "· · A · · B · ·"
             },
             {
               "key": "C",
-              "text": "♥♡♡♡"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "D",
-              "text": "♡♡♡♡"
+              "text": "A · · B · · · ·"
             },
             {
               "key": "E",
-              "text": "♡♥♡♡"
+              "text": "A · · · B · · ·"
             }
           ],
-          "answer": "E",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ♥♡♡♡, posisi berikutnya ♡♥♡♡.",
+          "answer": "B",
+          "explanation": "Dari susunan terakhir, A berpindah 3 posisi dan B berpindah -1 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 3 dan B adalah 6; susunannya · · A · · B · ·.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -30409,37 +30409,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ○  ◐\n○  ◐  ●\n◐  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ○   ◐\n○   ◐   ●\n◐   ●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◑"
-            },
-            {
-              "key": "B",
-              "text": "◐"
-            },
-            {
-              "key": "C",
               "text": "●"
             },
             {
+              "key": "B",
+              "text": "○"
+            },
+            {
+              "key": "C",
+              "text": "◐"
+            },
+            {
               "key": "D",
-              "text": "◒"
+              "text": "◑"
             },
             {
               "key": "E",
-              "text": "○"
+              "text": "◒"
             }
           ],
-          "answer": "E",
-          "explanation": "Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○.",
+          "answer": "B",
+          "explanation": "Atribut isi berputar dalam siklus tiga simbol pada setiap baris dan kolom. Baris ketiga menjadi ◐, ●, ○.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -34943,21 +34943,21 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↖, ↑, ↗, →, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola bergantian 90° lalu 45° searah jarum jam. Urutannya: ↑ → → → ↘ → ↙ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "↓"
+              "text": "↑"
             },
             {
               "key": "B",
-              "text": "↘"
+              "text": "↗"
             },
             {
               "key": "C",
-              "text": "↔"
+              "text": "←"
             },
             {
               "key": "D",
@@ -34965,15 +34965,15 @@
             },
             {
               "key": "E",
-              "text": "↗"
+              "text": "↘"
             }
           ],
-          "answer": "B",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘.",
+          "answer": "C",
+          "explanation": "Urutan mengikuti pola bergantian 90° lalu 45° searah jarum jam. Setelah ↙, penunjuk berada pada ←.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -34982,37 +34982,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ✚, ✖✖, ✚✚✚, ✖✖✖✖, ✚✚✚✚✚, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n⬟⬟   |   ♡♡♡   |   ☀☀☀☀☀   |   ⬡⬡⬡⬡⬡⬡⬡⬡   |   ♥♥♥♥♥♥♥♥♥♥♥♥   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "++++++"
+              "text": "☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀"
             },
             {
               "key": "B",
-              "text": "✚✚✚✚"
+              "text": "☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀"
             },
             {
               "key": "C",
-              "text": "✖✖✖✖✖"
+              "text": "☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀☀"
             },
             {
               "key": "D",
-              "text": "✚✚✚✚✚✚"
+              "text": "⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡"
             },
             {
               "key": "E",
-              "text": "✖✖✖✖✖✖"
+              "text": "⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡⬡"
             }
           ],
-          "answer": "E",
-          "explanation": "Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖.",
+          "answer": "C",
+          "explanation": "Aturan jumlah: jumlah bertambah +1, +2, +3, +4, lalu +5; bentuk berulang dalam siklus tiga. Jumlah berikutnya adalah 17. Bentuk selanjutnya adalah ☀, sehingga kelompok yang benar berisi 17 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -35021,37 +35021,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ✚✖✖✖ → ✖✚✖✖ → ✖✖✚✖ → ✖✖✖✚ → ✚✖✖✖ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A bergerak setengah putaran dan B tetap. Urutannya:\n· · B · · · · A  →  · · B A · · · ·  →  · · B · · · · A  →  · · B A · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "✖✖✖✚"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "B",
-              "text": "✖✖✖✖"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "C",
-              "text": "✚✖✖✖"
+              "text": "· · B · · · · A"
             },
             {
               "key": "D",
-              "text": "✖✚✖✖"
+              "text": "A · · B · · · ·"
             },
             {
               "key": "E",
-              "text": "✖✖✚✖"
+              "text": "A · · · B · · ·"
             }
           ],
-          "answer": "D",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ✚✖✖✖, posisi berikutnya ✖✚✖✖.",
+          "answer": "C",
+          "explanation": "Dari susunan terakhir, A berpindah 4 posisi dan B berpindah 0 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 8 dan B adalah 3; susunannya · · B · · · · A.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -35060,37 +35060,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n○  ◐  ●\n◐  ●  ○\n●  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n●   ●●   ●●●\n○   ○○   ○○○\n▲   ▲▲   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◑"
+              "text": "▲▲"
             },
             {
               "key": "B",
-              "text": "●"
+              "text": "▲▲▲▲"
             },
             {
               "key": "C",
-              "text": "◐"
+              "text": "▲▲▲"
             },
             {
               "key": "D",
-              "text": "◒"
+              "text": "●●●"
             },
             {
               "key": "E",
-              "text": "○"
+              "text": "○○○"
             }
           ],
           "answer": "C",
-          "explanation": "Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐.",
+          "explanation": "Bentuk tetap pada setiap baris (●, ○, lalu ▲), sedangkan jumlah bertambah satu dari kiri ke kanan. Sel terakhir berisi tiga segitiga.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39594,21 +39594,21 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada panel navigasi alternatif, urutannya ↖, ←, ↙, ↓, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola berputar 180° setiap tahap. Urutannya: ↘ → ↖ → ↘ → ↖ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "→"
+              "text": "↑"
             },
             {
               "key": "B",
-              "text": "↓"
+              "text": "↗"
             },
             {
               "key": "C",
-              "text": "↔"
+              "text": "→"
             },
             {
               "key": "D",
@@ -39616,15 +39616,15 @@
             },
             {
               "key": "E",
-              "text": "↙"
+              "text": "↓"
             }
           ],
           "answer": "D",
-          "explanation": "Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘.",
+          "explanation": "Urutan mengikuti pola berputar 180° setiap tahap. Setelah ↖, penunjuk berada pada ↘.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39633,37 +39633,37 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ▶, ▷▷, ▶▶▶, ▷▷▷▷, ▶▶▶▶▶, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n▲   |   ☆☆   |   ▲▲▲   |   ☆☆☆☆☆   |   ▲▲▲▲▲▲▲▲   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "▷▷▷▷▷▷"
+              "text": "☆☆☆☆☆☆☆☆☆☆☆☆"
             },
             {
               "key": "B",
-              "text": "▷▷▷▷▷"
+              "text": "☆☆☆☆☆☆☆☆☆☆☆☆☆☆"
             },
             {
               "key": "C",
-              "text": "▶▶▶▶▶▶"
+              "text": "▲▲▲▲▲▲▲▲▲▲▲▲▲"
             },
             {
               "key": "D",
-              "text": "++++++"
+              "text": "☆☆☆☆☆☆☆☆☆☆☆☆☆"
             },
             {
               "key": "E",
-              "text": "▶▶▶▶"
+              "text": "▲▲▲▲▲▲▲▲▲▲▲▲▲▲"
             }
           ],
-          "answer": "A",
-          "explanation": "Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷.",
+          "answer": "D",
+          "explanation": "Aturan jumlah: jumlah mengikuti Fibonacci: setiap jumlah merupakan penjumlahan dua jumlah sebelumnya; bentuk berganti. Jumlah berikutnya adalah 13. Bentuk selanjutnya adalah ☆, sehingga kelompok yang benar berisi 13 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39672,37 +39672,37 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ▶▷▷▷ → ▷▶▷▷ → ▷▷▶▷ → ▷▷▷▶ → ▶▷▷▷ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A maju satu posisi dan B maju tiga posisi searah jarum jam. Urutannya:\nA · · B · · · ·  →  · A · · · · B ·  →  · B A · · · · ·  →  · · · A B · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "▷▷▷▶"
+              "text": "A B · · · · · ·"
             },
             {
               "key": "B",
-              "text": "▷▶▷▷"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "C",
-              "text": "▷▷▶▷"
+              "text": "A · · · B · · ·"
             },
             {
               "key": "D",
-              "text": "▶▷▷▷"
+              "text": "· · · · A · · B"
             },
             {
               "key": "E",
-              "text": "▷▷▷▷"
+              "text": "A · · · · B · ·"
             }
           ],
-          "answer": "B",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ▶▷▷▷, posisi berikutnya ▷▶▷▷.",
+          "answer": "D",
+          "explanation": "Dari susunan terakhir, A berpindah 1 posisi dan B berpindah 3 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 5 dan B adalah 8; susunannya · · · · A · · B.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39711,17 +39711,17 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n◐  ●  ○\n●  ○  ◐\n○  ◐  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n◆   ●   ▲\n●   ▲   ◆\n▲   ◆   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "◒"
+              "text": "◆"
             },
             {
               "key": "B",
-              "text": "◑"
+              "text": "▲"
             },
             {
               "key": "C",
@@ -39729,19 +39729,19 @@
             },
             {
               "key": "D",
-              "text": "◐"
+              "text": "●"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "■"
             }
           ],
-          "answer": "E",
-          "explanation": "Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●.",
+          "answer": "D",
+          "explanation": "Setiap baris bergeser satu posisi ke kiri secara siklik. Baris ketiga menjadi ▲, ◆, ●.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -44245,21 +44245,21 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
-          "difficulty": "Sedang",
-          "question": "Pada indikator arah pada panel navigasi alternatif, urutannya ←, ↙, ↓, ↘, ... Arah berikutnya adalah...",
+          "topic": "Figural – Rotasi dan transformasi arah",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Pada kompas delapan arah, penunjuk bergerak dengan pola putaran bertambah 45° setiap tahap: 45°, 90°, 135°, lalu 180°. Urutannya: ← → ↖ → ↗ → ↓ → ... Arah berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "→"
-            },
-            {
-              "key": "B",
               "text": "↗"
             },
             {
+              "key": "B",
+              "text": "→"
+            },
+            {
               "key": "C",
-              "text": "↔"
+              "text": "↘"
             },
             {
               "key": "D",
@@ -44267,15 +44267,15 @@
             },
             {
               "key": "E",
-              "text": "↘"
+              "text": "↑"
             }
           ],
-          "answer": "A",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →.",
+          "answer": "E",
+          "explanation": "Urutan mengikuti pola putaran bertambah 45° setiap tahap: 45°, 90°, 135°, lalu 180°. Setelah ↓, penunjuk berada pada ↑.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -44284,37 +44284,37 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 33,
-          "topic": "Figural – Pertambahan jumlah",
-          "difficulty": "Sedang",
-          "question": "Perhatikan pola kelompok simbol: ☀, ☼☼, ☀☀☀, ☼☼☼☼, ☀☀☀☀☀, ... Kelompok berikutnya adalah...",
+          "topic": "Figural – Kuantitas dan atribut berulang",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Perhatikan kelompok simbol berikut:\n●●●●●●●●   |   □□□□□□□   |   ●●●●●   |   □□□□   |   ●●   |   ...\nKelompok selanjutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "++++++"
+              "text": "□□"
             },
             {
               "key": "B",
-              "text": "☀☀☀☀"
+              "text": "●"
             },
             {
               "key": "C",
-              "text": "☀☀☀☀☀☀"
+              "text": "●●"
             },
             {
               "key": "D",
-              "text": "☼☼☼☼☼☼"
+              "text": "⬟"
             },
             {
               "key": "E",
-              "text": "☼☼☼☼☼"
+              "text": "□"
             }
           ],
-          "answer": "D",
-          "explanation": "Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼.",
+          "answer": "E",
+          "explanation": "Aturan jumlah: jumlah berkurang 1 lalu 2 secara bergantian; bentuk berganti. Jumlah berikutnya adalah 1. Bentuk selanjutnya adalah □, sehingga kelompok yang benar berisi 1 simbol tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -44323,37 +44323,37 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 34,
-          "topic": "Figural – Pola posisi",
-          "difficulty": "Sedang",
-          "question": "Empat posisi ditampilkan dari kiri ke kanan. Urutannya: ☀☼☼☼ → ☼☀☼☼ → ☼☼☀☼ → ☼☼☼☀ → ☀☼☼☼ → ... Posisi berikutnya adalah...",
+          "topic": "Figural – Perpindahan dua penanda pada lintasan",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lintasan terdiri atas delapan posisi melingkar. Aturan gerak: A mundur tiga posisi dan B mundur satu posisi. Urutannya:\n· A · · B · · ·  →  · · · B · · A ·  →  · · B A · · · ·  →  A B · · · · · ·  →  ...\nSusunan berikutnya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "☼☼☀☼"
+              "text": "A · B · · · · ·"
             },
             {
               "key": "B",
-              "text": "☼☼☼☀"
+              "text": "A · · B · · · ·"
             },
             {
               "key": "C",
-              "text": "☼☀☼☼"
+              "text": "A · · · B · · ·"
             },
             {
               "key": "D",
-              "text": "☼☼☼☼"
+              "text": "A · · · · B · ·"
             },
             {
               "key": "E",
-              "text": "☀☼☼☼"
+              "text": "B · · · · A · ·"
             }
           ],
-          "answer": "C",
-          "explanation": "Simbol isi bergeser satu posisi ke kanan dan kembali ke posisi paling kiri setelah ujung kanan (siklus 4). Setelah ☀☼☼☼, posisi berikutnya ☼☀☼☼.",
+          "answer": "E",
+          "explanation": "Dari susunan terakhir, A berpindah -3 posisi dan B berpindah -1 posisi pada lintasan delapan posisi. Posisi berikutnya A adalah 6 dan B adalah 1; susunannya B · · · · A · ·.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -44362,9 +44362,9 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 35,
-          "topic": "Figural – Matriks simbol",
-          "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n●  ◐  ○\n◐  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "topic": "Figural – Matriks transformasi dan relasi",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Lengkapi matriks berikut. Setiap baris dibaca dari kiri ke kanan:\n▲   ●   ▲\n●   ○   ●\n▲   ●   ?\nSimbol yang tepat untuk tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
@@ -44376,23 +44376,23 @@
             },
             {
               "key": "C",
-              "text": "◑"
+              "text": "△"
             },
             {
               "key": "D",
-              "text": "◒"
+              "text": "◆"
             },
             {
               "key": "E",
-              "text": "◐"
+              "text": "▲"
             }
           ],
           "answer": "E",
-          "explanation": "Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐.",
+          "explanation": "Matriks simetris terhadap sumbu vertikal: sel kiri dan kanan pada setiap baris sama. Baris ketiga dimulai dan berakhir dengan ▲.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 12",
           "review_status": "perlu_tinjauan_SME"
         },
         {
