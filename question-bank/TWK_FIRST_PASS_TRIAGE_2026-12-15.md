@@ -196,3 +196,10 @@
 - Tidak ditemukan alasan substantif yang cukup untuk mengubah stem, opsi, pembahasan, atau kunci pada batch ini. Kunci 30/30 dipertahankan.
 - Rujukan yang dicek/diperhatikan: Pasal 37 UUD 1945; Pasal 20A; Pasal 18; Pasal 29; Keppres 24/2016; Deklarasi Djuanda; UU 37/2008 tentang Ombudsman; UU Tipikor Pasal 12B–12C dan PerKPK 1/2026; Keppres 28/2006 tentang Hari Bela Negara; serta ketentuan penggunaan Bahasa Indonesia pada konteks resmi.
 - Status SME tetap `perlu_tinjauan_SME`; pemeriksaan internal tidak menggantikan verifikasi ahli atas tanggal/peristiwa sejarah dan regulasi yang berlaku.
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 07 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 07 diperiksa pada level stem, kunci, distraktor, pembahasan utama, dan alasan A–E.
+- Dua klarifikasi dilakukan: `SKD26-SET07-TWK-015` diperbaiki agar kosmopolitanisme tidak didefinisikan secara terlalu sederhana sebagai penghapusan ikatan kebangsaan; `...-024` diperjelas bahwa diskon merupakan penawaran khusus kepada petugas, bukan diskon umum yang dapat termasuk pengecualian tertentu dalam aturan gratifikasi.
+- Pemeriksaan substantif Set 07: 30/30. Revisi: 2 butir. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
