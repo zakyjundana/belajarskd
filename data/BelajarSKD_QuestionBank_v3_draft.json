@@ -43072,7 +43072,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Semua program prioritas memenuhi kriteria kegiatan terukur. Sebagian rencana kerja termasuk program prioritas. Kesimpulan yang pasti adalah...",
+          "question": "Semua program prioritas memenuhi kriteria kegiatan terukur. Sebagian rencana kerja termasuk program prioritas. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -43118,7 +43118,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Tidak ada program prioritas yang termasuk kegiatan terukur. Semua rencana kerja termasuk program prioritas. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada program prioritas yang termasuk kegiatan terukur. Semua rencana kerja termasuk program prioritas. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -43164,7 +43164,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Jika suatu program prioritas telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan program prioritas tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Jika sebuah program prioritas telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -43188,7 +43188,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, program prioritas belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, program prioritas tersebut belum diperiksa, berdasarkan hubungan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -43199,7 +43199,7 @@
             "B": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
             "C": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
             "D": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
-            "E": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa."
+            "E": "Tepat: jika pemeriksaan diikuti penerbitan laporan, tetapi laporan tidak diterbitkan, maka berdasarkan modus tollens program prioritas tersebut belum diperiksa."
           }
         },
         {
@@ -43210,7 +43210,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Sebagian program prioritas memiliki karakteristik kegiatan terukur. Semua hal yang memiliki karakteristik kegiatan terukur juga memenuhi kriteria rencana kerja. Kesimpulannya...",
+          "question": "Sebagian program prioritas merupakan kegiatan terukur. Semua kegiatan terukur memenuhi kriteria rencana kerja. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -43234,7 +43234,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "Sebagian program prioritas memiliki karakteristik kegiatan terukur, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian program prioritas merupakan kegiatan terukur. Semua kegiatan terukur memenuhi kriteria rencana kerja. Karena itu, sebagian program prioritas memenuhi kriteria rencana kerja.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -43242,7 +43242,7 @@
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”, bukan klaim negatif pada opsi ini.",
-            "B": "Tepat: Sebagian program prioritas memiliki karakteristik kegiatan terukur, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "B": "Tepat: sebagian program prioritas merupakan kegiatan terukur, dan semua kegiatan terukur memenuhi kriteria rencana kerja; jadi sebagian program prioritas memenuhi kriteria rencana kerja.",
             "C": "Premis hanya menjamin hubungan itu pada sebagian anggota program prioritas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
             "D": "Premis sudah menjamin keberadaan sebagian anggota program prioritas yang rencana kerja. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
             "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan program prioritas dengan rencana kerja tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh rencana kerja termasuk program prioritas. Kesimpulan yang sah adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”."
@@ -43256,7 +43256,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Semua program prioritas termasuk kelompok kegiatan terukur. Sebagian rencana kerja tidak termasuk kelompok kegiatan terukur. Kesimpulan yang pasti adalah...",
+          "question": "Semua program prioritas termasuk kelompok kegiatan terukur. Sebagian rencana kerja tidak termasuk kelompok kegiatan terukur. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -47350,7 +47350,7 @@
           "number": 1,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 10, tentukan angka berikutnya pada deret 14, 21, 28, 35, 42, ...",
+          "question": "Tentukan suku berikutnya pada deret 14, 21, 28, 35, 42, ...",
           "options": [
             {
               "key": "A",
@@ -47396,7 +47396,7 @@
           "number": 2,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 10, tentukan angka berikutnya pada deret 3, 9, 27, 81, 243, ...",
+          "question": "Tentukan suku berikutnya pada deret 3, 9, 27, 81, 243, ...",
           "options": [
             {
               "key": "A",
@@ -47442,7 +47442,7 @@
           "number": 3,
           "topic": "Numerik – Deret angka",
           "difficulty": "Sedang",
-          "question": "Pada urutan kode registrasi batch 10, tentukan angka berikutnya pada deret 15, 18, 24, 27, 33, ...",
+          "question": "Tentukan suku berikutnya pada deret 15, 18, 24, 27, 33, ...",
           "options": [
             {
               "key": "A",
