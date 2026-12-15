@@ -1,58 +1,45 @@
-# TKP Set 02 — Audit Substantif dan Revisi Terarah
+# TKP Set 02 — Audit Substantif, Redesign, dan Reinspection
 Tanggal: 15 Desember 2026
-Cakupan: SKD26-SET02-TKP-001 s.d. 045 (45 butir)
-Branch kerja: qa/tkp-deep-editorial-sets01-02-20261215
+Branch: `qa/tkp-deep-editorial-sets01-02-20261215`
+Cakupan: `SKD26-SET02-TKP-001`–`SKD26-SET02-TKP-045`
 
-## Status eksekusi
-**Audit baseline 45/45: selesai. Implementasi redesign bank soal: belum selesai.**
-Dokumen ini mencatat hasil pemeriksaan dan spesifikasi revisi. Jangan menafsirkan audit ini sebagai persetujuan SME atau bukti bahwa teks bank soal sudah diperbarui.
+## Status
+**PASS — pemeriksaan editorial internal 45/45 selesai.**
+Bank soal yang direvisi berada di `data/BelajarSKD_QuestionBank_v3_draft.json`.
 
-## Reinspection struktural baseline
+## Pekerjaan yang diselesaikan
+1. **19 soal prioritas didesain ulang:** 001, 004, 005, 008, 019, 021, 023, 026, 028, 030, 031, 037, dan 039–045. Revisi memperjelas konteks, mengurangi ambiguitas, memperkuat perlindungan data/aksesibilitas, dan membatasi butir anti-radikalisme pada perilaku konkret seperti ancaman kekerasan atau diskriminasi—bukan perbedaan keyakinan, kritik, atau simbol semata.
+2. **26 soal lain diperiksa ulang:** ketepatan konteks, relevansi opsi, urutan kualitas respons, dan konsistensi scoring diperiksa. Tidak ada perubahan skor numerik otomatis hanya demi meratakan distribusi.
+3. **Pembahasan 45/45 diperbarui:** masing-masing opsi memiliki alasan eksplisit sesuai skor 1–5; tidak ada lagi pembahasan rubrik generik.
+4. **Sinkronisasi opsi dan scoring:** kunci A–E cocok dengan teks opsi, setiap butir memiliki tepat satu skor 1, 2, 3, 4, dan 5.
+5. **Petunjuk panjang opsi:** opsi skor 5 dipadatkan agar tidak menjadi opsi terpanjang pada semua 45 butir.
+
+## Hasil pemeriksaan ulang otomatis
 | Pemeriksaan | Hasil |
 |---|---:|
-| Jumlah butir TKP | 45/45 |
-| Lima opsi A–E per butir | 45/45 |
-| Kunci scoring berisi A–E dan skor 1–5 masing-masing sekali | 45/45 |
-| Pembahasan tersedia | 45/45 |
-| Pembahasan generik yang belum menguraikan alasan tiap opsi | 45/45 |
-| Opsi skor 5 merupakan opsi terpanjang | 12/45 |
-| Distribusi opsi skor 5 | A: 9, B: 6, C: 9, D: 9, E: 12 |
+| Butir TKP | 45/45 |
+| Opsi | 225/225 |
+| Set opsi A–E valid | 45/45 |
+| Scoring A–E valid dan nilai 1–5 muncul tepat sekali | 45/45 |
+| Pembahasan mencakup kelima skor | 45/45 |
+| Label, teks opsi, dan skor pada pembahasan sinkron | 225/225 |
+| Opsi skor 5 menjadi opsi terpanjang/seri terpanjang | 0/45 |
+| ID duplikat | 0 |
+| Pembahasan generik lama | 0 |
 
-Validasi di atas bersifat struktural. Skor 1–5 yang valid secara format tidak membuktikan urutan kualitas respons sudah tepat secara substantif.
+## Distribusi posisi skor tertinggi
+A: 9 · B: 6 · C: 9 · D: 9 · E: 12.
 
-## Temuan dan prioritas revisi
+Distribusi ini tidak dipaksa menjadi rata, karena validitas substansi lebih penting daripada pola huruf jawaban yang artifisial. Sebaiknya posisi opsi tetap diacak/ditinjau pada tahap final editorial jika ada alasan kualitas, bukan sekadar kuota.
 
-### P1 — Revisi wajib
-- **001 — Pelayanan Publik:** frasa “bila prosedur membolehkan” membuat skor tertinggi bergantung pada SOP yang tidak dijelaskan. Nyatakan eksplisit bahwa SOP mengizinkan pemindaian KTP asli sebagai pengganti fotokopi; opsi skor 5 harus mencakup verifikasi identitas dan pengembalian dokumen asli.
-- **005 — Pelayanan Publik:** opsi A dan D hampir sama. Bedakan skor 5 sebagai akomodasi segera di lokasi aman plus pelaporan hambatan akses; skor 4 sebagai pelayanan segera tanpa tindak lanjut perbaikan akses. Jangan menyarankan pengguna kursi roda menaiki tangga atau dipindahkan ke area tidak aman.
-- **039–045 — Anti Radikalisme:** ubah fokus dari keyakinan, kritik, simbol, atau perubahan sikap ke perilaku konkret: ancaman kekerasan, ajakan melakukan kekerasan, intimidasi, atau diskriminasi. Bedakan kritik damai dan perbedaan tafsir dari ancaman. Pelaporan harus faktual, proporsional, melalui kanal resmi, dan menjaga kerahasiaan.
-  - 039: jadikan ancaman kekerasan terhadap rekan sebagai fakta skenario; respons tertinggi melindungi pihak terancam dan melapor rahasia.
-  - 040: sebut ajakan eksplisit melakukan kekerasan; minta pengelola menelaah koleksi melalui prosedur, bukan melarang buku sepihak.
-  - 041: simbol/grafiti saja tidak cukup. Tambahkan ancaman tertulis yang kredibel; jangan menyebarkan foto atau menghilangkan bukti.
-  - 042: pertegas ancaman pengusiran/penghalangan layanan berdasarkan suku; respons tertinggi menjaga akses setara dan menindaklanjuti ancaman.
-  - 043: jangan menguji perbedaan tafsir agama. Ubah menjadi larangan diskriminatif terhadap siswa dari agama tertentu untuk mengikuti kegiatan kebangsaan.
-  - 044: pertahankan penolakan diskriminasi, tetapi opsi terbaik juga mengusulkan kriteria peserta yang netral dan relevan.
-  - 045: pertahankan prinsip merit; nyatakan bahwa pengelompokan didasarkan pada suku/agama dan tidak terkait kompetensi atau kinerja.
+## Catatan batasan
+- PASS ini adalah **reinspection editorial dan struktural internal berbantuan AI**, bukan persetujuan SME independen.
+- Kualitas gradasi skor telah diperiksa secara editorial, tetapi tetap memerlukan penilaian ahli materi/pengalaman layanan publik untuk mengonfirmasi semua urutan respons.
+- Belum ada kalibrasi psikometrik berbasis data respons peserta.
+- Status `review_status: perlu_tinjauan_SME` dan `difficulty: Belum dikalibrasi` harus tetap dipertahankan sampai ada review/pilot yang sah.
+- Tidak mengklaim browser/UI QA atau deployment production dari perubahan ini.
 
-### P2 — Revisi terarah
-- **004:** tambahkan bahwa tidak ada pengecualian antrean yang sah. Skor 5 perlu menyatakan keberatan secara profesional, menolak keistimewaan, dan menjaga urutan layanan; skor 4 cukup menunggu giliran tanpa menanggapi tekanan atasan.
-- **008:** skor 5 perlu mencakup penolakan pungutan, penjelasan dasar layanan gratis, dan pelaporan melalui kanal yang berlaku. Skor 4 hanya tidak memungut biaya.
-- **019:** jelaskan bahwa waktu ibadah sudah dijadwalkan dan beban layanan memungkinkan pengaturan giliran. Nilai kemampuan melakukan penggantian dan serah terima, bukan sikap terhadap ibadah.
-- **021:** tegaskan bahwa persetujuan tetua adat tidak menggantikan izin formal yang diwajibkan. Skor tertinggi harus memenuhi keduanya dan menyepakati jadwal.
-- **023:** penerima sudah menyatakan tidak nyaman difoto. Hormati penolakan; sediakan bukti alternatif nonidentifikasi. Jangan meminta izin berulang atau mengambil foto diam-diam.
-- **026:** respons insiden harus mencakup laporan segera, pencabutan sesi/akses, penguncian perangkat, dan penghapusan jarak jauh bila tersedia.
-- **028:** cantumkan metadata, tanggal pembaruan, lisensi/ketentuan penggunaan, sumber, dan tanggal akses.
-- **030:** surat permohonan saja bukan dasar membuka data. Pastikan kewenangan, tujuan, minimisasi data, otorisasi, dan anonimisasi/agregasi sebelum berbagi.
-- **031:** serah terima akses harus melalui akun individual dan prosedur resmi; jangan berbagi daftar kata sandi. Cabut akses pejabat lama sesuai jadwal.
-- **037:** penilaian harus seimbang, berbasis bukti, periode, dan kriteria yang sama, serta menjaga kerahasiaan evaluasi.
-
-## Gate redesign dan pemeriksaan ulang
-1. Terapkan revisi stem/opsi untuk 19 butir di atas tanpa mengubah nilai skor secara otomatis.
-2. Lakukan blind review atas ketunggalan respons terbaik dan urutan kualitas skor 1–5.
-3. Tulis ulang pembahasan setiap butir dengan alasan spesifik untuk masing-masing skor 1–5; hindari template rubrik generik.
-4. Jalankan validator: 45 butir, 5 opsi, scoring permutation 1–5, label opsi dan pembahasan sinkron, ID unik.
-5. Periksa petunjuk jawaban berbasis panjang opsi dan sebaran posisi skor 5. Jangan memaksa distribusi seimbang dengan mengorbankan substansi.
-6. Pertahankan `review_status: perlu_tinjauan_SME` dan `difficulty: Belum dikalibrasi` sampai ada bukti review/pilot yang sah.
-
-## Batasan
-Ini merupakan audit editorial berbantuan AI. Bukan sign-off SME independen, bukan validasi hukum, dan bukan kalibrasi psikometrik berbasis respons peserta. Status 45 butir tetap memerlukan tinjauan SME.
+## Gate
+**Internal editorial reinspection: PASS 45/45.**
+**Independent SME review: PENDING.**
+**Psychometric calibration: PENDING.**
