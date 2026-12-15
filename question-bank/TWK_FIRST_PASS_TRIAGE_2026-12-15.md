@@ -238,3 +238,17 @@
 - Ditemukan satu kesalahan penjelasan kaidah pada `SKD26-SET09-TWK-009`: naskah menyebut bilangan yang memiliki tiga digit atau lebih, padahal kaidah yang relevan adalah bilangan yang jika dieja terdiri atas lebih dari dua kata. Kunci D tetap benar; pembahasan dan alasan opsi diperbaiki.
 - Rujukan yang dicocokkan pada set ini mencakup UUD 1945 Pasal 18, 20A, 29, dan 30; UU 37/2008 tentang Ombudsman; UU 28/1999; UU 24/2009; UU 23/2019; serta Keppres 28/2006 untuk Hari Bela Negara.
 - Pemeriksaan substantif Set 09: 30/30. Revisi pembahasan: 1 butir. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 10 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 10 diperiksa pada level ketepatan konstitusi, sejarah, konsep integritas, bela negara, stem, kunci, distraktor, pembahasan utama, dan alasan A–E.
+- Tidak ditemukan kesalahan kunci atau ketidakakuratan substansial yang memerlukan perubahan pada pass ini. Butir Hari Ibu membedakan tanggal pembukaan Kongres Perempuan Indonesia I (22 Desember 1928) dari penetapan tanggal Hari Ibu (Kongres III 1938 dan Keppres 316/1959); butir kebebasan berpendapat membedakan aspirasi politik damai dari ancaman/kekerasan; butir komponen cadangan tidak menyatakan keikutsertaan sebagai kewajiban atau otomatis mengubah status menjadi prajurit TNI aktif.
+- Pemeriksaan substantif Set 10: 30/30. Revisi: 0. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
+
+## Rekap pemeriksaan substantif TWK — Pass 21
+
+- Cakupan: 10 set × 30 butir = 300/300 butir TWK telah dibaca dan diperiksa secara internal pada level stem, kunci, distraktor, pembahasan, serta alasan setiap opsi.
+- Revisi substantif/editorial tercatat: Set 01 (4 butir), Set 02 (7 butir termasuk 1 penggantian butir duplikat), Set 03 (2 butir termasuk 1 penggantian pola duplikat), Set 04 (2 butir), Set 05 (1 butir), Set 06 (0), Set 07 (2), Set 08 (0), Set 09 (1 pembahasan), Set 10 (0). Total: 19 butir disentuh; 2 penggantian/redesign untuk mengurangi duplikasi; 1 kunci berubah pada butir pengganti Set 02 dan 1 kunci baru pada butir pengganti Set 03. Tidak ada perubahan kunci pada soal yang dipertahankan.
+- Pemeriksaan ini adalah editorial/substantif internal, bukan SME independen atau legal opinion. Status `perlu_tinjauan_SME` tidak diubah dan tetap perlu reviewer ahli independen sebelum dinyatakan tervalidasi final.
+- Tahap berikut sesuai urutan yang diminta: lanjutkan pemeriksaan substantif TIU setelah TWK selesai; TKP dikerjakan setelah TIU.
