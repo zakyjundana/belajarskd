@@ -92,7 +92,10 @@ def classify_tkp(topic: str) -> str:
 def validate_question(question: Any, set_index: int, question_index: int) -> tuple[str, str, list[dict[str, str]]]:
     if not isinstance(question, dict):
         raise BankValidationError(f"sets[{set_index}].questions[{question_index}] harus berupa objek")
-    question_id = str(question.get("id") or f"sets[{set_index}].questions[{question_index}]")
+    raw_id = question.get("id")
+    if not isinstance(raw_id, str) or not raw_id.strip():
+        raise BankValidationError(f"sets[{set_index}].questions[{question_index}]: ID soal wajib berupa teks non-kosong")
+    question_id = raw_id
     section = require_text(question.get("section"), "section", question_id)
     if section not in SUPPORTED_SECTIONS:
         raise BankValidationError(f"{question_id}: section tidak dikenal: {section!r}")
@@ -136,8 +139,9 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
             topic = question["topic"]
             # Validate objective answer keys even for generator-only TIU items
             # that will not be included in this text payload.
-            if section in {"TWK", "TIU"} and question.get("answer") not in LETTERS:
-                raise BankValidationError(f"{question_id}: answer harus salah satu dari A-E")
+            answer = question.get("answer")
+            if section in {"TWK", "TIU"} and (not isinstance(answer, str) or answer not in tuple(LETTERS)):
+                raise BankValidationError(f"{question_id}: answer harus persis salah satu dari A-E")
             if section == "TWK":
                 category = classify_twk(topic)
             elif section == "TIU":
@@ -158,8 +162,10 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
                 scoring = question.get("scoring")
                 if not isinstance(scoring, dict) or set(scoring) != set(LETTERS):
                     raise BankValidationError(f"{question_id}: scoring TKP harus memiliki key A-E")
-                if any(isinstance(scoring[key], bool) or not isinstance(scoring[key], (int, float)) for key in LETTERS):
-                    raise BankValidationError(f"{question_id}: semua skor TKP harus numerik")
+                if any(type(scoring[key]) is not int for key in LETTERS):
+                    raise BankValidationError(f"{question_id}: semua skor TKP harus berupa integer")
+                if sorted(scoring.values()) != [1, 2, 3, 4, 5]:
+                    raise BankValidationError(f"{question_id}: skor TKP harus berupa lima angka unik 1-5")
                 order = sorted(LETTERS, key=lambda key: -scoring[key])
                 item.update({
                     "o": [encode_text(next(option["text"] for option in options if option["key"] == key))
@@ -168,8 +174,8 @@ def convert(source: dict[str, Any]) -> tuple[dict[str, Any], Counter[str], int]:
                 })
             else:
                 answer = question.get("answer")
-                if answer not in LETTERS:
-                    raise BankValidationError(f"{question_id}: answer harus salah satu dari A-E")
+                if not isinstance(answer, str) or answer not in tuple(LETTERS):
+                    raise BankValidationError(f"{question_id}: answer harus persis salah satu dari A-E")
                 item.update({
                     "o": [encode_text(option["text"]) for option in options],
                     "a": LETTERS.index(answer),
