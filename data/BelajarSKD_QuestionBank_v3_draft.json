@@ -22648,7 +22648,7 @@
           "number": 19,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan. Sebagian pegawai termasuk peserta tersertifikasi. Kesimpulan yang pasti adalah...",
+          "question": "Semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan. Sebagian pegawai termasuk peserta tersertifikasi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
@@ -22694,7 +22694,7 @@
           "number": 20,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan. Semua pegawai termasuk peserta tersertifikasi. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan. Semua pegawai termasuk peserta tersertifikasi. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -22740,7 +22740,7 @@
           "number": 21,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Jika suatu peserta tersertifikasi telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan peserta tersertifikasi tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Jika seorang peserta tersertifikasi telah menjalani pemeriksaan, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -22764,7 +22764,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, peserta tersertifikasi belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, peserta tersertifikasi tersebut belum menjalani pemeriksaan, berdasarkan hubungan dalam premis.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
@@ -22775,7 +22775,7 @@
             "B": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
             "C": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
             "D": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
-            "E": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa."
+            "E": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; peserta tersertifikasi tersebut belum menjalani pemeriksaan."
           }
         },
         {
@@ -22786,7 +22786,7 @@
           "number": 22,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Sebagian peserta tersertifikasi memiliki karakteristik pelatihan lanjutan. Semua hal yang memiliki karakteristik pelatihan lanjutan juga memenuhi kriteria pegawai. Kesimpulannya...",
+          "question": "Sebagian peserta tersertifikasi juga merupakan peserta pelatihan lanjutan. Semua peserta pelatihan lanjutan memenuhi kriteria pegawai. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -22810,7 +22810,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Sebagian peserta tersertifikasi memiliki karakteristik pelatihan lanjutan, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian peserta tersertifikasi juga merupakan peserta pelatihan lanjutan. Semua peserta pelatihan lanjutan memenuhi kriteria pegawai. Karena itu, sebagian peserta tersertifikasi memenuhi kriteria pegawai.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
@@ -22820,7 +22820,7 @@
             "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan peserta tersertifikasi dengan pegawai tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pegawai termasuk peserta tersertifikasi. Kesimpulan yang sah adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”.",
             "B": "Premis hanya menjamin hubungan itu pada sebagian anggota peserta tersertifikasi. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”.",
             "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”, bukan klaim negatif pada opsi ini.",
-            "D": "Tepat: Sebagian peserta tersertifikasi memiliki karakteristik pelatihan lanjutan, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+            "D": "Tepat: sebagian peserta tersertifikasi merupakan peserta pelatihan lanjutan, dan semua peserta pelatihan lanjutan memenuhi kriteria pegawai; jadi sebagian peserta tersertifikasi memenuhi kriteria pegawai.",
             "E": "Premis sudah menjamin keberadaan sebagian anggota peserta tersertifikasi yang pegawai. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”."
           }
         },
@@ -22832,7 +22832,7 @@
           "number": 23,
           "topic": "Verbal – Silogisme",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Semua peserta tersertifikasi termasuk kelompok pelatihan lanjutan. Sebagian pegawai tidak termasuk kelompok pelatihan lanjutan. Kesimpulan yang pasti adalah...",
+          "question": "Semua peserta tersertifikasi termasuk kelompok pelatihan lanjutan. Sebagian pegawai tidak termasuk kelompok pelatihan lanjutan. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
