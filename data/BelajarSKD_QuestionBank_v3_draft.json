@@ -26080,7 +26080,7 @@
           "number": 13,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Partai Nasional Indonesia (PNI) didirikan pada tahun 1927 oleh ...",
+          "question": "Tokoh utama yang memprakarsai pendirian Partai Nasional Indonesia (PNI) pada tahun 1927 adalah ...",
           "options": [
             {
               "key": "A",
@@ -26104,7 +26104,7 @@
             }
           ],
           "answer": "B",
-          "explanation": "PNI didirikan di Bandung pada 4 Juli 1927 dengan Soekarno sebagai tokoh utama.",
+          "explanation": "Partai Nasional Indonesia didirikan di Bandung pada 4 Juli 1927. Ir. Soekarno merupakan tokoh utama yang memprakarsai pendirian dan menjadi ketua pertamanya; rumusan ini menghindari kesan bahwa pendirian organisasi dilakukan oleh satu orang saja.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -26315,7 +26315,7 @@
           "number": 18,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Dalam sebuah diskusi, peserta dari daerah berbeda saling mengklaim makanan khas tertentu sebagai milik daerahnya. Sikap yang paling tepat adalah ...",
+          "question": "Dalam sebuah diskusi, peserta dari daerah berbeda saling mengklaim asal-usul makanan khas tertentu. Sikap yang paling tepat adalah ...",
           "options": [
             {
               "key": "A",
@@ -26335,11 +26335,11 @@
             },
             {
               "key": "E",
-              "text": "Mengingatkan bahwa kekayaan kuliner daerah adalah milik bersama bangsa Indonesia"
+              "text": "Mengajak peserta menghargai bukti sejarah dan asal-usul daerahnya, sekaligus mengakui kuliner tersebut sebagai bagian dari kekayaan budaya Indonesia."
             }
           ],
           "answer": "E",
-          "explanation": "Perbedaan klaim budaya antardaerah sebaiknya dilihat dalam kerangka kekayaan budaya nasional.",
+          "explanation": "Persatuan tidak perlu menghapus asal-usul atau kekhasan budaya daerah. Sikap yang tepat ialah membahas bukti sejarah secara terbuka, menghargai komunitas yang merawat tradisi, dan melihat keragaman kuliner sebagai kekayaan budaya Indonesia. Pemungutan suara tidak dapat menentukan asal-usul sejarah; mengutamakan daerah sendiri atau meninggalkan diskusi tidak menyelesaikan perbedaan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -26351,7 +26351,7 @@
             "B": "Tidak tepat: mendukung klaim daerah sendiri dapat memperuncing perselisihan identitas.",
             "C": "Tidak tepat: pemungutan suara tidak menentukan asal-usul budaya berdasarkan popularitas peserta.",
             "D": "Tidak tepat: meninggalkan diskusi tidak membantu meredakan perselisihan atau membangun sudut pandang kebangsaan.",
-            "E": "Tepat: mengingatkan bahwa kuliner daerah merupakan kekayaan budaya bangsa mengutamakan persatuan tanpa menghapus kekhasan asal-usulnya."
+            "E": "Tepat: menghargai bukti asal-usul dan komunitas pemangku tradisi, sambil mengakui keragaman kuliner sebagai kekayaan budaya nasional, menjaga persatuan tanpa menghapus identitas daerah."
           }
         },
         {
