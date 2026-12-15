@@ -16295,7 +16295,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menanyakan keperluannya dan melaporkannya bila tidak ada kewenangan"
+              "text": "Memastikan apakah pemotretan memiliki kewenangan; bila tidak, menghentikan penyebaran dan melapor melalui kanal keamanan resmi."
             },
             {
               "key": "B",
@@ -16315,7 +16315,7 @@
             }
           ],
           "answer": "A",
-          "explanation": "Kerahasiaan dokumen negara wajib dijaga; klarifikasi lalu pelaporan adalah langkah proporsional.",
+          "explanation": "Dokumen rahasia negara hanya boleh diakses, direkam, atau disebarkan sesuai kewenangan dan prosedur. Pegawai perlu memastikan apakah pemotretan memiliki dasar tugas yang sah; bila tidak, insiden diteruskan melalui kanal keamanan informasi agar penanganan dilakukan oleh pihak berwenang. Menghapus foto sendiri tanpa kewenangan dapat merusak bukti, sedangkan menyebarkannya atau ikut memotret memperbesar paparan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -16323,7 +16323,7 @@
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
-            "A": "Tepat: klarifikasi memastikan apakah pemotretan memiliki kewenangan; bila tidak, insiden dilaporkan melalui kanal keamanan resmi.",
+            "A": "Tepat: pastikan ada kewenangan; jika tidak, hentikan penyebaran dan laporkan melalui kanal keamanan informasi.",
             "B": "Tidak tepat: menghapus foto tanpa kewenangan dapat menghilangkan bukti dan tidak menggantikan penanganan insiden.",
             "C": "Tidak tepat: menyebarkan kejadian di media sosial dapat memperluas paparan informasi rahasia.",
             "D": "Tidak tepat: membiarkan tanpa klarifikasi mengabaikan risiko kebocoran dokumen.",
@@ -16573,7 +16573,7 @@
           "number": 28,
           "topic": "Bela Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seorang pegawai diminta pimpinan menjadi relawan donor darah dalam kegiatan kemanusiaan, tetapi ia merasa itu tidak termasuk tugasnya. Sikap yang paling sesuai dengan nilai bela negara adalah ...",
+          "question": "Seorang pegawai diajak mengikuti kegiatan donor darah kemanusiaan, tetapi merasa kegiatan itu tidak termasuk tugasnya. Sikap yang paling sesuai dengan nilai bela negara adalah ...",
           "options": [
             {
               "key": "A",
@@ -16597,7 +16597,7 @@
             }
           ],
           "answer": "C",
-          "explanation": "Rela berkorban diwujudkan dengan kepedulian sosial sesuai kemampuan; keputusan tetap memperhatikan kesehatan.",
+          "explanation": "Rela berkorban dan kepedulian sosial dapat diwujudkan melalui partisipasi kemanusiaan sesuai kemampuan. Donor darah bersifat sukarela dan harus mempertimbangkan kondisi kesehatan serta persetujuan pendonor; kegiatan tersebut tidak boleh dipaksakan hanya karena ajakan pimpinan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
