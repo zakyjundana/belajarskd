@@ -129,3 +129,14 @@ Pemeriksaan aritmetika dan logika internal bukan uji empiris kesukaran/daya pemb
 - Set 09-025: rasio laki-laki:perempuan 3:2 langsung memberi 40% perempuan dari pernyataan (2), sehingga kunci B. Set 09-027: ekuivalensi p→q adalah ¬p∨q, kunci D. Set 10-027: perhitungan seluruh lintasan sederhana menghasilkan 30 rute, kunci C.
 - Figural Set 09-032–035 dan Set 10-032–035 diperiksa secara tekstual: rotasi arah, pergantian simbol, siklus posisi, dan matriks konsisten dengan kunci. Visual QA browser tetap diperlukan.
 - Status SME tetap `perlu_tinjauan_SME`.
+
+
+## Pass TIU-13 — konsolidasi dan validasi source-runtime TIU — 15 Desember 2026
+
+- Seluruh 350 butir TIU (10 set) telah diperiksa secara editorial internal.
+- Pemeriksaan silang awal menemukan 31 ketidaksesuaian field antara sumber audit dan runtime pada 31 butir, terutama stem pada soal kecukupan data/figural dan pembahasan beberapa butir logika.
+- Runtime `data/bank.json` disinkronkan ulang dari sumber `data/BelajarSKD_QuestionBank_v3_draft.json` untuk seluruh 350 ID TIU, meliputi stem, opsi, indeks kunci, pembahasan utama, dan pembahasan per opsi.
+- Validasi ulang: 350 ID tersedia; tidak ada mismatch pada lima field konten; semua butir memiliki lima opsi, kunci yang cocok dengan salah satu opsi, pembahasan utama, dan lima pembahasan opsi.
+- Temuan editorial dominan: repetisi template deret/persentase/rasio/laju kerja dan pembahasan distraktor numerik yang terlalu generik. Empat butir rasio Set 06 didiversifikasi dari pembagian setara menjadi rasio tidak setara. Sejumlah stem silogisme dibersihkan dari pembuka artifisial dan pembahasannya diselaraskan.
+- Butir figural telah diperiksa secara tekstual, tetapi render simbol pada UI tetap membutuhkan browser QA. Hasil hitungan/logika internal tidak sama dengan kalibrasi empiris tingkat kesukaran/daya pembeda.
+- Status SME seluruh 350 butir tetap `perlu_tinjauan_SME`; tidak ada klaim validasi independen.
