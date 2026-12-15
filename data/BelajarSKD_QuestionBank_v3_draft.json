@@ -2593,33 +2593,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menutup loket sampai sistem pulih tanpa memberi informasi lanjutan."
+              "text": "Jelaskan gangguan, buka antrean manual tercatat, terapkan prioritas sah, dan beri pembaruan berkala."
             },
             {
               "key": "B",
-              "text": "Menjelaskan gangguan dan meminta warga menunggu tanpa perkiraan atau alternatif."
+              "text": "Menutup loket sampai sistem pulih tanpa memberi informasi lanjutan."
             },
             {
               "key": "C",
-              "text": "Meminta semua pemohon kembali pada hari lain meski sebagian urusannya mendesak."
+              "text": "Menjelaskan gangguan dan meminta warga menunggu tanpa perkiraan atau alternatif.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
-              "text": "Mendahulukan pemohon yang dikenal agar keluhan cepat reda."
+              "text": "Meminta semua pemohon kembali pada hari lain meski sebagian urusannya mendesak."
             },
             {
               "key": "E",
-              "text": "Menjelaskan gangguan, membuka antrean manual yang tercatat, memprioritaskan kebutuhan mendesak sesuai aturan, dan memberi pembaruan berkala."
+              "text": "Mendahulukan pemohon yang dikenal agar keluhan cepat reda."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Layanan tetap berjalan, tercatat, prioritas sah, informasi berkala. Skor 4 (B): Informatif tetapi tanpa alternatif atau perkiraan waktu. Skor 3 (C): Memulangkan semua pemohon termasuk yang mendesak. Skor 2 (A): Menutup layanan tanpa informasi, tetapi tidak diskriminatif. Skor 1 (D): Favoritisme melanggar asas persamaan perlakuan (UU 25/2009 Pasal 4 huruf g).",
+          "explanation": "Skor 5 (A): Layanan tetap berjalan, tercatat, prioritas sah, informasi berkala. Skor 4 (C): Informatif tetapi tanpa alternatif atau perkiraan waktu. Skor 3 (D): Memulangkan semua pemohon termasuk yang mendesak. Skor 2 (B): Menutup layanan tanpa informasi, tetapi tidak diskriminatif. Skor 1 (E): Favoritisme melanggar asas persamaan perlakuan (UU 25/2009 Pasal 4 huruf g).",
           "scoring": {
-            "A": 2,
-            "B": 4,
-            "C": 3,
-            "D": 1,
-            "E": 5
+            "B": 2,
+            "C": 4,
+            "D": 3,
+            "E": 1,
+            "A": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -2638,33 +2638,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengikuti arahan mengubah angka karena atasan yang bertanggung jawab atas laporan."
-            },
-            {
-              "key": "B",
-              "text": "Menunda penyerahan laporan sampai tenggat lewat agar tidak perlu mengambil sikap."
-            },
-            {
-              "key": "C",
-              "text": "Meminta arahan tertulis dari atasan sebelum memutuskan, sambil menahan laporan."
-            },
-            {
-              "key": "D",
               "text": "Menolak mengubah angka dan menyajikan data sebenarnya, tetapi tanpa analisis penyebab atau rencana perbaikan."
             },
             {
+              "key": "B",
+              "text": "Mengikuti arahan mengubah angka karena atasan yang bertanggung jawab atas laporan."
+            },
+            {
+              "key": "C",
+              "text": "Menunda penyerahan laporan sampai tenggat lewat agar tidak perlu mengambil sikap."
+            },
+            {
+              "key": "D",
+              "text": "Tolak manipulasi, sajikan angka sebenarnya, analisis penyebab, dan usulkan perbaikan."
+            },
+            {
               "key": "E",
-              "text": "Menolak perubahan yang tidak berdasar, menyajikan data sebenarnya, dan menawarkan analisis penyebab serta rencana perbaikan."
+              "text": "Meminta arahan tertulis dari atasan sebelum memutuskan, sambil menahan laporan."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Jujur, menolak manipulasi, dan menawarkan solusi. Skor 4 (D): Jujur dan menolak manipulasi, tetapi tanpa solusi. Skor 3 (C): Tidak memanipulasi, tetapi menunda dan mengalihkan tanggung jawab. Skor 2 (B): Menghindar sehingga laporan terlambat. Skor 1 (A): Ikut memalsukan data; pelanggaran integritas.",
+          "explanation": "Skor 5 (D): Jujur, menolak manipulasi, dan menawarkan solusi. Skor 4 (A): Jujur dan menolak manipulasi, tetapi tanpa solusi. Skor 3 (E): Tidak memanipulasi, tetapi menunda dan mengalihkan tanggung jawab. Skor 2 (C): Menghindar sehingga laporan terlambat. Skor 1 (B): Ikut memalsukan data; pelanggaran integritas.",
           "scoring": {
-            "A": 1,
-            "B": 2,
-            "C": 3,
-            "D": 4,
-            "E": 5
+            "B": 1,
+            "C": 2,
+            "E": 3,
+            "A": 4,
+            "D": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -2683,33 +2683,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Langsung melaporkan rekan tanpa mencari informasi atau mencoba koordinasi."
-            },
-            {
-              "key": "B",
-              "text": "Mengambil alih seluruh tugas tanpa berdiskusi sehingga koordinasi makin kabur."
-            },
-            {
-              "key": "C",
               "text": "Menyampaikan keluhan tentang rekan di grup tanpa menawarkan bantuan."
             },
             {
+              "key": "B",
+              "text": "Klarifikasi hambatan, sepakati bantuan dan pembagian ulang, lalu laporkan risiko ke koordinator."
+            },
+            {
+              "key": "C",
+              "text": "Membiarkan keterlambatan karena bagian itu bukan tanggung jawab pribadi."
+            },
+            {
               "key": "D",
-              "text": "Menghubungi rekan untuk memahami hambatan, menyepakati bantuan dan pembagian ulang yang realistis, lalu mengabarkan risiko kepada koordinator."
+              "text": "Langsung melaporkan rekan tanpa mencari informasi atau mencoba koordinasi."
             },
             {
               "key": "E",
-              "text": "Membiarkan keterlambatan karena bagian itu bukan tanggung jawab pribadi."
+              "text": "Mengambil alih seluruh tugas tanpa berdiskusi sehingga koordinasi makin kabur.; tindak lanjut belum jelas."
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Memahami hambatan, membantu, dan mengeskalasi risiko. Skor 4 (B): Menjaga tenggat, tetapi tanpa koordinasi. Skor 3 (A): Eskalasi prematur tanpa klarifikasi, tetapi lewat jalur yang benar. Skor 2 (E): Pasif terhadap risiko bersama. Skor 1 (C): Mengeluh di grup merusak hubungan tanpa menyelesaikan masalah.",
+          "explanation": "Skor 5 (B): Memahami hambatan, membantu, dan mengeskalasi risiko. Skor 4 (E): Menjaga tenggat, tetapi tanpa koordinasi. Skor 3 (D): Eskalasi prematur tanpa klarifikasi, tetapi lewat jalur yang benar. Skor 2 (C): Pasif terhadap risiko bersama. Skor 1 (A): Mengeluh di grup merusak hubungan tanpa menyelesaikan masalah.",
           "scoring": {
-            "A": 3,
-            "B": 4,
-            "C": 1,
-            "D": 5,
-            "E": 2
+            "D": 3,
+            "E": 4,
+            "A": 1,
+            "B": 5,
+            "C": 2
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -2728,33 +2728,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mempelajari panduan, mencoba pada lingkungan uji, berbagi temuan dengan tim, dan meminta pendampingan untuk kendala yang belum terpecahkan."
-            },
-            {
-              "key": "B",
-              "text": "Menunggu sampai ada pelatihan wajib sebelum mencoba sama sekali."
-            },
-            {
-              "key": "C",
               "text": "Tetap memakai cara lama tanpa memberi tahu pengelola sistem."
             },
             {
+              "key": "B",
+              "text": "Meminta rekan mengerjakan semua transaksi digital untuk selamanya.; risiko utama tetap terbuka."
+            },
+            {
+              "key": "C",
+              "text": "Menyalahkan aplikasi di depan pengguna tanpa mengumpulkan bukti."
+            },
+            {
               "key": "D",
-              "text": "Meminta rekan mengerjakan semua transaksi digital untuk selamanya."
+              "text": "Menunggu sampai ada pelatihan wajib sebelum mencoba sama sekali."
             },
             {
               "key": "E",
-              "text": "Menyalahkan aplikasi di depan pengguna tanpa mengumpulkan bukti."
+              "text": "Pelajari panduan, uji fitur di lingkungan aman, bagikan temuan, dan minta bantuan bila perlu."
             }
           ],
           "answer": "A",
-          "explanation": "Adaptasi berarti belajar aktif, menguji secara aman, dan membantu tim bertransisi. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Adaptasi teknologi dinilai dari kemauan belajar aktif, uji coba yang aman, berbagi pengetahuan, dan kemampuan meminta dukungan. Skor 5 (E): Mempelajari panduan, mencoba di lingkungan uji, berbagi temuan, dan meminta pendampingan menggabungkan inisiatif dengan kehati-hatian. Skor 4 (D): Menunggu pelatihan wajib tetap mengikuti jalur resmi, tetapi mengabaikan kesempatan belajar mandiri dari panduan yang tersedia. Skor 3 (A): Bertahan pada cara lama tanpa memberi tahu pengelola sistem menyembunyikan hambatan dan dapat mengganggu transisi. Skor 2 (B): Menyerahkan seluruh transaksi digital kepada rekan menciptakan ketergantungan dan tidak meningkatkan kompetensi sendiri. Skor 1 (C): Menyalahkan aplikasi di depan pengguna tanpa bukti tidak menyelesaikan masalah dan merusak kepercayaan.",
           "scoring": {
-            "A": 5,
-            "B": 4,
-            "C": 3,
-            "D": 2,
-            "E": 1
+            "E": 5,
+            "D": 4,
+            "A": 3,
+            "B": 2,
+            "C": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
@@ -2781,25 +2781,25 @@
             },
             {
               "key": "C",
-              "text": "Mengejar jumlah selesai dengan mengurangi pemeriksaan mutu."
+              "text": "Atur prioritas, tahapan kerja, dan pemantauan mutu."
             },
             {
               "key": "D",
-              "text": "Meminta semua anggota bekerja lebih cepat tanpa mengubah proses."
+              "text": "Mengejar jumlah selesai dengan mengurangi pemeriksaan mutu."
             },
             {
               "key": "E",
-              "text": "Memetakan prioritas dan hambatan, menyusun tahapan kerja terukur, serta memantau mutu agar kecepatan tidak mengorbankan hasil."
+              "text": "Meminta semua anggota bekerja lebih cepat tanpa mengubah proses."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Prioritas, tahapan terukur, dan pemantauan mutu. Skor 4 (D): Berupaya meningkatkan kecepatan, tetapi tanpa perbaikan proses. Skor 3 (B): Meminta peninjauan target tanpa analisis; komunikatif tetapi lemah. Skor 2 (C): Mengorbankan mutu demi jumlah. Skor 1 (A): Memanipulasi angka capaian.",
+          "explanation": "Skor 5 (C): Prioritas, tahapan terukur, dan pemantauan mutu. Skor 4 (E): Berupaya meningkatkan kecepatan, tetapi tanpa perbaikan proses. Skor 3 (B): Meminta peninjauan target tanpa analisis; komunikatif tetapi lemah. Skor 2 (D): Mengorbankan mutu demi jumlah. Skor 1 (A): Memanipulasi angka capaian.",
           "scoring": {
             "A": 1,
             "B": 3,
-            "C": 2,
-            "D": 4,
-            "E": 5
+            "D": 2,
+            "E": 4,
+            "C": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -2818,33 +2818,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengulang istilah teknis dari aturan tanpa memeriksa pemahaman warga."
+              "text": "Dengarkan warga, jelaskan perubahan secara sederhana, lalu arahkan ke kanal klarifikasi resmi."
             },
             {
               "key": "B",
-              "text": "Mengakhiri percakapan dan meminta warga membaca pengumuman sendiri."
+              "text": "Membalas dengan nada sama agar warga memahami batas kesopanan."
             },
             {
               "key": "C",
-              "text": "Mendengarkan tanpa menyela, menjelaskan perubahan dengan bahasa sederhana dan bukti resmi, lalu menunjukkan kanal klarifikasi."
+              "text": "Mengulang istilah teknis dari aturan tanpa memeriksa pemahaman warga.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
-              "text": "Menyalahkan petugas lain yang menyampaikan informasi sebelumnya."
+              "text": "Mengakhiri percakapan dan meminta warga membaca pengumuman sendiri."
             },
             {
               "key": "E",
-              "text": "Membalas dengan nada sama agar warga memahami batas kesopanan."
+              "text": "Menyalahkan petugas lain yang menyampaikan informasi sebelumnya."
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Mendengar, menjelaskan sederhana, dan memberi kanal klarifikasi. Skor 4 (A): Informatif tetapi kurang memeriksa pemahaman. Skor 3 (B): Mengakhiri percakapan tanpa penyelesaian. Skor 2 (D): Menyalahkan rekan tanpa menyelesaikan masalah. Skor 1 (E): Membalas dengan nada tinggi memperburuk konflik.",
+          "explanation": "Skor 5 (A): Mendengar, menjelaskan sederhana, dan memberi kanal klarifikasi. Skor 4 (C): Informatif tetapi kurang memeriksa pemahaman. Skor 3 (D): Mengakhiri percakapan tanpa penyelesaian. Skor 2 (E): Menyalahkan rekan tanpa menyelesaikan masalah. Skor 1 (B): Membalas dengan nada tinggi memperburuk konflik.",
           "scoring": {
-            "A": 4,
-            "B": 3,
-            "C": 5,
-            "D": 2,
-            "E": 1
+            "C": 4,
+            "D": 3,
+            "A": 5,
+            "E": 2,
+            "B": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -2863,33 +2863,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengikuti pelatihan hanya untuk memperoleh sertifikat tanpa praktik."
-            },
-            {
-              "key": "B",
-              "text": "Menunggu atasan mengirim pelatihan tanpa mengambil inisiatif."
-            },
-            {
-              "key": "C",
-              "text": "Menyusun rencana belajar spesifik, berlatih dengan tugas nyata, meminta umpan balik, dan mengevaluasi peningkatan secara berkala."
-            },
-            {
-              "key": "D",
               "text": "Menghindari tugas analisis agar kelemahan tidak terlihat."
             },
             {
-              "key": "E",
+              "key": "B",
               "text": "Menyalahkan beban kerja sebagai satu-satunya penyebab."
+            },
+            {
+              "key": "C",
+              "text": "Mengikuti pelatihan hanya untuk memperoleh sertifikat tanpa praktik.; tindak lanjut belum jelas."
+            },
+            {
+              "key": "D",
+              "text": "Buat rencana belajar, praktikkan pada tugas, minta umpan balik, dan ukur kemajuan."
+            },
+            {
+              "key": "E",
+              "text": "Menunggu atasan mengirim pelatihan tanpa mengambil inisiatif."
             }
           ],
           "answer": "C",
-          "explanation": "Pengembangan diri memerlukan tujuan belajar, praktik, umpan balik, dan evaluasi. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pengembangan diri harus menjawab kesenjangan kompetensi yang nyata dan terlihat pada hasil kerja. Skor 5 (D): Rencana belajar spesifik, praktik pada tugas nyata, umpan balik, dan evaluasi berkala menghubungkan pembelajaran dengan perbaikan kinerja. Skor 4 (C): Pelatihan menambah pengetahuan, tetapi mengejar sertifikat tanpa praktik belum menunjukkan kemampuan yang dibutuhkan. Skor 3 (E): Menunggu pelatihan dari atasan masih membuka jalur belajar organisasi, tetapi kurang inisiatif dan berisiko memperpanjang keterlambatan. Skor 2 (A): Menghindari tugas menutupi kesenjangan kompetensi dan memindahkan beban kepada rekan. Skor 1 (B): Menyalahkan beban kerja sebagai satu-satunya sebab mengabaikan umpan balik tentang kebutuhan peningkatan keterampilan.",
           "scoring": {
-            "A": 4,
-            "B": 3,
-            "C": 5,
-            "D": 2,
-            "E": 1
+            "C": 4,
+            "E": 3,
+            "D": 5,
+            "A": 2,
+            "B": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
@@ -2908,11 +2908,11 @@
           "options": [
             {
               "key": "A",
-              "text": "Menunda tanpa batas sampai semua data sempurna."
+              "text": "Memilih alternatif yang paling disukai pimpinan tanpa analisis.; tindak lanjut belum jelas."
             },
             {
               "key": "B",
-              "text": "Memilih alternatif yang paling disukai pimpinan tanpa analisis."
+              "text": "Tetapkan kriteria, periksa data kunci, minta masukan ahli, dan catat risiko keputusan."
             },
             {
               "key": "C",
@@ -2920,21 +2920,21 @@
             },
             {
               "key": "D",
-              "text": "Menetapkan kriteria keputusan, memeriksa data yang paling menentukan, meminta masukan ahli, dan mendokumentasikan risiko serta alasan pilihan."
+              "text": "Memilih secara acak agar keputusan cepat dibuat."
             },
             {
               "key": "E",
-              "text": "Memilih secara acak agar keputusan cepat dibuat."
+              "text": "Menunda tanpa batas sampai semua data sempurna."
             }
           ],
           "answer": "D",
-          "explanation": "Keputusan yang baik berbasis kriteria, bukti relevan, pertimbangan risiko, dan akuntabilitas. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Keputusan dalam situasi darurat harus cukup cepat, tetapi tetap berbasis kriteria, bukti yang relevan, dan pertanggungjawaban risiko. Skor 5 (B): Menetapkan kriteria, memeriksa data penentu, meminta masukan ahli, serta mencatat risiko dan alasan pilihan menghasilkan keputusan yang dapat dipertanggungjawabkan. Skor 4 (A): Mengumpulkan data tambahan dengan batas waktu dan memberi tahu pihak terkait lebih baik daripada menebak, tetapi belum menetapkan kriteria pembanding atau meminta masukan ahli. Skor 3 (E): Mendengar pihak terdampak memberi perspektif, tetapi musyawarah tanpa kriteria belum cukup untuk memilih alternatif secara konsisten. Skor 2 (C): Mengikuti preferensi pimpinan tanpa menguji bukti mengabaikan dampak dan dasar keputusan. Skor 1 (D): Memilih secara acak tidak memiliki dasar rasional dan tidak dapat dipertanggungjawabkan.",
           "scoring": {
-            "A": 3,
-            "B": 4,
+            "E": 3,
+            "A": 4,
             "C": 2,
-            "D": 5,
-            "E": 1
+            "B": 5,
+            "D": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
@@ -2965,21 +2965,21 @@
             },
             {
               "key": "D",
-              "text": "Memfasilitasi pembicaraan berbasis fakta, mendengar kepentingan kedua pihak, dan menyepakati pembagian kerja serta tindak lanjut."
+              "text": "Meminta keduanya berhenti berbicara tanpa menyelesaikan sumber masalah.; tindak lanjut belum jelas."
             },
             {
               "key": "E",
-              "text": "Meminta keduanya berhenti berbicara tanpa menyelesaikan sumber masalah."
+              "text": "Fasilitasi dialog berbasis fakta dan sepakati pembagian kerja serta tindak lanjut."
             }
           ],
           "answer": "D",
-          "explanation": "Konflik dikelola dengan dialog, fokus pada pekerjaan, dan kesepakatan yang dapat dipantau. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Konflik yang mengganggu layanan perlu dikelola melalui fakta, dialog yang setara, dan kesepakatan kerja. Skor 5 (E): Memfasilitasi pembicaraan, mendengar kedua pihak, dan menyepakati pembagian kerja serta tindak lanjut menangani sumber konflik. Skor 4 (D): Menghentikan percakapan dapat meredakan ketegangan sesaat, tetapi tidak menyelesaikan penyebab atau mengatur kerja berikutnya. Skor 3 (B): Memihak rekan senior mungkin mempercepat keputusan, tetapi senioritas bukan dasar menilai pokok perselisihan. Skor 2 (C): Membiarkan konflik mengabaikan dampaknya terhadap pelayanan dan koordinasi. Skor 1 (A): Menyebarkan cerita untuk menekan pihak yang berselisih memperluas konflik dan merusak kepercayaan.",
           "scoring": {
             "A": 1,
             "B": 3,
             "C": 2,
-            "D": 5,
-            "E": 4
+            "E": 5,
+            "D": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
@@ -2998,7 +2998,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Tidak membagikan kata sandi, membantu rekan memakai prosedur pemulihan akun resmi, dan menghubungi dukungan TI bila perlu."
+              "text": "Tidak membagikan kata sandi dan meminta rekan menghubungi dukungan TI sendiri."
             },
             {
               "key": "B",
@@ -3006,25 +3006,25 @@
             },
             {
               "key": "C",
-              "text": "Menolak membantu sama sekali meski ada prosedur pemulihan."
+              "text": "Jaga kata sandi; bantu pemulihan akun lewat prosedur resmi dan dukungan TI."
             },
             {
               "key": "D",
-              "text": "Memakai satu akun bersama agar pekerjaan cepat selesai."
+              "text": "Menolak membantu sama sekali meski ada prosedur pemulihan."
             },
             {
               "key": "E",
-              "text": "Tidak membagikan kata sandi dan meminta rekan menghubungi dukungan TI sendiri."
+              "text": "Memakai satu akun bersama agar pekerjaan cepat selesai."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Menjaga kredensial dan membantu lewat prosedur resmi. Skor 4 (E): Aman dan mengarahkan ke jalur resmi, tetapi kurang membantu. Skor 3 (C): Aman, tetapi tidak membantu sama sekali. Skor 2 (B): Membagikan kata sandi; pelanggaran keamanan meski sementara. Skor 1 (D): Akun bersama menghilangkan jejak audit; pelanggaran terberat.",
+          "explanation": "Skor 5 (C): Menjaga kredensial dan membantu lewat prosedur resmi. Skor 4 (A): Aman dan mengarahkan ke jalur resmi, tetapi kurang membantu. Skor 3 (D): Aman, tetapi tidak membantu sama sekali. Skor 2 (B): Membagikan kata sandi; pelanggaran keamanan meski sementara. Skor 1 (E): Akun bersama menghilangkan jejak audit; pelanggaran terberat.",
           "scoring": {
-            "A": 5,
+            "C": 5,
             "B": 2,
-            "C": 3,
-            "D": 1,
-            "E": 4
+            "D": 3,
+            "E": 1,
+            "A": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3043,33 +3043,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengubah formulir sendiri tanpa persetujuan dan tanpa menguji dampak."
+              "text": "Catat duplikasi, usulkan perbaikan sesuai aturan, lalu uji bersama pemilik proses."
             },
             {
               "key": "B",
-              "text": "Mengeluh kepada rekan tetapi tidak mengumpulkan bukti."
+              "text": "Menghapus kolom yang dianggap tidak perlu tanpa memeriksa dasar hukum.; prinsip dasar diabaikan."
             },
             {
               "key": "C",
-              "text": "Menghapus kolom yang dianggap tidak perlu tanpa memeriksa dasar hukum."
+              "text": "Membiarkan karena proses tersebut sudah lama digunakan."
             },
             {
               "key": "D",
-              "text": "Mendokumentasikan titik duplikasi, mengusulkan perbaikan berbasis kebutuhan dan aturan, lalu menguji solusi bersama pemilik proses."
+              "text": "Mengubah formulir sendiri tanpa persetujuan dan tanpa menguji dampak."
             },
             {
               "key": "E",
-              "text": "Membiarkan karena proses tersebut sudah lama digunakan."
+              "text": "Mengeluh kepada rekan tetapi tidak mengumpulkan bukti."
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Bukti, usulan sesuai aturan, uji bersama pemilik proses. Skor 4 (B): Mengenali masalah, tetapi tanpa bukti dan tindakan. Skor 3 (E): Tidak bertindak, tetapi tidak menimbulkan pelanggaran. Skor 2 (A): Perubahan sepihak tanpa persetujuan dan uji dampak. Skor 1 (C): Menghapus kolom tanpa memeriksa dasar hukum; berisiko paling besar.",
+          "explanation": "Skor 5 (A): Bukti, usulan sesuai aturan, uji bersama pemilik proses. Skor 4 (E): Mengenali masalah, tetapi tanpa bukti dan tindakan. Skor 3 (C): Tidak bertindak, tetapi tidak menimbulkan pelanggaran. Skor 2 (D): Perubahan sepihak tanpa persetujuan dan uji dampak. Skor 1 (B): Menghapus kolom tanpa memeriksa dasar hukum; berisiko paling besar.",
           "scoring": {
-            "A": 2,
-            "B": 4,
-            "C": 1,
-            "D": 5,
-            "E": 3
+            "D": 2,
+            "E": 4,
+            "B": 1,
+            "A": 5,
+            "C": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3088,33 +3088,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyerahkan seluruh tugas kepada rekan yang lebih berpengalaman."
-            },
-            {
-              "key": "B",
               "text": "Menolak tugas tanpa memeriksa apakah dukungan tersedia."
             },
             {
-              "key": "C",
+              "key": "B",
               "text": "Mengerjakan dengan cara sendiri tanpa memeriksa standar."
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Berpura-pura memahami agar tidak dianggap kurang kompeten."
             },
             {
+              "key": "D",
+              "text": "Pastikan standar, pelajari pedoman, minta arahan kritis, dan laporkan progres serta risiko."
+            },
+            {
               "key": "E",
-              "text": "Memastikan tujuan dan standar, mempelajari pedoman, meminta arahan pada bagian kritis, dan menyampaikan progres serta risiko sejak awal."
+              "text": "Menyerahkan seluruh tugas kepada rekan yang lebih berpengalaman.; risiko utama tetap terbuka."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Memahami standar, belajar, dan komunikasi risiko. Skor 4 (C): Tetap bertanggung jawab, tetapi tanpa memeriksa standar. Skor 3 (B): Menolak tanpa memeriksa dukungan. Skor 2 (A): Melempar seluruh tugas. Skor 1 (D): Tidak jujur tentang kemampuan; risiko kesalahan tersembunyi.",
+          "explanation": "Skor 5 (D): Memahami standar, belajar, dan komunikasi risiko. Skor 4 (B): Tetap bertanggung jawab, tetapi tanpa memeriksa standar. Skor 3 (A): Menolak tanpa memeriksa dukungan. Skor 2 (E): Melempar seluruh tugas. Skor 1 (C): Tidak jujur tentang kemampuan; risiko kesalahan tersembunyi.",
           "scoring": {
-            "A": 2,
-            "B": 3,
-            "C": 4,
-            "D": 1,
-            "E": 5
+            "E": 2,
+            "A": 3,
+            "B": 4,
+            "C": 1,
+            "D": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3133,15 +3133,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Memberi waktu, mengajukan pertanyaan klarifikasi yang sopan, memastikan kebutuhan dipahami, dan menjelaskan pilihan bantuan."
-            },
-            {
-              "key": "B",
               "text": "Mengalihkan pemohon ke loket lain tanpa penjelasan."
             },
             {
+              "key": "B",
+              "text": "Dengarkan, klarifikasi kebutuhan, pastikan pemahaman, lalu jelaskan pilihan bantuan."
+            },
+            {
               "key": "C",
-              "text": "Meminta pemohon datang kembali dengan pendamping tanpa menilai kebutuhan."
+              "text": "Meminta pemohon datang kembali dengan pendamping tanpa menilai kebutuhan.; dampaknya belum dinilai."
             },
             {
               "key": "D",
@@ -3153,10 +3153,10 @@
             }
           ],
           "answer": "A",
-          "explanation": "Empati berarti memahami kebutuhan tanpa merendahkan dan tetap menjaga kepastian layanan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Empati berarti memberi ruang bagi pemohon untuk menyampaikan kebutuhan, memeriksa pemahaman, dan menjaga akses layanan. Skor 5 (B): Memberi waktu, bertanya dengan sopan, memastikan kebutuhan, lalu menjelaskan pilihan bantuan menggabungkan empati dan ketepatan layanan. Skor 4 (E): Menyimpulkan lalu meminta konfirmasi dapat memeriksa pemahaman, tetapi mengambil kesimpulan terlalu cepat sebelum menggali kebutuhan berisiko melewatkan konteks. Skor 3 (C): Pendamping dapat membantu bila diinginkan pemohon, tetapi meminta datang kembali tanpa asesmen awal menunda layanan. Skor 2 (D): Mempercepat percakapan demi antrean mengutamakan kecepatan daripada pemahaman kebutuhan. Skor 1 (A): Mengalihkan tanpa penjelasan membuat pemohon dipingpong dan tidak memperoleh kepastian.",
           "scoring": {
-            "A": 5,
-            "B": 1,
+            "B": 5,
+            "A": 1,
             "C": 3,
             "D": 2,
             "E": 4
@@ -3178,33 +3178,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menghapus salinan laporan agar tidak dapat dibandingkan."
+              "text": "Menunggu sampai ada orang lain menemukan kesalahan."
             },
             {
               "key": "B",
-              "text": "Menyalahkan petugas sebelumnya tanpa memeriksa asal kesalahan."
+              "text": "Menghapus salinan laporan agar tidak dapat dibandingkan."
             },
             {
               "key": "C",
-              "text": "Segera memberi tahu pihak terkait, menyiapkan koreksi dengan jejak perubahan, dan menjelaskan dampak kesalahan."
+              "text": "Menyalahkan petugas sebelumnya tanpa memeriksa asal kesalahan."
             },
             {
               "key": "D",
-              "text": "Mengubah file sumber diam-diam tanpa memberi tahu penerima laporan."
+              "text": "Mengubah file sumber diam-diam tanpa memberi tahu penerima laporan.; tindak lanjut belum jelas."
             },
             {
               "key": "E",
-              "text": "Menunggu sampai ada orang lain menemukan kesalahan."
+              "text": "Laporkan kesalahan, koreksi dengan jejak perubahan, dan jelaskan dampaknya."
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Koreksi terbuka dengan jejak perubahan. Skor 4 (D): Data diperbaiki, tetapi tidak transparan. Skor 3 (E): Pasif membiarkan kesalahan. Skor 2 (B): Menyalahkan tanpa verifikasi. Skor 1 (A): Menghilangkan bukti; pelanggaran akuntabilitas berat.",
+          "explanation": "Skor 5 (E): Koreksi terbuka dengan jejak perubahan. Skor 4 (D): Data diperbaiki, tetapi tidak transparan. Skor 3 (A): Pasif membiarkan kesalahan. Skor 2 (C): Menyalahkan tanpa verifikasi. Skor 1 (B): Menghilangkan bukti; pelanggaran akuntabilitas berat.",
           "scoring": {
-            "A": 1,
-            "B": 2,
-            "C": 5,
+            "B": 1,
+            "C": 2,
+            "E": 5,
             "D": 4,
-            "E": 3
+            "A": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3223,33 +3223,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menggunakan kriteria antrean dan urgensi yang sama, mencatat pengecualian yang sah, dan menjelaskan urutan secara transparan."
-            },
-            {
-              "key": "B",
-              "text": "Meminta pemohon lain memahami situasi tanpa alasan resmi."
-            },
-            {
-              "key": "C",
-              "text": "Mendahulukan kenalan karena hubungan baik dapat membantu pekerjaan."
-            },
-            {
-              "key": "D",
               "text": "Melayani keduanya bergantian tanpa memeriksa urutan kedatangan."
             },
             {
-              "key": "E",
+              "key": "B",
               "text": "Membiarkan rekan lain memutuskan agar tanggung jawab tidak melekat."
+            },
+            {
+              "key": "C",
+              "text": "Terapkan kriteria setara, catat pengecualian sah, dan jelaskan urutan layanan."
+            },
+            {
+              "key": "D",
+              "text": "Meminta pemohon lain memahami situasi tanpa alasan resmi."
+            },
+            {
+              "key": "E",
+              "text": "Mendahulukan kenalan karena hubungan baik dapat membantu pekerjaan.; prinsip dasar diabaikan."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Kriteria sama, pengecualian tercatat, dan penjelasan transparan. Skor 4 (E): Menghindari konflik kepentingan, meski melempar tanggung jawab. Skor 3 (D): Tidak memihak, tetapi mengabaikan urutan yang sah. Skor 2 (B): Meminta pemohon lain mengalah tanpa dasar. Skor 1 (C): Favoritisme melanggar asas persamaan perlakuan.",
+          "explanation": "Skor 5 (C): Kriteria sama, pengecualian tercatat, dan penjelasan transparan. Skor 4 (B): Menghindari konflik kepentingan, meski melempar tanggung jawab. Skor 3 (A): Tidak memihak, tetapi mengabaikan urutan yang sah. Skor 2 (D): Meminta pemohon lain mengalah tanpa dasar. Skor 1 (E): Favoritisme melanggar asas persamaan perlakuan.",
           "scoring": {
-            "A": 5,
-            "B": 2,
-            "C": 1,
-            "D": 3,
-            "E": 4
+            "C": 5,
+            "D": 2,
+            "E": 1,
+            "A": 3,
+            "B": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3268,33 +3268,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menghapus kanal keluhan agar jumlah aduan turun."
+              "text": "Telusuri sumber kebingungan, perbaiki petunjuk, lalu uji pemahaman pengguna."
             },
             {
               "key": "B",
-              "text": "Menelusuri titik kebingungan, memperbaiki petunjuk bersama pemilik proses, dan menguji apakah perubahan dipahami pengguna."
-            },
-            {
-              "key": "C",
               "text": "Meminta pengguna membaca ulang panduan yang sama."
             },
             {
-              "key": "D",
+              "key": "C",
               "text": "Menganggap keluhan berulang sebagai tanda pengguna kurang teliti."
             },
             {
+              "key": "D",
+              "text": "Menjawab setiap keluhan secara individual tanpa memperbaiki sumber masalah.; tindak lanjut belum jelas."
+            },
+            {
               "key": "E",
-              "text": "Menjawab setiap keluhan secara individual tanpa memperbaiki sumber masalah."
+              "text": "Menghapus kanal keluhan agar jumlah aduan turun."
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Memperbaiki akar masalah dan menguji pemahaman pengguna. Skor 4 (E): Responsif per kasus, tetapi tanpa perbaikan sistem. Skor 3 (C): Mengulang panduan yang sama. Skor 2 (D): Sikap meremehkan pengguna. Skor 1 (A): Menutup kanal keluhan merugikan hak pengguna.",
+          "explanation": "Skor 5 (A): Memperbaiki akar masalah dan menguji pemahaman pengguna. Skor 4 (D): Responsif per kasus, tetapi tanpa perbaikan sistem. Skor 3 (B): Mengulang panduan yang sama. Skor 2 (C): Sikap meremehkan pengguna. Skor 1 (E): Menutup kanal keluhan merugikan hak pengguna.",
           "scoring": {
-            "A": 1,
-            "B": 5,
-            "C": 3,
-            "D": 2,
-            "E": 4
+            "E": 1,
+            "A": 5,
+            "B": 3,
+            "C": 2,
+            "D": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3325,21 +3325,21 @@
             },
             {
               "key": "D",
-              "text": "Mengirim permintaan berulang tanpa menyepakati tenggat atau format."
+              "text": "Sepakati format data, penanggung jawab, tenggat, dan jalur eskalasi lintas unit."
             },
             {
               "key": "E",
-              "text": "Menyepakati format data, penanggung jawab, tenggat, dan mekanisme eskalasi bersama kedua unit."
+              "text": "Mengirim permintaan berulang tanpa menyepakati tenggat atau format.; tindak lanjut belum jelas."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Kesepakatan format, penanggung jawab, tenggat, eskalasi. Skor 4 (D): Aktif meminta, tetapi tanpa kesepakatan. Skor 3 (A): Menyalahkan unit lain. Skor 2 (C): Pasif menunda permohonan. Skor 1 (B): Fabrikasi data; pelanggaran integritas.",
+          "explanation": "Skor 5 (D): Kesepakatan format, penanggung jawab, tenggat, eskalasi. Skor 4 (E): Aktif meminta, tetapi tanpa kesepakatan. Skor 3 (A): Menyalahkan unit lain. Skor 2 (C): Pasif menunda permohonan. Skor 1 (B): Fabrikasi data; pelanggaran integritas.",
           "scoring": {
             "A": 3,
             "B": 1,
             "C": 2,
-            "D": 4,
-            "E": 5
+            "E": 4,
+            "D": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3358,33 +3358,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengabaikan selisih karena hanya satu digit."
+              "text": "Meminta pemohon mengirim dokumen melalui akun pribadi."
             },
             {
               "key": "B",
-              "text": "Mengubah angka berdasarkan perkiraan agar proses tidak tertunda."
+              "text": "Cocokkan dokumen sumber, klarifikasi lewat prosedur, lalu catat koreksi."
             },
             {
               "key": "C",
-              "text": "Memeriksa dokumen sumber dan sistem, meminta klarifikasi melalui prosedur, lalu mencatat koreksi sebelum proses dilanjutkan."
+              "text": "Mengabaikan selisih karena hanya satu digit."
             },
             {
               "key": "D",
-              "text": "Menolak otomatis tanpa memberi kesempatan klarifikasi."
+              "text": "Mengubah angka berdasarkan perkiraan agar proses tidak tertunda.; prinsip dasar diabaikan."
             },
             {
               "key": "E",
-              "text": "Meminta pemohon mengirim dokumen melalui akun pribadi."
+              "text": "Menolak otomatis tanpa memberi kesempatan klarifikasi."
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Verifikasi sumber, klarifikasi prosedural, koreksi tercatat. Skor 4 (D): Aman tetapi kaku; tanpa kesempatan klarifikasi. Skor 3 (E): Verifikasi lewat kanal tidak resmi; risiko data pribadi. Skor 2 (A): Mengabaikan selisih berisiko kesalahan data. Skor 1 (B): Mengubah data identitas berdasarkan perkiraan; pemalsuan.",
+          "explanation": "Skor 5 (B): Verifikasi sumber, klarifikasi prosedural, koreksi tercatat. Skor 4 (E): Aman tetapi kaku; tanpa kesempatan klarifikasi. Skor 3 (A): Verifikasi lewat kanal tidak resmi; risiko data pribadi. Skor 2 (C): Mengabaikan selisih berisiko kesalahan data. Skor 1 (D): Mengubah data identitas berdasarkan perkiraan; pemalsuan.",
           "scoring": {
-            "A": 2,
-            "B": 1,
-            "C": 5,
-            "D": 4,
-            "E": 3
+            "C": 2,
+            "D": 1,
+            "B": 5,
+            "E": 4,
+            "A": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3403,32 +3403,32 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengerjakan semua secara bersamaan tanpa urutan."
-            },
-            {
-              "key": "B",
-              "text": "Menyembunyikan keterlambatan sampai tenggat lewat."
-            },
-            {
-              "key": "C",
               "text": "Mengambil seluruh pekerjaan sendiri tanpa koordinasi."
             },
             {
+              "key": "B",
+              "text": "Mengurangi pemeriksaan kualitas agar semua cepat selesai.; risiko utama tetap terbuka.; perlu evaluasi."
+            },
+            {
+              "key": "C",
+              "text": "Mengerjakan semua secara bersamaan tanpa urutan."
+            },
+            {
               "key": "D",
-              "text": "Mengurangi pemeriksaan kualitas agar semua cepat selesai."
+              "text": "Menyembunyikan keterlambatan sampai tenggat lewat."
             },
             {
               "key": "E",
-              "text": "Menyusun prioritas berdasarkan urgensi dan dampak, membagi pekerjaan secara realistis, serta mengomunikasikan risiko kapasitas."
+              "text": "Prioritaskan urgensi dan dampak, bagi tugas realistis, dan komunikasikan risiko kapasitas."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Prioritas, pembagian realistis, komunikasi risiko. Skor 4 (A): Bekerja, tetapi tanpa prioritas. Skor 3 (C): Bertanggung jawab, tetapi tanpa koordinasi. Skor 2 (D): Mengorbankan mutu. Skor 1 (B): Menyembunyikan keterlambatan; tidak jujur.",
+          "explanation": "Skor 5 (E): Prioritas, pembagian realistis, komunikasi risiko. Skor 4 (C): Bekerja, tetapi tanpa prioritas. Skor 3 (A): Bertanggung jawab, tetapi tanpa koordinasi. Skor 2 (B): Mengorbankan mutu. Skor 1 (D): Menyembunyikan keterlambatan; tidak jujur.",
           "scoring": {
-            "A": 4,
-            "B": 1,
-            "C": 3,
-            "D": 2,
+            "C": 4,
+            "D": 1,
+            "A": 3,
+            "B": 2,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
@@ -3448,33 +3448,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menjelaskan dasar persyaratan, memeriksa apakah ada mekanisme pengecualian yang sah, dan memberi alternatif sesuai ketentuan."
-            },
-            {
-              "key": "B",
-              "text": "Menyuruh pemohon mencari petugas lain yang lebih longgar."
-            },
-            {
-              "key": "C",
               "text": "Meloloskan berkas karena pemohon sedang terburu-buru."
             },
             {
-              "key": "D",
+              "key": "B",
               "text": "Menolak tanpa menjelaskan dasar aturan."
             },
             {
-              "key": "E",
+              "key": "C",
+              "text": "Jelaskan dasar aturan, periksa pengecualian sah, dan tawarkan alternatif sesuai ketentuan."
+            },
+            {
+              "key": "D",
               "text": "Meminta imbalan untuk membantu pengecualian."
+            },
+            {
+              "key": "E",
+              "text": "Menyuruh pemohon mencari petugas lain yang lebih longgar.; dampaknya belum dinilai.; perlu evaluasi."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Menjelaskan dasar dan mencari jalur sah. Skor 4 (D): Patuh, tetapi tanpa penjelasan. Skor 3 (B): Mendorong pemohon mencari celah, tetapi tidak melanggar sendiri. Skor 2 (C): Melanggar persyaratan wajib. Skor 1 (E): Pungutan liar; pelanggaran terberat.",
+          "explanation": "Skor 5 (C): Menjelaskan dasar dan mencari jalur sah. Skor 4 (B): Patuh, tetapi tanpa penjelasan. Skor 3 (E): Mendorong pemohon mencari celah, tetapi tidak melanggar sendiri. Skor 2 (A): Melanggar persyaratan wajib. Skor 1 (D): Pungutan liar; pelanggaran terberat.",
           "scoring": {
-            "A": 5,
-            "B": 3,
-            "C": 2,
-            "D": 4,
-            "E": 1
+            "C": 5,
+            "E": 3,
+            "A": 2,
+            "B": 4,
+            "D": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3493,33 +3493,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menghentikan seluruh layanan tanpa rencana pemulihan."
+              "text": "Telusuri sumber kesalahan, perbaiki kontrol, dan pantau mutu setelah penerapan."
             },
             {
               "key": "B",
-              "text": "Menambah pemeriksaan tanpa melihat penyebab dan kapasitas."
+              "text": "Menghentikan seluruh layanan tanpa rencana pemulihan."
             },
             {
               "key": "C",
-              "text": "Menyembunyikan kesalahan agar indikator mutu tidak turun."
+              "text": "Menambah pemeriksaan tanpa melihat penyebab dan kapasitas."
             },
             {
               "key": "D",
-              "text": "Mempertahankan kecepatan karena target jumlah lebih penting."
+              "text": "Menyembunyikan kesalahan agar indikator mutu tidak turun."
             },
             {
               "key": "E",
-              "text": "Menganalisis sumber kesalahan, memperbaiki langkah kontrol, dan memantau mutu setelah perubahan diterapkan."
+              "text": "Mempertahankan kecepatan karena target jumlah lebih penting.; dampaknya belum dinilai."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Analisis akar masalah, perbaikan kontrol, pemantauan. Skor 4 (B): Langkah perbaikan parsial meski tanpa analisis penyebab. Skor 3 (D): Mengabaikan mutu demi kecepatan. Skor 2 (A): Menghentikan layanan tanpa rencana. Skor 1 (C): Menyembunyikan kesalahan; tidak jujur.",
+          "explanation": "Skor 5 (A): Analisis akar masalah, perbaikan kontrol, pemantauan. Skor 4 (C): Langkah perbaikan parsial meski tanpa analisis penyebab. Skor 3 (E): Mengabaikan mutu demi kecepatan. Skor 2 (B): Menghentikan layanan tanpa rencana. Skor 1 (D): Menyembunyikan kesalahan; tidak jujur.",
           "scoring": {
-            "A": 2,
-            "B": 4,
-            "C": 1,
-            "D": 3,
-            "E": 5
+            "B": 2,
+            "C": 4,
+            "D": 1,
+            "E": 3,
+            "A": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3538,33 +3538,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengunggah ke penyimpanan publik agar mudah diakses."
+              "text": "Mengirim melalui akun pribadi karena lebih cepat."
             },
             {
               "key": "B",
-              "text": "Mengirim seluruh berkas karena semua anggota grup adalah pegawai."
+              "text": "Mengunggah ke penyimpanan publik agar mudah diakses."
             },
             {
               "key": "C",
-              "text": "Memastikan kewenangan dan kebutuhan penerima, membatasi data yang dibagikan, memakai kanal resmi, dan mencatat pengiriman."
+              "text": "Mengirim seluruh berkas karena semua anggota grup adalah pegawai.; dampaknya belum dinilai."
             },
             {
               "key": "D",
-              "text": "Menolak semua koordinasi meski ada penerima yang berwenang."
+              "text": "Pastikan kewenangan, batasi data, gunakan kanal resmi, dan catat pengiriman."
             },
             {
               "key": "E",
-              "text": "Mengirim melalui akun pribadi karena lebih cepat."
+              "text": "Menolak semua koordinasi meski ada penerima yang berwenang."
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Kewenangan, minimisasi data, kanal resmi, pencatatan. Skor 4 (D): Aman, tetapi menghambat koordinasi yang sah. Skor 3 (B): Membagikan ke grup besar melanggar prinsip kebutuhan. Skor 2 (E): Kanal pribadi tidak aman. Skor 1 (A): Penyimpanan publik; kebocoran terbesar.",
+          "explanation": "Skor 5 (D): Kewenangan, minimisasi data, kanal resmi, pencatatan. Skor 4 (E): Aman, tetapi menghambat koordinasi yang sah. Skor 3 (C): Membagikan ke grup besar melanggar prinsip kebutuhan. Skor 2 (A): Kanal pribadi tidak aman. Skor 1 (B): Penyimpanan publik; kebocoran terbesar.",
           "scoring": {
-            "A": 1,
-            "B": 3,
-            "C": 5,
-            "D": 4,
-            "E": 2
+            "B": 1,
+            "C": 3,
+            "D": 5,
+            "E": 4,
+            "A": 2
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3583,33 +3583,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengambil semua keputusan tanpa mendengar informasi lapangan."
+              "text": "Memberi instruksi singkat tanpa menjelaskan perubahan prioritas.; tindak lanjut belum jelas."
             },
             {
               "key": "B",
-              "text": "Membiarkan tiap anggota menentukan arah sendiri."
+              "text": "Jelaskan alasan perubahan, susun ulang tujuan dan peran, lalu pantau pelaksanaan."
             },
             {
               "key": "C",
-              "text": "Memberi instruksi singkat tanpa menjelaskan perubahan prioritas."
+              "text": "Menyalahkan tim karena target lama tidak tercapai."
             },
             {
               "key": "D",
-              "text": "Menjelaskan alasan perubahan, menyusun ulang tujuan dan peran bersama tim, lalu menetapkan pemantauan berkala."
+              "text": "Mengambil semua keputusan tanpa mendengar informasi lapangan."
             },
             {
               "key": "E",
-              "text": "Menyalahkan tim karena target lama tidak tercapai."
+              "text": "Membiarkan tiap anggota menentukan arah sendiri."
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Menjelaskan alasan, menyusun ulang peran, dan memantau. Skor 4 (C): Memberi arah tanpa konteks. Skor 3 (A): Memberi arah, tetapi tanpa mendengar lapangan. Skor 2 (B): Tanpa arah bersama. Skor 1 (E): Menyalahkan tim.",
+          "explanation": "Skor 5 (B): Menjelaskan alasan, menyusun ulang peran, dan memantau. Skor 4 (A): Memberi arah tanpa konteks. Skor 3 (D): Memberi arah, tetapi tanpa mendengar lapangan. Skor 2 (E): Tanpa arah bersama. Skor 1 (C): Menyalahkan tim.",
           "scoring": {
-            "A": 3,
-            "B": 2,
-            "C": 4,
-            "D": 5,
-            "E": 1
+            "D": 3,
+            "E": 2,
+            "A": 4,
+            "B": 5,
+            "C": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3628,32 +3628,32 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyarankan pengguna memakai layanan lain yang tidak setara."
-            },
-            {
-              "key": "B",
               "text": "Menggunakan perangkat milik pribadi tanpa izin dan prosedur."
             },
             {
-              "key": "C",
+              "key": "B",
               "text": "Meminta pengguna membawa pendamping setiap kali datang."
             },
             {
+              "key": "C",
+              "text": "Meminta pengguna menunggu sampai sistem diperbarui tanpa alternatif.; risiko utama tetap terbuka."
+            },
+            {
               "key": "D",
-              "text": "Meminta pengguna menunggu sampai sistem diperbarui tanpa alternatif."
+              "text": "Menyarankan pengguna memakai layanan lain yang tidak setara."
             },
             {
               "key": "E",
-              "text": "Menyediakan bantuan dan alternatif akses yang setara, lalu melaporkan kebutuhan aksesibilitas untuk perbaikan sistem."
+              "text": "Sediakan bantuan dan akses setara, lalu usulkan perbaikan aksesibilitas sistem."
             }
           ],
           "answer": "E",
-          "explanation": "Pelayanan inklusif menghilangkan hambatan akses tanpa mengurangi kemandirian dan hak pengguna. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pelayanan inklusif menghilangkan hambatan akses dengan tetap menghormati pilihan, privasi, dan kemandirian pengguna. Skor 5 (E): Memberi bantuan atau alternatif akses setara sekaligus melaporkan hambatan sistemik menangani kebutuhan langsung dan perbaikan jangka panjang. Skor 4 (B): Menawarkan pendamping dapat membantu saat itu, tetapi mewajibkan pendamping setiap kunjungan membatasi kemandirian dan tidak memperbaiki akses sistem. Skor 3 (A): Memakai perangkat pribadi tanpa izin atau prosedur berisiko terhadap privasi dan keamanan data. Skor 2 (C): Meminta pengguna menunggu pembaruan tanpa alternatif menunda hak akses. Skor 1 (D): Mengarahkan ke layanan yang tidak setara memindahkan beban kepada pengguna dan mempertahankan diskriminasi akses.",
           "scoring": {
-            "A": 1,
-            "B": 3,
-            "C": 4,
-            "D": 2,
+            "D": 1,
+            "A": 3,
+            "B": 4,
+            "C": 2,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
@@ -3673,15 +3673,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengidentifikasi risiko, menetapkan kontrol dan uji terbatas, serta menyiapkan pemantauan dan mekanisme pemulihan."
-            },
-            {
-              "key": "B",
               "text": "Menunggu kesalahan terjadi sebelum menyiapkan kontrol."
             },
             {
+              "key": "B",
+              "text": "Menerapkan penuh karena manfaat kecepatan sudah terlihat.; tindak lanjut belum jelas.; perlu evaluasi."
+            },
+            {
               "key": "C",
-              "text": "Menerapkan penuh karena manfaat kecepatan sudah terlihat."
+              "text": "Petakan risiko, tetapkan kontrol, uji terbatas, dan siapkan pemantauan serta pemulihan."
             },
             {
               "key": "D",
@@ -3693,11 +3693,11 @@
             }
           ],
           "answer": "A",
-          "explanation": "Manajemen risiko menilai kemungkinan dan dampak serta menyiapkan kontrol sebelum penerapan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Manajemen risiko dilakukan sebelum perubahan diterapkan, dengan kontrol yang sebanding terhadap kemungkinan dan dampak kesalahan. Skor 5 (C): Mengidentifikasi risiko, menetapkan kontrol, melakukan uji terbatas, dan menyiapkan pemantauan serta pemulihan mencakup pencegahan hingga respons. Skor 4 (B): Menguji satu unit dan memantau hasil memberi bukti awal, tetapi tanpa kontrol data dan mekanisme pemulihan risiko penting belum terkendali. Skor 3 (D): Menolak perubahan tanpa menilai mitigasi menghindari risiko, tetapi tidak membandingkan opsi pengendalian yang mungkin. Skor 2 (E): Menyerahkan risiko kepada tiap petugas menghasilkan kontrol yang tidak konsisten dan sulit diawasi. Skor 1 (A): Menunggu kesalahan terjadi baru menyiapkan kontrol merupakan pendekatan reaktif yang dapat merugikan pengguna.",
           "scoring": {
-            "A": 5,
-            "B": 1,
-            "C": 4,
+            "C": 5,
+            "A": 1,
+            "B": 4,
             "D": 3,
             "E": 2
           },
@@ -3718,33 +3718,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Memilih tugas termudah agar daftar cepat berkurang."
+              "text": "Urutkan tugas menurut urgensi, dampak, dan ketergantungan; komunikasikan kendala kapasitas."
             },
             {
               "key": "B",
-              "text": "Mengerjakan tugas yang paling disukai terlebih dahulu."
+              "text": "Membagi waktu sama rata tanpa melihat tenggat dan dampak.; dampaknya belum dinilai.; perlu evaluasi."
             },
             {
               "key": "C",
-              "text": "Menunda semua tugas sampai pimpinan menentukan urutan."
+              "text": "Memilih tugas termudah agar daftar cepat berkurang."
             },
             {
               "key": "D",
-              "text": "Mengurutkan tugas berdasarkan urgensi, dampak, dan ketergantungan, lalu mengomunikasikan penyesuaian bila kapasitas tidak cukup."
+              "text": "Mengerjakan tugas yang paling disukai terlebih dahulu."
             },
             {
               "key": "E",
-              "text": "Membagi waktu sama rata tanpa melihat tenggat dan dampak."
+              "text": "Menunda semua tugas sampai pimpinan menentukan urutan."
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Urgensi, dampak, ketergantungan, dan komunikasi. Skor 4 (A): Ada kemajuan, tetapi prioritas keliru. Skor 3 (E): Semua tugas berjalan, meski tanpa prioritas. Skor 2 (B): Preferensi pribadi. Skor 1 (C): Menghentikan semua pekerjaan.",
+          "explanation": "Skor 5 (A): Urgensi, dampak, ketergantungan, dan komunikasi. Skor 4 (C): Ada kemajuan, tetapi prioritas keliru. Skor 3 (B): Semua tugas berjalan, meski tanpa prioritas. Skor 2 (D): Preferensi pribadi. Skor 1 (E): Menghentikan semua pekerjaan.",
           "scoring": {
-            "A": 4,
-            "B": 2,
-            "C": 1,
-            "D": 5,
-            "E": 3
+            "C": 4,
+            "D": 2,
+            "E": 1,
+            "A": 5,
+            "B": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3763,33 +3763,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Meninjau penyebab sistemik, melibatkan pelaksana, memperbarui kontrol kerja, dan memeriksa efektivitas perbaikan."
+              "text": "Menghapus catatan kesalahan agar reputasi unit terjaga.; prinsip dasar diabaikan.; perlu evaluasi."
             },
             {
               "key": "B",
-              "text": "Memindahkan pegawai tanpa memperbaiki proses."
+              "text": "Menganggap kesalahan sebagai kelalaian individu semata."
             },
             {
               "key": "C",
-              "text": "Memberi teguran ulang tanpa memeriksa proses."
+              "text": "Memindahkan pegawai tanpa memperbaiki proses."
             },
             {
               "key": "D",
-              "text": "Menghapus catatan kesalahan agar reputasi unit terjaga."
+              "text": "Telusuri akar sistemik, libatkan pelaksana, perbarui kontrol, dan uji efektivitasnya."
             },
             {
               "key": "E",
-              "text": "Menganggap kesalahan sebagai kelalaian individu semata."
+              "text": "Memberi teguran ulang tanpa memeriksa proses."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Akar masalah sistemik dan uji efektivitas. Skor 4 (C): Tindakan tanpa analisis proses. Skor 3 (E): Fokus individu semata. Skor 2 (B): Memindahkan masalah, bukan memperbaikinya. Skor 1 (D): Menghapus catatan; menutupi masalah.",
+          "explanation": "Skor 5 (D): Akar masalah sistemik dan uji efektivitas. Skor 4 (E): Tindakan tanpa analisis proses. Skor 3 (B): Fokus individu semata. Skor 2 (C): Memindahkan masalah, bukan memperbaikinya. Skor 1 (A): Menghapus catatan; menutupi masalah.",
           "scoring": {
-            "A": 5,
-            "B": 2,
-            "C": 4,
-            "D": 1,
-            "E": 3
+            "D": 5,
+            "C": 2,
+            "E": 4,
+            "A": 1,
+            "B": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3808,33 +3808,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengadakan dialog dengan kelompok terdampak, memetakan kebutuhan dan kekhawatiran, lalu menyesuaikan rancangan berdasarkan bukti."
+              "text": "Memaksa program berjalan karena sudah disetujui pimpinan.; tindak lanjut belum jelas.; perlu evaluasi."
             },
             {
               "key": "B",
-              "text": "Hanya berdialog dengan warga yang mendukung."
+              "text": "Berdialog dengan kelompok terdampak, petakan kebutuhan, dan sesuaikan rancangan berdasarkan bukti."
             },
             {
               "key": "C",
-              "text": "Memaksa program berjalan karena sudah disetujui pimpinan."
-            },
-            {
-              "key": "D",
               "text": "Menghentikan program tanpa menggali alasan penolakan."
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Menganggap penolakan sebagai bentuk ketidakpatuhan."
+            },
+            {
+              "key": "E",
+              "text": "Hanya berdialog dengan warga yang mendukung."
             }
           ],
           "answer": "A",
-          "explanation": "Orientasi masyarakat dimulai dengan mendengar kebutuhan dan menguji rancangan bersama warga. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Orientasi masyarakat menuntut pemahaman terhadap kelompok terdampak sebelum rancangan diterapkan secara penuh. Skor 5 (B): Berdialog dengan kelompok terdampak, memetakan kebutuhan dan kekhawatiran, lalu menyesuaikan rancangan berdasarkan bukti menggabungkan partisipasi dan perbaikan. Skor 4 (A): Menjaga mandat program dan menjadwalkan dialog sebelum pelaksanaan penuh lebih baik daripada mengabaikan warga, tetapi hasil dialog belum dipakai untuk menilai atau menyesuaikan rancangan. Skor 3 (C): Menghentikan program tanpa menggali alasan penolakan tidak menghasilkan pemahaman maupun alternatif. Skor 2 (E): Hanya mendengar warga yang mendukung menghasilkan masukan bias dan mengabaikan pihak yang terdampak. Skor 1 (D): Menganggap penolakan sebagai ketidakpatuhan menutup ruang dialog dan mengabaikan kebutuhan warga.",
           "scoring": {
-            "A": 5,
-            "B": 2,
-            "C": 4,
-            "D": 3,
-            "E": 1
+            "B": 5,
+            "E": 2,
+            "A": 4,
+            "C": 3,
+            "D": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
@@ -3857,7 +3857,7 @@
             },
             {
               "key": "B",
-              "text": "Mengumumkan perubahan sebagai keputusan final tanpa ruang tanya jawab."
+              "text": "Mengumumkan perubahan sebagai keputusan final tanpa ruang tanya jawab.; tindak lanjut belum jelas."
             },
             {
               "key": "C",
@@ -3869,11 +3869,11 @@
             },
             {
               "key": "E",
-              "text": "Menjelaskan tujuan dan dampak, mendengar hambatan, melibatkan perwakilan dalam uji coba, dan memberi dukungan transisi."
+              "text": "Jelaskan tujuan, dengar hambatan, libatkan pegawai dalam uji coba, dan siapkan transisi."
             }
           ],
           "answer": "E",
-          "explanation": "Perubahan lebih berkelanjutan bila tujuan jelas, hambatan didengar, dan transisi didukung. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pengelolaan perubahan yang baik menggabungkan komunikasi tujuan, pendengaran hambatan, keterlibatan, dan dukungan transisi. Skor 5 (E): Menjelaskan tujuan, mendengar hambatan, melibatkan perwakilan dalam uji coba, dan memberi dukungan transisi membangun pemahaman sekaligus kesiapan pelaksanaan. Skor 4 (B): Menjelaskan dasar perubahan dan membuka kanal pertanyaan memberi ruang klarifikasi, tetapi belum melibatkan pegawai dalam uji coba atau menyiapkan dukungan transisi. Skor 3 (A): Mengabaikan kekhawatiran tetap mendorong perubahan, tetapi kehilangan informasi penting tentang hambatan implementasi. Skor 2 (C): Menunda tanpa batas tidak menyelesaikan kekhawatiran maupun menyiapkan perubahan. Skor 1 (D): Mengganti pegawai yang menyampaikan keberatan bersifat represif dan menghambat umpan balik yang sah.",
           "scoring": {
             "A": 3,
             "B": 4,
@@ -3898,7 +3898,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyampaikan fakta kepada rekan secara profesional, membantu koreksi segera, dan melakukan eskalasi bila risiko tidak ditangani."
+              "text": "Mengabaikan dampak karena bukan pekerjaan sendiri."
             },
             {
               "key": "B",
@@ -3906,25 +3906,25 @@
             },
             {
               "key": "C",
-              "text": "Mengingatkan rekan secara pribadi, tetapi tidak memastikan koreksi dilakukan."
+              "text": "Sampaikan fakta, bantu koreksi, dan eskalasi bila risiko belum tertangani."
             },
             {
               "key": "D",
-              "text": "Langsung menyebarkan nama rekan di media sosial."
+              "text": "Mengingatkan rekan secara pribadi, tetapi tidak memastikan koreksi dilakukan."
             },
             {
               "key": "E",
-              "text": "Mengabaikan dampak karena bukan pekerjaan sendiri."
+              "text": "Langsung menyebarkan nama rekan di media sosial."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Koreksi segera dan eskalasi bila perlu. Skor 4 (C): Langkah awal yang benar, tetapi belum tuntas. Skor 3 (E): Pasif, tetapi tidak aktif menutupi. Skor 2 (D): Mempermalukan di media sosial; tidak proporsional. Skor 1 (B): Menutupi kesalahan; pengguna dirugikan.",
+          "explanation": "Skor 5 (C): Koreksi segera dan eskalasi bila perlu. Skor 4 (D): Langkah awal yang benar, tetapi belum tuntas. Skor 3 (A): Pasif, tetapi tidak aktif menutupi. Skor 2 (E): Mempermalukan di media sosial; tidak proporsional. Skor 1 (B): Menutupi kesalahan; pengguna dirugikan.",
           "scoring": {
-            "A": 5,
+            "C": 5,
             "B": 1,
-            "C": 4,
-            "D": 2,
-            "E": 3
+            "D": 4,
+            "E": 2,
+            "A": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3943,33 +3943,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menerapkan prioritas sesuai ketentuan, menjaga antrean transparan, dan menambah kanal bantuan bila tersedia."
+              "text": "Terapkan prioritas sah, jaga transparansi antrean, dan tambah kanal bantuan bila tersedia."
             },
             {
               "key": "B",
-              "text": "Membiarkan petugas memilih pemohon berdasarkan penilaian pribadi."
-            },
-            {
-              "key": "C",
-              "text": "Melayani sesuai urutan kedatangan tanpa mempertimbangkan prioritas kelompok rentan."
-            },
-            {
-              "key": "D",
               "text": "Mendahulukan siapa pun yang paling keras mengeluh."
             },
             {
-              "key": "E",
+              "key": "C",
               "text": "Menutup antrean tanpa informasi."
+            },
+            {
+              "key": "D",
+              "text": "Membiarkan petugas memilih pemohon berdasarkan penilaian pribadi."
+            },
+            {
+              "key": "E",
+              "text": "Melayani sesuai urutan kedatangan tanpa mempertimbangkan prioritas kelompok rentan.; tindak lanjut belum jelas."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Prioritas sah, transparan, dan menambah kanal bantuan. Skor 4 (C): Adil secara urutan, tetapi mengabaikan perlakuan khusus yang sah. Skor 3 (B): Subjektif, berisiko bias. Skor 2 (D): Tidak adil; menghargai tekanan, bukan kebutuhan. Skor 1 (E): Menutup layanan tanpa informasi.",
+          "explanation": "Skor 5 (A): Prioritas sah, transparan, dan menambah kanal bantuan. Skor 4 (E): Adil secara urutan, tetapi mengabaikan perlakuan khusus yang sah. Skor 3 (D): Subjektif, berisiko bias. Skor 2 (B): Tidak adil; menghargai tekanan, bukan kebutuhan. Skor 1 (C): Menutup layanan tanpa informasi.",
           "scoring": {
             "A": 5,
-            "B": 3,
-            "C": 4,
-            "D": 2,
-            "E": 1
+            "D": 3,
+            "E": 4,
+            "B": 2,
+            "C": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -3988,33 +3988,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyalahkan operator yang terakhir bertugas."
+              "text": "Mengabaikan gangguan selama layanan masih bisa berjalan.; risiko utama tetap terbuka."
             },
             {
               "key": "B",
-              "text": "Mengumpulkan kronologi dan data, menguji kemungkinan penyebab, melibatkan pihak teknis, dan memantau hasil perbaikan."
-            },
-            {
-              "key": "C",
-              "text": "Mengabaikan gangguan selama layanan masih bisa berjalan."
-            },
-            {
-              "key": "D",
               "text": "Menerapkan solusi sementara tanpa mencatat dampaknya."
             },
             {
-              "key": "E",
+              "key": "C",
               "text": "Mengganti seluruh perangkat tanpa diagnosis."
+            },
+            {
+              "key": "D",
+              "text": "Kumpulkan kronologi, uji penyebab, libatkan teknisi, dan pantau hasil perbaikan."
+            },
+            {
+              "key": "E",
+              "text": "Menyalahkan operator yang terakhir bertugas."
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Kronologi, uji penyebab, pihak teknis, pemantauan. Skor 4 (D): Menjaga layanan meski tanpa pencatatan. Skor 3 (E): Mahal dan belum tentu menyelesaikan masalah. Skor 2 (C): Membiarkan gangguan. Skor 1 (A): Menyalahkan tanpa bukti.",
+          "explanation": "Skor 5 (D): Kronologi, uji penyebab, pihak teknis, pemantauan. Skor 4 (B): Menjaga layanan meski tanpa pencatatan. Skor 3 (C): Mahal dan belum tentu menyelesaikan masalah. Skor 2 (A): Membiarkan gangguan. Skor 1 (E): Menyalahkan tanpa bukti.",
           "scoring": {
-            "A": 1,
-            "B": 5,
-            "C": 2,
-            "D": 4,
-            "E": 3
+            "E": 1,
+            "D": 5,
+            "A": 2,
+            "B": 4,
+            "C": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -4037,15 +4037,15 @@
             },
             {
               "key": "B",
-              "text": "Membagi sumber daya sama rata tanpa melihat kebutuhan."
+              "text": "Sepakati prioritas berbasis dampak, cari opsi berbagi, dan dokumentasikan hasil."
             },
             {
               "key": "C",
-              "text": "Menyepakati kriteria prioritas berdasarkan dampak layanan, mencari opsi berbagi, dan mendokumentasikan kesepakatan."
+              "text": "Membagi sumber daya sama rata tanpa melihat kebutuhan."
             },
             {
               "key": "D",
-              "text": "Menyerahkan seluruh sumber daya kepada unit yang lebih senior."
+              "text": "Menyerahkan seluruh sumber daya kepada unit yang lebih senior.; risiko utama tetap terbuka."
             },
             {
               "key": "E",
@@ -4053,11 +4053,11 @@
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Kriteria dampak, opsi berbagi, dan dokumentasi. Skor 4 (B): Kompromi wajar meski tanpa melihat kebutuhan. Skor 3 (A): Posisional, tidak kolaboratif. Skor 2 (D): Senioritas bukan kriteria. Skor 1 (E): Menghindari diskusi.",
+          "explanation": "Skor 5 (B): Kriteria dampak, opsi berbagi, dan dokumentasi. Skor 4 (C): Kompromi wajar meski tanpa melihat kebutuhan. Skor 3 (A): Posisional, tidak kolaboratif. Skor 2 (D): Senioritas bukan kriteria. Skor 1 (E): Menghindari diskusi.",
           "scoring": {
             "A": 3,
-            "B": 4,
-            "C": 5,
+            "C": 4,
+            "B": 5,
             "D": 2,
             "E": 1
           },
@@ -4078,15 +4078,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Menolak otomatis karena semua dokumen belum tersedia."
+              "text": "Meminta petugas lain mengambil keputusan tanpa memberi informasi.; prinsip dasar diabaikan."
             },
             {
               "key": "B",
-              "text": "Meloloskan tanpa verifikasi atau pencatatan apa pun."
+              "text": "Menolak otomatis karena semua dokumen belum tersedia."
             },
             {
               "key": "C",
-              "text": "Memeriksa ketentuan penanganan darurat, memastikan identitas melalui cara yang diperbolehkan, dan mendokumentasikan tindak lanjut."
+              "text": "Meloloskan tanpa verifikasi atau pencatatan apa pun."
             },
             {
               "key": "D",
@@ -4094,17 +4094,17 @@
             },
             {
               "key": "E",
-              "text": "Meminta petugas lain mengambil keputusan tanpa memberi informasi."
+              "text": "Periksa prosedur darurat, verifikasi identitas secara sah, dan catat tindak lanjut."
             }
           ],
           "answer": "C",
-          "explanation": "Situasi darurat memerlukan fleksibilitas yang tetap berada dalam aturan dan jejak akuntabilitas. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Kondisi darurat dapat memerlukan penyesuaian proses, tetapi kewenangan, verifikasi identitas, dan pencatatan tetap harus dijaga. Skor 5 (E): Memeriksa ketentuan darurat, melakukan verifikasi melalui cara yang diperbolehkan, dan mencatat tindak lanjut memberi respons cepat yang tetap akuntabel. Skor 4 (B): Memeriksa apakah prosedur darurat tersedia menjaga kepatuhan, tetapi menolak otomatis sebelum menilai verifikasi alternatif dapat menunda layanan yang sah. Skor 3 (C): Meloloskan tanpa verifikasi atau pencatatan menghilangkan kontrol dan jejak keputusan. Skor 2 (D): Meminta pemohon kembali setelah dokumen pulih dapat menunda bantuan atau hak layanan yang mendesak. Skor 1 (A): Menyerahkan keputusan kepada petugas lain tanpa menyampaikan konteks tidak memastikan kewenangan maupun kesinambungan penanganan.",
           "scoring": {
-            "A": 4,
-            "B": 3,
-            "C": 5,
+            "B": 4,
+            "C": 3,
+            "E": 5,
             "D": 2,
-            "E": 1
+            "A": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
@@ -4123,33 +4123,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengajak tim memetakan proses, memilih perubahan yang aman, menguji hasil, dan mendokumentasikan standar baru."
-            },
-            {
-              "key": "B",
-              "text": "Menolak ide karena belum pernah dilakukan sebelumnya."
-            },
-            {
-              "key": "C",
-              "text": "Menerapkan seluruh ide sekaligus tanpa uji."
-            },
-            {
-              "key": "D",
               "text": "Memilih ide paling menarik tanpa mengukur manfaat."
             },
             {
+              "key": "B",
+              "text": "Mengubah proses langsung tanpa persetujuan pemilik proses.; dampaknya belum dinilai."
+            },
+            {
+              "key": "C",
+              "text": "Petakan proses, pilih perubahan aman, uji hasil, dan dokumentasikan standar baru."
+            },
+            {
+              "key": "D",
+              "text": "Menolak ide karena belum pernah dilakukan sebelumnya."
+            },
+            {
               "key": "E",
-              "text": "Mengubah proses langsung tanpa persetujuan pemilik proses."
+              "text": "Menerapkan seluruh ide sekaligus tanpa uji."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Pemetaan, uji, dan standar baru. Skor 4 (D): Ada pilihan, meski tanpa ukuran manfaat. Skor 3 (E): Melanggar tata kelola proses. Skor 2 (B): Menolak inovasi. Skor 1 (C): Semua ide sekaligus tanpa uji.",
+          "explanation": "Skor 5 (C): Pemetaan, uji, dan standar baru. Skor 4 (A): Ada pilihan, meski tanpa ukuran manfaat. Skor 3 (B): Melanggar tata kelola proses. Skor 2 (D): Menolak inovasi. Skor 1 (E): Semua ide sekaligus tanpa uji.",
           "scoring": {
-            "A": 5,
-            "B": 2,
-            "C": 1,
-            "D": 4,
-            "E": 3
+            "C": 5,
+            "D": 2,
+            "E": 1,
+            "A": 4,
+            "B": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -4168,33 +4168,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Memperbaiki sendiri tanpa kompetensi atau alat yang sesuai."
+              "text": "Amankan area, beri peringatan, dan laporkan agar petugas berwenang memperbaiki."
             },
             {
               "key": "B",
-              "text": "Mengamankan area sementara, memberi peringatan, dan segera melaporkan agar petugas berwenang memperbaiki dengan aman."
+              "text": "Memasang tanda peringatan di sekitar kabel tanpa melaporkannya ke petugas.; tindak lanjut belum jelas."
             },
             {
               "key": "C",
-              "text": "Memasang tanda peringatan di sekitar kabel tanpa melaporkannya ke petugas."
-            },
-            {
-              "key": "D",
               "text": "Memindahkan kabel tanpa mengamankan sumber listrik."
             },
             {
-              "key": "E",
+              "key": "D",
               "text": "Menunggu sampai ada orang yang melaporkan insiden."
+            },
+            {
+              "key": "E",
+              "text": "Memperbaiki sendiri tanpa kompetensi atau alat yang sesuai."
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Mengamankan area, memberi peringatan, dan melapor. Skor 4 (C): Mengurangi risiko, tetapi tanpa perbaikan. Skor 3 (E): Pasif menunggu. Skor 2 (A): Berbahaya tanpa kompetensi. Skor 1 (D): Berisiko sengatan listrik.",
+          "explanation": "Skor 5 (A): Mengamankan area, memberi peringatan, dan melapor. Skor 4 (B): Mengurangi risiko, tetapi tanpa perbaikan. Skor 3 (D): Pasif menunggu. Skor 2 (E): Berbahaya tanpa kompetensi. Skor 1 (C): Berisiko sengatan listrik.",
           "scoring": {
-            "A": 2,
-            "B": 5,
-            "C": 4,
-            "D": 1,
-            "E": 3
+            "E": 2,
+            "A": 5,
+            "B": 4,
+            "C": 1,
+            "D": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -4213,7 +4213,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengandalkan ingatan pegawai lama melalui percakapan singkat."
+              "text": "Mengandalkan ingatan pegawai lama melalui percakapan singkat.; tindak lanjut belum jelas."
             },
             {
               "key": "B",
@@ -4225,7 +4225,7 @@
             },
             {
               "key": "D",
-              "text": "Mengatur serah terima terstruktur, mendokumentasikan proses kritis, dan memastikan penerus dapat mempraktikkan tugas."
+              "text": "Dokumentasikan proses kritis, lakukan serah terima, dan uji kemampuan penerus."
             },
             {
               "key": "E",
@@ -4233,7 +4233,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Pengetahuan organisasi perlu didokumentasikan dan dialihkan agar layanan berkelanjutan. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Pengelolaan pengetahuan memastikan prosedur penting tetap tersedia dan dapat dijalankan setelah pegawai berpindah. Skor 5 (D): Serah terima terstruktur, dokumentasi proses kritis, dan praktik oleh penerus memastikan pengetahuan tidak berhenti sebagai catatan. Skor 4 (A): Wawancara terstruktur dan pencatatan menangkap pengetahuan penting, tetapi belum memastikan penerus mampu mempraktikkannya. Skor 3 (C): Membiarkan penerus belajar sendiri meningkatkan risiko kesalahan dan hilangnya pengetahuan tacit. Skor 2 (B): Catatan yang hanya tersimpan di perangkat pribadi tidak menjadi aset pengetahuan organisasi. Skor 1 (E): Mengandalkan pegawai lama untuk selalu dihubungi tidak berkelanjutan dan tidak membangun kemandirian penerus.",
           "scoring": {
             "A": 4,
             "B": 2,
@@ -4258,33 +4258,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengumpulkan masukan terpilah dari kelompok terdampak dan menilai penyesuaian yang adil tanpa mengubah tujuan layanan."
+              "text": "Menghapus kebijakan tanpa mengukur dampaknya."
             },
             {
               "key": "B",
-              "text": "Hanya meminta masukan dari pengguna yang paling aktif."
+              "text": "Kumpulkan masukan terpilah dan nilai penyesuaian adil tanpa mengubah tujuan layanan."
             },
             {
               "key": "C",
-              "text": "Mempertahankan aturan sama persis meski menciptakan hambatan yang tidak perlu."
+              "text": "Hanya meminta masukan dari pengguna yang paling aktif."
             },
             {
               "key": "D",
-              "text": "Menganggap satu pengalaman pengguna mewakili semua kelompok."
+              "text": "Mempertahankan aturan sama persis meski menciptakan hambatan yang tidak perlu.; dampaknya belum dinilai."
             },
             {
               "key": "E",
-              "text": "Menghapus kebijakan tanpa mengukur dampaknya."
+              "text": "Menganggap satu pengalaman pengguna mewakili semua kelompok."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Masukan terpilah dan penyesuaian adil. Skor 4 (B): Ada masukan, meski sampelnya bias. Skor 3 (C): Kaku meski ada hambatan. Skor 2 (D): Generalisasi dari satu kasus. Skor 1 (E): Menghapus kebijakan tanpa ukuran.",
+          "explanation": "Skor 5 (B): Masukan terpilah dan penyesuaian adil. Skor 4 (C): Ada masukan, meski sampelnya bias. Skor 3 (D): Kaku meski ada hambatan. Skor 2 (E): Generalisasi dari satu kasus. Skor 1 (A): Menghapus kebijakan tanpa ukuran.",
           "scoring": {
-            "A": 5,
-            "B": 4,
-            "C": 3,
-            "D": 2,
-            "E": 1
+            "B": 5,
+            "C": 4,
+            "D": 3,
+            "E": 2,
+            "A": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -4303,32 +4303,32 @@
           "options": [
             {
               "key": "A",
-              "text": "Memilih angka yang paling besar agar cakupan tampak luas."
+              "text": "Mengambil rata-rata kedua angka tanpa memeriksa sebab selisih.; dampaknya belum dinilai.; perlu evaluasi."
             },
             {
               "key": "B",
-              "text": "Menghapus salah satu basis data tanpa dokumentasi."
-            },
-            {
-              "key": "C",
-              "text": "Mengambil rata-rata kedua angka tanpa memeriksa sebab selisih."
-            },
-            {
-              "key": "D",
               "text": "Menggunakan angka yang terakhir diperbarui tanpa pemeriksaan."
             },
             {
+              "key": "C",
+              "text": "Memilih angka yang paling besar agar cakupan tampak luas."
+            },
+            {
+              "key": "D",
+              "text": "Menghapus salah satu basis data tanpa dokumentasi."
+            },
+            {
               "key": "E",
-              "text": "Mencocokkan definisi, periode, dan sumber data, menelusuri selisih, lalu menetapkan data rujukan dengan catatan metodologi."
+              "text": "Cocokkan definisi, periode, dan sumber; telusuri selisih serta catat metodologi rujukan."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Rekonsiliasi definisi, periode, dan metodologi. Skor 4 (D): Heuristik wajar, meski tanpa pemeriksaan. Skor 3 (C): Kompromi tanpa analisis. Skor 2 (A): Memilih angka demi citra; manipulatif. Skor 1 (B): Menghapus data tanpa dokumentasi.",
+          "explanation": "Skor 5 (E): Rekonsiliasi definisi, periode, dan metodologi. Skor 4 (B): Heuristik wajar, meski tanpa pemeriksaan. Skor 3 (A): Kompromi tanpa analisis. Skor 2 (C): Memilih angka demi citra; manipulatif. Skor 1 (D): Menghapus data tanpa dokumentasi.",
           "scoring": {
-            "A": 2,
-            "B": 1,
-            "C": 3,
-            "D": 4,
+            "C": 2,
+            "D": 1,
+            "A": 3,
+            "B": 4,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
@@ -4348,33 +4348,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Membagikan akun AI pribadi kepada seluruh tim."
-            },
-            {
-              "key": "B",
               "text": "Mencoba dengan data asli karena hasilnya lebih akurat."
             },
             {
+              "key": "B",
+              "text": "Mengunggah sebagian data tanpa persetujuan atau penilaian risiko.; risiko utama tetap terbuka."
+            },
+            {
               "key": "C",
-              "text": "Mengunggah sebagian data tanpa persetujuan atau penilaian risiko."
+              "text": "Periksa dasar pemrosesan, hindari layanan AI tak disetujui, dan cari alternatif aman."
             },
             {
               "key": "D",
-              "text": "Memeriksa kebijakan dan dasar pemrosesan, tidak mengunggah data sensitif ke layanan yang tidak disetujui, dan mencari alternatif aman."
+              "text": "Menghapus nama saja meski data lain masih mengidentifikasi orang."
             },
             {
               "key": "E",
-              "text": "Menghapus nama saja meski data lain masih mengidentifikasi orang."
+              "text": "Membagikan akun AI pribadi kepada seluruh tim."
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Cek kebijakan, tidak mengunggah data sensitif, cari alternatif. Skor 4 (E): Upaya anonimisasi, meski belum memadai. Skor 3 (A): Masalah keamanan akun, tetapi tanpa data pribadi. Skor 2 (C): Mengunggah sebagian tanpa persetujuan. Skor 1 (B): Mengunggah data pribadi asli; pelanggaran PDP.",
+          "explanation": "Skor 5 (C): Cek kebijakan, tidak mengunggah data sensitif, cari alternatif. Skor 4 (D): Upaya anonimisasi, meski belum memadai. Skor 3 (E): Masalah keamanan akun, tetapi tanpa data pribadi. Skor 2 (B): Mengunggah sebagian tanpa persetujuan. Skor 1 (A): Mengunggah data pribadi asli; pelanggaran PDP.",
           "scoring": {
-            "A": 3,
-            "B": 1,
-            "C": 2,
-            "D": 5,
-            "E": 4
+            "E": 3,
+            "A": 1,
+            "B": 2,
+            "C": 5,
+            "D": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -4393,15 +4393,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyebarkan identitas pelapor untuk mencari saksi."
+              "text": "Catat netral, lindungi identitas pelapor, verifikasi bukti, dan teruskan ke pengawasan."
             },
             {
               "key": "B",
-              "text": "Mencatat pengaduan secara netral, menjaga kerahasiaan pelapor, memeriksa bukti, dan meneruskan ke kanal pengawasan."
+              "text": "Menyebarkan identitas pelapor untuk mencari saksi."
             },
             {
               "key": "C",
-              "text": "Mencatat pengaduan dan meminta pelapor melengkapi bukti sebelum diproses."
+              "text": "Mencatat pengaduan dan meminta pelapor melengkapi bukti sebelum diproses.; tindak lanjut belum jelas."
             },
             {
               "key": "D",
@@ -4413,10 +4413,10 @@
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Netral, rahasia, berbasis bukti, kanal pengawasan. Skor 4 (C): Tercatat, meski menunda proses. Skor 3 (D): Mengabaikan dugaan pungli. Skor 2 (E): Menghukum tanpa proses dan kewenangan. Skor 1 (A): Membuka identitas pelapor; terberat.",
+          "explanation": "Skor 5 (A): Netral, rahasia, berbasis bukti, kanal pengawasan. Skor 4 (C): Tercatat, meski menunda proses. Skor 3 (D): Mengabaikan dugaan pungli. Skor 2 (E): Menghukum tanpa proses dan kewenangan. Skor 1 (B): Membuka identitas pelapor; terberat.",
           "scoring": {
-            "A": 1,
-            "B": 5,
+            "B": 1,
+            "A": 5,
             "C": 4,
             "D": 3,
             "E": 2
@@ -4438,33 +4438,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyimpan alat di unit sendiri agar selalu tersedia."
-            },
-            {
-              "key": "B",
-              "text": "Memberikan alat kepada unit yang paling dekat dengan pimpinan."
-            },
-            {
-              "key": "C",
-              "text": "Membeli alat baru tanpa mengecek pemanfaatan yang ada."
-            },
-            {
-              "key": "D",
               "text": "Membiarkan unit berebut alat saat dibutuhkan."
             },
             {
+              "key": "B",
+              "text": "Menyimpan alat di unit sendiri agar selalu tersedia."
+            },
+            {
+              "key": "C",
+              "text": "Memberikan alat kepada unit yang paling dekat dengan pimpinan.; prinsip dasar diabaikan."
+            },
+            {
+              "key": "D",
+              "text": "Inventarisasi kebutuhan, prioritaskan dampak, dan atur pemakaian alat bersama."
+            },
+            {
               "key": "E",
-              "text": "Membuat inventaris kebutuhan, menetapkan prioritas berdasarkan urgensi dan dampak, serta mengatur pemakaian bersama."
+              "text": "Membeli alat baru tanpa mengecek pemanfaatan yang ada."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Inventaris, prioritas, dan pemakaian bersama. Skor 4 (A): Menimbun alat; tidak kolaboratif. Skor 3 (C): Boros, tetapi tidak diskriminatif. Skor 2 (D): Konflik antarunit. Skor 1 (B): Nepotisme.",
+          "explanation": "Skor 5 (D): Inventaris, prioritas, dan pemakaian bersama. Skor 4 (B): Menimbun alat; tidak kolaboratif. Skor 3 (E): Boros, tetapi tidak diskriminatif. Skor 2 (A): Konflik antarunit. Skor 1 (C): Nepotisme.",
           "scoring": {
-            "A": 4,
-            "B": 1,
-            "C": 3,
-            "D": 2,
-            "E": 5
+            "B": 4,
+            "C": 1,
+            "E": 3,
+            "A": 2,
+            "D": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
@@ -4483,33 +4483,33 @@
           "options": [
             {
               "key": "A",
-              "text": "Menghentikan program tanpa mengevaluasi manfaat."
-            },
-            {
-              "key": "B",
-              "text": "Menghabiskan anggaran tahun berjalan untuk memperluas kegiatan tanpa rencana lanjut."
-            },
-            {
-              "key": "C",
               "text": "Menganggap keberlanjutan sebagai urusan periode berikutnya."
             },
             {
+              "key": "B",
+              "text": "Rencanakan keberlanjutan, perkuat kapasitas, dan tetapkan sumber daya serta indikator."
+            },
+            {
+              "key": "C",
+              "text": "Mengurangi dokumentasi agar program mudah diubah."
+            },
+            {
               "key": "D",
-              "text": "Menyusun rencana keberlanjutan, memperkuat kapasitas pelaksana, dan mengidentifikasi sumber daya serta indikator jangka panjang."
+              "text": "Menghentikan program tanpa mengevaluasi manfaat."
             },
             {
               "key": "E",
-              "text": "Mengurangi dokumentasi agar program mudah diubah."
+              "text": "Menghabiskan anggaran tahun berjalan untuk memperluas kegiatan tanpa rencana lanjut.; tindak lanjut belum jelas."
             }
           ],
           "answer": "D",
-          "explanation": "Keberlanjutan memerlukan kapasitas, sumber daya, dan tata kelola jangka panjang. Skor tertinggi diberikan pada opsi yang paling lengkap menjaga kepentingan pengguna, kepatuhan, kolaborasi, dan tindak lanjut.",
+          "explanation": "Keberlanjutan program perlu disiapkan sebelum pendanaan awal berakhir, dengan memperhitungkan kapasitas dan sumber daya jangka panjang. Skor 5 (B): Rencana keberlanjutan, penguatan kapasitas, identifikasi sumber daya, dan indikator jangka panjang menyiapkan transisi yang dapat dievaluasi. Skor 4 (E): Memperluas kegiatan setelah mengecek kapasitas dapat memberi manfaat jangka pendek, tetapi tanpa rencana pendanaan lanjutan justru dapat menambah komitmen yang tidak terjamin. Skor 3 (A): Menyerahkan isu keberlanjutan kepada periode berikutnya tidak menyiapkan transisi atau pemilik tindak lanjut. Skor 2 (C): Mengurangi dokumentasi melemahkan evaluasi, akuntabilitas, dan serah terima. Skor 1 (D): Menghentikan program tanpa mengevaluasi manfaat mengabaikan dampak terhadap penerima layanan.",
           "scoring": {
-            "A": 1,
-            "B": 4,
-            "C": 3,
-            "D": 5,
-            "E": 2
+            "D": 1,
+            "E": 4,
+            "A": 3,
+            "B": 5,
+            "C": 2
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
@@ -4528,32 +4528,32 @@
           "options": [
             {
               "key": "A",
-              "text": "Membiarkan karena penggunaan hanya sebentar."
-            },
-            {
-              "key": "B",
               "text": "Membahasnya dengan rekan tanpa melakukan tindak lanjut."
             },
             {
-              "key": "C",
+              "key": "B",
               "text": "Ikut menggunakan karena tidak ada biaya langsung."
             },
             {
+              "key": "C",
+              "text": "Menyetujui selama kendaraan dikembalikan dalam keadaan baik.; risiko utama tetap terbuka."
+            },
+            {
               "key": "D",
-              "text": "Menyetujui selama kendaraan dikembalikan dalam keadaan baik."
+              "text": "Membiarkan karena penggunaan hanya sebentar."
             },
             {
               "key": "E",
-              "text": "Mengingatkan aturan penggunaan aset, menolak ikut serta, dan melaporkan indikasi penyalahgunaan melalui mekanisme yang tepat."
+              "text": "Tolak ikut serta dan laporkan indikasi penyalahgunaan melalui kanal resmi."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Mengingatkan, menolak, dan melaporkan. Skor 4 (B): Tidak ikut serta, meski pasif. Skor 3 (A): Membiarkan penyalahgunaan. Skor 2 (D): Menyetujui penyalahgunaan. Skor 1 (C): Ikut menyalahgunakan aset.",
+          "explanation": "Skor 5 (E): Mengingatkan, menolak, dan melaporkan. Skor 4 (A): Tidak ikut serta, meski pasif. Skor 3 (D): Membiarkan penyalahgunaan. Skor 2 (C): Menyetujui penyalahgunaan. Skor 1 (B): Ikut menyalahgunakan aset.",
           "scoring": {
-            "A": 3,
-            "B": 4,
-            "C": 1,
-            "D": 2,
+            "D": 3,
+            "A": 4,
+            "B": 1,
+            "C": 2,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
@@ -4573,15 +4573,15 @@
           "options": [
             {
               "key": "A",
-              "text": "Menjelaskan standar waktu dan tahapan secara transparan, memeriksa apakah ada jalur prioritas yang sah, dan memberi pembaruan status."
-            },
-            {
-              "key": "B",
               "text": "Menjanjikan selesai lebih cepat meski tidak dapat dipastikan."
             },
             {
-              "key": "C",
+              "key": "B",
               "text": "Mengabaikan pertanyaan karena standar waktu sudah dipublikasikan."
+            },
+            {
+              "key": "C",
+              "text": "Jelaskan standar waktu, periksa jalur prioritas yang sah, dan beri pembaruan status."
             },
             {
               "key": "D",
@@ -4589,15 +4589,15 @@
             },
             {
               "key": "E",
-              "text": "Meminta pemohon menghubungi petugas lain untuk mencari jalan pintas."
+              "text": "Meminta pemohon menghubungi petugas lain untuk mencari jalan pintas.; prinsip dasar diabaikan."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Transparan, jalur sah, dan pembaruan status. Skor 4 (D): Jujur, tetapi tanpa penjelasan. Skor 3 (B): Janji yang tidak jujur. Skor 2 (C): Mengabaikan pertanyaan. Skor 1 (E): Mendorong jalan pintas.",
+          "explanation": "Skor 5 (C): Transparan, jalur sah, dan pembaruan status. Skor 4 (D): Jujur, tetapi tanpa penjelasan. Skor 3 (A): Janji yang tidak jujur. Skor 2 (B): Mengabaikan pertanyaan. Skor 1 (E): Mendorong jalan pintas.",
           "scoring": {
-            "A": 5,
-            "B": 3,
-            "C": 2,
+            "C": 5,
+            "A": 3,
+            "B": 2,
             "D": 4,
             "E": 1
           },
