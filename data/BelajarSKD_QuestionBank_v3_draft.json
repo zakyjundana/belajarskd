@@ -21793,11 +21793,11 @@
             },
             {
               "key": "E",
-              "text": "Meminta bayaran tinggi"
+              "text": "Mengajar sendiri tanpa berkoordinasi dengan sekolah dan tanpa memperhatikan kebutuhan serta kurikulum yang berlaku"
             }
           ],
           "answer": "B",
-          "explanation": "Pengabdian sesuai keahlian dapat menjadi bela negara nonfisik. Bantuan mengajar perlu dikoordinasikan dengan sekolah/dinas agar sesuai kebutuhan dan ketentuan yang berlaku.",
+          "explanation": "Pengabdian sesuai keahlian dapat menjadi bela negara nonfisik, tetapi bantuan harus dikoordinasikan dengan sekolah dan dinas agar sesuai kebutuhan, kompetensi, kurikulum, serta ketentuan yang berlaku. Menunggu pengangkatan resmi bukan satu-satunya cara untuk berkontribusi; sebaliknya, mengajar tanpa koordinasi berisiko tidak sesuai kebutuhan peserta didik.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
@@ -21809,7 +21809,7 @@
             "B": "Tepat: menghubungi sekolah dan dinas memastikan bantuan diberikan sesuai kebutuhan, koordinasi, dan ketentuan yang berlaku.",
             "C": "Tidak tepat: berpindah tanpa mempertimbangkan cara membantu mengabaikan kesempatan berkontribusi pada kebutuhan masyarakat.",
             "D": "Tidak cukup: kritik dapat disampaikan, tetapi tidak menggantikan tindakan nyata untuk membantu kekurangan guru.",
-            "E": "Tidak tepat: meminta bayaran tinggi tidak selaras dengan semangat pengabdian sukarela dalam skenario ini."
+            "E": "Tidak tepat: mengajar tanpa koordinasi dapat menghasilkan kegiatan yang tidak sesuai kebutuhan, kompetensi, atau kurikulum sekolah."
           }
         },
         {
