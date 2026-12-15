@@ -22,7 +22,7 @@
 
 ## Review outcome
 
-- 240/300 TWK items (Set 01–08) received first-pass triage.
+- 300/300 TWK items (Set 01–10) received first-pass triage.
 - No answer-key changes were made in this pass.
 - The substantive changes above change explanation specificity and one stem/options/rationale set; the gratifikasi items retain their existing keys and scores.
 - All items remain `perlu_tinjauan_SME`; this is not a sign-off.
@@ -90,3 +90,22 @@
 - `SKD26-SET08-TWK-027`: refined the cross-border job explanation to describe the risk of illegal migrant-worker placement, exploitation, or TPPO without assuming every illegal offer is definitively trafficking; it directs residents to BP2MI and Disnaker.
 - No answer-key changes were made. All items remain `perlu_tinjauan_SME`.
 - First-pass triage coverage is now **240/300 TWK**. Set 09–10 (60 items) remain.
+
+
+## Set 09 triage — 15 December 2026
+
+- Screened Set 09 (30 items) for stem clarity, answer-key/main-explanation alignment, historical dates, and integrity/bela-negara scenarios.
+- `SKD26-SET09-TWK-005`: completed the historical explanation. It now distinguishes Soekarno's BPUPKI speech on 1 June 1945 (the use of the name Pancasila) from Keppres 24/2016 (the later designation of 1 June as Hari Lahir Pancasila).
+- The gratification-reporting item `SKD26-SET09-TWK-024` already contains the corrected 10-day UPG / 30-day direct-to-KPK explanation.
+- No answer-key changes were made. All items remain `perlu_tinjauan_SME`.
+
+## Set 10 triage — 15 December 2026
+
+- Screened Set 10 (30 items) for stem clarity, answer-key/main-explanation alignment, constitutional references, and sensitive political-expression scenarios.
+- Confirmed that `SKD26-SET10-TWK-017` distinguishes peaceful advocacy and policy debate from threats, incitement, or unlawful violence. The explanation does not treat peaceful discussion about regional autonomy as automatically unlawful.
+- Reviewed the historical chronology for Hari Ibu / Kongres Perempuan Indonesia I, the UN anti-corruption day date, and the TNI anniversary; the explanations distinguish the event dates from later commemorations.
+- No answer-key changes or new source corrections were made in this set. All items remain `perlu_tinjauan_SME`.
+
+## First-pass coverage complete — limitations
+
+**300/300 TWK items across Set 01–10 have received first-pass triage.** This pass reviewed stems, keys, main explanations, and selected high-risk option/source details. It does not replace full option-by-option review, source-by-source legal verification for every claim, or SME approval. All 300 TWK items remain pending human review; all 350 TIU items also remain pending human review.
