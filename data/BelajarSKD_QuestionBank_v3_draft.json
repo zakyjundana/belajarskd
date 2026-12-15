@@ -1920,37 +1920,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (universal–partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Semua arsip digital memenuhi kriteria dokumen terverifikasi. Sebagian berkas layanan termasuk arsip digital. Kesimpulan yang pasti adalah...",
+          "question": "Semua arsip aktif termasuk dokumen yang memiliki nomor retensi. Sebagian berkas unit layanan merupakan arsip aktif. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian arsip digital bukan dokumen terverifikasi"
+              "text": "Tidak ada berkas unit layanan yang termasuk dokumen yang memiliki nomor retensi."
             },
             {
               "key": "B",
-              "text": "Tidak ada berkas layanan yang memenuhi kriteria dokumen terverifikasi"
+              "text": "Sebagian berkas unit layanan bukan arsip aktif."
             },
             {
               "key": "C",
-              "text": "Semua dokumen terverifikasi termasuk berkas layanan"
+              "text": "Semua arsip aktif termasuk berkas unit layanan."
             },
             {
               "key": "D",
-              "text": "Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi"
+              "text": "Sebagian berkas unit layanan termasuk dokumen yang memiliki nomor retensi."
             },
             {
               "key": "E",
-              "text": "Semua berkas layanan memenuhi kriteria dokumen terverifikasi"
+              "text": "Semua berkas unit layanan termasuk dokumen yang memiliki nomor retensi."
             }
           ],
           "answer": "D",
-          "explanation": "Sebagian berkas layanan termasuk arsip digital, dan semua arsip digital memenuhi kriteria dokumen terverifikasi; maka sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
+          "explanation": "Premis pertama menempatkan seluruh arsip aktif di dalam kelompok dokumen yang memiliki nomor retensi. Premis kedua menyatakan ada sebagian berkas unit layanan yang merupakan arsip aktif; bagian berkas unit layanan itu pasti juga termasuk dokumen yang memiliki nomor retensi. Premis tidak menyatakan bahwa semua berkas unit layanan adalah arsip aktif, sehingga kesimpulan tidak boleh diperluas menjadi “semua”.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -1959,37 +1959,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (negasi partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Tidak ada arsip digital yang termasuk dokumen terverifikasi. Semua berkas layanan termasuk arsip digital. Kesimpulan yang tepat adalah...",
+          "question": "Semua arsip aktif termasuk dokumen yang memiliki nomor retensi. Sebagian berkas unit layanan tidak termasuk dokumen yang memiliki nomor retensi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada berkas layanan yang termasuk dokumen terverifikasi"
+              "text": "Sebagian berkas unit layanan bukan arsip aktif."
             },
             {
               "key": "B",
-              "text": "Semua berkas layanan termasuk dokumen terverifikasi"
+              "text": "Semua berkas unit layanan bukan arsip aktif."
             },
             {
               "key": "C",
-              "text": "Sebagian berkas layanan termasuk dokumen terverifikasi"
+              "text": "Sebagian berkas unit layanan termasuk arsip aktif."
             },
             {
               "key": "D",
-              "text": "Tidak dapat diketahui hubungan arsip digital dan berkas layanan"
+              "text": "Tidak satu pun berkas unit layanan termasuk arsip aktif."
             },
             {
               "key": "E",
-              "text": "Semua dokumen terverifikasi termasuk berkas layanan"
+              "text": "Sebagian arsip aktif tidak termasuk dokumen yang memiliki nomor retensi."
             }
           ],
           "answer": "A",
-          "explanation": "Karena semua berkas layanan termasuk arsip digital dan tidak ada arsip digital yang termasuk dokumen terverifikasi, maka tidak ada berkas layanan yang termasuk dokumen terverifikasi.",
+          "explanation": "Karena seluruh arsip aktif pasti termasuk dokumen yang memiliki nomor retensi, anggota berkas unit layanan yang dinyatakan tidak termasuk dokumen yang memiliki nomor retensi tidak mungkin merupakan arsip aktif. Jadi, sebagian berkas unit layanan bukan arsip aktif. Premis hanya menyebut sebagian berkas unit layanan, sehingga tidak membenarkan kesimpulan tentang seluruh anggota berkas unit layanan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -1998,37 +1998,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran kondisional (modus tollens)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Jika suatu arsip digital telah diperiksa, maka dokumen terverifikasi diterbitkan. Pada kasus ini dokumen terverifikasi tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Aturan menyatakan: jika permohonan telah diverifikasi, maka surat persetujuan diterbitkan. Pada suatu kasus, surat persetujuan diterbitkan tidak terjadi. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Arsip digital belum diperiksa"
+              "text": "Jika surat persetujuan diterbitkan, maka permohonan telah diverifikasi."
             },
             {
               "key": "B",
-              "text": "Semua arsip digital tidak dapat diperiksa"
+              "text": "Tidak ada kasus ketika permohonan telah diverifikasi dapat terjadi."
             },
             {
               "key": "C",
-              "text": "Arsip digital pasti bermasalah"
+              "text": "Permohonan telah diverifikasi tidak terjadi."
             },
             {
               "key": "D",
-              "text": "Dokumen terverifikasi tidak berkaitan dengan pemeriksaan"
+              "text": "Permohonan telah diverifikasi terjadi."
             },
             {
               "key": "E",
-              "text": "Arsip digital pasti telah diperiksa"
+              "text": "Surat persetujuan diterbitkan tetap terjadi."
             }
           ],
-          "answer": "A",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "answer": "C",
+          "explanation": "Bentuk logikanya adalah P → Q. Diketahui Q tidak terjadi (¬Q), sehingga dengan modus tollens dapat disimpulkan P tidak terjadi (¬P). Kesimpulan ini hanya berlaku pada kasus yang dibahas; tidak berarti kondisi P mustahil terjadi pada semua kasus.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -2037,37 +2037,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (konversi terbatas)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Sebagian arsip digital memiliki karakteristik dokumen terverifikasi. Semua hal yang memiliki karakteristik dokumen terverifikasi juga memenuhi kriteria berkas layanan. Kesimpulannya...",
+          "question": "Hanya arsip aktif yang dapat dikategorikan sebagai dokumen yang memiliki nomor retensi. Sebagian berkas unit layanan dikategorikan sebagai dokumen yang memiliki nomor retensi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua berkas layanan adalah arsip digital"
+              "text": "Semua berkas unit layanan termasuk arsip aktif."
             },
             {
               "key": "B",
-              "text": "Semua arsip digital memenuhi kriteria berkas layanan"
+              "text": "Semua arsip aktif termasuk dokumen yang memiliki nomor retensi."
             },
             {
               "key": "C",
-              "text": "Sebagian dokumen terverifikasi bukan berkas layanan"
+              "text": "Sebagian berkas unit layanan bukan arsip aktif."
             },
             {
               "key": "D",
-              "text": "Tidak ada arsip digital memenuhi kriteria berkas layanan"
+              "text": "Tidak satu pun berkas unit layanan termasuk arsip aktif."
             },
             {
               "key": "E",
-              "text": "Sebagian arsip digital memenuhi kriteria berkas layanan"
+              "text": "Sebagian berkas unit layanan termasuk arsip aktif."
             }
           ],
           "answer": "E",
-          "explanation": "Sebagian arsip digital memiliki karakteristik dokumen terverifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Pernyataan “hanya arsip aktif yang dapat dikategorikan sebagai dokumen yang memiliki nomor retensi” berarti setiap anggota dokumen yang memiliki nomor retensi harus termasuk arsip aktif (B → A), bukan berarti setiap arsip aktif pasti dokumen yang memiliki nomor retensi. Karena sebagian berkas unit layanan termasuk dokumen yang memiliki nomor retensi, sebagian berkas unit layanan tersebut pasti termasuk arsip aktif.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -2076,37 +2076,37 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai tiga premis)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks arsip digital, Semua arsip digital termasuk kelompok dokumen terverifikasi. Sebagian berkas layanan tidak termasuk kelompok dokumen terverifikasi. Kesimpulan yang pasti adalah...",
+          "question": "Semua arsip aktif termasuk dokumen yang memiliki nomor retensi. Semua dokumen yang memiliki nomor retensi termasuk berkas unit layanan. Sebagian salinan digital merupakan arsip aktif. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua dokumen terverifikasi termasuk arsip digital"
+              "text": "Sebagian salinan digital bukan berkas unit layanan."
             },
             {
               "key": "B",
-              "text": "Sebagian berkas layanan tidak termasuk arsip digital"
+              "text": "Sebagian salinan digital termasuk berkas unit layanan."
             },
             {
               "key": "C",
-              "text": "Tidak ada berkas layanan yang termasuk dokumen terverifikasi"
+              "text": "Semua salinan digital termasuk berkas unit layanan."
             },
             {
               "key": "D",
-              "text": "Sebagian arsip digital termasuk berkas layanan"
+              "text": "Semua berkas unit layanan termasuk salinan digital."
             },
             {
               "key": "E",
-              "text": "Semua berkas layanan termasuk arsip digital"
+              "text": "Tidak satu pun salinan digital termasuk berkas unit layanan."
             }
           ],
           "answer": "B",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Rantai hubungan menunjukkan A ⊆ B dan B ⊆ C, sehingga A ⊆ C. Karena sebagian salinan digital merupakan arsip aktif, sebagian salinan digital tersebut pasti termasuk berkas unit layanan. Premis tidak menyatakan bahwa seluruh salinan digital termasuk arsip aktif.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -6526,37 +6526,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Semua analis data memenuhi kriteria petugas evaluasi. Sebagian pegawai unit termasuk analis data. Kesimpulan yang pasti adalah...",
+          "question": "Tidak satu pun auditor internal termasuk pegawai yang lulus sertifikasi. Semua anggota tim pemeriksa merupakan auditor internal. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua pegawai unit memenuhi kriteria petugas evaluasi"
+              "text": "Sebagian auditor internal termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "B",
-              "text": "Semua petugas evaluasi termasuk pegawai unit"
+              "text": "Tidak satu pun anggota tim pemeriksa termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "C",
-              "text": "Sebagian pegawai unit memenuhi kriteria petugas evaluasi"
+              "text": "Sebagian anggota tim pemeriksa termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "D",
-              "text": "Sebagian analis data bukan petugas evaluasi"
+              "text": "Semua anggota tim pemeriksa termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "E",
-              "text": "Tidak ada pegawai unit yang memenuhi kriteria petugas evaluasi"
+              "text": "Semua pegawai yang lulus sertifikasi merupakan auditor internal."
             }
           ],
-          "answer": "C",
-          "explanation": "Sebagian pegawai unit termasuk analis data, dan semua analis data memenuhi kriteria petugas evaluasi; maka sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
+          "answer": "B",
+          "explanation": "Seluruh anggota tim pemeriksa berada di dalam kelompok auditor internal, sedangkan kelompok auditor internal tidak beririsan dengan pegawai yang lulus sertifikasi. Karena itu, tidak ada anggota tim pemeriksa yang termasuk pegawai yang lulus sertifikasi. Premis tidak menyatakan bahwa semua anggota pegawai yang lulus sertifikasi berada di dalam atau di luar kelompok auditor internal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -6565,37 +6565,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Tidak ada analis data yang termasuk petugas evaluasi. Semua pegawai unit termasuk analis data. Kesimpulan yang tepat adalah...",
+          "question": "Sebagian auditor internal merupakan pegawai yang lulus sertifikasi. Semua pegawai yang lulus sertifikasi termasuk anggota tim pemeriksa. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian pegawai unit termasuk petugas evaluasi"
+              "text": "Tidak satu pun auditor internal termasuk anggota tim pemeriksa."
             },
             {
               "key": "B",
-              "text": "Semua pegawai unit termasuk petugas evaluasi"
+              "text": "Sebagian auditor internal bukan anggota tim pemeriksa."
             },
             {
               "key": "C",
-              "text": "Tidak dapat diketahui hubungan analis data dan pegawai unit"
+              "text": "Semua anggota tim pemeriksa termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "D",
-              "text": "Semua petugas evaluasi termasuk pegawai unit"
+              "text": "Sebagian auditor internal termasuk anggota tim pemeriksa."
             },
             {
               "key": "E",
-              "text": "Tidak ada pegawai unit yang termasuk petugas evaluasi"
+              "text": "Semua auditor internal termasuk anggota tim pemeriksa."
             }
           ],
-          "answer": "E",
-          "explanation": "Karena semua pegawai unit termasuk analis data dan tidak ada analis data yang termasuk petugas evaluasi, maka tidak ada pegawai unit yang termasuk petugas evaluasi.",
+          "answer": "D",
+          "explanation": "Ada sebagian auditor internal yang merupakan pegawai yang lulus sertifikasi. Karena semua pegawai yang lulus sertifikasi termasuk anggota tim pemeriksa, bagian auditor internal tersebut juga termasuk anggota tim pemeriksa. Kesimpulan hanya berlaku untuk sebagian auditor internal; hubungan sebaliknya dari anggota tim pemeriksa ke pegawai yang lulus sertifikasi tidak diberikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -6604,37 +6604,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran disjungtif",
           "difficulty": "Sulit",
-          "question": "Jika suatu analis data telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan analis data tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Dalam aturan seleksi, tepat satu dari dua kondisi berikut berlaku: audit lapangan selesai atau laporan audit disahkan. Diketahui audit lapangan selesai tidak terjadi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Laporan audit disahkan terjadi."
             },
             {
               "key": "B",
-              "text": "Analis data pasti bermasalah"
+              "text": "Audit lapangan selesai terjadi."
             },
             {
               "key": "C",
-              "text": "Semua analis data tidak dapat diperiksa"
+              "text": "Kedua kondisi terjadi bersamaan."
             },
             {
               "key": "D",
-              "text": "Analis data belum diperiksa"
+              "text": "Kedua kondisi tidak terjadi."
             },
             {
               "key": "E",
-              "text": "Analis data pasti telah diperiksa"
+              "text": "Tidak dapat ditentukan kondisi mana yang terjadi."
             }
           ],
-          "answer": "D",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, analis data belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "answer": "A",
+          "explanation": "Premis menyatakan tepat satu dari dua kondisi berlaku. Karena kondisi pertama tidak terjadi, kondisi kedua harus terjadi. Frasa “tepat satu” menutup kemungkinan keduanya terjadi bersamaan maupun keduanya tidak terjadi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -6643,37 +6643,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (irisan dan eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Sebagian analis data memiliki karakteristik petugas evaluasi. Semua hal yang memiliki karakteristik petugas evaluasi juga memenuhi kriteria pegawai unit. Kesimpulannya...",
+          "question": "Tidak ada auditor internal yang termasuk pegawai yang lulus sertifikasi. Sebagian anggota tim pemeriksa termasuk pegawai yang lulus sertifikasi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua pegawai unit adalah analis data"
+              "text": "Tidak satu pun anggota tim pemeriksa termasuk auditor internal."
             },
             {
               "key": "B",
-              "text": "Semua analis data memenuhi kriteria pegawai unit"
+              "text": "Semua pegawai yang lulus sertifikasi termasuk auditor internal."
             },
             {
               "key": "C",
-              "text": "Sebagian analis data memenuhi kriteria pegawai unit"
+              "text": "Sebagian anggota tim pemeriksa bukan auditor internal."
             },
             {
               "key": "D",
-              "text": "Tidak ada analis data memenuhi kriteria pegawai unit"
+              "text": "Semua anggota tim pemeriksa bukan auditor internal."
             },
             {
               "key": "E",
-              "text": "Sebagian petugas evaluasi bukan pegawai unit"
+              "text": "Sebagian anggota tim pemeriksa termasuk auditor internal."
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian analis data memiliki karakteristik petugas evaluasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Sebagian anggota tim pemeriksa berada dalam kelompok pegawai yang lulus sertifikasi. Karena tidak ada anggota auditor internal yang termasuk pegawai yang lulus sertifikasi, bagian anggota tim pemeriksa yang berada di pegawai yang lulus sertifikasi itu pasti bukan auditor internal. Tidak ada informasi yang cukup untuk menyimpulkan seluruh anggota tim pemeriksa berada di luar auditor internal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -6682,37 +6682,37 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (partikular negatif)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks analis data, Semua analis data termasuk kelompok petugas evaluasi. Sebagian pegawai unit tidak termasuk kelompok petugas evaluasi. Kesimpulan yang pasti adalah...",
+          "question": "Sebagian auditor internal bukan pegawai yang lulus sertifikasi. Semua auditor internal termasuk anggota tim pemeriksa. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian analis data termasuk pegawai unit"
+              "text": "Semua anggota tim pemeriksa bukan pegawai yang lulus sertifikasi."
             },
             {
               "key": "B",
-              "text": "Semua pegawai unit termasuk analis data"
+              "text": "Sebagian anggota tim pemeriksa termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "C",
-              "text": "Tidak ada pegawai unit yang termasuk petugas evaluasi"
+              "text": "Tidak satu pun anggota tim pemeriksa termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "D",
-              "text": "Sebagian pegawai unit tidak termasuk analis data"
+              "text": "Semua auditor internal termasuk pegawai yang lulus sertifikasi."
             },
             {
               "key": "E",
-              "text": "Semua petugas evaluasi termasuk analis data"
+              "text": "Sebagian anggota tim pemeriksa bukan pegawai yang lulus sertifikasi."
             }
           ],
-          "answer": "D",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "answer": "E",
+          "explanation": "Ada sebagian auditor internal yang tidak termasuk pegawai yang lulus sertifikasi. Karena semua auditor internal termasuk anggota tim pemeriksa, anggota auditor internal tersebut juga merupakan anggota tim pemeriksa; dengan demikian sebagian anggota tim pemeriksa bukan pegawai yang lulus sertifikasi. Kesimpulan tidak dapat diperluas menjadi seluruh anggota tim pemeriksa.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11177,37 +11177,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (negasi partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Semua proposal layak memenuhi kriteria dokumen lengkap. Sebagian pengajuan termasuk proposal layak. Kesimpulan yang pasti adalah...",
+          "question": "Semua proposal yang lolos seleksi administrasi termasuk dokumen dengan tanda tangan lengkap. Sebagian pengajuan dari fakultas tidak termasuk dokumen dengan tanda tangan lengkap. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian proposal layak bukan dokumen lengkap"
+              "text": "Semua pengajuan dari fakultas bukan proposal yang lolos seleksi administrasi."
             },
             {
               "key": "B",
-              "text": "Semua pengajuan memenuhi kriteria dokumen lengkap"
+              "text": "Sebagian pengajuan dari fakultas termasuk proposal yang lolos seleksi administrasi."
             },
             {
               "key": "C",
-              "text": "Tidak ada pengajuan yang memenuhi kriteria dokumen lengkap"
+              "text": "Tidak satu pun pengajuan dari fakultas termasuk proposal yang lolos seleksi administrasi."
             },
             {
               "key": "D",
-              "text": "Semua dokumen lengkap termasuk pengajuan"
+              "text": "Sebagian proposal yang lolos seleksi administrasi tidak termasuk dokumen dengan tanda tangan lengkap."
             },
             {
               "key": "E",
-              "text": "Sebagian pengajuan memenuhi kriteria dokumen lengkap"
+              "text": "Sebagian pengajuan dari fakultas bukan proposal yang lolos seleksi administrasi."
             }
           ],
           "answer": "E",
-          "explanation": "Sebagian pengajuan termasuk proposal layak, dan semua proposal layak memenuhi kriteria dokumen lengkap; maka sebagian pengajuan memenuhi kriteria dokumen lengkap.",
+          "explanation": "Karena seluruh proposal yang lolos seleksi administrasi pasti termasuk dokumen dengan tanda tangan lengkap, anggota pengajuan dari fakultas yang dinyatakan tidak termasuk dokumen dengan tanda tangan lengkap tidak mungkin merupakan proposal yang lolos seleksi administrasi. Jadi, sebagian pengajuan dari fakultas bukan proposal yang lolos seleksi administrasi. Premis hanya menyebut sebagian pengajuan dari fakultas, sehingga tidak membenarkan kesimpulan tentang seluruh anggota pengajuan dari fakultas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11216,37 +11216,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran kondisional (modus tollens)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Tidak ada proposal layak yang termasuk dokumen lengkap. Semua pengajuan termasuk proposal layak. Kesimpulan yang tepat adalah...",
+          "question": "Aturan menyatakan: jika proposal memenuhi seluruh syarat, maka proposal masuk tahap penilaian. Pada suatu kasus, proposal masuk tahap penilaian tidak terjadi. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak dapat diketahui hubungan proposal layak dan pengajuan"
+              "text": "Tidak ada kasus ketika proposal memenuhi seluruh syarat dapat terjadi."
             },
             {
               "key": "B",
-              "text": "Tidak ada pengajuan yang termasuk dokumen lengkap"
+              "text": "Proposal memenuhi seluruh syarat tidak terjadi."
             },
             {
               "key": "C",
-              "text": "Sebagian pengajuan termasuk dokumen lengkap"
+              "text": "Proposal memenuhi seluruh syarat terjadi."
             },
             {
               "key": "D",
-              "text": "Semua pengajuan termasuk dokumen lengkap"
+              "text": "Proposal masuk tahap penilaian tetap terjadi."
             },
             {
               "key": "E",
-              "text": "Semua dokumen lengkap termasuk pengajuan"
+              "text": "Jika proposal masuk tahap penilaian, maka proposal memenuhi seluruh syarat."
             }
           ],
           "answer": "B",
-          "explanation": "Karena semua pengajuan termasuk proposal layak dan tidak ada proposal layak yang termasuk dokumen lengkap, maka tidak ada pengajuan yang termasuk dokumen lengkap.",
+          "explanation": "Bentuk logikanya adalah P → Q. Diketahui Q tidak terjadi (¬Q), sehingga dengan modus tollens dapat disimpulkan P tidak terjadi (¬P). Kesimpulan ini hanya berlaku pada kasus yang dibahas; tidak berarti kondisi P mustahil terjadi pada semua kasus.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11255,37 +11255,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (konversi terbatas)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Jika suatu proposal layak telah diperiksa, maka dokumen lengkap diterbitkan. Pada kasus ini dokumen lengkap tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Hanya proposal yang lolos seleksi administrasi yang dapat dikategorikan sebagai dokumen dengan tanda tangan lengkap. Sebagian pengajuan dari fakultas dikategorikan sebagai dokumen dengan tanda tangan lengkap. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Proposal layak belum diperiksa"
+              "text": "Semua proposal yang lolos seleksi administrasi termasuk dokumen dengan tanda tangan lengkap."
             },
             {
               "key": "B",
-              "text": "Proposal layak pasti telah diperiksa"
+              "text": "Sebagian pengajuan dari fakultas bukan proposal yang lolos seleksi administrasi."
             },
             {
               "key": "C",
-              "text": "Dokumen lengkap tidak berkaitan dengan pemeriksaan"
+              "text": "Tidak satu pun pengajuan dari fakultas termasuk proposal yang lolos seleksi administrasi."
             },
             {
               "key": "D",
-              "text": "Proposal layak pasti bermasalah"
+              "text": "Sebagian pengajuan dari fakultas termasuk proposal yang lolos seleksi administrasi."
             },
             {
               "key": "E",
-              "text": "Semua proposal layak tidak dapat diperiksa"
+              "text": "Semua pengajuan dari fakultas termasuk proposal yang lolos seleksi administrasi."
             }
           ],
-          "answer": "A",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "answer": "D",
+          "explanation": "Pernyataan “hanya proposal yang lolos seleksi administrasi yang dapat dikategorikan sebagai dokumen dengan tanda tangan lengkap” berarti setiap anggota dokumen dengan tanda tangan lengkap harus termasuk proposal yang lolos seleksi administrasi (B → A), bukan berarti setiap proposal yang lolos seleksi administrasi pasti dokumen dengan tanda tangan lengkap. Karena sebagian pengajuan dari fakultas termasuk dokumen dengan tanda tangan lengkap, sebagian pengajuan dari fakultas tersebut pasti termasuk proposal yang lolos seleksi administrasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11294,37 +11294,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai tiga premis)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Sebagian proposal layak memiliki karakteristik dokumen lengkap. Semua hal yang memiliki karakteristik dokumen lengkap juga memenuhi kriteria pengajuan. Kesimpulannya...",
+          "question": "Semua proposal yang lolos seleksi administrasi termasuk dokumen dengan tanda tangan lengkap. Semua dokumen dengan tanda tangan lengkap termasuk pengajuan dari fakultas. Sebagian usulan penelitian merupakan proposal yang lolos seleksi administrasi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua pengajuan adalah proposal layak"
+              "text": "Sebagian usulan penelitian termasuk pengajuan dari fakultas."
             },
             {
               "key": "B",
-              "text": "Sebagian proposal layak memenuhi kriteria pengajuan"
+              "text": "Semua usulan penelitian termasuk pengajuan dari fakultas."
             },
             {
               "key": "C",
-              "text": "Tidak ada proposal layak memenuhi kriteria pengajuan"
+              "text": "Semua pengajuan dari fakultas termasuk usulan penelitian."
             },
             {
               "key": "D",
-              "text": "Sebagian dokumen lengkap bukan pengajuan"
+              "text": "Tidak satu pun usulan penelitian termasuk pengajuan dari fakultas."
             },
             {
               "key": "E",
-              "text": "Semua proposal layak memenuhi kriteria pengajuan"
+              "text": "Sebagian usulan penelitian bukan pengajuan dari fakultas."
             }
           ],
-          "answer": "B",
-          "explanation": "Sebagian proposal layak memiliki karakteristik dokumen lengkap, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "answer": "A",
+          "explanation": "Rantai hubungan menunjukkan A ⊆ B dan B ⊆ C, sehingga A ⊆ C. Karena sebagian usulan penelitian merupakan proposal yang lolos seleksi administrasi, sebagian usulan penelitian tersebut pasti termasuk pengajuan dari fakultas. Premis tidak menyatakan bahwa seluruh usulan penelitian termasuk proposal yang lolos seleksi administrasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -11333,37 +11333,37 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (universal–partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks proposal layak, Semua proposal layak termasuk kelompok dokumen lengkap. Sebagian pengajuan tidak termasuk kelompok dokumen lengkap. Kesimpulan yang pasti adalah...",
+          "question": "Semua proposal yang lolos seleksi administrasi termasuk dokumen dengan tanda tangan lengkap. Sebagian pengajuan dari fakultas merupakan proposal yang lolos seleksi administrasi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian pengajuan tidak termasuk proposal layak"
+              "text": "Sebagian pengajuan dari fakultas bukan proposal yang lolos seleksi administrasi."
             },
             {
               "key": "B",
-              "text": "Tidak ada pengajuan yang termasuk dokumen lengkap"
+              "text": "Semua proposal yang lolos seleksi administrasi termasuk pengajuan dari fakultas."
             },
             {
               "key": "C",
-              "text": "Sebagian proposal layak termasuk pengajuan"
+              "text": "Sebagian pengajuan dari fakultas termasuk dokumen dengan tanda tangan lengkap."
             },
             {
               "key": "D",
-              "text": "Semua dokumen lengkap termasuk proposal layak"
+              "text": "Semua pengajuan dari fakultas termasuk dokumen dengan tanda tangan lengkap."
             },
             {
               "key": "E",
-              "text": "Semua pengajuan termasuk proposal layak"
+              "text": "Tidak ada pengajuan dari fakultas yang termasuk dokumen dengan tanda tangan lengkap."
             }
           ],
-          "answer": "A",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "answer": "C",
+          "explanation": "Premis pertama menempatkan seluruh proposal yang lolos seleksi administrasi di dalam kelompok dokumen dengan tanda tangan lengkap. Premis kedua menyatakan ada sebagian pengajuan dari fakultas yang merupakan proposal yang lolos seleksi administrasi; bagian pengajuan dari fakultas itu pasti juga termasuk dokumen dengan tanda tangan lengkap. Premis tidak menyatakan bahwa semua pengajuan dari fakultas adalah proposal yang lolos seleksi administrasi, sehingga kesimpulan tidak boleh diperluas menjadi “semua”.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -15828,37 +15828,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Semua sensor aktif memenuhi kriteria perangkat terpantau. Sebagian alat ukur termasuk sensor aktif. Kesimpulan yang pasti adalah...",
+          "question": "Sebagian sensor yang terhubung ke jaringan merupakan perangkat yang mengirim data otomatis. Semua perangkat yang mengirim data otomatis termasuk alat ukur di laboratorium. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada alat ukur yang memenuhi kriteria perangkat terpantau"
+              "text": "Sebagian sensor yang terhubung ke jaringan bukan alat ukur di laboratorium."
             },
             {
               "key": "B",
-              "text": "Semua perangkat terpantau termasuk alat ukur"
+              "text": "Semua alat ukur di laboratorium termasuk perangkat yang mengirim data otomatis."
             },
             {
               "key": "C",
-              "text": "Semua alat ukur memenuhi kriteria perangkat terpantau"
+              "text": "Sebagian sensor yang terhubung ke jaringan termasuk alat ukur di laboratorium."
             },
             {
               "key": "D",
-              "text": "Sebagian alat ukur memenuhi kriteria perangkat terpantau"
+              "text": "Semua sensor yang terhubung ke jaringan termasuk alat ukur di laboratorium."
             },
             {
               "key": "E",
-              "text": "Sebagian sensor aktif bukan perangkat terpantau"
+              "text": "Tidak satu pun sensor yang terhubung ke jaringan termasuk alat ukur di laboratorium."
             }
           ],
-          "answer": "D",
-          "explanation": "Sebagian alat ukur termasuk sensor aktif, dan semua sensor aktif memenuhi kriteria perangkat terpantau; maka sebagian alat ukur memenuhi kriteria perangkat terpantau.",
+          "answer": "C",
+          "explanation": "Ada sebagian sensor yang terhubung ke jaringan yang merupakan perangkat yang mengirim data otomatis. Karena semua perangkat yang mengirim data otomatis termasuk alat ukur di laboratorium, bagian sensor yang terhubung ke jaringan tersebut juga termasuk alat ukur di laboratorium. Kesimpulan hanya berlaku untuk sebagian sensor yang terhubung ke jaringan; hubungan sebaliknya dari alat ukur di laboratorium ke perangkat yang mengirim data otomatis tidak diberikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -15867,37 +15867,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran disjungtif",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Tidak ada sensor aktif yang termasuk perangkat terpantau. Semua alat ukur termasuk sensor aktif. Kesimpulan yang tepat adalah...",
+          "question": "Dalam aturan seleksi, tepat satu dari dua kondisi berikut berlaku: sensor melewati uji kalibrasi atau sertifikat kalibrasi diterbitkan. Diketahui sensor melewati uji kalibrasi tidak terjadi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian alat ukur termasuk perangkat terpantau"
+              "text": "Sensor melewati uji kalibrasi terjadi."
             },
             {
               "key": "B",
-              "text": "Tidak dapat diketahui hubungan sensor aktif dan alat ukur"
+              "text": "Kedua kondisi terjadi bersamaan."
             },
             {
               "key": "C",
-              "text": "Semua perangkat terpantau termasuk alat ukur"
+              "text": "Kedua kondisi tidak terjadi."
             },
             {
               "key": "D",
-              "text": "Semua alat ukur termasuk perangkat terpantau"
+              "text": "Tidak dapat ditentukan kondisi mana yang terjadi."
             },
             {
               "key": "E",
-              "text": "Tidak ada alat ukur yang termasuk perangkat terpantau"
+              "text": "Sertifikat kalibrasi diterbitkan terjadi."
             }
           ],
           "answer": "E",
-          "explanation": "Karena semua alat ukur termasuk sensor aktif dan tidak ada sensor aktif yang termasuk perangkat terpantau, maka tidak ada alat ukur yang termasuk perangkat terpantau.",
+          "explanation": "Premis menyatakan tepat satu dari dua kondisi berlaku. Karena kondisi pertama tidak terjadi, kondisi kedua harus terjadi. Frasa “tepat satu” menutup kemungkinan keduanya terjadi bersamaan maupun keduanya tidak terjadi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -15906,37 +15906,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (irisan dan eksklusi)",
           "difficulty": "Sulit",
-          "question": "Jika suatu sensor aktif telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan sensor aktif tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Tidak ada sensor yang terhubung ke jaringan yang termasuk perangkat yang mengirim data otomatis. Sebagian alat ukur di laboratorium termasuk perangkat yang mengirim data otomatis. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sensor aktif pasti telah diperiksa"
+              "text": "Semua perangkat yang mengirim data otomatis termasuk sensor yang terhubung ke jaringan."
             },
             {
               "key": "B",
-              "text": "Semua sensor aktif tidak dapat diperiksa"
+              "text": "Sebagian alat ukur di laboratorium bukan sensor yang terhubung ke jaringan."
             },
             {
               "key": "C",
-              "text": "Sensor aktif pasti bermasalah"
+              "text": "Semua alat ukur di laboratorium bukan sensor yang terhubung ke jaringan."
             },
             {
               "key": "D",
-              "text": "Sensor aktif belum diperiksa"
+              "text": "Sebagian alat ukur di laboratorium termasuk sensor yang terhubung ke jaringan."
             },
             {
               "key": "E",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Tidak satu pun alat ukur di laboratorium termasuk sensor yang terhubung ke jaringan."
             }
           ],
-          "answer": "D",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, sensor aktif belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "answer": "B",
+          "explanation": "Sebagian alat ukur di laboratorium berada dalam kelompok perangkat yang mengirim data otomatis. Karena tidak ada anggota sensor yang terhubung ke jaringan yang termasuk perangkat yang mengirim data otomatis, bagian alat ukur di laboratorium yang berada di perangkat yang mengirim data otomatis itu pasti bukan sensor yang terhubung ke jaringan. Tidak ada informasi yang cukup untuk menyimpulkan seluruh alat ukur di laboratorium berada di luar sensor yang terhubung ke jaringan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -15945,37 +15945,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (partikular negatif)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Sebagian sensor aktif memiliki karakteristik perangkat terpantau. Semua hal yang memiliki karakteristik perangkat terpantau juga memenuhi kriteria alat ukur. Kesimpulannya...",
+          "question": "Sebagian sensor yang terhubung ke jaringan bukan perangkat yang mengirim data otomatis. Semua sensor yang terhubung ke jaringan termasuk alat ukur di laboratorium. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada sensor aktif memenuhi kriteria alat ukur"
+              "text": "Sebagian alat ukur di laboratorium termasuk perangkat yang mengirim data otomatis."
             },
             {
               "key": "B",
-              "text": "Semua sensor aktif memenuhi kriteria alat ukur"
+              "text": "Tidak satu pun alat ukur di laboratorium termasuk perangkat yang mengirim data otomatis."
             },
             {
               "key": "C",
-              "text": "Sebagian perangkat terpantau bukan alat ukur"
+              "text": "Semua sensor yang terhubung ke jaringan termasuk perangkat yang mengirim data otomatis."
             },
             {
               "key": "D",
-              "text": "Semua alat ukur adalah sensor aktif"
+              "text": "Sebagian alat ukur di laboratorium bukan perangkat yang mengirim data otomatis."
             },
             {
               "key": "E",
-              "text": "Sebagian sensor aktif memenuhi kriteria alat ukur"
+              "text": "Semua alat ukur di laboratorium bukan perangkat yang mengirim data otomatis."
             }
           ],
-          "answer": "E",
-          "explanation": "Sebagian sensor aktif memiliki karakteristik perangkat terpantau, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "answer": "D",
+          "explanation": "Ada sebagian sensor yang terhubung ke jaringan yang tidak termasuk perangkat yang mengirim data otomatis. Karena semua sensor yang terhubung ke jaringan termasuk alat ukur di laboratorium, anggota sensor yang terhubung ke jaringan tersebut juga merupakan alat ukur di laboratorium; dengan demikian sebagian alat ukur di laboratorium bukan perangkat yang mengirim data otomatis. Kesimpulan tidak dapat diperluas menjadi seluruh alat ukur di laboratorium.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -15984,37 +15984,37 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks sensor aktif, Semua sensor aktif termasuk kelompok perangkat terpantau. Sebagian alat ukur tidak termasuk kelompok perangkat terpantau. Kesimpulan yang pasti adalah...",
+          "question": "Tidak satu pun sensor yang terhubung ke jaringan termasuk perangkat yang mengirim data otomatis. Semua alat ukur di laboratorium merupakan sensor yang terhubung ke jaringan. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian alat ukur tidak termasuk sensor aktif"
+              "text": "Tidak satu pun alat ukur di laboratorium termasuk perangkat yang mengirim data otomatis."
             },
             {
               "key": "B",
-              "text": "Semua perangkat terpantau termasuk sensor aktif"
+              "text": "Sebagian alat ukur di laboratorium termasuk perangkat yang mengirim data otomatis."
             },
             {
               "key": "C",
-              "text": "Semua alat ukur termasuk sensor aktif"
+              "text": "Semua alat ukur di laboratorium termasuk perangkat yang mengirim data otomatis."
             },
             {
               "key": "D",
-              "text": "Sebagian sensor aktif termasuk alat ukur"
+              "text": "Semua perangkat yang mengirim data otomatis merupakan sensor yang terhubung ke jaringan."
             },
             {
               "key": "E",
-              "text": "Tidak ada alat ukur yang termasuk perangkat terpantau"
+              "text": "Sebagian sensor yang terhubung ke jaringan termasuk perangkat yang mengirim data otomatis."
             }
           ],
           "answer": "A",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Seluruh alat ukur di laboratorium berada di dalam kelompok sensor yang terhubung ke jaringan, sedangkan kelompok sensor yang terhubung ke jaringan tidak beririsan dengan perangkat yang mengirim data otomatis. Karena itu, tidak ada alat ukur di laboratorium yang termasuk perangkat yang mengirim data otomatis. Premis tidak menyatakan bahwa semua anggota perangkat yang mengirim data otomatis berada di dalam atau di luar kelompok sensor yang terhubung ke jaringan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -20479,37 +20479,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran kondisional (modus tollens)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan. Sebagian pegawai termasuk peserta tersertifikasi. Kesimpulan yang pasti adalah...",
+          "question": "Aturan menyatakan: jika pegawai menyelesaikan modul wajib, maka akses ujian akhir dibuka. Pada suatu kasus, akses ujian akhir dibuka tidak terjadi. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua pegawai memenuhi kriteria pelatihan lanjutan"
+              "text": "Pegawai menyelesaikan modul wajib tidak terjadi."
             },
             {
               "key": "B",
-              "text": "Sebagian pegawai memenuhi kriteria pelatihan lanjutan"
+              "text": "Pegawai menyelesaikan modul wajib terjadi."
             },
             {
               "key": "C",
-              "text": "Semua pelatihan lanjutan termasuk pegawai"
+              "text": "Akses ujian akhir dibuka tetap terjadi."
             },
             {
               "key": "D",
-              "text": "Tidak ada pegawai yang memenuhi kriteria pelatihan lanjutan"
+              "text": "Jika akses ujian akhir dibuka, maka pegawai menyelesaikan modul wajib."
             },
             {
               "key": "E",
-              "text": "Sebagian peserta tersertifikasi bukan pelatihan lanjutan"
+              "text": "Tidak ada kasus ketika pegawai menyelesaikan modul wajib dapat terjadi."
             }
           ],
-          "answer": "B",
-          "explanation": "Sebagian pegawai termasuk peserta tersertifikasi, dan semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan; maka sebagian pegawai memenuhi kriteria pelatihan lanjutan.",
+          "answer": "A",
+          "explanation": "Bentuk logikanya adalah P → Q. Diketahui Q tidak terjadi (¬Q), sehingga dengan modus tollens dapat disimpulkan P tidak terjadi (¬P). Kesimpulan ini hanya berlaku pada kasus yang dibahas; tidak berarti kondisi P mustahil terjadi pada semua kasus.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -20518,37 +20518,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (konversi terbatas)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan. Semua pegawai termasuk peserta tersertifikasi. Kesimpulan yang tepat adalah...",
+          "question": "Hanya peserta yang menuntaskan pelatihan yang dapat dikategorikan sebagai pegawai yang memperoleh sertifikat. Sebagian staf bagian operasional dikategorikan sebagai pegawai yang memperoleh sertifikat. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada pegawai yang termasuk pelatihan lanjutan"
+              "text": "Sebagian staf bagian operasional bukan peserta yang menuntaskan pelatihan."
             },
             {
               "key": "B",
-              "text": "Semua pelatihan lanjutan termasuk pegawai"
+              "text": "Tidak satu pun staf bagian operasional termasuk peserta yang menuntaskan pelatihan."
             },
             {
               "key": "C",
-              "text": "Sebagian pegawai termasuk pelatihan lanjutan"
+              "text": "Sebagian staf bagian operasional termasuk peserta yang menuntaskan pelatihan."
             },
             {
               "key": "D",
-              "text": "Semua pegawai termasuk pelatihan lanjutan"
+              "text": "Semua staf bagian operasional termasuk peserta yang menuntaskan pelatihan."
             },
             {
               "key": "E",
-              "text": "Tidak dapat diketahui hubungan peserta tersertifikasi dan pegawai"
+              "text": "Semua peserta yang menuntaskan pelatihan termasuk pegawai yang memperoleh sertifikat."
             }
           ],
-          "answer": "A",
-          "explanation": "Karena semua pegawai termasuk peserta tersertifikasi dan tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan, maka tidak ada pegawai yang termasuk pelatihan lanjutan.",
+          "answer": "C",
+          "explanation": "Pernyataan “hanya peserta yang menuntaskan pelatihan yang dapat dikategorikan sebagai pegawai yang memperoleh sertifikat” berarti setiap anggota pegawai yang memperoleh sertifikat harus termasuk peserta yang menuntaskan pelatihan (B → A), bukan berarti setiap peserta yang menuntaskan pelatihan pasti pegawai yang memperoleh sertifikat. Karena sebagian staf bagian operasional termasuk pegawai yang memperoleh sertifikat, sebagian staf bagian operasional tersebut pasti termasuk peserta yang menuntaskan pelatihan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -20557,37 +20557,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai tiga premis)",
           "difficulty": "Sulit",
-          "question": "Jika suatu peserta tersertifikasi telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan peserta tersertifikasi tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Semua peserta yang menuntaskan pelatihan termasuk pegawai yang memperoleh sertifikat. Semua pegawai yang memperoleh sertifikat termasuk staf bagian operasional. Sebagian peserta dari cabang merupakan peserta yang menuntaskan pelatihan. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Peserta tersertifikasi pasti bermasalah"
+              "text": "Semua peserta dari cabang termasuk staf bagian operasional."
             },
             {
               "key": "B",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Semua staf bagian operasional termasuk peserta dari cabang."
             },
             {
               "key": "C",
-              "text": "Peserta tersertifikasi pasti telah diperiksa"
+              "text": "Tidak satu pun peserta dari cabang termasuk staf bagian operasional."
             },
             {
               "key": "D",
-              "text": "Semua peserta tersertifikasi tidak dapat diperiksa"
+              "text": "Sebagian peserta dari cabang bukan staf bagian operasional."
             },
             {
               "key": "E",
-              "text": "Peserta tersertifikasi belum diperiksa"
+              "text": "Sebagian peserta dari cabang termasuk staf bagian operasional."
             }
           ],
           "answer": "E",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, peserta tersertifikasi belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "explanation": "Rantai hubungan menunjukkan A ⊆ B dan B ⊆ C, sehingga A ⊆ C. Karena sebagian peserta dari cabang merupakan peserta yang menuntaskan pelatihan, sebagian peserta dari cabang tersebut pasti termasuk staf bagian operasional. Premis tidak menyatakan bahwa seluruh peserta dari cabang termasuk peserta yang menuntaskan pelatihan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -20596,37 +20596,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (universal–partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Sebagian peserta tersertifikasi memiliki karakteristik pelatihan lanjutan. Semua hal yang memiliki karakteristik pelatihan lanjutan juga memenuhi kriteria pegawai. Kesimpulannya...",
+          "question": "Semua peserta yang menuntaskan pelatihan termasuk pegawai yang memperoleh sertifikat. Sebagian staf bagian operasional merupakan peserta yang menuntaskan pelatihan. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua pegawai adalah peserta tersertifikasi"
+              "text": "Semua peserta yang menuntaskan pelatihan termasuk staf bagian operasional."
             },
             {
               "key": "B",
-              "text": "Semua peserta tersertifikasi memenuhi kriteria pegawai"
+              "text": "Sebagian staf bagian operasional termasuk pegawai yang memperoleh sertifikat."
             },
             {
               "key": "C",
-              "text": "Sebagian pelatihan lanjutan bukan pegawai"
+              "text": "Semua staf bagian operasional termasuk pegawai yang memperoleh sertifikat."
             },
             {
               "key": "D",
-              "text": "Sebagian peserta tersertifikasi memenuhi kriteria pegawai"
+              "text": "Tidak ada staf bagian operasional yang termasuk pegawai yang memperoleh sertifikat."
             },
             {
               "key": "E",
-              "text": "Tidak ada peserta tersertifikasi memenuhi kriteria pegawai"
+              "text": "Sebagian staf bagian operasional bukan peserta yang menuntaskan pelatihan."
             }
           ],
-          "answer": "D",
-          "explanation": "Sebagian peserta tersertifikasi memiliki karakteristik pelatihan lanjutan, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "answer": "B",
+          "explanation": "Premis pertama menempatkan seluruh peserta yang menuntaskan pelatihan di dalam kelompok pegawai yang memperoleh sertifikat. Premis kedua menyatakan ada sebagian staf bagian operasional yang merupakan peserta yang menuntaskan pelatihan; bagian staf bagian operasional itu pasti juga termasuk pegawai yang memperoleh sertifikat. Premis tidak menyatakan bahwa semua staf bagian operasional adalah peserta yang menuntaskan pelatihan, sehingga kesimpulan tidak boleh diperluas menjadi “semua”.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -20635,37 +20635,37 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (negasi partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peserta tersertifikasi, Semua peserta tersertifikasi termasuk kelompok pelatihan lanjutan. Sebagian pegawai tidak termasuk kelompok pelatihan lanjutan. Kesimpulan yang pasti adalah...",
+          "question": "Semua peserta yang menuntaskan pelatihan termasuk pegawai yang memperoleh sertifikat. Sebagian staf bagian operasional tidak termasuk pegawai yang memperoleh sertifikat. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian peserta tersertifikasi termasuk pegawai"
+              "text": "Sebagian staf bagian operasional termasuk peserta yang menuntaskan pelatihan."
             },
             {
               "key": "B",
-              "text": "Semua pegawai termasuk peserta tersertifikasi"
+              "text": "Tidak satu pun staf bagian operasional termasuk peserta yang menuntaskan pelatihan."
             },
             {
               "key": "C",
-              "text": "Sebagian pegawai tidak termasuk peserta tersertifikasi"
+              "text": "Sebagian peserta yang menuntaskan pelatihan tidak termasuk pegawai yang memperoleh sertifikat."
             },
             {
               "key": "D",
-              "text": "Semua pelatihan lanjutan termasuk peserta tersertifikasi"
+              "text": "Sebagian staf bagian operasional bukan peserta yang menuntaskan pelatihan."
             },
             {
               "key": "E",
-              "text": "Tidak ada pegawai yang termasuk pelatihan lanjutan"
+              "text": "Semua staf bagian operasional bukan peserta yang menuntaskan pelatihan."
             }
           ],
-          "answer": "C",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "answer": "D",
+          "explanation": "Karena seluruh peserta yang menuntaskan pelatihan pasti termasuk pegawai yang memperoleh sertifikat, anggota staf bagian operasional yang dinyatakan tidak termasuk pegawai yang memperoleh sertifikat tidak mungkin merupakan peserta yang menuntaskan pelatihan. Jadi, sebagian staf bagian operasional bukan peserta yang menuntaskan pelatihan. Premis hanya menyebut sebagian staf bagian operasional, sehingga tidak membenarkan kesimpulan tentang seluruh anggota staf bagian operasional.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25130,37 +25130,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran disjungtif",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Semua produk lokal memenuhi kriteria barang berstandar. Sebagian komoditas termasuk produk lokal. Kesimpulan yang pasti adalah...",
+          "question": "Dalam aturan seleksi, tepat satu dari dua kondisi berikut berlaku: produk lolos uji laboratorium atau nomor edar dapat diterbitkan. Diketahui produk lolos uji laboratorium tidak terjadi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada komoditas yang memenuhi kriteria barang berstandar"
+              "text": "Kedua kondisi terjadi bersamaan."
             },
             {
               "key": "B",
-              "text": "Semua komoditas memenuhi kriteria barang berstandar"
+              "text": "Kedua kondisi tidak terjadi."
             },
             {
               "key": "C",
-              "text": "Semua barang berstandar termasuk komoditas"
+              "text": "Tidak dapat ditentukan kondisi mana yang terjadi."
             },
             {
               "key": "D",
-              "text": "Sebagian produk lokal bukan barang berstandar"
+              "text": "Nomor edar dapat diterbitkan terjadi."
             },
             {
               "key": "E",
-              "text": "Sebagian komoditas memenuhi kriteria barang berstandar"
+              "text": "Produk lolos uji laboratorium terjadi."
             }
           ],
-          "answer": "E",
-          "explanation": "Sebagian komoditas termasuk produk lokal, dan semua produk lokal memenuhi kriteria barang berstandar; maka sebagian komoditas memenuhi kriteria barang berstandar.",
+          "answer": "D",
+          "explanation": "Premis menyatakan tepat satu dari dua kondisi berlaku. Karena kondisi pertama tidak terjadi, kondisi kedua harus terjadi. Frasa “tepat satu” menutup kemungkinan keduanya terjadi bersamaan maupun keduanya tidak terjadi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25169,37 +25169,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (irisan dan eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Tidak ada produk lokal yang termasuk barang berstandar. Semua komoditas termasuk produk lokal. Kesimpulan yang tepat adalah...",
+          "question": "Tidak ada produk pangan lokal yang termasuk produk yang lolos uji mutu. Sebagian komoditas dari koperasi termasuk produk yang lolos uji mutu. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada komoditas yang termasuk barang berstandar"
+              "text": "Sebagian komoditas dari koperasi bukan produk pangan lokal."
             },
             {
               "key": "B",
-              "text": "Sebagian komoditas termasuk barang berstandar"
+              "text": "Semua komoditas dari koperasi bukan produk pangan lokal."
             },
             {
               "key": "C",
-              "text": "Semua barang berstandar termasuk komoditas"
+              "text": "Sebagian komoditas dari koperasi termasuk produk pangan lokal."
             },
             {
               "key": "D",
-              "text": "Tidak dapat diketahui hubungan produk lokal dan komoditas"
+              "text": "Tidak satu pun komoditas dari koperasi termasuk produk pangan lokal."
             },
             {
               "key": "E",
-              "text": "Semua komoditas termasuk barang berstandar"
+              "text": "Semua produk yang lolos uji mutu termasuk produk pangan lokal."
             }
           ],
           "answer": "A",
-          "explanation": "Karena semua komoditas termasuk produk lokal dan tidak ada produk lokal yang termasuk barang berstandar, maka tidak ada komoditas yang termasuk barang berstandar.",
+          "explanation": "Sebagian komoditas dari koperasi berada dalam kelompok produk yang lolos uji mutu. Karena tidak ada anggota produk pangan lokal yang termasuk produk yang lolos uji mutu, bagian komoditas dari koperasi yang berada di produk yang lolos uji mutu itu pasti bukan produk pangan lokal. Tidak ada informasi yang cukup untuk menyimpulkan seluruh komoditas dari koperasi berada di luar produk pangan lokal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25208,37 +25208,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (partikular negatif)",
           "difficulty": "Sulit",
-          "question": "Jika suatu produk lokal telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan produk lokal tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Sebagian produk pangan lokal bukan produk yang lolos uji mutu. Semua produk pangan lokal termasuk komoditas dari koperasi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Produk lokal belum diperiksa"
+              "text": "Tidak satu pun komoditas dari koperasi termasuk produk yang lolos uji mutu."
             },
             {
               "key": "B",
-              "text": "Produk lokal pasti bermasalah"
+              "text": "Semua produk pangan lokal termasuk produk yang lolos uji mutu."
             },
             {
               "key": "C",
-              "text": "Produk lokal pasti telah diperiksa"
+              "text": "Sebagian komoditas dari koperasi bukan produk yang lolos uji mutu."
             },
             {
               "key": "D",
-              "text": "Semua produk lokal tidak dapat diperiksa"
+              "text": "Semua komoditas dari koperasi bukan produk yang lolos uji mutu."
             },
             {
               "key": "E",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Sebagian komoditas dari koperasi termasuk produk yang lolos uji mutu."
             }
           ],
-          "answer": "A",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, produk lokal belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "answer": "C",
+          "explanation": "Ada sebagian produk pangan lokal yang tidak termasuk produk yang lolos uji mutu. Karena semua produk pangan lokal termasuk komoditas dari koperasi, anggota produk pangan lokal tersebut juga merupakan komoditas dari koperasi; dengan demikian sebagian komoditas dari koperasi bukan produk yang lolos uji mutu. Kesimpulan tidak dapat diperluas menjadi seluruh komoditas dari koperasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25247,37 +25247,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Sebagian produk lokal memiliki karakteristik barang berstandar. Semua hal yang memiliki karakteristik barang berstandar juga memenuhi kriteria komoditas. Kesimpulannya...",
+          "question": "Tidak satu pun produk pangan lokal termasuk produk yang lolos uji mutu. Semua komoditas dari koperasi merupakan produk pangan lokal. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian produk lokal memenuhi kriteria komoditas"
+              "text": "Sebagian komoditas dari koperasi termasuk produk yang lolos uji mutu."
             },
             {
               "key": "B",
-              "text": "Tidak ada produk lokal memenuhi kriteria komoditas"
+              "text": "Semua komoditas dari koperasi termasuk produk yang lolos uji mutu."
             },
             {
               "key": "C",
-              "text": "Sebagian barang berstandar bukan komoditas"
+              "text": "Semua produk yang lolos uji mutu merupakan produk pangan lokal."
             },
             {
               "key": "D",
-              "text": "Semua komoditas adalah produk lokal"
+              "text": "Sebagian produk pangan lokal termasuk produk yang lolos uji mutu."
             },
             {
               "key": "E",
-              "text": "Semua produk lokal memenuhi kriteria komoditas"
+              "text": "Tidak satu pun komoditas dari koperasi termasuk produk yang lolos uji mutu."
             }
           ],
-          "answer": "A",
-          "explanation": "Sebagian produk lokal memiliki karakteristik barang berstandar, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "answer": "E",
+          "explanation": "Seluruh komoditas dari koperasi berada di dalam kelompok produk pangan lokal, sedangkan kelompok produk pangan lokal tidak beririsan dengan produk yang lolos uji mutu. Karena itu, tidak ada komoditas dari koperasi yang termasuk produk yang lolos uji mutu. Premis tidak menyatakan bahwa semua anggota produk yang lolos uji mutu berada di dalam atau di luar kelompok produk pangan lokal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -25286,37 +25286,37 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks produk lokal, Semua produk lokal termasuk kelompok barang berstandar. Sebagian komoditas tidak termasuk kelompok barang berstandar. Kesimpulan yang pasti adalah...",
+          "question": "Sebagian produk pangan lokal merupakan produk yang lolos uji mutu. Semua produk yang lolos uji mutu termasuk komoditas dari koperasi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada komoditas yang termasuk barang berstandar"
+              "text": "Semua komoditas dari koperasi termasuk produk yang lolos uji mutu."
             },
             {
               "key": "B",
-              "text": "Semua barang berstandar termasuk produk lokal"
+              "text": "Sebagian produk pangan lokal termasuk komoditas dari koperasi."
             },
             {
               "key": "C",
-              "text": "Sebagian produk lokal termasuk komoditas"
+              "text": "Semua produk pangan lokal termasuk komoditas dari koperasi."
             },
             {
               "key": "D",
-              "text": "Sebagian komoditas tidak termasuk produk lokal"
+              "text": "Tidak satu pun produk pangan lokal termasuk komoditas dari koperasi."
             },
             {
               "key": "E",
-              "text": "Semua komoditas termasuk produk lokal"
+              "text": "Sebagian produk pangan lokal bukan komoditas dari koperasi."
             }
           ],
-          "answer": "D",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "answer": "B",
+          "explanation": "Ada sebagian produk pangan lokal yang merupakan produk yang lolos uji mutu. Karena semua produk yang lolos uji mutu termasuk komoditas dari koperasi, bagian produk pangan lokal tersebut juga termasuk komoditas dari koperasi. Kesimpulan hanya berlaku untuk sebagian produk pangan lokal; hubungan sebaliknya dari komoditas dari koperasi ke produk yang lolos uji mutu tidak diberikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -29781,37 +29781,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (konversi terbatas)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Semua laporan audit memenuhi kriteria temuan terdokumentasi. Sebagian hasil pemeriksaan termasuk laporan audit. Kesimpulan yang pasti adalah...",
+          "question": "Hanya laporan audit final yang dapat dikategorikan sebagai dokumen yang memuat bukti temuan. Sebagian hasil pemeriksaan lapangan dikategorikan sebagai dokumen yang memuat bukti temuan. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada hasil pemeriksaan yang memenuhi kriteria temuan terdokumentasi"
+              "text": "Tidak satu pun hasil pemeriksaan lapangan termasuk laporan audit final."
             },
             {
               "key": "B",
-              "text": "Semua temuan terdokumentasi termasuk hasil pemeriksaan"
+              "text": "Sebagian hasil pemeriksaan lapangan termasuk laporan audit final."
             },
             {
               "key": "C",
-              "text": "Semua hasil pemeriksaan memenuhi kriteria temuan terdokumentasi"
+              "text": "Semua hasil pemeriksaan lapangan termasuk laporan audit final."
             },
             {
               "key": "D",
-              "text": "Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi"
+              "text": "Semua laporan audit final termasuk dokumen yang memuat bukti temuan."
             },
             {
               "key": "E",
-              "text": "Sebagian laporan audit bukan temuan terdokumentasi"
+              "text": "Sebagian hasil pemeriksaan lapangan bukan laporan audit final."
             }
           ],
-          "answer": "D",
-          "explanation": "Sebagian hasil pemeriksaan termasuk laporan audit, dan semua laporan audit memenuhi kriteria temuan terdokumentasi; maka sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi.",
+          "answer": "B",
+          "explanation": "Pernyataan “hanya laporan audit final yang dapat dikategorikan sebagai dokumen yang memuat bukti temuan” berarti setiap anggota dokumen yang memuat bukti temuan harus termasuk laporan audit final (B → A), bukan berarti setiap laporan audit final pasti dokumen yang memuat bukti temuan. Karena sebagian hasil pemeriksaan lapangan termasuk dokumen yang memuat bukti temuan, sebagian hasil pemeriksaan lapangan tersebut pasti termasuk laporan audit final.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -29820,37 +29820,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai tiga premis)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Tidak ada laporan audit yang termasuk temuan terdokumentasi. Semua hasil pemeriksaan termasuk laporan audit. Kesimpulan yang tepat adalah...",
+          "question": "Semua laporan audit final termasuk dokumen yang memuat bukti temuan. Semua dokumen yang memuat bukti temuan termasuk hasil pemeriksaan lapangan. Sebagian catatan tindak lanjut merupakan laporan audit final. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak dapat diketahui hubungan laporan audit dan hasil pemeriksaan"
+              "text": "Semua hasil pemeriksaan lapangan termasuk catatan tindak lanjut."
             },
             {
               "key": "B",
-              "text": "Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi"
+              "text": "Tidak satu pun catatan tindak lanjut termasuk hasil pemeriksaan lapangan."
             },
             {
               "key": "C",
-              "text": "Semua temuan terdokumentasi termasuk hasil pemeriksaan"
+              "text": "Sebagian catatan tindak lanjut bukan hasil pemeriksaan lapangan."
             },
             {
               "key": "D",
-              "text": "Semua hasil pemeriksaan termasuk temuan terdokumentasi"
+              "text": "Sebagian catatan tindak lanjut termasuk hasil pemeriksaan lapangan."
             },
             {
               "key": "E",
-              "text": "Sebagian hasil pemeriksaan termasuk temuan terdokumentasi"
+              "text": "Semua catatan tindak lanjut termasuk hasil pemeriksaan lapangan."
             }
           ],
-          "answer": "B",
-          "explanation": "Karena semua hasil pemeriksaan termasuk laporan audit dan tidak ada laporan audit yang termasuk temuan terdokumentasi, maka tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
+          "answer": "D",
+          "explanation": "Rantai hubungan menunjukkan A ⊆ B dan B ⊆ C, sehingga A ⊆ C. Karena sebagian catatan tindak lanjut merupakan laporan audit final, sebagian catatan tindak lanjut tersebut pasti termasuk hasil pemeriksaan lapangan. Premis tidak menyatakan bahwa seluruh catatan tindak lanjut termasuk laporan audit final.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -29859,37 +29859,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (universal–partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Jika suatu laporan audit telah diperiksa, maka temuan terdokumentasi diterbitkan. Pada kasus ini temuan terdokumentasi tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Semua laporan audit final termasuk dokumen yang memuat bukti temuan. Sebagian hasil pemeriksaan lapangan merupakan laporan audit final. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Laporan audit pasti telah diperiksa"
+              "text": "Sebagian hasil pemeriksaan lapangan termasuk dokumen yang memuat bukti temuan."
             },
             {
               "key": "B",
-              "text": "Semua laporan audit tidak dapat diperiksa"
+              "text": "Semua hasil pemeriksaan lapangan termasuk dokumen yang memuat bukti temuan."
             },
             {
               "key": "C",
-              "text": "Laporan audit pasti bermasalah"
+              "text": "Tidak ada hasil pemeriksaan lapangan yang termasuk dokumen yang memuat bukti temuan."
             },
             {
               "key": "D",
-              "text": "Temuan terdokumentasi tidak berkaitan dengan pemeriksaan"
+              "text": "Sebagian hasil pemeriksaan lapangan bukan laporan audit final."
             },
             {
               "key": "E",
-              "text": "Laporan audit belum diperiksa"
+              "text": "Semua laporan audit final termasuk hasil pemeriksaan lapangan."
             }
           ],
-          "answer": "E",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "answer": "A",
+          "explanation": "Premis pertama menempatkan seluruh laporan audit final di dalam kelompok dokumen yang memuat bukti temuan. Premis kedua menyatakan ada sebagian hasil pemeriksaan lapangan yang merupakan laporan audit final; bagian hasil pemeriksaan lapangan itu pasti juga termasuk dokumen yang memuat bukti temuan. Premis tidak menyatakan bahwa semua hasil pemeriksaan lapangan adalah laporan audit final, sehingga kesimpulan tidak boleh diperluas menjadi “semua”.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -29898,37 +29898,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (negasi partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Sebagian laporan audit memiliki karakteristik temuan terdokumentasi. Semua hal yang memiliki karakteristik temuan terdokumentasi juga memenuhi kriteria hasil pemeriksaan. Kesimpulannya...",
+          "question": "Semua laporan audit final termasuk dokumen yang memuat bukti temuan. Sebagian hasil pemeriksaan lapangan tidak termasuk dokumen yang memuat bukti temuan. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian temuan terdokumentasi bukan hasil pemeriksaan"
+              "text": "Tidak satu pun hasil pemeriksaan lapangan termasuk laporan audit final."
             },
             {
               "key": "B",
-              "text": "Semua hasil pemeriksaan adalah laporan audit"
+              "text": "Sebagian laporan audit final tidak termasuk dokumen yang memuat bukti temuan."
             },
             {
               "key": "C",
-              "text": "Sebagian laporan audit memenuhi kriteria hasil pemeriksaan"
+              "text": "Sebagian hasil pemeriksaan lapangan bukan laporan audit final."
             },
             {
               "key": "D",
-              "text": "Semua laporan audit memenuhi kriteria hasil pemeriksaan"
+              "text": "Semua hasil pemeriksaan lapangan bukan laporan audit final."
             },
             {
               "key": "E",
-              "text": "Tidak ada laporan audit memenuhi kriteria hasil pemeriksaan"
+              "text": "Sebagian hasil pemeriksaan lapangan termasuk laporan audit final."
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian laporan audit memiliki karakteristik temuan terdokumentasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Karena seluruh laporan audit final pasti termasuk dokumen yang memuat bukti temuan, anggota hasil pemeriksaan lapangan yang dinyatakan tidak termasuk dokumen yang memuat bukti temuan tidak mungkin merupakan laporan audit final. Jadi, sebagian hasil pemeriksaan lapangan bukan laporan audit final. Premis hanya menyebut sebagian hasil pemeriksaan lapangan, sehingga tidak membenarkan kesimpulan tentang seluruh anggota hasil pemeriksaan lapangan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -29937,37 +29937,37 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran kondisional (modus tollens)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks laporan audit, Semua laporan audit termasuk kelompok temuan terdokumentasi. Sebagian hasil pemeriksaan tidak termasuk kelompok temuan terdokumentasi. Kesimpulan yang pasti adalah...",
+          "question": "Aturan menyatakan: jika temuan telah dikonfirmasi, maka rekomendasi perbaikan diterbitkan. Pada suatu kasus, rekomendasi perbaikan diterbitkan tidak terjadi. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua hasil pemeriksaan termasuk laporan audit"
+              "text": "Temuan telah dikonfirmasi terjadi."
             },
             {
               "key": "B",
-              "text": "Sebagian laporan audit termasuk hasil pemeriksaan"
+              "text": "Rekomendasi perbaikan diterbitkan tetap terjadi."
             },
             {
               "key": "C",
-              "text": "Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi"
+              "text": "Jika rekomendasi perbaikan diterbitkan, maka temuan telah dikonfirmasi."
             },
             {
               "key": "D",
-              "text": "Semua temuan terdokumentasi termasuk laporan audit"
+              "text": "Tidak ada kasus ketika temuan telah dikonfirmasi dapat terjadi."
             },
             {
               "key": "E",
-              "text": "Sebagian hasil pemeriksaan tidak termasuk laporan audit"
+              "text": "Temuan telah dikonfirmasi tidak terjadi."
             }
           ],
           "answer": "E",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Bentuk logikanya adalah P → Q. Diketahui Q tidak terjadi (¬Q), sehingga dengan modus tollens dapat disimpulkan P tidak terjadi (¬P). Kesimpulan ini hanya berlaku pada kasus yang dibahas; tidak berarti kondisi P mustahil terjadi pada semua kasus.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -34432,37 +34432,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (irisan dan eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Semua akun resmi memenuhi kriteria akses terotorisasi. Sebagian pengguna termasuk akun resmi. Kesimpulan yang pasti adalah...",
+          "question": "Tidak ada akun dengan autentikasi dua faktor yang termasuk akun yang memiliki akses keuangan. Sebagian akun pegawai termasuk akun yang memiliki akses keuangan. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua akses terotorisasi termasuk pengguna"
+              "text": "Semua akun pegawai bukan akun dengan autentikasi dua faktor."
             },
             {
               "key": "B",
-              "text": "Tidak ada pengguna yang memenuhi kriteria akses terotorisasi"
+              "text": "Sebagian akun pegawai termasuk akun dengan autentikasi dua faktor."
             },
             {
               "key": "C",
-              "text": "Semua pengguna memenuhi kriteria akses terotorisasi"
+              "text": "Tidak satu pun akun pegawai termasuk akun dengan autentikasi dua faktor."
             },
             {
               "key": "D",
-              "text": "Sebagian pengguna memenuhi kriteria akses terotorisasi"
+              "text": "Semua akun yang memiliki akses keuangan termasuk akun dengan autentikasi dua faktor."
             },
             {
               "key": "E",
-              "text": "Sebagian akun resmi bukan akses terotorisasi"
+              "text": "Sebagian akun pegawai bukan akun dengan autentikasi dua faktor."
             }
           ],
-          "answer": "D",
-          "explanation": "Sebagian pengguna termasuk akun resmi, dan semua akun resmi memenuhi kriteria akses terotorisasi; maka sebagian pengguna memenuhi kriteria akses terotorisasi.",
+          "answer": "E",
+          "explanation": "Sebagian akun pegawai berada dalam kelompok akun yang memiliki akses keuangan. Karena tidak ada anggota akun dengan autentikasi dua faktor yang termasuk akun yang memiliki akses keuangan, bagian akun pegawai yang berada di akun yang memiliki akses keuangan itu pasti bukan akun dengan autentikasi dua faktor. Tidak ada informasi yang cukup untuk menyimpulkan seluruh akun pegawai berada di luar akun dengan autentikasi dua faktor.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -34471,37 +34471,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (partikular negatif)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Tidak ada akun resmi yang termasuk akses terotorisasi. Semua pengguna termasuk akun resmi. Kesimpulan yang tepat adalah...",
+          "question": "Sebagian akun dengan autentikasi dua faktor bukan akun yang memiliki akses keuangan. Semua akun dengan autentikasi dua faktor termasuk akun pegawai. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua akses terotorisasi termasuk pengguna"
+              "text": "Semua akun dengan autentikasi dua faktor termasuk akun yang memiliki akses keuangan."
             },
             {
               "key": "B",
-              "text": "Tidak dapat diketahui hubungan akun resmi dan pengguna"
+              "text": "Sebagian akun pegawai bukan akun yang memiliki akses keuangan."
             },
             {
               "key": "C",
-              "text": "Semua pengguna termasuk akses terotorisasi"
+              "text": "Semua akun pegawai bukan akun yang memiliki akses keuangan."
             },
             {
               "key": "D",
-              "text": "Sebagian pengguna termasuk akses terotorisasi"
+              "text": "Sebagian akun pegawai termasuk akun yang memiliki akses keuangan."
             },
             {
               "key": "E",
-              "text": "Tidak ada pengguna yang termasuk akses terotorisasi"
+              "text": "Tidak satu pun akun pegawai termasuk akun yang memiliki akses keuangan."
             }
           ],
-          "answer": "E",
-          "explanation": "Karena semua pengguna termasuk akun resmi dan tidak ada akun resmi yang termasuk akses terotorisasi, maka tidak ada pengguna yang termasuk akses terotorisasi.",
+          "answer": "B",
+          "explanation": "Ada sebagian akun dengan autentikasi dua faktor yang tidak termasuk akun yang memiliki akses keuangan. Karena semua akun dengan autentikasi dua faktor termasuk akun pegawai, anggota akun dengan autentikasi dua faktor tersebut juga merupakan akun pegawai; dengan demikian sebagian akun pegawai bukan akun yang memiliki akses keuangan. Kesimpulan tidak dapat diperluas menjadi seluruh akun pegawai.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -34510,37 +34510,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Jika suatu akun resmi telah diperiksa, maka akses terotorisasi diterbitkan. Pada kasus ini akses terotorisasi tidak diterbitkan. Kesimpulan logisnya...",
+          "question": "Tidak satu pun akun dengan autentikasi dua faktor termasuk akun yang memiliki akses keuangan. Semua akun pegawai merupakan akun dengan autentikasi dua faktor. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Akun resmi belum diperiksa"
+              "text": "Semua akun pegawai termasuk akun yang memiliki akses keuangan."
             },
             {
               "key": "B",
-              "text": "Semua akun resmi tidak dapat diperiksa"
+              "text": "Semua akun yang memiliki akses keuangan merupakan akun dengan autentikasi dua faktor."
             },
             {
               "key": "C",
-              "text": "Akun resmi pasti bermasalah"
+              "text": "Sebagian akun dengan autentikasi dua faktor termasuk akun yang memiliki akses keuangan."
             },
             {
               "key": "D",
-              "text": "Akun resmi pasti telah diperiksa"
+              "text": "Tidak satu pun akun pegawai termasuk akun yang memiliki akses keuangan."
             },
             {
               "key": "E",
-              "text": "Akses terotorisasi tidak berkaitan dengan pemeriksaan"
+              "text": "Sebagian akun pegawai termasuk akun yang memiliki akses keuangan."
             }
           ],
-          "answer": "A",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "answer": "D",
+          "explanation": "Seluruh akun pegawai berada di dalam kelompok akun dengan autentikasi dua faktor, sedangkan kelompok akun dengan autentikasi dua faktor tidak beririsan dengan akun yang memiliki akses keuangan. Karena itu, tidak ada akun pegawai yang termasuk akun yang memiliki akses keuangan. Premis tidak menyatakan bahwa semua anggota akun yang memiliki akses keuangan berada di dalam atau di luar kelompok akun dengan autentikasi dua faktor.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -34549,37 +34549,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Sebagian akun resmi memiliki karakteristik akses terotorisasi. Semua hal yang memiliki karakteristik akses terotorisasi juga memenuhi kriteria pengguna. Kesimpulannya...",
+          "question": "Sebagian akun dengan autentikasi dua faktor merupakan akun yang memiliki akses keuangan. Semua akun yang memiliki akses keuangan termasuk akun pegawai. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua akun resmi memenuhi kriteria pengguna"
+              "text": "Sebagian akun dengan autentikasi dua faktor termasuk akun pegawai."
             },
             {
               "key": "B",
-              "text": "Sebagian akun resmi memenuhi kriteria pengguna"
+              "text": "Semua akun dengan autentikasi dua faktor termasuk akun pegawai."
             },
             {
               "key": "C",
-              "text": "Tidak ada akun resmi memenuhi kriteria pengguna"
+              "text": "Tidak satu pun akun dengan autentikasi dua faktor termasuk akun pegawai."
             },
             {
               "key": "D",
-              "text": "Sebagian akses terotorisasi bukan pengguna"
+              "text": "Sebagian akun dengan autentikasi dua faktor bukan akun pegawai."
             },
             {
               "key": "E",
-              "text": "Semua pengguna adalah akun resmi"
+              "text": "Semua akun pegawai termasuk akun yang memiliki akses keuangan."
             }
           ],
-          "answer": "B",
-          "explanation": "Sebagian akun resmi memiliki karakteristik akses terotorisasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "answer": "A",
+          "explanation": "Ada sebagian akun dengan autentikasi dua faktor yang merupakan akun yang memiliki akses keuangan. Karena semua akun yang memiliki akses keuangan termasuk akun pegawai, bagian akun dengan autentikasi dua faktor tersebut juga termasuk akun pegawai. Kesimpulan hanya berlaku untuk sebagian akun dengan autentikasi dua faktor; hubungan sebaliknya dari akun pegawai ke akun yang memiliki akses keuangan tidak diberikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -34588,37 +34588,37 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran disjungtif",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks akun resmi, Semua akun resmi termasuk kelompok akses terotorisasi. Sebagian pengguna tidak termasuk kelompok akses terotorisasi. Kesimpulan yang pasti adalah...",
+          "question": "Dalam aturan seleksi, tepat satu dari dua kondisi berikut berlaku: akun lolos pemeriksaan keamanan atau akses transaksi diaktifkan. Diketahui akun lolos pemeriksaan keamanan tidak terjadi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian pengguna tidak termasuk akun resmi"
+              "text": "Kedua kondisi tidak terjadi."
             },
             {
               "key": "B",
-              "text": "Tidak ada pengguna yang termasuk akses terotorisasi"
+              "text": "Tidak dapat ditentukan kondisi mana yang terjadi."
             },
             {
               "key": "C",
-              "text": "Semua pengguna termasuk akun resmi"
+              "text": "Akses transaksi diaktifkan terjadi."
             },
             {
               "key": "D",
-              "text": "Sebagian akun resmi termasuk pengguna"
+              "text": "Akun lolos pemeriksaan keamanan terjadi."
             },
             {
               "key": "E",
-              "text": "Semua akses terotorisasi termasuk akun resmi"
+              "text": "Kedua kondisi terjadi bersamaan."
             }
           ],
-          "answer": "A",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "answer": "C",
+          "explanation": "Premis menyatakan tepat satu dari dua kondisi berlaku. Karena kondisi pertama tidak terjadi, kondisi kedua harus terjadi. Frasa “tepat satu” menutup kemungkinan keduanya terjadi bersamaan maupun keduanya tidak terjadi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39083,37 +39083,37 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai tiga premis)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Semua program prioritas memenuhi kriteria kegiatan terukur. Sebagian rencana kerja termasuk program prioritas. Kesimpulan yang pasti adalah...",
+          "question": "Semua program yang masuk prioritas termasuk program dengan indikator terukur. Semua program dengan indikator terukur termasuk rencana kerja tahunan. Sebagian kegiatan lintas unit merupakan program yang masuk prioritas. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua rencana kerja memenuhi kriteria kegiatan terukur"
+              "text": "Tidak satu pun kegiatan lintas unit termasuk rencana kerja tahunan."
             },
             {
               "key": "B",
-              "text": "Tidak ada rencana kerja yang memenuhi kriteria kegiatan terukur"
+              "text": "Sebagian kegiatan lintas unit bukan rencana kerja tahunan."
             },
             {
               "key": "C",
-              "text": "Sebagian program prioritas bukan kegiatan terukur"
+              "text": "Sebagian kegiatan lintas unit termasuk rencana kerja tahunan."
             },
             {
               "key": "D",
-              "text": "Sebagian rencana kerja memenuhi kriteria kegiatan terukur"
+              "text": "Semua kegiatan lintas unit termasuk rencana kerja tahunan."
             },
             {
               "key": "E",
-              "text": "Semua kegiatan terukur termasuk rencana kerja"
+              "text": "Semua rencana kerja tahunan termasuk kegiatan lintas unit."
             }
           ],
-          "answer": "D",
-          "explanation": "Sebagian rencana kerja termasuk program prioritas, dan semua program prioritas memenuhi kriteria kegiatan terukur; maka sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
+          "answer": "C",
+          "explanation": "Rantai hubungan menunjukkan A ⊆ B dan B ⊆ C, sehingga A ⊆ C. Karena sebagian kegiatan lintas unit merupakan program yang masuk prioritas, sebagian kegiatan lintas unit tersebut pasti termasuk rencana kerja tahunan. Premis tidak menyatakan bahwa seluruh kegiatan lintas unit termasuk program yang masuk prioritas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39122,37 +39122,37 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (universal–partikular)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Tidak ada program prioritas yang termasuk kegiatan terukur. Semua rencana kerja termasuk program prioritas. Kesimpulan yang tepat adalah...",
+          "question": "Semua program yang masuk prioritas termasuk program dengan indikator terukur. Sebagian rencana kerja tahunan merupakan program yang masuk prioritas. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian rencana kerja termasuk kegiatan terukur"
+              "text": "Semua rencana kerja tahunan termasuk program dengan indikator terukur."
             },
             {
               "key": "B",
-              "text": "Semua kegiatan terukur termasuk rencana kerja"
+              "text": "Tidak ada rencana kerja tahunan yang termasuk program dengan indikator terukur."
             },
             {
               "key": "C",
-              "text": "Tidak ada rencana kerja yang termasuk kegiatan terukur"
+              "text": "Sebagian rencana kerja tahunan bukan program yang masuk prioritas."
             },
             {
               "key": "D",
-              "text": "Tidak dapat diketahui hubungan program prioritas dan rencana kerja"
+              "text": "Semua program yang masuk prioritas termasuk rencana kerja tahunan."
             },
             {
               "key": "E",
-              "text": "Semua rencana kerja termasuk kegiatan terukur"
+              "text": "Sebagian rencana kerja tahunan termasuk program dengan indikator terukur."
             }
           ],
-          "answer": "C",
-          "explanation": "Karena semua rencana kerja termasuk program prioritas dan tidak ada program prioritas yang termasuk kegiatan terukur, maka tidak ada rencana kerja yang termasuk kegiatan terukur.",
+          "answer": "E",
+          "explanation": "Premis pertama menempatkan seluruh program yang masuk prioritas di dalam kelompok program dengan indikator terukur. Premis kedua menyatakan ada sebagian rencana kerja tahunan yang merupakan program yang masuk prioritas; bagian rencana kerja tahunan itu pasti juga termasuk program dengan indikator terukur. Premis tidak menyatakan bahwa semua rencana kerja tahunan adalah program yang masuk prioritas, sehingga kesimpulan tidak boleh diperluas menjadi “semua”.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39161,37 +39161,37 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (negasi partikular)",
           "difficulty": "Sulit",
-          "question": "Jika suatu program prioritas telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan program prioritas tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Semua program yang masuk prioritas termasuk program dengan indikator terukur. Sebagian rencana kerja tahunan tidak termasuk program dengan indikator terukur. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua program prioritas tidak dapat diperiksa"
+              "text": "Sebagian program yang masuk prioritas tidak termasuk program dengan indikator terukur."
             },
             {
               "key": "B",
-              "text": "Program prioritas pasti bermasalah"
+              "text": "Sebagian rencana kerja tahunan bukan program yang masuk prioritas."
             },
             {
               "key": "C",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Semua rencana kerja tahunan bukan program yang masuk prioritas."
             },
             {
               "key": "D",
-              "text": "Program prioritas pasti telah diperiksa"
+              "text": "Sebagian rencana kerja tahunan termasuk program yang masuk prioritas."
             },
             {
               "key": "E",
-              "text": "Program prioritas belum diperiksa"
+              "text": "Tidak satu pun rencana kerja tahunan termasuk program yang masuk prioritas."
             }
           ],
-          "answer": "E",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, program prioritas belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "answer": "B",
+          "explanation": "Karena seluruh program yang masuk prioritas pasti termasuk program dengan indikator terukur, anggota rencana kerja tahunan yang dinyatakan tidak termasuk program dengan indikator terukur tidak mungkin merupakan program yang masuk prioritas. Jadi, sebagian rencana kerja tahunan bukan program yang masuk prioritas. Premis hanya menyebut sebagian rencana kerja tahunan, sehingga tidak membenarkan kesimpulan tentang seluruh anggota rencana kerja tahunan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39200,37 +39200,37 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran kondisional (modus tollens)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Sebagian program prioritas memiliki karakteristik kegiatan terukur. Semua hal yang memiliki karakteristik kegiatan terukur juga memenuhi kriteria rencana kerja. Kesimpulannya...",
+          "question": "Aturan menyatakan: jika target kinerja tercapai, maka insentif unit diberikan. Pada suatu kasus, insentif unit diberikan tidak terjadi. Kesimpulan yang tepat adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian kegiatan terukur bukan rencana kerja"
+              "text": "Insentif unit diberikan tetap terjadi."
             },
             {
               "key": "B",
-              "text": "Sebagian program prioritas memenuhi kriteria rencana kerja"
+              "text": "Jika insentif unit diberikan, maka target kinerja tercapai."
             },
             {
               "key": "C",
-              "text": "Semua program prioritas memenuhi kriteria rencana kerja"
+              "text": "Tidak ada kasus ketika target kinerja tercapai dapat terjadi."
             },
             {
               "key": "D",
-              "text": "Tidak ada program prioritas memenuhi kriteria rencana kerja"
+              "text": "Target kinerja tercapai tidak terjadi."
             },
             {
               "key": "E",
-              "text": "Semua rencana kerja adalah program prioritas"
+              "text": "Target kinerja tercapai terjadi."
             }
           ],
-          "answer": "B",
-          "explanation": "Sebagian program prioritas memiliki karakteristik kegiatan terukur, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "answer": "D",
+          "explanation": "Bentuk logikanya adalah P → Q. Diketahui Q tidak terjadi (¬Q), sehingga dengan modus tollens dapat disimpulkan P tidak terjadi (¬P). Kesimpulan ini hanya berlaku pada kasus yang dibahas; tidak berarti kondisi P mustahil terjadi pada semua kasus.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -39239,37 +39239,37 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (konversi terbatas)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks program prioritas, Semua program prioritas termasuk kelompok kegiatan terukur. Sebagian rencana kerja tidak termasuk kelompok kegiatan terukur. Kesimpulan yang pasti adalah...",
+          "question": "Hanya program yang masuk prioritas yang dapat dikategorikan sebagai program dengan indikator terukur. Sebagian rencana kerja tahunan dikategorikan sebagai program dengan indikator terukur. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua rencana kerja termasuk program prioritas"
+              "text": "Sebagian rencana kerja tahunan termasuk program yang masuk prioritas."
             },
             {
               "key": "B",
-              "text": "Sebagian rencana kerja tidak termasuk program prioritas"
+              "text": "Semua rencana kerja tahunan termasuk program yang masuk prioritas."
             },
             {
               "key": "C",
-              "text": "Tidak ada rencana kerja yang termasuk kegiatan terukur"
+              "text": "Semua program yang masuk prioritas termasuk program dengan indikator terukur."
             },
             {
               "key": "D",
-              "text": "Sebagian program prioritas termasuk rencana kerja"
+              "text": "Sebagian rencana kerja tahunan bukan program yang masuk prioritas."
             },
             {
               "key": "E",
-              "text": "Semua kegiatan terukur termasuk program prioritas"
+              "text": "Tidak satu pun rencana kerja tahunan termasuk program yang masuk prioritas."
             }
           ],
-          "answer": "B",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "answer": "A",
+          "explanation": "Pernyataan “hanya program yang masuk prioritas yang dapat dikategorikan sebagai program dengan indikator terukur” berarti setiap anggota program dengan indikator terukur harus termasuk program yang masuk prioritas (B → A), bukan berarti setiap program yang masuk prioritas pasti program dengan indikator terukur. Karena sebagian rencana kerja tahunan termasuk program dengan indikator terukur, sebagian rencana kerja tahunan tersebut pasti termasuk program yang masuk prioritas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -43734,37 +43734,37 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 19,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (partikular negatif)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Semua peta risiko memenuhi kriteria bahaya teridentifikasi. Sebagian lokasi kerja termasuk peta risiko. Kesimpulan yang pasti adalah...",
+          "question": "Sebagian lokasi yang masuk peta risiko tinggi bukan lokasi yang wajib inspeksi berkala. Semua lokasi yang masuk peta risiko tinggi termasuk area operasional. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua bahaya teridentifikasi termasuk lokasi kerja"
+              "text": "Sebagian area operasional bukan lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "B",
-              "text": "Semua lokasi kerja memenuhi kriteria bahaya teridentifikasi"
+              "text": "Semua area operasional bukan lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "C",
-              "text": "Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi"
+              "text": "Sebagian area operasional termasuk lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "D",
-              "text": "Tidak ada lokasi kerja yang memenuhi kriteria bahaya teridentifikasi"
+              "text": "Tidak satu pun area operasional termasuk lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "E",
-              "text": "Sebagian peta risiko bukan bahaya teridentifikasi"
+              "text": "Semua lokasi yang masuk peta risiko tinggi termasuk lokasi yang wajib inspeksi berkala."
             }
           ],
-          "answer": "C",
-          "explanation": "Sebagian lokasi kerja termasuk peta risiko, dan semua peta risiko memenuhi kriteria bahaya teridentifikasi; maka sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
+          "answer": "A",
+          "explanation": "Ada sebagian lokasi yang masuk peta risiko tinggi yang tidak termasuk lokasi yang wajib inspeksi berkala. Karena semua lokasi yang masuk peta risiko tinggi termasuk area operasional, anggota lokasi yang masuk peta risiko tinggi tersebut juga merupakan area operasional; dengan demikian sebagian area operasional bukan lokasi yang wajib inspeksi berkala. Kesimpulan tidak dapat diperluas menjadi seluruh area operasional.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -43773,37 +43773,37 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 20,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Tidak ada peta risiko yang termasuk bahaya teridentifikasi. Semua lokasi kerja termasuk peta risiko. Kesimpulan yang tepat adalah...",
+          "question": "Tidak satu pun lokasi yang masuk peta risiko tinggi termasuk lokasi yang wajib inspeksi berkala. Semua area operasional merupakan lokasi yang masuk peta risiko tinggi. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak dapat diketahui hubungan peta risiko dan lokasi kerja"
+              "text": "Semua lokasi yang wajib inspeksi berkala merupakan lokasi yang masuk peta risiko tinggi."
             },
             {
               "key": "B",
-              "text": "Semua bahaya teridentifikasi termasuk lokasi kerja"
+              "text": "Sebagian lokasi yang masuk peta risiko tinggi termasuk lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "C",
-              "text": "Sebagian lokasi kerja termasuk bahaya teridentifikasi"
+              "text": "Tidak satu pun area operasional termasuk lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "D",
-              "text": "Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi"
+              "text": "Sebagian area operasional termasuk lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "E",
-              "text": "Semua lokasi kerja termasuk bahaya teridentifikasi"
+              "text": "Semua area operasional termasuk lokasi yang wajib inspeksi berkala."
             }
           ],
-          "answer": "D",
-          "explanation": "Karena semua lokasi kerja termasuk peta risiko dan tidak ada peta risiko yang termasuk bahaya teridentifikasi, maka tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
+          "answer": "C",
+          "explanation": "Seluruh area operasional berada di dalam kelompok lokasi yang masuk peta risiko tinggi, sedangkan kelompok lokasi yang masuk peta risiko tinggi tidak beririsan dengan lokasi yang wajib inspeksi berkala. Karena itu, tidak ada area operasional yang termasuk lokasi yang wajib inspeksi berkala. Premis tidak menyatakan bahwa semua anggota lokasi yang wajib inspeksi berkala berada di dalam atau di luar kelompok lokasi yang masuk peta risiko tinggi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -43812,37 +43812,37 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 21,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (rantai partikular)",
           "difficulty": "Sulit",
-          "question": "Jika suatu peta risiko telah diperiksa, maka laporan pemeriksaannya diterbitkan. Pada kasus ini laporan pemeriksaan peta risiko tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "question": "Sebagian lokasi yang masuk peta risiko tinggi merupakan lokasi yang wajib inspeksi berkala. Semua lokasi yang wajib inspeksi berkala termasuk area operasional. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Semua lokasi yang masuk peta risiko tinggi termasuk area operasional."
             },
             {
               "key": "B",
-              "text": "Peta risiko belum diperiksa"
+              "text": "Tidak satu pun lokasi yang masuk peta risiko tinggi termasuk area operasional."
             },
             {
               "key": "C",
-              "text": "Semua peta risiko tidak dapat diperiksa"
+              "text": "Sebagian lokasi yang masuk peta risiko tinggi bukan area operasional."
             },
             {
               "key": "D",
-              "text": "Peta risiko pasti telah diperiksa"
+              "text": "Semua area operasional termasuk lokasi yang wajib inspeksi berkala."
             },
             {
               "key": "E",
-              "text": "Peta risiko pasti bermasalah"
+              "text": "Sebagian lokasi yang masuk peta risiko tinggi termasuk area operasional."
             }
           ],
-          "answer": "B",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan tidak terbit, peta risiko belum diperiksa. Opsi lain tidak dapat disimpulkan dari premis.",
+          "answer": "E",
+          "explanation": "Ada sebagian lokasi yang masuk peta risiko tinggi yang merupakan lokasi yang wajib inspeksi berkala. Karena semua lokasi yang wajib inspeksi berkala termasuk area operasional, bagian lokasi yang masuk peta risiko tinggi tersebut juga termasuk area operasional. Kesimpulan hanya berlaku untuk sebagian lokasi yang masuk peta risiko tinggi; hubungan sebaliknya dari area operasional ke lokasi yang wajib inspeksi berkala tidak diberikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -43851,37 +43851,37 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 22,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Penalaran disjungtif",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Sebagian peta risiko memiliki karakteristik bahaya teridentifikasi. Semua hal yang memiliki karakteristik bahaya teridentifikasi juga memenuhi kriteria lokasi kerja. Kesimpulannya...",
+          "question": "Dalam aturan seleksi, tepat satu dari dua kondisi berikut berlaku: inspeksi menemukan pelanggaran berat atau operasional lokasi dihentikan. Diketahui inspeksi menemukan pelanggaran berat tidak terjadi. Kesimpulan yang pasti adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Semua peta risiko memenuhi kriteria lokasi kerja"
+              "text": "Tidak dapat ditentukan kondisi mana yang terjadi."
             },
             {
               "key": "B",
-              "text": "Sebagian bahaya teridentifikasi bukan lokasi kerja"
+              "text": "Operasional lokasi dihentikan terjadi."
             },
             {
               "key": "C",
-              "text": "Sebagian peta risiko memenuhi kriteria lokasi kerja"
+              "text": "Inspeksi menemukan pelanggaran berat terjadi."
             },
             {
               "key": "D",
-              "text": "Tidak ada peta risiko memenuhi kriteria lokasi kerja"
+              "text": "Kedua kondisi terjadi bersamaan."
             },
             {
               "key": "E",
-              "text": "Semua lokasi kerja adalah peta risiko"
+              "text": "Kedua kondisi tidak terjadi."
             }
           ],
-          "answer": "C",
-          "explanation": "Sebagian peta risiko memiliki karakteristik bahaya teridentifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "answer": "B",
+          "explanation": "Premis menyatakan tepat satu dari dua kondisi berlaku. Karena kondisi pertama tidak terjadi, kondisi kedua harus terjadi. Frasa “tepat satu” menutup kemungkinan keduanya terjadi bersamaan maupun keduanya tidak terjadi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -43890,37 +43890,37 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 23,
-          "topic": "Verbal – Silogisme",
+          "topic": "Verbal – Silogisme kategoris (irisan dan eksklusi)",
           "difficulty": "Sulit",
-          "question": "Dalam pemeriksaan logika untuk konteks peta risiko, Semua peta risiko termasuk kelompok bahaya teridentifikasi. Sebagian lokasi kerja tidak termasuk kelompok bahaya teridentifikasi. Kesimpulan yang pasti adalah...",
+          "question": "Tidak ada lokasi yang masuk peta risiko tinggi yang termasuk lokasi yang wajib inspeksi berkala. Sebagian area operasional termasuk lokasi yang wajib inspeksi berkala. Kesimpulan yang pasti benar adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi"
+              "text": "Sebagian area operasional termasuk lokasi yang masuk peta risiko tinggi."
             },
             {
               "key": "B",
-              "text": "Sebagian lokasi kerja tidak termasuk peta risiko"
+              "text": "Tidak satu pun area operasional termasuk lokasi yang masuk peta risiko tinggi."
             },
             {
               "key": "C",
-              "text": "Semua lokasi kerja termasuk peta risiko"
+              "text": "Semua lokasi yang wajib inspeksi berkala termasuk lokasi yang masuk peta risiko tinggi."
             },
             {
               "key": "D",
-              "text": "Sebagian peta risiko termasuk lokasi kerja"
+              "text": "Sebagian area operasional bukan lokasi yang masuk peta risiko tinggi."
             },
             {
               "key": "E",
-              "text": "Semua bahaya teridentifikasi termasuk peta risiko"
+              "text": "Semua area operasional bukan lokasi yang masuk peta risiko tinggi."
             }
           ],
-          "answer": "B",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "answer": "D",
+          "explanation": "Sebagian area operasional berada dalam kelompok lokasi yang wajib inspeksi berkala. Karena tidak ada anggota lokasi yang masuk peta risiko tinggi yang termasuk lokasi yang wajib inspeksi berkala, bagian area operasional yang berada di lokasi yang wajib inspeksi berkala itu pasti bukan lokasi yang masuk peta risiko tinggi. Tidak ada informasi yang cukup untuk menyimpulkan seluruh area operasional berada di luar lokasi yang masuk peta risiko tinggi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "redesign editorial Pass 11",
           "review_status": "perlu_tinjauan_SME"
         },
         {
