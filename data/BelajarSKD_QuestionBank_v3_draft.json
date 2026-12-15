@@ -19782,10 +19782,10 @@
             "A": 3,
             "B": 2,
             "C": 1,
-            "D": 5,
-            "E": 4
+            "D": 4,
+            "E": 5
           },
-          "explanation": "Skor 5 (D): Menolak karena daftar hadir harus sesuai kenyataan menjaga kejujuran dan akuntabilitas dokumen. Skor 4 (E): Menolak dan menyarankan pencatatan ketidakhadiran memberi solusi administratif yang benar tanpa memanipulasi catatan. Skor 3 (A): Menandatangani dengan catatan tidak hadir tetap dapat membuat daftar hadir seolah ditandatangani sebagai peserta; lebih aman menolak dan meminta ketidakhadiran dicatat. Skor 2 (B): Menandatangani karena rapat sudah berlalu memalsukan kehadiran dan merusak akurasi administrasi. Skor 1 (C): Menandatangani lalu meminta notulen tetap membuat rekaman kehadiran tidak benar meski materi rapat ingin diketahui.",
+          "explanation": "Skor 5 (E): Menolak dan menyarankan ketidakhadiran dicatat menjaga kejujuran serta memberi solusi administrasi yang benar. Skor 4 (D): Menolak karena daftar hadir harus sesuai kenyataan menjaga akuntabilitas, tetapi belum menyarankan cara pencatatan ketidakhadiran. Skor 3 (A): Menandatangani dengan catatan tidak hadir tetap dapat membuat tanda tangan dipahami sebagai kehadiran; lebih aman menolak. Skor 2 (B): Menandatangani karena rapat sudah berlalu memalsukan kehadiran. Skor 1 (C): Menandatangani lalu meminta notulen tetap membuat catatan kehadiran tidak benar.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -20076,7 +20076,7 @@
           "number": 39,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Tetangga Anda mendadak memiliki banyak tamu tak dikenal yang datang larut malam dan menutup diri dari lingkungan. Anda ...",
+          "question": "Anda mendengar tetangga menyampaikan niat melakukan kekerasan terhadap warga tertentu. Anda ...",
           "options": [
             {
               "key": "A",
@@ -20092,7 +20092,7 @@
             },
             {
               "key": "D",
-              "text": "Menyampaikannya kepada ketua RT agar ditindaklanjuti"
+              "text": "Menyampaikan fakta ancaman yang Anda dengar kepada aparat melalui kanal resmi, tanpa menyebarkan kecurigaan ke grup warga."
             },
             {
               "key": "E",
@@ -20107,7 +20107,7 @@
             "D": 5,
             "E": 3
           },
-          "explanation": "Skor 5 (D): Menyampaikan fakta spesifik kepada pengurus lingkungan hanya bila ada alasan keselamatan yang teramati dapat memungkinkan klarifikasi proporsional; tamu malam atau sifat tertutup saja bukan bukti pelanggaran. Skor 4 (B): Mengamati tanpa melapor menghindari tuduhan terburu-buru, tetapi bila ada perilaku konkret yang mengancam keselamatan perlu disampaikan melalui kanal yang tepat. Skor 3 (E): Menghormati privasi tetangga tepat bila tidak ada indikasi ancaman konkret; jangan menganggap kunjungan atau sikap tertutup sebagai bukti kegiatan terlarang. Skor 2 (A): Menyebarkan kecurigaan di grup warga dapat menstigma tetangga berdasarkan pola kunjungan dan privasi, tanpa bukti adanya ancaman. Skor 1 (C): Mendatangi dan menuduh secara langsung berisiko memicu konflik serta menilai seseorang tanpa bukti.",
+          "explanation": "Skor 5 (D): Menyampaikan fakta ancaman kekerasan yang spesifik kepada aparat melalui kanal resmi memungkinkan penilaian keselamatan tanpa menyebarkan rumor atau melakukan konfrontasi sendiri. Skor 4 (B): Mengamati tanpa menyebarkan menghindari tuduhan terburu-buru, tetapi setelah mendengar ancaman konkret perlu dilakukan pelaporan aman. Skor 3 (E): Menghormati privasi penting, tetapi ancaman kekerasan yang dinyatakan secara langsung bukan semata urusan pribadi. Skor 2 (A): Menyebarkan kecurigaan ke grup warga dapat memicu stigma dan kepanikan tanpa penanganan resmi. Skor 1 (C): Mendatangi dan menuduh sendiri berisiko memicu konflik serta membahayakan pihak yang terlibat.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -20120,9 +20120,9 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TKP",
           "number": 40,
-          "topic": "Anti Radikalisme",
+          "topic": "Kerja Sama dan Inklusi",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seorang mahasiswa magang di kantor Anda sering menolak bekerja sama dengan rekan dari kelompok berbeda. Anda ...",
+          "question": "Seorang mahasiswa magang di kantor Anda menolak bekerja sama dengan rekan yang berbeda latar belakang. Anda ...",
           "options": [
             {
               "key": "A",
@@ -20168,7 +20168,7 @@
           "number": 41,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anak Anda bercerita diajarkan membenci kelompok lain oleh mentor kegiatan di luar sekolah. Anda ...",
+          "question": "Anak Anda bercerita bahwa mentor kegiatan di luar sekolah mengajarkan anak-anak untuk melakukan kekerasan terhadap kelompok lain. Anda ...",
           "options": [
             {
               "key": "A",
@@ -20199,7 +20199,7 @@
             "D": 2,
             "E": 3
           },
-          "explanation": "Skor 5 (C): Meluruskan pemahaman anak dan menghubungi pengelola kegiatan melalui cara yang aman menangani dampak serta meminta pertanggungjawaban lembaga. Skor 4 (B): Menasihati anak agar tidak membenci memberi koreksi awal, tetapi belum memastikan sumber ajaran atau melindungi anak bila perilaku berlanjut. Skor 3 (E): Menghentikan kegiatan tanpa penjelasan dapat melindungi sementara, tetapi tidak membantu anak memahami alasan atau menilai masalah secara tepat. Skor 2 (D): Membiarkan berharap anak berubah sendiri mengabaikan risiko sikap kebencian menguat dan berdampak pada orang lain. Skor 1 (A): Mendukung ajaran kebencian dapat memperkuat permusuhan terhadap kelompok lain dan merusak keselamatan serta hubungan sosial anak.",
+          "explanation": "Skor 5 (C): Meluruskan pemahaman anak dan menghubungi pengelola kegiatan melalui cara aman menangani dampak serta meminta pertanggungjawaban lembaga. Skor 4 (B): Menasihati anak agar tidak membenci memberi koreksi awal, tetapi belum memastikan sumber ajaran atau melindungi anak bila ajakan kekerasan berlanjut. Skor 3 (E): Menghentikan kegiatan tanpa penjelasan dapat melindungi sementara, tetapi tidak membantu anak memahami alasan atau menilai masalah secara tepat. Skor 2 (D): Membiarkan berharap anak berubah sendiri mengabaikan risiko ajakan kekerasan berlanjut. Skor 1 (A): Mendukung ajaran kekerasan dapat memperkuat permusuhan dan membahayakan anak maupun orang lain.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -20245,7 +20245,7 @@
             "D": 3,
             "E": 5
           },
-          "explanation": "Skor 5 (E): Melaporkan hanya ke platform membantu moderasi, tetapi ancaman atau ajakan kekerasan yang kredibel mungkin juga perlu disampaikan ke otoritas yang tepat. Skor 4 (A): Melaporkan ke platform dan aparat melalui kanal yang tepat menangani konten yang secara eksplisit mengajarkan pembunuhan tanpa menyebarluaskan materi. Skor 3 (D): Mengabaikan agar tidak terlibat tidak menggunakan jalur pelaporan ketika konten secara eksplisit menghasut pembunuhan. Skor 2 (C): Menyimpan untuk bahan diskusi di kantor dapat memperbanyak salinan dan memperluas paparan tanpa tujuan penanganan yang sah. Skor 1 (B): Menyebarkan agar orang lain tahu tetap memperluas jangkauan ajakan kekerasan dan dapat menormalisasi konten.",
+          "explanation": "Skor 5 (E): Melaporkan ke platform dan aparat melalui kanal yang tepat menangani ketersediaan konten serta potensi ancaman kekerasan tanpa menyebarkan materi. Skor 4 (A): Melaporkan ke platform membantu moderasi konten, tetapi ancaman atau ajakan pembunuhan yang kredibel juga perlu diteruskan kepada otoritas yang tepat. Skor 3 (D): Mengabaikan tidak menggunakan jalur pelaporan ketika konten secara eksplisit menghasut pembunuhan. Skor 2 (C): Menyimpan untuk diskusi dapat memperbanyak salinan dan memperluas paparan tanpa tujuan penanganan yang sah. Skor 1 (B): Menyebarkan konten memperluas jangkauan ajakan kekerasan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
@@ -20258,9 +20258,9 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TKP",
           "number": 43,
-          "topic": "Anti Radikalisme",
+          "topic": "Toleransi dan Keragaman",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rekan menyebut perbedaan pendapat dalam agama sebagai alasan untuk mengkafirkan orang lain. Anda ...",
+          "question": "Rekan menyebut pegawai yang berbeda keyakinan tidak layak diajak bekerja sama. Anda ...",
           "options": [
             {
               "key": "A",
@@ -20272,11 +20272,11 @@
             },
             {
               "key": "C",
-              "text": "Mengingatkannya bahwa pernyataan itu dapat menyinggung orang lain"
+              "text": "Mengingatkan bahwa pernyataan itu merendahkan rekan dan tidak sesuai dengan kerja sama profesional."
             },
             {
               "key": "D",
-              "text": "Mengajaknya menghormati perbedaan dan menghindari pengkafiran"
+              "text": "Mengajak rekan menghormati perbedaan keyakinan dan tetap bekerja sama secara profesional."
             },
             {
               "key": "E",
@@ -20291,7 +20291,7 @@
             "D": 5,
             "E": 1
           },
-          "explanation": "Skor 5 (D): Mengajak menghormati perbedaan dan menghentikan pengkafiran mendorong interaksi yang aman dan tidak merendahkan martabat orang lain. Skor 4 (C): Mengingatkan dampak ucapan memberi umpan balik interpersonal, tetapi belum secara jelas mendorong sikap menghormati perbedaan. Skor 3 (A): Diam menghindari konflik, tetapi tidak menunjukkan batas terhadap pernyataan yang dapat merendahkan orang lain atau memicu perpecahan di tempat kerja. Skor 2 (B): Mengiyakan demi suasana tenang menyetujui pelabelan terhadap kelompok lain tanpa dasar perilaku atau konteks yang relevan. Skor 1 (E): Ikut melabeli kelompok yang berbeda memperbesar stigma dan konflik berbasis identitas atau keyakinan.",
+          "explanation": "Skor 5 (D): Mengajak menghormati perbedaan dan tetap bekerja sama secara profesional menolak pengucilan serta menjaga standar kerja yang setara. Skor 4 (C): Mengingatkan dampak pernyataan memberi umpan balik interpersonal, tetapi belum mengajak rekan membangun kerja sama yang inklusif. Skor 3 (A): Diam menghindari konflik, tetapi tidak menunjukkan batas terhadap pernyataan yang merendahkan rekan. Skor 2 (B): Mengiyakan demi suasana tenang menyetujui pengucilan berdasarkan keyakinan. Skor 1 (E): Ikut merendahkan pegawai berbeda keyakinan memperbesar stigma dan konflik.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "diganti butir baru",
