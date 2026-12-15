@@ -178,3 +178,12 @@
 - Tidak ditemukan alasan kuat untuk mengubah kunci atau menulis ulang butir pada pass ini. Catatan pemantauan: soal KIK (motif batik) sudah berhati-hati membedakan pendataan kekayaan intelektual komunal dari klaim otomatis pelanggaran hak cipta; soal simbol negara membedakan penghormatan terhadap bendera/lambang dari kesimpulan pidana otomatis; soal pelaporan gratifikasi membedakan UPG dari kewenangan penetapan status oleh KPK.
 - Rujukan yang dicocokkan: UUD 1945 Pasal 3, 14, 24A, 24C, 28F, 36B; UU 24/2009; UU 23/2019; UU 28/1999; PerKPK 2/2019 sebagaimana diubah PerKPK 1/2026; serta UU 5/2017 untuk konteks pemajuan kebudayaan/KIK.
 - Pemeriksaan substantif Set 06: 30/30. Revisi: 0. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
+
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 08 (30/300) — 15 Desember 2026
+
+- Pemeriksaan editorial internal terhadap 30 butir Set 08 mencakup UUD 1945, ketatanegaraan, EYD/KBBI, sejarah, integritas, bahasa negara, dan bela negara.
+- Tidak ditemukan kebutuhan perubahan substantif pada batch ini. Kunci 30/30 dipertahankan; tidak ada perubahan data bank.
+- Pemeriksaan regulasi mencakup Perpres 63/2019 Pasal 28–29 untuk Bahasa Indonesia dan penerjemah dalam komunikasi resmi dengan lembaga negara asing; PP 22/2021 untuk AMDAL/persetujuan lingkungan; UU 28/1999 untuk nepotisme; UU 23/2019 untuk nilai bela negara dan komponen cadangan; serta UU 34/2004 sebagaimana diubah UU 3/2025 untuk TNI.
+- Catatan: status wajib AMDAL ditentukan oleh karakteristik kegiatan, skala, dan dampak; jangan menggeneralisasi bahwa semua investasi wajib AMDAL. Status SME seluruh butir tetap `perlu_tinjauan_SME`.
