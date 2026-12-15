@@ -11,7 +11,7 @@
 - Membaca ulang seluruh 300 butir TWK dan 350 butir TIU pada sumber bank v3.
 - TWK: mencocokkan huruf kunci dengan opsi, substansi pembahasan, rujukan pasal/undang-undang yang disebut, dan perkembangan peraturan resmi yang relevan.
 - TIU: menilai konsistensi premis–kesimpulan untuk soal verbal/logika, menelusuri pola deret/figural/matriks, serta menghitung ulang soal numerik.
-- Memeriksa hasil turunan website: 1.030 soal masuk ke `data/bank.json`; 70 soal deret/figural memang dikecualikan dari converter dan ditangani jalur generator website.
+- Memeriksa hasil turunan website: sumber kanonis dan `data/bank.json` kini sama-sama memuat 1.100 soal; 70 soal deret/figural telah dimasukkan ke pool tetap dan generator dinamis tetap tersedia.
 
 ## Hasil TIU
 
@@ -73,7 +73,7 @@ Tidak ada kunci yang diubah pada butir-butir yang disentuh. Lima belas butir dip
 ## Status dan batasan
 
 - Data sumber: 1.100 soal; distribusi TWK 300, TIU 350, TKP 450.
-- Data compact website: 1.030 soal; 70 soal deret/figural dilewati converter sesuai desain jalur generator.
+- Data compact website: 1.100 soal (TWK 300, TIU 350, TKP 450); 70 soal deret/figural termasuk dalam pool tetap.
 - `data/bank.json` sudah diregenerasi dari sumber setelah koreksi TWK agar importer website menerima redaksi dan pembahasan terbaru.
 - Status tetap `draft_requires_SME_review`. Audit ini bukan pengganti review akhir oleh ahli hukum tata negara/administrasi/antikorupsi, ahli materi TWK, dan reviewer psikometri. Sebelum rilis luas, reviewer tetap perlu memastikan tiap opsi tidak ambigu, seluruh pengecualian dan perubahan peraturan sudah tertangani, serta kualitas tingkat kesulitan sesuai kisi-kisi resmi.
 
@@ -85,3 +85,18 @@ Tidak ada kunci yang diubah pada butir-butir yang disentuh. Lima belas butir dip
 - Urutan kerja editorial berikutnya: TWK (dasar hukum dan ketepatan klaim), TIU numerik (hitung ulang independen), TIU verbal/analitis/figural (premis dan pola), lalu uji satu-kunci dan kualitas setiap distraktor.
 - Jangan mengubah kunci hanya untuk membuat penjelasan lebih sederhana. Catat ID, klaim bermasalah, sumber resmi yang mendukung, perubahan, dan tes regresi.
 - Status review manusia independen tetap belum selesai. Soal dan pembahasan tetap draf latihan Belajar SKD, bukan materi resmi BKN/PANRB.
+
+
+## Koreksi status runtime — 15 Desember 2026
+
+Catatan awal audit yang menyebut 1.030 soal di compact bank dan 70 soal deret/figural dilewati converter adalah **snapshot sebelum penyelarasan PR #37** dan sudah tidak berlaku. Pada branch audit terbaru:
+
+- Sumber kanonis: 1.100 soal (TWK 300 / TIU 350 / TKP 450).
+- Compact runtime: 1.100 soal dengan distribusi yang sama.
+- 70 item deret/figural kini hadir sebagai pool tetap (`der`, `fse`, `fma`); generator dinamis tetap aktif.
+- Audit alignment: 1.100/1.100; tidak ada item kanonis yang hilang.
+- TWK: 300 item dengan lima penjelasan opsi A–E pada sumber dan runtime (1.500 catatan). Statusnya tetap draft editorial dan perlu review manusia.
+- TIU: 350 item dengan lima penjelasan opsi A–E pada sumber dan runtime (1.750 catatan). Statusnya tetap draft editorial dan perlu review manusia.
+- CI terbaru: 203 tes lulus, 0 gagal. Ini memverifikasi struktur, konsistensi, dan konversi, bukan sertifikasi kebenaran hukum atau kualitas psikometrik.
+
+Tidak ada kunci TWK/TIU yang diubah oleh koreksi dokumentasi ini. Status bank tetap `draft_requires_SME_review`.
