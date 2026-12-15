@@ -220,3 +220,13 @@
 - Tidak ditemukan kesalahan kunci atau ketidakakuratan substansial yang memerlukan perubahan pada pass ini. Butir perubahan UUD membedakan larangan perubahan bentuk NKRI dalam Pasal 37 ayat (5) dari kesepakatan politik mengenai Pembukaan; butir penggunaan bahasa Indonesia memakai Perpres 63/2019 dengan opsi penerjemah; butir AMDAL membedakan persyaratan lingkungan dari asal investor; butir kosmopolitanisme dan gratifikasi pada set lain telah dipertegas pada pass sebelumnya.
 - Catatan lintas-set: tema ajakan kekerasan/pelaporan kanal resmi mulai berulang di beberapa set. Frekuensi dan variasi konteks akan dipantau dalam pemeriksaan keseluruhan TWK agar cakupan materi tidak terlalu berat pada satu pola.
 - Pemeriksaan substantif Set 08: 30/30. Revisi: 0. Kunci berubah: 0. Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
+
+
+
+## Pass 21 — konsolidasi dan validasi source-runtime TWK — 15 Desember 2026
+
+- Seluruh 300 butir TWK (10 set) telah diperiksa secara editorial internal. Pemeriksaan silang awal menemukan 56 ketidaksesuaian field antara draft sumber dan runtime pada 45 butir.
+- Runtime `data/bank.json` telah disinkronkan ulang untuk seluruh 300 ID TWK dari sumber audit `data/BelajarSKD_QuestionBank_v3_draft.json`, meliputi stem, teks opsi, indeks kunci jawaban, pembahasan utama, dan pembahasan per opsi. Field nonkonten lain dipertahankan.
+- Validasi ulang setelah sinkronisasi: 300 ID tersedia; tidak ada ketidaksesuaian pada lima field konten yang diperiksa; semua butir memiliki lima opsi, kunci yang cocok dengan salah satu opsi, pembahasan utama, dan lima pembahasan opsi.
+- Status SME tidak diubah: 300/300 masih `perlu_tinjauan_SME`. Pemeriksaan internal dan sinkronisasi runtime tidak boleh disajikan sebagai validasi SME independen.
+- Lanjutkan ke TIU hanya setelah proses pemeriksaan TWK ini dinyatakan selesai secara editorial; pekerjaan SME independen tetap menjadi tindak lanjut terpisah.
