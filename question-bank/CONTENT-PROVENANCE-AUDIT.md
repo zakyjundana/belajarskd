@@ -64,7 +64,7 @@ The Batch 01 source-policy statement says the uploaded PDF was used only for com
 
 A search for several sampled exact phrases from the opening pages of the PDFs did not find those phrases in the GitHub default-branch code search results. This is only a narrow sample check; it is not a complete similarity or plagiarism audit and does not establish clearance for the full bank.
 
-The separate user-uploaded files previously associated with the larger question-bank workflow included `convert_bank.py`, `bank.json`, and a ZIP revision. The prior workflow notes do not identify the external sources behind those 1,100 questions or establish whether the ZIP/JSON content is original, adapted, or reproduced. Those files therefore remain **pending provenance review** and must not be treated as reusable/open content until their source history is established.
+The repository itself contains the canonical master at `data/BelajarSKD_QuestionBank_v3_draft.json` (1,100 questions) and the generated website payload at `data/bank.json` (1,030 items); `tools/convert_bank.py` documents the conversion path. These tracked files are available for structural and editorial inspection. What remains unavailable or undocumented is the complete source history and item-level mapping to the original external materials behind the 1,100-question bank, including any separate ZIP/source artifacts mentioned in earlier workflow notes. The presence of the tracked dataset does not establish whether its content is original, adapted, or reproduced. The dataset therefore remains **pending provenance review** and must not be treated as reusable/open content until its source history and rights are established.
 
 ## Source-document handling decision
 
@@ -72,7 +72,7 @@ The separate user-uploaded files previously associated with the larger question-
 - Use source PDFs for factual/competency reference only where the work is independently authored and does not reproduce protected expression.
 - If a question is substantially copied or adapted from a source with unclear permissions, exclude it from the reusable release or obtain permission.
 - Keep attribution to the original news publisher when a factual excerpt is used, and verify whether the excerpt itself may be reproduced.
-- The current audit does not yet compare all 1,100 questions against the source PDFs or establish rights for the larger `bank.json` dataset.
+- The current audit has not yet completed an item-by-item comparison of all 1,100 master questions against the located source PDFs or established rights for the tracked 1,100-question master and its 1,030-item `bank.json` payload.
 
 
 ## Direct sample inspection — source PDFs vs. Batch 01
@@ -82,6 +82,6 @@ A direct read of the source PDFs confirms the following:
 - `soal TWK CPNS.pdf` contains full TWK items with five answer choices, keyed answers, and lengthy explanations. Its opening sample concerns respectful treatment of the national flag and cites UU No. 24 Tahun 2009. The same PDF includes other explanatory material and third-party article excerpts.
 - `soal TKP CPNS PDF.pdf` contains full situational TKP items, five choices, keyed answers, and option-by-option scoring rationales. Its opening sample concerns a public official receiving farmers who have just come from the field.
 - The inspected opening samples are not verbatim matches for the first Batch 01 TWK and TKP items reviewed. Batch 01's opening TWK sample concerns cross-district river pollution; its TKP sample set includes other workplace scenarios. This is limited to the samples inspected and does not establish that all 30 Batch 01 items are independent.
-- The Library search did not locate the exact `bank.json`, `convert_bank.py`, or ZIP source artifacts by filename in this pass. Prior workflow notes mention those artifacts, but the actual larger dataset and source history were not available for direct comparison here.
+- The tracked repository versions of `data/BelajarSKD_QuestionBank_v3_draft.json`, `data/bank.json`, and `tools/convert_bank.py` are available and can be inspected. The missing evidence is not the dataset itself: it is the complete external source history, item-level source mapping, and any separate original ZIP/source artifacts needed to establish provenance and rights.
 
 **Audit consequence:** keep Batch 01, Batch 02, legacy questions, and the larger 1,100-question dataset at `pending` for reusable-content clearance. The source PDFs are confirmed to contain substantial question-and-answer expression, so they cannot be treated as harmless syllabus-only references. A full item-level comparison and rights review remain necessary. No finding in this section grants permission or establishes legal clearance.
