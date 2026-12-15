@@ -7207,7 +7207,7 @@
             },
             {
               "key": "C",
-              "text": "Memindai KTP asli sesuai SOP, mencocokkan identitas, lalu mengembalikan dokumen asli"
+              "text": "Memindai KTP sesuai SOP, memverifikasi identitas, lalu mengembalikan dokumen asli"
             },
             {
               "key": "D",
@@ -7291,7 +7291,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Melapor ke bagian terkait dan memasang informasi tarif resmi sementara"
+              "text": "Melapor dan memasang pemberitahuan tarif resmi sementara"
             },
             {
               "key": "B",
@@ -7349,7 +7349,7 @@
             },
             {
               "key": "D",
-              "text": "Menjelaskan aturan antrean kepada atasan, menolak pengecualian tanpa dasar, dan melayani sesuai urutan"
+              "text": "Menolak pengecualian dan menegakkan urutan antrean sesuai aturan"
             },
             {
               "key": "E",
@@ -7383,7 +7383,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Memberi layanan segera di area aman yang dapat dijangkau dan melaporkan hambatan akses untuk diperbaiki"
+              "text": "Melayani di area aman dan melaporkan hambatan akses"
             },
             {
               "key": "B",
@@ -7491,7 +7491,7 @@
             },
             {
               "key": "E",
-              "text": "Tetap tenang, menjelaskan dasar keputusan, dan menawarkan kanal pengaduan"
+              "text": "Tetap tenang, jelaskan keputusan, dan arahkan ke kanal pengaduan"
             }
           ],
           "answer": "E",
@@ -7533,7 +7533,7 @@
             },
             {
               "key": "D",
-              "text": "Menolak pungutan, menjelaskan dasar layanan gratis, dan melaporkan upaya pungutan melalui kanal yang berlaku"
+              "text": "Menolak pungutan, menjelaskan aturan, dan melaporkannya"
             },
             {
               "key": "E",
@@ -7767,7 +7767,7 @@
             },
             {
               "key": "E",
-              "text": "Menyusun notulen dan mengirimkannya untuk dikonfirmasi"
+              "text": "Menyusun notulen lalu mengirimkannya untuk dikonfirmasi"
             }
           ],
           "answer": "E",
@@ -7801,7 +7801,7 @@
             },
             {
               "key": "B",
-              "text": "Memberi ruang bagi idenya dan mengapresiasinya dalam diskusi"
+              "text": "Melibatkan dan mengapresiasi idenya dalam diskusi"
             },
             {
               "key": "C",
@@ -7859,7 +7859,7 @@
             },
             {
               "key": "E",
-              "text": "Menjelaskan kriteria penerima dan proses seleksi yang berlaku"
+              "text": "Menjelaskan kriteria dan proses seleksi bantuan"
             }
           ],
           "answer": "E",
@@ -7897,7 +7897,7 @@
             },
             {
               "key": "C",
-              "text": "Membagikan template beserta panduan singkat cara memakainya"
+              "text": "Membagikan template dengan panduan penggunaan"
             },
             {
               "key": "D",
@@ -8031,7 +8031,7 @@
             },
             {
               "key": "B",
-              "text": "Menggantikannya sesuai kesepakatan dan melakukan serah terima agar layanan tetap berjalan"
+              "text": "Menggantikan dan memastikan layanan tetap berjalan"
             },
             {
               "key": "C",
@@ -8127,7 +8127,7 @@
             },
             {
               "key": "C",
-              "text": "Meminta persetujuan tetua adat, mengurus izin formal yang diwajibkan, lalu menyepakati jadwal survei"
+              "text": "Meminta persetujuan adat dan izin formal sebelum survei"
             },
             {
               "key": "D",
@@ -8227,7 +8227,7 @@
             },
             {
               "key": "E",
-              "text": "Menghormati penolakan dan memakai bukti alternatif nonidentifikasi, seperti foto penyaluran tanpa penerima serta catatan kegiatan"
+              "text": "Menghormati penolakan dan memakai dokumentasi nonidentifikasi"
             }
           ],
           "answer": "E",
@@ -8361,7 +8361,7 @@
             },
             {
               "key": "D",
-              "text": "Segera melapor kepada atasan dan tim TI, meminta sesi akun dicabut serta perangkat dikunci atau dihapus jarak jauh bila tersedia"
+              "text": "Melapor segera agar akses akun dicabut dan perangkat dikunci"
             },
             {
               "key": "E",
@@ -8457,7 +8457,7 @@
             },
             {
               "key": "E",
-              "text": "Memeriksa metadata, tanggal pembaruan, ketentuan penggunaan, lalu mencantumkan sumber dan tanggal akses"
+              "text": "Memeriksa metadata dan lisensi, lalu mencantumkan sumber serta tanggal akses"
             }
           ],
           "answer": "E",
@@ -8541,7 +8541,7 @@
             },
             {
               "key": "C",
-              "text": "Memberikan data agregat yang telah dianonimkan setelah tujuan, kewenangan, dan prosedur akses dinyatakan sah"
+              "text": "Membagikan data anonim agregat setelah otorisasi dipastikan"
             },
             {
               "key": "D",
@@ -8583,7 +8583,7 @@
             },
             {
               "key": "B",
-              "text": "Mendokumentasikan konfigurasi, melakukan serah terima melalui akun individual pengganti, dan mencabut akses Anda sesuai jadwal"
+              "text": "Mendokumentasikan sistem dan menyerahkan akses resmi sebelum mencabut akses lama"
             },
             {
               "key": "C",
@@ -8763,7 +8763,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menyusun rencana pendampingan dan meluangkan waktu rutin"
+              "text": "Menyusun jadwal mentoring rutin"
             },
             {
               "key": "B",
@@ -8859,7 +8859,7 @@
             },
             {
               "key": "B",
-              "text": "Menyampaikan penilaian seimbang berdasarkan bukti, periode, dan kriteria yang sama serta menjaga kerahasiaan"
+              "text": "Memberi penilaian seimbang berbasis bukti dan kriteria"
             },
             {
               "key": "C",
@@ -8905,7 +8905,7 @@
             },
             {
               "key": "B",
-              "text": "Mengevaluasi penyebab bersama tim dan menyusun perbaikan"
+              "text": "Evaluasi penyebab bersama tim dan tetapkan perbaikan"
             },
             {
               "key": "C",
@@ -8963,7 +8963,7 @@
             },
             {
               "key": "E",
-              "text": "Mengutamakan keselamatan pihak terancam dan melaporkan ancaman konkret secara rahasia melalui mekanisme resmi"
+              "text": "Lindungi pihak terancam dan laporkan ancaman konkret secara rahasia"
             }
           ],
           "answer": "E",
@@ -9051,7 +9051,7 @@
             },
             {
               "key": "D",
-              "text": "Segera menghubungi aparat melalui kanal resmi, menyampaikan lokasi dan isi ancaman tanpa menyentuh bukti atau menyebarkannya"
+              "text": "Laporkan ancaman konkret kepada aparat lewat kanal resmi"
             },
             {
               "key": "E",
@@ -9101,7 +9101,7 @@
             },
             {
               "key": "E",
-              "text": "Mendukung dialog, menegaskan layanan setara, dan melaporkan ancaman diskriminatif melalui mekanisme yang tepat"
+              "text": "Tegakkan layanan setara dan laporkan ancaman diskriminatif"
             }
           ],
           "answer": "E",
@@ -9143,7 +9143,7 @@
             },
             {
               "key": "D",
-              "text": "Meminta sekolah mencabut larangan diskriminatif, mendokumentasikan kebijakan, dan menghubungi dinas pendidikan bila tidak diperbaiki"
+              "text": "Minta larangan dicabut dan eskalasi ke dinas bila perlu"
             },
             {
               "key": "E",
@@ -9189,7 +9189,7 @@
             },
             {
               "key": "D",
-              "text": "Menolak usulan diskriminatif saat rapat dan mengusulkan kriteria peserta yang netral serta relevan"
+              "text": "Tolak diskriminasi dan usulkan kriteria lomba yang netral"
             },
             {
               "key": "E",
@@ -9231,7 +9231,7 @@
             },
             {
               "key": "C",
-              "text": "Menolak usulan dan mendorong seleksi jabatan berdasarkan kualifikasi, kinerja, serta kriteria merit yang transparan"
+              "text": "Tolak diskriminasi; dorong seleksi berbasis merit"
             },
             {
               "key": "D",
