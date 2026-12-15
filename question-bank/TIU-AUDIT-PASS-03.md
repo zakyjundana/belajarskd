@@ -32,11 +32,7 @@ The keyed conclusions and explanations follow the stated formal patterns in the 
 
 ### 2. Three-premise syllogism — 10 items
 
-The answer chains were checked against the stated premises. Nine items have a sufficiently explicit chain or direct rule application. One item needs wording clarification:
-
-- `SKD26-SET06-TIU-026`: “Rapat koordinasi dipimpin oleh Kepala Bagian atau Sekretaris.” The keyed inference that the meeting was led by the Head of Division after ruling out the Secretary is valid only if “atau” is exclusive (exactly one of the two). In ordinary Indonesian, “atau” can be inclusive. **Flag: REVISE wording** to state “dipimpin tepat oleh salah satu dari dua pihak tersebut” / “salah satu, bukan keduanya,” or otherwise add an explicit exclusivity premise. Do not treat this as a confirmed wrong key until wording is resolved.
-
-The other nine keyed conclusions are supported by their premises; no additional direct key contradiction was identified.
+The answer chains were checked against the stated premises. Nine items have a sufficiently explicit chain or direct rule application. All ten items have a valid inference chain. In particular, for `SKD26-SET06-TIU-026`, the statement “Kepala Bagian atau Sekretaris” is a disjunction. Since the notula was not made by Rina, modus tollens establishes that the meeting was not led by the Secretary; from the disjunction and the negation of the Secretary alternative, the Head of Division follows by disjunctive syllogism. This inference is valid under the ordinary inclusive reading of “atau” as well; exclusivity is not required. The earlier wording flag is withdrawn.
 
 ### 3. Inductive reasoning — 10 items
 
@@ -67,7 +63,7 @@ No direct answer-key contradiction was identified in this screen.
 
 - Items screened: **80/80**
 - Direct answer-key contradictions identified: **0**
-- Wording issue requiring revision: **1** (`SKD26-SET06-TIU-026`, exclusive/inclusive “atau”)
+- Wording issue requiring revision: **0** (the earlier flag on `SKD26-SET06-TIU-026` is withdrawn; inclusive disjunction is sufficient for disjunctive syllogism)
 - Editorial diversity/follow-up notes: repeated syllogism templates; cautious interpretation and data sufficiency notes for selected inductive items.
 - No canonical question, answer key, explanation, or production payload was changed.
 - All items remain `perlu_tinjauan_SME`; this is not independent expert sign-off.
@@ -76,7 +72,6 @@ No direct answer-key contradiction was identified in this screen.
 
 - Pass 04: data sufficiency and data interpretation.
 - Pass 05: number series and figural patterns, including runtime/rendering checks.
-- Resolve the flagged disjunction wording before any release candidate is prepared.
 - Conduct independent SME review and item-quality calibration before release.
 
 **Release decision:** keep the bank in draft. Do not merge or deploy this report as approval for public use.
