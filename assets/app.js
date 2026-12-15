@@ -954,6 +954,17 @@ document.getElementById("homePracticeBtn")?.addEventListener("click", () => { lo
   menu.style.right=right+"px";
   menu.style.left="auto";
  };
+ const logout=document.getElementById("accountLogoutMenu");
+ if(logout)logout.addEventListener("click",async()=>{
+  close();
+  try{
+   const response=await fetch("/api/auth/logout",{method:"POST",credentials:"same-origin"});
+   if(!response.ok)throw new Error("Logout failed");
+   location.href="/account.html";
+  }catch{
+   alert("Belum bisa keluar. Coba lagi.");
+  }
+ });
  trigger.addEventListener("click",()=>{
   const opening=menu.hidden;
   menu.hidden=!opening;
