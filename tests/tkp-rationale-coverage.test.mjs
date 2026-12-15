@@ -710,7 +710,7 @@ test("Set 09 final and all Set 10 TKP items have five item-specific rationales i
   const completed = tkp.filter((q) => (q.set === 9 && q.number >= 21) || q.set === 10);
   assert.equal(completed.length, 70);
   for (const question of completed) {
-    const matches = [...String(question.explanation).matchAll(/Skor\\s+([1-5])\\s*\\(([A-E])\\)\\s*:/g)];
+    const matches = [...String(question.explanation).matchAll(/Skor\s+([1-5])\s*\(([A-E])\)\s*:/g)];
     assert.equal(matches.length, 5, question.id);
     for (const match of matches) {
       assert.equal(Number(question.scoring[match[2]]), Number(match[1]), question.id + " " + match[2]);
