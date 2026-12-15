@@ -138,3 +138,11 @@
 - Revisi dilakukan pada `SKD26-SET03-TWK-016`: istilah "produk lokal" diperjelas menjadi "Produk Dalam Negeri (PDN)" agar tidak tertukar dengan produk lokal daerah yang belum tentu memenuhi definisi/kriteria PDN; pembahasan diperbarui dengan rujukan Perpres 46/2025, Pasal 19 dan 66, serta catatan mutu, kewajaran harga, TKDN/BMP sesuai jenis produk.
 - Pemeriksaan kunci: 30/30, tidak ada perubahan indeks kunci. Tidak ada butir yang ditandai sebagai otomatis lolos SME.
 - Status SME seluruh butir tetap `perlu_tinjauan_SME`. Rujukan konstitusi, EYD V/KBBI, sejarah, dan regulasi pengadaan tetap memerlukan konfirmasi reviewer ahli terhadap sumber primer.
+
+
+## Pass 21 — pemeriksaan substantif TWK Set 03 (30/300) — 15 Desember 2026
+
+- Seluruh 30 butir Set 03 diperiksa pada level stem, kunci, distraktor, pembahasan utama, dan alasan A–E. Tidak ditemukan kesalahan kunci yang memerlukan perubahan pada 28 butir selain revisi di bawah.
+- `SKD26-SET03-TWK-016` diganti karena mengulang pola pengadaan produk dalam negeri yang sudah muncul di Set 01; butir baru menguji makna politik luar negeri bebas aktif dan membedakannya dari sikap pasif maupun ketergantungan pada negara lain.
+- `SKD26-SET03-TWK-023` diperjelas karena pernyataan mutlak bahwa semua sisa konsumsi tidak boleh dibawa pulang belum cukup ditopang konteks atau aturan yang disebut. Stem dan pembahasan kini menekankan arahan penanggung jawab, ketentuan instansi, keamanan pangan, dan pencatatan sebelum pemanfaatan/penyaluran.
+- Pemeriksaan substantif Set 03: 30/30. Revisi: 2 butir. Kunci berubah: 1 butir pengganti (`...-016` menjadi C; `...-023` tetap A). Semua item tetap `perlu_tinjauan_SME`; belum ada persetujuan SME independen.
