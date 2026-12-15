@@ -35932,7 +35932,7 @@
             },
             {
               "key": "C",
-              "text": "Telaah manfaat, risiko data, dan kewenangan sebelum menyetujui kerja sama."
+              "text": "Telaah manfaat, risiko data, dan kewenangan; ajukan lewat prosedur resmi."
             },
             {
               "key": "D",
@@ -36028,7 +36028,7 @@
             },
             {
               "key": "D",
-              "text": "Pastikan tugas relawan sesuai kompetensi, dengan briefing dan supervisi."
+              "text": "Pastikan tugas sesuai kompetensi; beri briefing, supervisi, dan jalur eskalasi."
             },
             {
               "key": "E",
@@ -36354,7 +36354,7 @@
             },
             {
               "key": "E",
-              "text": "Lindungi anak dan libatkan orang tua atau sekolah untuk menghentikan perundungan."
+              "text": "Hentikan dengan aman, lindungi korban, dan libatkan orang tua atau sekolah."
             }
           ],
           "answer": "E",
@@ -37254,7 +37254,7 @@
           "number": 39,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda menjadi panitia kegiatan keagamaan. Calon narasumber pernah menyampaikan ujaran kebencian terhadap kelompok tertentu. Apa tindakan Anda?",
+          "question": "Anda menjadi panitia kegiatan keagamaan. Calon narasumber pernah berulang kali menghasut kebencian dan menyerukan pengucilan kelompok tertentu. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
@@ -37300,7 +37300,7 @@
           "number": 40,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Seorang rekan menyatakan tidak ingin mengikuti upacara bendera karena keyakinan pribadinya. Anda mengetahui hal itu. Apa tindakan Anda?",
+          "question": "Seorang rekan menyatakan keberatan mengikuti upacara bendera karena keyakinan pribadinya. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
@@ -37312,26 +37312,26 @@
             },
             {
               "key": "C",
-              "text": "Dialog hormat, jelaskan aturan, dan arahkan kebutuhan khusus ke mekanisme kepegawaian."
+              "text": "Ajak dialog hormat dan rujuk persoalan khusus kepada pejabat kepegawaian."
             },
             {
               "key": "D",
-              "text": "Menjelaskan kewajiban kedinasan dan menanyakan apakah ada kebutuhan akomodasi yang perlu diproses secara resmi"
+              "text": "Jelaskan aturan kedinasan dan tanyakan kebutuhan akomodasi melalui mekanisme resmi."
             },
             {
               "key": "E",
               "text": "Menghormati keyakinannya dan tidak mempermalukannya, sambil menyerahkan penilaian kewajiban kepada atasan berwenang"
             }
           ],
-          "answer": "C",
+          "answer": "D",
           "scoring": {
             "A": 2,
             "B": 1,
-            "C": 5,
-            "D": 4,
+            "C": 4,
+            "D": 5,
             "E": 3
           },
-          "explanation": "Skor 5 (C): Dialog hormat, informasi aturan, dan mekanisme resmi menjaga kewajiban tanpa merendahkan keyakinan. Skor 4 (D): Penjelasan aturan dan pemeriksaan kebutuhan akomodasi tepat; perlu memastikan proses formal dan proporsional. Skor 3 (E): Menghindari pemaksaan pribadi baik, tetapi belum membantu menyelesaikan persoalan kewajiban kedinasan. Skor 2 (A): Dukungan tanpa memeriksa aturan dapat mendorong pelanggaran kewajiban. Skor 1 (B): Ikut tidak hadir berarti mengabaikan kewajiban sendiri dan tidak menyelesaikan masalah rekan.",
+          "explanation": "Skor 5 (D): Menjelaskan ketentuan, mendengar kebutuhan akomodasi, dan memprosesnya secara resmi menjaga kewajiban tanpa merendahkan keyakinan. Skor 4 (C): Dialog hormat dan rujukan tepat, tetapi belum secara aktif menggali kebutuhan akomodasi. Skor 3 (E): Menghindari pemaksaan pribadi baik, tetapi belum membantu menyelesaikan persoalan kewajiban kedinasan. Skor 2 (A): Dukungan tanpa memeriksa aturan dapat mendorong pelanggaran kewajiban. Skor 1 (B): Ikut tidak hadir berarti mengabaikan kewajiban sendiri dan tidak menyelesaikan masalah rekan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "direvisi melalui audit substantif Set 08",
@@ -37346,7 +37346,7 @@
           "number": 41,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rekan meminta Anda menandatangani petisi yang mengusulkan penggantian dasar negara melalui cara di luar mekanisme konstitusional. Apa tindakan Anda?",
+          "question": "Rekan meminta Anda menandatangani petisi yang menyerukan penggantian dasar negara melalui intimidasi atau kekerasan, di luar mekanisme konstitusional. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
@@ -37392,7 +37392,7 @@
           "number": 42,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda mendengar ceramah yang menyebut seluruh pengabdian sebagai ASN tidak sah karena alasan ideologis. Apa tindakan Anda?",
+          "question": "Anda mendengar ceramah yang secara eksplisit mengajak peserta melakukan kekerasan untuk mengganti pemerintahan di luar mekanisme konstitusional. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
@@ -37408,7 +37408,7 @@
             },
             {
               "key": "D",
-              "text": "Verifikasi pernyataan lewat sumber kredibel dan tetap jalankan tugas sesuai aturan."
+              "text": "Jaga jarak, verifikasi informasi, dan laporkan ajakan kekerasan melalui kanal resmi."
             },
             {
               "key": "E",
@@ -37423,7 +37423,7 @@
             "D": 5,
             "E": 4
           },
-          "explanation": "Skor 5 (D): Klarifikasi lintas sumber kredibel mencegah keputusan berdasarkan klaim sepihak dan menjaga profesionalisme. Skor 4 (E): Sikap kritis dan tidak menyebarkan klaim baik, tetapi klarifikasi aktif lebih membantu meluruskan pemahaman. Skor 3 (A): Tetap bekerja menghindari dampak langsung, tetapi tidak menguji informasi yang berpotensi menyesatkan. Skor 2 (B): Keputusan karier besar berdasarkan satu ceramah tanpa verifikasi tidak proporsional. Skor 1 (C): Penyebaran tanpa verifikasi memperluas klaim yang dapat merusak kepercayaan dan ketertiban kerja.",
+          "explanation": "Skor 5 (D): Tidak terlibat, memverifikasi informasi secara proporsional, dan melaporkan ajakan kekerasan yang konkret melalui kanal berwenang. Skor 4 (E): Tidak menyebarkan klaim dan mencari klarifikasi dari sumber kompeten, tetapi belum melaporkan indikasi kekerasan yang kredibel. Skor 3 (A): Tetap bekerja menghindari dampak langsung, tetapi tidak menguji informasi yang berpotensi menyesatkan. Skor 2 (B): Keputusan karier besar berdasarkan satu ceramah tanpa verifikasi tidak proporsional. Skor 1 (C): Penyebaran tanpa verifikasi memperluas klaim yang dapat merusak kepercayaan dan ketertiban kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
           "v3_change": "direvisi melalui audit substantif Set 08",
@@ -37438,7 +37438,7 @@
           "number": 43,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Warga melaporkan dugaan perekrutan kelompok yang mungkin mengarah pada kekerasan. Bukti yang disampaikan masih awal. Apa tindakan Anda?",
+          "question": "Warga melaporkan adanya ajakan merekrut anggota untuk melakukan kekerasan terhadap warga. Bukti yang disampaikan masih awal. Apa tindakan Anda?",
           "options": [
             {
               "key": "A",
