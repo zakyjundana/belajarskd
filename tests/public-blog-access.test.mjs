@@ -27,6 +27,7 @@ for (const pathname of [
   "/blog/panduan-belajar-skd-cpns-2026-dari-nol/",
   "/blog/feed.xml",
   "/qa/figural-preview.html",
+  "/qa/figural-preview",
   "/sitemap.xml"
 ]) {
   test(`public content route is accessible without a session: ${pathname}`, async () => {
