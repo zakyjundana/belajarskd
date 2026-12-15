@@ -70,11 +70,18 @@ For each item, reviewers should independently assess:
 
 Record reviewer identity/qualification outside the public repository if privacy requires; record anonymized reviewer codes, item ID, decision, rationale, severity, and resolution in the review log. Disagreements require adjudication; do not mark an item approved by averaging scores.
 
-## 4. Preview/browser QA — pending latest deployment and manual inspection
+## 4. Preview/browser QA — deployment PASS; authenticated UI inspection pending
 
-An earlier preview exists, but the latest commits containing explicit score maps, import guards, parity tests, and the analyzer must finish deployment before browser QA. A successful Pages deployment confirms artifact publication only; it does not prove UI correctness.
+Latest Set 08 preview deployment:
+- URL: `https://ee5538e5.belajarskd.pages.dev`
+- Stable branch alias: `https://qa-tkp-set08-deep-audit-2026.belajarskd.pages.dev`
+- Commit: `c31ba4891a4295d3eb7c73ee637e69828cef4a7a`
+- Cloudflare Pages queued, initialize, clone, build, and deploy stages: success.
+- Deployment manifest includes `/assets/app.js`, `/data/bank.json`, and the canonical v3 source.
 
-After the latest preview deployment is successful, manually verify:
+A live unauthenticated browser check of the preview returned HTTP 200 but redirected the root and direct bank asset request to `/account?next=...`. The question-bank UI and `window.SKD_BANK_V3_STATUS` are behind the login flow. No disposable test account/session was available to the browser QA session, so the protected learning UI could not be inspected. Do not mark manual UI QA as passed based only on the successful deployment.
+
+After an authorized disposable preview account is used, manually verify:
 - Set 08 appears in the intended tryout/navigation location.
 - Exactly 45 TKP items load, with no missing/duplicate IDs.
 - Every item renders the correct stem, five options, and explanation.
@@ -101,4 +108,4 @@ Do not request SME approval as a release sign-off, mark the set final, or merge 
 5. Preview browser/UI QA passes on desktop and mobile.
 6. Production smoke QA passes after a controlled release decision.
 
-**Current decision: HOLD.** Runtime score/rationale parity and the dedicated analyzer have been implemented in the branch. Latest CI, preview deployment, manual browser QA, real-data calibration, and independent SME review remain release gates.
+**Current decision: HOLD.** Runtime score/rationale parity, automated tests, and the dedicated analyzer have been implemented. CI and preview deployment pass on the latest verified code head. Authenticated manual UI QA, real-data calibration, and independent SME review remain release gates.
