@@ -101,7 +101,7 @@ Catatan awal audit yang menyebut 1.030 soal di compact bank dan 70 soal deret/fi
 
 Tidak ada kunci TWK/TIU yang diubah oleh koreksi dokumentasi ini. Status bank tetap `draft_requires_SME_review`.
 
-### Klarifikasi tenggat pelaporan UPG — SKD26-SET06-TWK-020 (15 Desember 2026)
+### Klarifikasi tenggat pelaporan UPG — SKD26-SET01-TWK-013, SET06-TWK-020, SET09-TWK-024 (15 Desember 2026)
 
 Pemeriksaan ulang membedakan tiga tenggat yang sering tercampur:
 
@@ -109,6 +109,6 @@ Pemeriksaan ulang membedakan tiga tenggat yang sering tercampur:
 - **Penerima → KPK langsung:** paling lama 30 hari kerja sejak gratifikasi diterima, berdasarkan PerKPK 2/2019 Pasal 3 ayat (1) huruf b dan UU Tipikor Pasal 12C ayat (2).
 - **UPG → KPK:** UPG meneruskan laporan paling lama 10 hari kerja sejak laporan diterima, berdasarkan PerKPK 2/2019 Pasal 3 ayat (2).
 
-PerKPK 1/2026 berlaku sejak diundangkan 20 Januari 2026 dan mengubah sejumlah pasal PerKPK 2/2019, tetapi **tidak mengubah Pasal 3** yang mengatur tenggat di atas. Perubahan 2026 memperbarui, antara lain, tugas UPG pada Pasal 27. Karena itu, penjelasan SET06-TWK-020 diperbaiki untuk mengutip Pasal 3 secara tepat; jangan menyatakan bahwa batas 10 hari berasal dari PerKPK 1/2026 atau bahwa 10 hari menggantikan tenggat 30 hari dalam UU Tipikor.
+PerKPK 1/2026 berlaku sejak diundangkan 20 Januari 2026 dan mengubah sejumlah pasal PerKPK 2/2019, tetapi **tidak mengubah Pasal 3** yang mengatur tenggat di atas. Perubahan 2026 memperbarui, antara lain, tugas UPG pada Pasal 27. Karena itu, penjelasan SET01-TWK-013, SET06-TWK-020, dan SET09-TWK-024 diperbaiki untuk mengutip Pasal 3 secara tepat; jangan menyatakan bahwa batas 10 hari berasal dari PerKPK 1/2026 atau bahwa 10 hari menggantikan tenggat 30 hari dalam UU Tipikor.
 
 Rujukan primer perubahan 2026: [JDIH KPK — PerKPK 1/2026](https://jdih.kpk.go.id/produk-hukum/80125) dan [naskah resmi PDF KPK](https://cms.kpk.go.id/storage/9222/Peraturan-KPK-Nomor-1-Tahun-2026-tentang-Perubahan-atas-Peraturan-KPK-Nomor-2-Tahun-2019-tentang-Pelaporan-Grat.pdf).
