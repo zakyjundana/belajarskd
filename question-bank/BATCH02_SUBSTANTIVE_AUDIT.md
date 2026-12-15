@@ -25,7 +25,7 @@ The government source establishes the competency framework and scoring range. It
 | Missing topic or difficulty labels | 0 |
 | Structural errors in automated audit | 0 |
 | Full A–E option explanations at app load order | 1,100 / 1,100 (100%; includes the 645-item first-pass sidecar) |
-| Objective explanations pending human content review | 645 questions / 3,225 option notes |
+| Objective explanations pending human content review | 650 questions / 3,250 option notes |
 | Reused rationale texts | 91 rationale groups across 802 records |
 
 The duplicate-prompt issue in TIU percentage items was corrected by changing the underlying data and rechecking the keyed answer, not by weakening the duplicate detector.
@@ -230,3 +230,18 @@ This verification is tied to the current Preview branch head and must not be tre
 
 The branch is structurally ready for continued Preview testing. It is **not** ready to be called final, government-endorsed, independently reviewed, or psychometrically validated. Keep the PR in Draft and keep Production unchanged until independent subject-matter review, real pilot data analysis, and authenticated Preview/browser checks have been completed.
 
+
+
+## 8. Repeated summary-text review — clarification, 15 December 2026
+
+The automated audit's 91 repeated-rationale groups are in the **alternative editorial bank** `question-bank/batch-02.js`, not a count of missing A–E explanation fields in the canonical website runtime. All 1,100 Batch 02 records have five option-by-option explanation notes at app load order (100% coverage); structural errors remain zero.
+
+A breakdown of the repeated main-summary field (`p`) shows:
+
+- 77 groups are shared across all 10 set variants of the same archetype. These are high-level principle summaries (for example, a Pancasila or integrity principle); the actual stems differ, and the A–E option notes are present for every item.
+- 14 groups occur across two or three TIU work-rate variants with the same numerical inputs but different actor labels/context (team, machine, unit, operator). The arithmetic explanation is consistent with those values, but these variants offer limited numerical diversity and should be diversified in a future item-writing pass.
+- Total repeated main-summary occurrences: 802 records. This is a **summary-level editorial/context-diversity flag**, not a missing option-by-option explanation defect and not a structural test failure.
+
+The 650 canonical website objective explanations (TWK 300 + TIU 350) and 450 canonical TKP A–E rationales are all present in source and runtime, but remain drafts pending human content review. The 645 figure above refers to the new sidecar records added at the time; five objective records already had A–E notes before that sidecar.
+
+Do not use the repeated-summary count to claim that 802 questions lack explanations. Do retain the contextualisation and numerical-diversity review as non-blocking editorial work before calling the alternative bank final.
