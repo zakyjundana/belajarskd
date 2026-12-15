@@ -93,7 +93,7 @@ main.wrap{padding-top:40px;padding-bottom:80px}
 </style>
 <header><div class="wrap">
  <a class="logo" href="#beranda"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
- <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="account.html">Akun</a></nav>
+ <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="#riwayat">Riwayat</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="account.html">Akun</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -167,6 +167,50 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .tip{font-size:15px;margin:12px 0 16px;padding-left:16px;border-left:2px solid var(--line2);color:var(--ink)}
 .mart button{min-height:40px;font-size:14px;display:inline-flex;align-items:center;gap:8px}
 </style>
+<style>
+.history-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.history-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+.history-stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.history-stat small{display:block;color:var(--mut);font-size:13px}
+.history-stat strong{display:block;font-size:28px;line-height:1.25;font-variant-numeric:tabular-nums;margin-top:5px}
+.history-panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:18px}
+.history-list{display:grid;gap:10px;margin-top:16px}
+.history-item{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+.history-item h3{font-size:16px;margin:0 0 4px}
+.history-meta{color:var(--mut);font-size:13px}
+.history-score{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.history-score small{display:block;font-size:12px;font-weight:500;color:var(--mut)}
+.history-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.history-chip{font-size:12px;border-radius:7px;padding:5px 8px;background:var(--raised);color:var(--sec)}
+.history-trend{display:flex;align-items:end;gap:8px;height:116px;margin:18px 0 4px;padding:0 4px;border-bottom:1px solid var(--line)}
+.history-trend-item{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;gap:5px}
+.history-trend-bar{width:min(100%,34px);min-height:3px;background:var(--sec);border-radius:5px 5px 0 0}
+.history-trend-item small{font-size:10px;color:var(--mut);white-space:nowrap}
+.history-empty{border:1px dashed var(--line2);border-radius:12px;padding:24px;color:var(--mut);text-align:center}
+.history-tabs{display:inline-flex;gap:4px;padding:4px;background:var(--raised);border-radius:10px}
+.history-tabs button{border:0;background:transparent;border-radius:7px;padding:8px 13px;color:var(--sec);font:inherit;font-size:14px;cursor:pointer}
+.history-tabs button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+@media(max-width:650px){.history-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.history-stat{padding:14px}.history-stat strong{font-size:24px}.history-item{grid-template-columns:minmax(0,1fr) auto;padding:13px}.history-score{font-size:19px}}
+</style>
+<section class="view" id="v-riwayat">
+ <div class="history-intro">
+  <div><h1>Riwayat Belajar</h1><p class="lead">Pantau perkembangan latihan dan hasil tryout kamu dari waktu ke waktu.</p></div>
+  <div class="row" style="margin-top:0"><a class="pri" href="#latihan">Mulai latihan</a><a href="#tryout">Coba tryout</a></div>
+ </div>
+ <div class="history-stats" id="history-stats"><div class="history-stat"><small>Memuat data</small><strong>—</strong></div></div>
+ <section class="history-panel">
+  <div class="history-intro"><div><h2>Perkembangan skor tryout</h2><p class="sm mut">Total skor dari maksimal 550 poin.</p></div><span class="sm mut" id="history-trend-caption"></span></div>
+  <div class="history-trend" id="history-trend"></div>
+ </section>
+ <section class="history-panel">
+  <div class="history-intro"><div><h2>Aktivitas belajar</h2><p class="sm mut">Riwayat latihan dan simulasi tersimpan di akun.</p></div>
+   <div class="history-tabs" id="history-tabs" role="tablist" aria-label="Filter riwayat"><button type="button" data-filter="all" class="on" aria-selected="true">Semua</button><button type="button" data-filter="practice" aria-selected="false">Latihan</button><button type="button" data-filter="tryout" aria-selected="false">Tryout</button></div>
+  </div>
+  <div class="history-list" id="history-list"></div>
+ </section>
+ <p class="sm mut" style="margin-top:16px">Riwayat mengikuti data yang tersimpan dan disinkronkan ke akun. Maksimal 30 sesi latihan dan 10 sesi tryout terakhir.</p>
+</section>
+
 <section class="view" id="v-materi">
  <div class="head"><div><h1>Materi SKD 2026</h1><p class="lead">Ringkasan per subtopik. Materi 2024 yang diganti ditulis dicoret di bawah judulnya.</p></div><div class="seg" id="mchips" role="tablist"></div></div>
  <div id="mbody"></div>

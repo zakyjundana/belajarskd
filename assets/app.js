@@ -20,6 +20,54 @@ const TOP={
 };
 const T={};for(const s in TOP)for(const t of TOP[s])T[t.k]={...t,s};
 
+/* ---------- dashboard riwayat belajar ---------- */
+let historyFilter='all';
+function historyDashboard(){
+ const practice=LS.get('skd26.practiceHist',[]).slice().sort((a,b)=>Date.parse(b.createdAt)-Date.parse(a.createdAt));
+ const tryouts=LS.get('skd26.hist',[]).slice().sort((a,b)=>Date.parse(b.createdAt)-Date.parse(a.createdAt));
+ const totalTryout=tryouts.length;
+ const totalPractice=practice.length;
+ const latest=tryouts[0];
+ const average=totalTryout?Math.round(tryouts.reduce((sum,h)=>sum+h.TWK+h.TIU+h.TKP,0)/totalTryout):0;
+ const best=totalTryout?Math.max(...tryouts.map(h=>h.TWK+h.TIU+h.TKP)):0;
+ $('#history-stats').innerHTML=[
+  ['Total latihan',totalPractice,'sesi latihan'],
+  ['Total tryout',totalTryout,'simulasi selesai'],
+  ['Rata-rata tryout',totalTryout?average:'—',totalTryout?'dari 550 poin':'belum ada hasil'],
+  ['Skor terbaik',totalTryout?best:'—','maksimal 550 poin']
+ ].map(([label,value,caption])=>'<div class="history-stat"><small>'+label+'</small><strong>'+value+'</strong><small>'+caption+'</small></div>').join('');
+ const trend=tryouts.slice(0,7).reverse();
+ $('#history-trend-caption').textContent=latest?'Terakhir: '+esc(latest.d):'Belum ada tryout';
+ $('#history-trend').innerHTML=trend.length?trend.map((h,i)=>{
+  const score=h.TWK+h.TIU+h.TKP, height=Math.max(3,Math.round(score/550*100));
+  return '<div class="history-trend-item" title="Tryout '+esc(h.d)+': '+score+'/550"><span class="sm mut">'+score+'</span><div class="history-trend-bar" style="height:'+height+'%"></div><small>'+esc(h.d).slice(0,5)+'</small></div>';
+ }).join(''):'<div class="history-empty" style="width:100%;align-self:center">Grafik akan muncul setelah kamu menyelesaikan tryout pertama.</div>';
+ const items=[
+  ...practice.map(h=>({kind:'practice',date:h.createdAt||'',displayDate:h.d||'',data:h})),
+  ...tryouts.map(h=>({kind:'tryout',date:h.createdAt||'',displayDate:h.d||'',data:h}))
+ ].sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+ const shown=historyFilter==='all'?items:items.filter(x=>x.kind===historyFilter);
+ $('#history-tabs').querySelectorAll('button').forEach(b=>{
+  const active=b.dataset.filter===historyFilter;
+  b.classList.toggle('on',active);b.setAttribute('aria-selected',String(active));
+ });
+ $('#history-list').innerHTML=shown.length?shown.map(item=>{
+  const h=item.data;
+  if(item.kind==='practice'){
+   const result=h.tkp?(h.bestScores+' skor 5'):((h.correct||0)+' benar dari '+h.total);
+   return '<article class="history-item"><div><h3>Latihan · '+esc(h.subtest||'')+' — '+esc(h.title||'Topik')+'</h3><div class="history-meta">'+esc(item.displayDate)+' · '+result+'</div><div class="history-chips"><span class="history-chip">'+(h.tkp?'Penilaian TKP':'Latihan topik')+'</span><span class="history-chip">'+(h.pct||0)+'% capaian</span></div></div><div class="history-score">'+(h.score||0)+'<small>maks. '+(h.max||0)+'</small></div></article>';
+  }
+  const total=h.TWK+h.TIU+h.TKP,passed=!!h.ok;
+  return '<article class="history-item"><div><h3>Tryout SKD · '+esc(item.displayDate)+'</h3><div class="history-meta">'+(passed?'Lolos seluruh ambang batas':'Belum memenuhi seluruh ambang batas')+'</div><div class="history-chips"><span class="history-chip">TWK '+h.TWK+'/150</span><span class="history-chip">TIU '+h.TIU+'/175</span><span class="history-chip">TKP '+h.TKP+'/225</span></div></div><div class="history-score">'+total+'<small>/ 550 poin</small></div></article>';
+ }).join(''):'<div class="history-empty">'+(historyFilter==='practice'?'Belum ada riwayat latihan. Mulai latihan per topik untuk mencatat progresmu.':historyFilter==='tryout'?'Belum ada hasil tryout. Selesaikan simulasi pertama untuk melihat hasilnya di sini.':'Belum ada aktivitas belajar yang tercatat. Mulai latihan atau tryout untuk membangun riwayatmu.')+'</div>';
+}
+$('#history-tabs')?.addEventListener('click',event=>{
+ const button=event.target.closest('button[data-filter]');
+ if(!button)return;
+ historyFilter=button.dataset.filter;
+ historyDashboard();
+});
+
 /* ---------- materi ---------- */
 const M={
 nas:{r:['Nasionalisme Indonesia: cinta tanah air yang tidak chauvinis, menghargai bangsa lain.','Tonggak: Budi Utomo 20 Mei 1908 (Hari Kebangkitan Nasional), Sumpah Pemuda 28 Oktober 1928, Proklamasi 17 Agustus 1945, Deklarasi Djuanda 13 Desember 1957 (wawasan nusantara).','Soal berbentuk kasus: pilih sikap yang menjaga persatuan, menghargai keberagaman, dan mengutamakan kepentingan nasional.'],t:'Hindari jawaban ekstrem (chauvinisme atau sikap acuh). Jawaban terbaik biasanya aktif tapi tetap santun dan sesuai hukum.'},
@@ -825,8 +873,8 @@ function initSkdCountdown(){
 }
 
 /* ---------- router + permanent donation access ---------- */
-const V=['beranda','materi','latihan','tryout','sumber'];
-const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','sumber']);
+const V=['beranda','materi','latihan','tryout','riwayat','sumber'];
+const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','riwayat','sumber']);
 const accessState={checking:true,error:false,authenticated:false,userId:null,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
@@ -849,7 +897,7 @@ function route(){
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
  if(blocked)renderAccessGate();
- else ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),sumber:()=>{}})[v]();
+ else ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),riwayat:historyDashboard,sumber:()=>{}})[v]();
  window.scrollTo(0,0);
 }
 async function refreshDonationAccess(){
