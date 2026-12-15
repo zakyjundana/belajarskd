@@ -26,8 +26,16 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Run unit tests
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Node.js unit tests
         run: npm test
+
+      - name: Test question bank converter
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
 
       - name: Audit question banks
         run: npm run audit:questions
