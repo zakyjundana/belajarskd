@@ -185,8 +185,8 @@
         },
         {
           "label": "B",
-          "text": "Rp620.000",
-          "rationale": "Menghitung diskon kedua sebagai 10% dari harga awal lalu menjumlahkannya dengan diskon pertama."
+          "text": "Rp668.000",
+          "rationale": "Menghitung diskon kedua sebesar 10% dari nilai diskon pertama (10%×Rp120.000=Rp12.000), bukan 10% dari harga setelah diskon pertama."
         },
         {
           "label": "C",
@@ -365,8 +365,8 @@
       "options": [
         {
           "label": "A",
-          "text": "60%",
-          "rationale": "Mengurangi 10 poin persentase secara sembarang dari rasio 70%; tidak ada dasar operasi tersebut pada data soal."
+          "text": "10.080%",
+          "rationale": "Mengalikan 84×120 lalu menambahkan tanda persen, padahal proporsi diperoleh dengan membagi capaian dengan target."
         },
         {
           "label": "B",
@@ -524,7 +524,7 @@
         {
           "label": "C",
           "text": "3 hari",
-          "rationale": "Menghitung sisa setengah pekerjaan seolah-olah diselesaikan A dalam 2 hari; laju A sebenarnya 1/6 per hari."
+          "rationale": "Melaporkan hanya 3 hari fase ketika A bekerja sendiri untuk menyelesaikan sisa setengah pekerjaan, tetapi melupakan 2 hari kerja bersama; total waktu sejak awal adalah 5 hari."
         },
         {
           "label": "D",
@@ -603,7 +603,7 @@
         {
           "label": "D",
           "text": "7 hari",
-          "rationale": "Menambahkan waktu atau laju dengan cara yang tidak sesuai; sisa 4/5 pada 1/5 per hari tepat 4 hari."
+          "rationale": "Menghitung 5 hari sebagai waktu penuh pada laju baru lalu menambahkan 2 hari fase awal, sehingga fase awal terhitung ganda."
         },
         {
           "label": "E",
@@ -639,8 +639,8 @@
         },
         {
           "label": "D",
-          "text": "4 hari",
-          "rationale": "Menggunakan rata-rata dua waktu tercepat (6 dan 8 hari) atau pembulatan kasar, bukan penjumlahan laju ketiga tim."
+          "text": "7 hari",
+          "rationale": "Mengambil rata-rata durasi dua tim tercepat, (6+8)/2=7 hari, dan mengabaikan bahwa yang harus dijumlahkan adalah laju ketiga tim."
         },
         {
           "label": "E",
