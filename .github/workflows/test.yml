@@ -48,6 +48,9 @@ jobs:
       - name: Run V7 calibration harness smoke test
         run: npm run calibrate:bank
 
+      - name: Validate SME annotation pack source integrity
+        run: npm run validate:sme-pack
+
       - name: Test question bank converter
         run: python -m unittest discover -s tests -p 'test_*.py' -v
 
