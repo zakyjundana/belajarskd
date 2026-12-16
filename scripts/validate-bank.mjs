@@ -110,7 +110,11 @@ export function validateBank(input,options={}) {
   // PPJoin: global rare-token order, full prefixes, exact length bounds, complete postings,
   // integer token IDs, exact Jaccard verification, and no sampling or candidate truncation.
   const df=new Map();
-  for(const q of questions)for(const token of q.tokens)df.set(token,(df.get(token)||0)+1);
+  for(let qi=0;qi<questions.length&&!incompleteReason;qi++) {
+    for(const token of questions[qi].tokens)df.set(token,(df.get(token)||0)+1);
+    if((qi&127)===127)incompleteReason=checkBudget();
+  }
+  incompleteReason=incompleteReason??checkBudget();
   const vocabulary=[...df.keys()].sort((a,b)=>(df.get(a)-df.get(b))||a.localeCompare(b));
   const tokenId=new Map(vocabulary.map((token,index)=>[token,index]));
   const ordered=questions.map((q)=>({...q,tokens:Uint32Array.from(q.tokens.map((token)=>tokenId.get(token)).sort((a,b)=>a-b))}));
