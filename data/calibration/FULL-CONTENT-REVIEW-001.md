@@ -8,7 +8,7 @@
 
 - **No incorrect answer key found** among the 23 pairs.
 - Percentage and work-rate answers are mathematically correct.
-- Direction-series answer symbols match the displayed sequences, but **SME-V7-013 contains a direction-wording error**: the explanation says counterclockwise although the sequence advances clockwise on the compass.
+- Direction-series answer symbols and direction labels match the displayed sequences: pair 013 rotates counterclockwise, while pairs 015–017 and 019–020 rotate clockwise.
 - The matrix pair SME-V7-018 uses the same cyclic three-symbol rule with only symbol substitution.
 - The four modus-tollens pairs (024, 027, 029, 031) have correct conclusions but repeat the same logical skeleton.
 - Many percentage distractor explanations merely restate the correct result and do not explain the misconception behind each wrong option.
@@ -60,7 +60,7 @@ Pairs: 013, 015, 016, 017, 019, 020.
 
 **Key verification:** all keyed symbols continue the displayed 45-degree rotation sequences.
 
-**Defect:** in both items of pair 013 (`SKD26-SET09-TIU-032`, `SKD26-SET10-TIU-032`), the displayed sequences move clockwise on the compass, but the solution and keyed-option explanation call the movement “berlawanan arah jarum jam”. The next symbols are correct; the direction label is not.
+**Verification:** in both items of pair 013 (`SKD26-SET09-TIU-032`, `SKD26-SET10-TIU-032`), the displayed sequences rotate counterclockwise on the compass, matching the solution's phrase “berlawanan arah jarum jam”. The other reviewed direction items rotate clockwise. No direction-label defect was found.
 
 **Quality findings**
 - Most items differ only by starting position/phase, while retaining the same one-step rotation rule.
