@@ -954,7 +954,7 @@
       "draft_id": "MATRIX-COUNT-002",
       "source_id": "SKD26-SET09-TIU-035",
       "family": "FIGURAL",
-      "stem": "Perhatikan matriks berikut. Setiap sel berisi tiga simbol yang disusun melingkar. Dari kiri ke kanan, susunan pada setiap sel bergeser satu posisi ke kiri; pola pergeseran yang sama berlaku pada setiap baris.\n\nBaris 1: ●○△ | ○△● | △●○\nBaris 2: ○△● | △●○ | ●○△\nBaris 3: △●○ | ●○△ | ?",
+      "stem": "Perhatikan matriks berikut. Setiap sel berisi tiga simbol berbeda yang dipilih dari ●, ○, dan △. Tentukan susunan simbol yang tepat untuk menggantikan tanda tanya.\n\nBaris 1: ●○△ | ○△● | △●○\nBaris 2: ○△● | △●○ | ●○△\nBaris 3: △●○ | ●○△ | ?",
       "options": [
         {
           "label": "A",
