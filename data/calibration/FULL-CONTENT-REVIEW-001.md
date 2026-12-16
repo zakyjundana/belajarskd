@@ -157,7 +157,7 @@ All keyed conclusions are correct under the stated conditional:
 ### SME-V7-013
 - **A:** `SKD26-SET09-TIU-032` — key D: ↘
 - **B:** `SKD26-SET10-TIU-032` — key A: →
-- **Audit:** Kunci D (↘) dan A (→) cocok dengan rotasi 45° searah jarum jam secara visual? Koreksi orientasi: urutan ↖→←→↙→↓→↘ dan ←→↙→↓→↘→→ bergerak searah jarum jam pada kompas. Namun pembahasan bank menyebut 'berlawanan arah jarum jam'; label arah pada pembahasan terbalik. Jawaban simbol tetap benar, tetapi penjelasan aturan harus dikoreksi.
+- **Audit:** Kunci D (↘) dan A (→) benar. Urutan ↖→←→↙→↓→↘ dan ←→↙→↓→↘→→ bergerak satu langkah berlawanan arah jarum jam pada kompas. Pembahasan bank menyebut 'berlawanan arah jarum jam' dan itu benar; tidak ada kesalahan arah. Distraktor dan solusi sesuai.
 
 ### SME-V7-015
 - **A:** `SKD26-SET01-TIU-032` — key E: ↓
