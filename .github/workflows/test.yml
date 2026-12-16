@@ -45,6 +45,9 @@ jobs:
       - name: Run 10k question-bank validator benchmark
         run: npm run benchmark:bank
 
+      - name: Run V7 calibration harness smoke test
+        run: npm run calibrate:bank
+
       - name: Test question bank converter
         run: python -m unittest discover -s tests -p 'test_*.py' -v
 
