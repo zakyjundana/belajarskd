@@ -215,7 +215,7 @@ All keyed conclusions are correct under the stated conditional:
 |---|---|---|---|
 | Percentage | 1–2 representative items per distinct sub-skill | Numeric-only clones; strengthen distractors | Fix “permohonan” wording |
 | Work-rate | Basic + one challenge item | Same-formula variants | Improve misconception-based distractors |
-| Direction | Small progression set | Starting-phase-only clones | Correct direction wording in pair 013 |
+| Direction | Small progression set | Starting-phase-only clones | No key/rotation correction; preserve verified direction labels |
 | Matrix | One cyclic-shift exemplar | Symbol-substitution clone | Diversify matrix rule |
 | Modus tollens | One clear exemplar | Context-only clones | Clarify referents and specific explanations |
 
