@@ -1,0 +1,1148 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "belajarskd-v7-full-content-review-001",
+  "provenance": "AI_ASSISTED_FULL_CONTENT_AUDIT_CANONICAL_BANK",
+  "source": {
+    "repository": "zakyjundana/belajarskd",
+    "branch": "feat/question-bank-validator-v7",
+    "path": "data/bank.json",
+    "bank_blob_sha": "21aabe08ada7739bc7b1d2915a79434594aecfff",
+    "previous_ai_review_blob_sha": "f909650b3f9de0569f85f26d364046d224047895",
+    "canonical_item_count": 1100
+  },
+  "scope": {
+    "candidate_pairs": 23,
+    "unique_question_ids": 37,
+    "fields_checked": [
+      "stem",
+      "five options",
+      "answer key",
+      "option explanations",
+      "main solution",
+      "numerical validity / rule validity"
+    ],
+    "limits": [
+      "AI review, not human SME validation.",
+      "Judgments based on current canonical source snapshot; no runtime/UI execution performed.",
+      "No canonical source item modified."
+    ]
+  },
+  "summary": {
+    "all_23_pair_keys_checked": "No wrong answer key found in these 23 pairs.",
+    "mathematical_results": "All reviewed percentage and work-rate results checked out.",
+    "figural_findings": "Direction rotation items have a wording error in pair 013 explanation: direction is labelled counterclockwise when the displayed sequence is clockwise. Other direction keys match their displayed sequences.",
+    "matrix_findings": "Pair 018 is same cyclic 3-symbol matrix rule with symbol substitution.",
+    "logical_findings": "All four modus-tollens families have correct keyed conclusions; they are structurally near-identical templates.",
+    "quality_findings": [
+      "Most percentage distractor explanations repeat the correct result instead of diagnosing the distractor's likely misconception.",
+      "Repeated candidate edges share source items; 23 pair rows represent 37 unique questions, not 46 unique items.",
+      "Several families vary only numbers or names/starting phase; they add little construct coverage."
+    ]
+  },
+  "pairs": [
+    {
+      "pair_id": "SME-V7-001",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-004",
+        "stem": "Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "34",
+          "27",
+          "52",
+          "46",
+          "39"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "39",
+        "option_explanations": {
+          "A": "Nilai 34 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "B": "Nilai 27 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "C": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "D": "Nilai 46 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 260 = 260 × 15/100 = 39 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET05-TIU-004",
+        "stem": "Sebuah unit menerima 320 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "36",
+          "61",
+          "48",
+          "55",
+          "43"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "48",
+        "option_explanations": {
+          "A": "Tidak tepat: persentase yang diminta adalah 15% dari 320, yaitu 15×320/100=48. Angka 36 tidak sesuai hasil.",
+          "B": "Tidak tepat: persentase yang diminta adalah 15% dari 320, yaitu 15×320/100=48. Angka 61 tidak sesuai hasil.",
+          "C": "Tepat: bagian yang diperiksa ulang adalah 15%. Hasilnya 15%×320=48 berkas atau permohonan.",
+          "D": "Tidak tepat: persentase yang diminta adalah 15% dari 320, yaitu 15×320/100=48. Angka 55 tidak sesuai hasil.",
+          "E": "Tidak tepat: persentase yang diminta adalah 15% dari 320, yaitu 15×320/100=48. Angka 43 tidak sesuai hasil."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 320 = 320 × 15/100 = 48 berkas."
+      },
+      "full_content_audit": "Kunci E (39) dan C (48) benar; 15%×260=39 dan 15%×320=48. Pembahasan utama akurat. Distraktor A–D pada soal A mengulang alasan yang sama tanpa menjelaskan miskonsepsi; pembahasan opsi C soal B menyebut 'berkas atau permohonan', padahal konteksnya berkas. Nilai berbeda tetapi konstruk identik."
+    },
+    {
+      "pair_id": "SME-V7-002",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-006",
+        "stem": "Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "89",
+          "71",
+          "64",
+          "83",
+          "76"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "76",
+        "option_explanations": {
+          "A": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "B": "Nilai 71 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "C": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "D": "Nilai 83 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 25% × 304 = 304 × 25/100 = 76 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET09-TIU-006",
+        "stem": "Sebuah unit menerima 440 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "117",
+          "98",
+          "105",
+          "123",
+          "110"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "110",
+        "option_explanations": {
+          "A": "Nilai 117 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+          "B": "Nilai 98 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+          "C": "Nilai 105 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+          "D": "Nilai 123 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 25% × 440 = 440 × 25/100 = 110 berkas."
+      },
+      "full_content_audit": "Kunci E pada keduanya benar: 25%×304=76 dan 25%×440=110. Semua opsi memiliki satu jawaban benar. Pembahasan opsi salah hanya mengulang hasil benar, bukan menjelaskan sumber kesalahan tiap distraktor. Perubahan angka tidak menambah langkah."
+    },
+    {
+      "pair_id": "SME-V7-003",
+      "source_a": {
+        "id": "SKD26-SET03-TIU-015",
+        "stem": "Regu A menyelesaikan pekerjaan dalam 5 hari dan regu B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+        "options": [
+          "2,73 hari",
+          "4,23 hari",
+          "2,33 hari",
+          "3,73 hari",
+          "3,23 hari"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "2,73 hari",
+        "option_explanations": {
+          "A": "Tepat: laju gabungan adalah 1/5+1/6=0,3667 pekerjaan per hari. Waktu total 1÷0,3667=2,73 hari, sesuai opsi ini.",
+          "B": "Tidak tepat: bila waktu 4,23 hari dipilih, hasil laju gabungan 4,23×(1/5+1/6)=1,551 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,73 hari.",
+          "C": "Tidak tepat: bila waktu 2,33 hari dipilih, hasil laju gabungan 2,33×(1/5+1/6)=0,854 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,73 hari.",
+          "D": "Tidak tepat: bila waktu 3,73 hari dipilih, hasil laju gabungan 3,73×(1/5+1/6)=1,368 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,73 hari.",
+          "E": "Tidak tepat: bila waktu 3,23 hari dipilih, hasil laju gabungan 3,23×(1/5+1/6)=1,184 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,73 hari."
+        },
+        "solution": "Laju gabungan = 1/5 + 1/6 = 11/30 pekerjaan per hari. Waktu = 30/11 hari ≈ 2,73 hari."
+      },
+      "source_b": {
+        "id": "SKD26-SET03-TIU-016",
+        "stem": "Regu A menyelesaikan pekerjaan dalam 6 hari dan regu B dalam 8 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+        "options": [
+          "3,43 hari",
+          "4,93 hari",
+          "3,03 hari",
+          "3,93 hari",
+          "4,43 hari"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "3,43 hari",
+        "option_explanations": {
+          "A": "Tepat: laju gabungan adalah 1/6+1/8=0,2917 pekerjaan per hari. Waktu total 1÷0,2917=3,43 hari, sesuai opsi ini.",
+          "B": "Tidak tepat: bila waktu 4,93 hari dipilih, hasil laju gabungan 4,93×(1/6+1/8)=1,438 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari.",
+          "C": "Tidak tepat: bila waktu 3,03 hari dipilih, hasil laju gabungan 3,03×(1/6+1/8)=0,884 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari.",
+          "D": "Tidak tepat: bila waktu 3,93 hari dipilih, hasil laju gabungan 3,93×(1/6+1/8)=1,146 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari.",
+          "E": "Tidak tepat: bila waktu 4,43 hari dipilih, hasil laju gabungan 4,43×(1/6+1/8)=1,292 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari."
+        },
+        "solution": "Laju gabungan = 1/6 + 1/8 = 14/48 pekerjaan per hari. Waktu = 48/14 hari ≈ 3,43 hari."
+      },
+      "full_content_audit": "Kunci A pada keduanya benar: 30/11≈2,73 hari dan 48/14≈3,43 hari. Formula laju gabungan tepat. Pembahasan opsi salah memakai uji balik waktu×laju, tetapi tidak mengidentifikasi miskonsepsi spesifik; angka hasil pembulatan cukup konsisten."
+    },
+    {
+      "pair_id": "SME-V7-004",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-016",
+        "stem": "Tim A menyelesaikan pekerjaan dalam 4 hari dan tim B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa lama pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+        "options": [
+          "3,90 hari",
+          "3,40 hari",
+          "2,90 hari",
+          "2,00 hari",
+          "2,40 hari"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "2,40 hari",
+        "option_explanations": {
+          "A": "Tidak tepat: bila waktu 3,90 hari dipilih, hasil laju gabungan 3,90×(1/4+1/6)=1,625 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,40 hari.",
+          "B": "Tidak tepat: bila waktu 3,40 hari dipilih, hasil laju gabungan 3,40×(1/4+1/6)=1,417 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,40 hari.",
+          "C": "Tidak tepat: bila waktu 2,90 hari dipilih, hasil laju gabungan 2,90×(1/4+1/6)=1,208 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,40 hari.",
+          "D": "Tidak tepat: bila waktu 2,00 hari dipilih, hasil laju gabungan 2,00×(1/4+1/6)=0,833 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,40 hari.",
+          "E": "Tepat: laju gabungan adalah 1/4+1/6=0,4167 pekerjaan per hari. Waktu total 1÷0,4167=2,40 hari, sesuai opsi ini."
+        },
+        "solution": "Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2,40 hari."
+      },
+      "source_b": {
+        "id": "SKD26-SET01-TIU-018",
+        "stem": "Tim A menyelesaikan pekerjaan dalam 6 hari dan tim B dalam 17 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+        "options": [
+          "5,93 hari",
+          "4,43 hari",
+          "4,93 hari",
+          "4,03 hari",
+          "5,43 hari"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "4,43 hari",
+        "option_explanations": {
+          "A": "Tidak tepat: bila waktu 5,93 hari dipilih, hasil laju gabungan 5,93×(1/6+1/17)=1,337 pekerjaan, bukan satu pekerjaan. Waktu yang benar 4,43 hari.",
+          "B": "Tepat: laju gabungan adalah 1/6+1/17=0,2255 pekerjaan per hari. Waktu total 1÷0,2255=4,43 hari, sesuai opsi ini.",
+          "C": "Tidak tepat: bila waktu 4,93 hari dipilih, hasil laju gabungan 4,93×(1/6+1/17)=1,112 pekerjaan, bukan satu pekerjaan. Waktu yang benar 4,43 hari.",
+          "D": "Tidak tepat: bila waktu 4,03 hari dipilih, hasil laju gabungan 4,03×(1/6+1/17)=0,909 pekerjaan, bukan satu pekerjaan. Waktu yang benar 4,43 hari.",
+          "E": "Tidak tepat: bila waktu 5,43 hari dipilih, hasil laju gabungan 5,43×(1/6+1/17)=1,224 pekerjaan, bukan satu pekerjaan. Waktu yang benar 4,43 hari."
+        },
+        "solution": "Laju gabungan = 1/6 + 1/17 = 23/102 pekerjaan per hari. Waktu = 102/23 hari ≈ 4,43 hari."
+      },
+      "full_content_audit": "Kunci E (2,40) dan B (4,43) benar: 1/(1/4+1/6)=2,40; 1/(1/6+1/17)=102/23≈4,43. Rumus soal B tepat. Bentuk dan prosedur sama; angka 17 membuat pecahan sedikit lebih kompleks, tetapi belum cukup membedakan konstruk."
+    },
+    {
+      "pair_id": "SME-V7-005",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-004",
+        "stem": "Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "34",
+          "27",
+          "52",
+          "46",
+          "39"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "39",
+        "option_explanations": {
+          "A": "Nilai 34 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "B": "Nilai 27 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "C": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "D": "Nilai 46 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 260 = 260 × 15/100 = 39 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET10-TIU-004",
+        "stem": "Sebuah unit menerima 440 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "61",
+          "66",
+          "72",
+          "58",
+          "74"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "66",
+        "option_explanations": {
+          "A": "Tidak tepat: 15% dari 440 adalah 15×440/100 = 66. Angka 61 tidak sesuai hasil perhitungan.",
+          "B": "Tepat: bagian yang diperiksa ulang adalah 15% dari 440 berkas, yaitu 15×440/100 = 66 berkas.",
+          "C": "Tidak tepat: 15% dari 440 adalah 15×440/100 = 66. Angka 72 tidak sesuai hasil perhitungan.",
+          "D": "Tidak tepat: 15% dari 440 adalah 15×440/100 = 66. Angka 58 tidak sesuai hasil perhitungan.",
+          "E": "Tidak tepat: 15% dari 440 adalah 15×440/100 = 66. Angka 74 tidak sesuai hasil perhitungan."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 440 = 440 × 15/100 = 66 berkas."
+      },
+      "full_content_audit": "Kunci E (39) dan B (66) benar: 15%×260=39 dan 15%×440=66. Soal pertama identik dengan sumber A yang juga muncul pada pasangan 001 dan 012. Ini satu keluarga item berulang, bukan tiga temuan independen."
+    },
+    {
+      "pair_id": "SME-V7-006",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-008",
+        "stem": "Sebuah unit menerima 340 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "114",
+          "132",
+          "126",
+          "107",
+          "119"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "119",
+        "option_explanations": {
+          "A": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "B": "Nilai 132 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "C": "Nilai 126 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "D": "Nilai 107 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 35% × 340 = 340 × 35/100 = 119 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET06-TIU-008",
+        "stem": "Sebuah unit menerima 440 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "167",
+          "154",
+          "161",
+          "149",
+          "142"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "154",
+        "option_explanations": {
+          "A": "Nilai 167 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+          "B": "Tepat: Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas.",
+          "C": "Nilai 161 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+          "D": "Nilai 149 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+          "E": "Nilai 142 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154."
+        },
+        "solution": "Berkas yang diperiksa ulang = 35% × 440 = 440 × 35/100 = 154 berkas."
+      },
+      "full_content_audit": "Kunci E (119) dan B (154) benar: 35%×340=119 dan 35%×440=154. Penjelasan dan perhitungan utama benar; distraktor dijelaskan dengan pola template yang sama, tanpa alasan miskonsepsi. Konstruk identik dengan pasangan 007."
+    },
+    {
+      "pair_id": "SME-V7-007",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-008",
+        "stem": "Sebuah unit menerima 340 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "114",
+          "132",
+          "126",
+          "107",
+          "119"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "119",
+        "option_explanations": {
+          "A": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "B": "Nilai 132 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "C": "Nilai 126 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "D": "Nilai 107 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 35% × 340 = 340 × 35/100 = 119 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET08-TIU-008",
+        "stem": "Sebuah unit menerima 520 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "175",
+          "189",
+          "182",
+          "168",
+          "196"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "182",
+        "option_explanations": {
+          "A": "Tidak tepat: 35% dari 520 adalah 35×520/100 = 182. Angka 175 tidak sesuai hasil perhitungan.",
+          "B": "Tidak tepat: 35% dari 520 adalah 35×520/100 = 182. Angka 189 tidak sesuai hasil perhitungan.",
+          "C": "Tepat: bagian yang diperiksa ulang adalah 35% dari 520 berkas, yaitu 35×520/100 = 182 berkas.",
+          "D": "Tidak tepat: 35% dari 520 adalah 35×520/100 = 182. Angka 168 tidak sesuai hasil perhitungan.",
+          "E": "Tidak tepat: 35% dari 520 adalah 35×520/100 = 182. Angka 196 tidak sesuai hasil perhitungan."
+        },
+        "solution": "Berkas yang diperiksa ulang = 35% × 520 = 520 × 35/100 = 182 berkas."
+      },
+      "full_content_audit": "Kunci E (119) dan C (182) benar: 35%×340=119 dan 35%×520=182. Source A sama dengan pasangan 006. Dua variasi angka tetap menguji operasi tunggal yang sama."
+    },
+    {
+      "pair_id": "SME-V7-008",
+      "source_a": {
+        "id": "SKD26-SET02-TIU-004",
+        "stem": "Sebuah unit menerima 280 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "55",
+          "42",
+          "49",
+          "37",
+          "30"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "42",
+        "option_explanations": {
+          "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+          "B": "Tepat: Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas.",
+          "C": "Nilai 49 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+          "D": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+          "E": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 280 = 280 × 15/100 = 42 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET03-TIU-004",
+        "stem": "Sebuah unit menerima 300 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "45",
+          "58",
+          "33",
+          "52",
+          "40"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "45",
+        "option_explanations": {
+          "A": "Tepat: Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas.",
+          "B": "Nilai 58 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+          "C": "Nilai 33 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+          "D": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+          "E": "Nilai 40 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 300 = 300 × 15/100 = 45 berkas."
+      },
+      "full_content_audit": "Kunci B (42) dan A (45) benar: 15%×280=42 dan 15%×300=45. Pembahasan utama akurat; distraktor hanya dinyatakan tidak sama dengan hasil, tanpa penjelasan kesalahan hitung yang mungkin. Variasi angka tidak mengubah tugas."
+    },
+    {
+      "pair_id": "SME-V7-009",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-006",
+        "stem": "Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "89",
+          "71",
+          "64",
+          "83",
+          "76"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "76",
+        "option_explanations": {
+          "A": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "B": "Nilai 71 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "C": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "D": "Nilai 83 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 25% × 304 = 304 × 25/100 = 76 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET07-TIU-006",
+        "stem": "Sebuah unit menerima 404 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "96",
+          "89",
+          "101",
+          "114",
+          "108"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "101",
+        "option_explanations": {
+          "A": "Nilai 96 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+          "B": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+          "C": "Tepat: Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas.",
+          "D": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+          "E": "Nilai 108 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101."
+        },
+        "solution": "Berkas yang diperiksa ulang = 25% × 404 = 404 × 25/100 = 101 berkas."
+      },
+      "full_content_audit": "Kunci E (76) dan C (101) benar: 25%×304=76 dan 25%×404=101. Source A sama dengan pasangan 002 dan 010. Seluruhnya operasi persentase satu langkah."
+    },
+    {
+      "pair_id": "SME-V7-010",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-006",
+        "stem": "Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "89",
+          "71",
+          "64",
+          "83",
+          "76"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "76",
+        "option_explanations": {
+          "A": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "B": "Nilai 71 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "C": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "D": "Nilai 83 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 25% × 304 = 304 × 25/100 = 76 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET02-TIU-006",
+        "stem": "Sebuah unit menerima 320 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "75",
+          "80",
+          "93",
+          "87",
+          "68"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "80",
+        "option_explanations": {
+          "A": "Nilai 75 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+          "B": "Tepat: Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas.",
+          "C": "Nilai 93 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+          "D": "Nilai 87 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+          "E": "Nilai 68 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80."
+        },
+        "solution": "Jumlah berkas = 25% × 320 = 80."
+      },
+      "full_content_audit": "Kunci E (76) dan B (80) benar: 25%×304=76 dan 25%×320=80. Source A sama dengan pasangan 002 dan 009. Pembahasan ringkas soal B tetap benar; variasi angka saja."
+    },
+    {
+      "pair_id": "SME-V7-011",
+      "source_a": {
+        "id": "SKD26-SET02-TIU-016",
+        "stem": "Unit A menyelesaikan pekerjaan dalam 5 hari dan unit B dalam 7 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+        "options": [
+          "4,42 hari",
+          "2,92 hari",
+          "2,52 hari",
+          "3,92 hari",
+          "3,42 hari"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "2,92 hari",
+        "option_explanations": {
+          "A": "Tidak tepat: bila waktu 4,42 hari dipilih, hasil laju gabungan 4,42×(1/5+1/7)=1,515 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari.",
+          "B": "Tepat: laju gabungan adalah 1/5+1/7=0,3429 pekerjaan per hari. Waktu total 1÷0,3429=2,92 hari, sesuai opsi ini.",
+          "C": "Tidak tepat: bila waktu 2,52 hari dipilih, hasil laju gabungan 2,52×(1/5+1/7)=0,864 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari.",
+          "D": "Tidak tepat: bila waktu 3,92 hari dipilih, hasil laju gabungan 3,92×(1/5+1/7)=1,344 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari.",
+          "E": "Tidak tepat: bila waktu 3,42 hari dipilih, hasil laju gabungan 3,42×(1/5+1/7)=1,173 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari."
+        },
+        "solution": "Laju gabungan = 1/5 + 1/7 = 12/35 pekerjaan per hari. Waktu = 35/12 hari ≈ 2,92 hari."
+      },
+      "source_b": {
+        "id": "SKD26-SET02-TIU-018",
+        "stem": "Unit A menyelesaikan pekerjaan dalam 2 hari dan unit B dalam 5 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+        "options": [
+          "2,93 hari",
+          "2,43 hari",
+          "1,43 hari",
+          "1,03 hari",
+          "1,93 hari"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "1,43 hari",
+        "option_explanations": {
+          "A": "Tidak tepat: bila waktu 2,93 hari dipilih, hasil laju gabungan 2,93×(1/2+1/5)=2,051 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari.",
+          "B": "Tidak tepat: bila waktu 2,43 hari dipilih, hasil laju gabungan 2,43×(1/2+1/5)=1,701 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari.",
+          "C": "Tepat: laju gabungan adalah 1/2+1/5=0,7000 pekerjaan per hari. Waktu total 1÷0,7000=1,43 hari, sesuai opsi ini.",
+          "D": "Tidak tepat: bila waktu 1,03 hari dipilih, hasil laju gabungan 1,03×(1/2+1/5)=0,721 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari.",
+          "E": "Tidak tepat: bila waktu 1,93 hari dipilih, hasil laju gabungan 1,93×(1/2+1/5)=1,351 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari."
+        },
+        "solution": "Laju gabungan = 1/2 + 1/5 = 7/10 pekerjaan per hari. Waktu = 10/7 hari ≈ 1,43 hari."
+      },
+      "full_content_audit": "Kunci B (2,92) dan C (1,43) benar: 1/(1/5+1/7)=35/12≈2,92; 1/(1/2+1/5)=10/7≈1,43. Formula dan pembulatan tepat. Prosedur sama; perbedaan angka mengubah kompleksitas aritmetika, bukan konstruk."
+    },
+    {
+      "pair_id": "SME-V7-012",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-004",
+        "stem": "Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "34",
+          "27",
+          "52",
+          "46",
+          "39"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "39",
+        "option_explanations": {
+          "A": "Nilai 34 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "B": "Nilai 27 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "C": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "D": "Nilai 46 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+          "E": "Tepat: Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 260 = 260 × 15/100 = 39 berkas."
+      },
+      "source_b": {
+        "id": "SKD26-SET07-TIU-004",
+        "stem": "Sebuah unit menerima 360 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+        "options": [
+          "49",
+          "54",
+          "42",
+          "61",
+          "67"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "54",
+        "option_explanations": {
+          "A": "Nilai 49 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+          "B": "Tepat: Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas.",
+          "C": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+          "D": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+          "E": "Nilai 67 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54."
+        },
+        "solution": "Berkas yang diperiksa ulang = 15% × 360 = 360 × 15/100 = 54 berkas."
+      },
+      "full_content_audit": "Kunci E (39) dan B (54) benar: 15%×260=39 dan 15%×360=54. Source A sama dengan pasangan 001 dan 005. Ini pengulangan keluarga persentase 15%."
+    },
+    {
+      "pair_id": "SME-V7-013",
+      "source_a": {
+        "id": "SKD26-SET09-TIU-032",
+        "stem": "Pada indikator arah pada panel navigasi alternatif, urutannya ↖, ←, ↙, ↓, ... Arah berikutnya adalah...",
+        "options": [
+          "→",
+          "↓",
+          "↔",
+          "↘",
+          "↙"
+        ],
+        "key_index": 3,
+        "key_letter": "D",
+        "key_value": "↘",
+        "option_explanations": {
+          "A": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+          "B": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+          "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
+          "D": "Tepat: arah ↘ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘.",
+          "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘."
+        },
+        "solution": "Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘."
+      },
+      "source_b": {
+        "id": "SKD26-SET10-TIU-032",
+        "stem": "Pada indikator arah pada panel navigasi alternatif, urutannya ←, ↙, ↓, ↘, ... Arah berikutnya adalah...",
+        "options": [
+          "→",
+          "↗",
+          "↔",
+          "↓",
+          "↘"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "→",
+        "option_explanations": {
+          "A": "Tepat: arah → meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →.",
+          "B": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+          "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+          "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+          "E": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →."
+        },
+        "solution": "Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →."
+      },
+      "full_content_audit": "Kunci D (↘) dan A (→) cocok dengan rotasi 45° searah jarum jam secara visual? Koreksi orientasi: urutan ↖→←→↙→↓→↘ dan ←→↙→↓→↘→→ bergerak searah jarum jam pada kompas. Namun pembahasan bank menyebut 'berlawanan arah jarum jam'; label arah pada pembahasan terbalik. Jawaban simbol tetap benar, tetapi penjelasan aturan harus dikoreksi."
+    },
+    {
+      "pair_id": "SME-V7-015",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya ↑, ↗, →, ↘, ... Arah berikutnya adalah...",
+        "options": [
+          "↙",
+          "→",
+          "↘",
+          "↔",
+          "↓"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "↓",
+        "option_explanations": {
+          "A": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "B": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "C": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "D": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "E": "Tepat: arah ↓ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓."
+      },
+      "source_b": {
+        "id": "SKD26-SET03-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah...",
+        "options": [
+          "←",
+          "↔",
+          "↖",
+          "↓",
+          "↙"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "←",
+        "option_explanations": {
+          "A": "Tepat: arah ← meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←.",
+          "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←."
+      },
+      "full_content_audit": "Kunci E (↓) dan A (←) benar untuk rotasi 45° searah jarum jam. Opsi dan penjelasan kunci sesuai. Template dan aturan sama dengan pasangan 017, 019, 020; hanya fase awal deret berbeda."
+    },
+    {
+      "pair_id": "SME-V7-016",
+      "source_a": {
+        "id": "SKD26-SET05-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya ↓, ↙, ←, ↖, ... Arah berikutnya adalah...",
+        "options": [
+          "←",
+          "↗",
+          "↖",
+          "↔",
+          "↑"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "↑",
+        "option_explanations": {
+          "A": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+          "B": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+          "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+          "D": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
+          "E": "Tepat: arah ↑ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑."
+      },
+      "source_b": {
+        "id": "SKD26-SET06-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya ↙, ←, ↖, ↑, ... Arah berikutnya adalah...",
+        "options": [
+          "→",
+          "↔",
+          "↗",
+          "↑",
+          "↖"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "↗",
+        "option_explanations": {
+          "A": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
+          "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
+          "C": "Tepat: arah ↗ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗.",
+          "D": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
+          "E": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗."
+      },
+      "full_content_audit": "Kunci E (↑) dan C (↗) benar untuk rotasi 45° searah jarum jam. Penjelasan konsisten. Pasangan ini memakai aturan yang sama dengan deret arah lain; hanya titik awalnya berubah."
+    },
+    {
+      "pair_id": "SME-V7-017",
+      "source_a": {
+        "id": "SKD26-SET02-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya ↗, →, ↘, ↓, ... Arah berikutnya adalah...",
+        "options": [
+          "↔",
+          "↓",
+          "↙",
+          "←",
+          "↘"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "↙",
+        "option_explanations": {
+          "A": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
+          "B": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
+          "C": "Tepat: arah ↙ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙.",
+          "D": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
+          "E": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙."
+      },
+      "source_b": {
+        "id": "SKD26-SET03-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah...",
+        "options": [
+          "←",
+          "↔",
+          "↖",
+          "↓",
+          "↙"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "←",
+        "option_explanations": {
+          "A": "Tepat: arah ← meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←.",
+          "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←."
+      },
+      "full_content_audit": "Kunci C (↙) dan A (←) benar untuk rotasi 45° searah jarum jam. Source B identik dengan source B pada pasangan 015. Pair ini memperkuat bahwa satu item yang sama dibandingkan berulang dalam kandidat pack."
+    },
+    {
+      "pair_id": "SME-V7-018",
+      "source_a": {
+        "id": "SKD26-SET04-TIU-035",
+        "stem": "Lengkapi pola matriks:<br>○  △  □<br>△  □  ○<br>□  ○  ?<br>Simbol yang tepat untuk tanda tanya adalah...",
+        "options": [
+          "○",
+          "□",
+          "△",
+          "◇",
+          "●"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "△",
+        "option_explanations": {
+          "A": "Tidak tepat: ○ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+          "B": "Tidak tepat: □ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+          "C": "Tepat: △ melengkapi pola karena setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+          "D": "Tidak tepat: ◇ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
+          "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △."
+        },
+        "solution": "Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △."
+      },
+      "source_b": {
+        "id": "SKD26-SET09-TIU-035",
+        "stem": "Lengkapi pola matriks:<br>◇  ○  △<br>○  △  ◇<br>△  ◇  ?<br>Simbol yang tepat untuk tanda tanya adalah...",
+        "options": [
+          "△",
+          "◇",
+          "○",
+          "□",
+          "●"
+        ],
+        "key_index": 2,
+        "key_letter": "C",
+        "key_value": "○",
+        "option_explanations": {
+          "A": "Tidak tepat: △ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+          "B": "Tidak tepat: ◇ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+          "C": "Tepat: ○ melengkapi pola karena setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
+          "D": "Tidak tepat: □ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
+          "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○."
+        },
+        "solution": "Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○."
+      },
+      "full_content_audit": "Kunci C pada keduanya benar: matriks pertama melengkapi △, kedua ○. Kedua item memakai struktur matriks siklik 3 simbol yang identik; simbol berubah, aturan dan posisi jawaban sama. Pembahasan kunci benar, tetapi opsi salah menjelaskan jawaban dengan template berulang."
+    },
+    {
+      "pair_id": "SME-V7-019",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya ↑, ↗, →, ↘, ... Arah berikutnya adalah...",
+        "options": [
+          "↙",
+          "→",
+          "↘",
+          "↔",
+          "↓"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "↓",
+        "option_explanations": {
+          "A": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "B": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "C": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "D": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
+          "E": "Tepat: arah ↓ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓."
+      },
+      "source_b": {
+        "id": "SKD26-SET07-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya ←, ↖, ↑, ↗, ... Arah berikutnya adalah...",
+        "options": [
+          "↑",
+          "↔",
+          "↘",
+          "→",
+          "↗"
+        ],
+        "key_index": 3,
+        "key_letter": "D",
+        "key_value": "→",
+        "option_explanations": {
+          "A": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+          "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+          "C": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
+          "D": "Tepat: arah → meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →.",
+          "E": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →."
+      },
+      "full_content_audit": "Kunci E (↓) dan D (→) benar untuk rotasi 45° searah jarum jam. Pembahasan sesuai. Source A sama dengan source A pada pasangan 015; variasi posisi awal bukan variasi kompetensi."
+    },
+    {
+      "pair_id": "SME-V7-020",
+      "source_a": {
+        "id": "SKD26-SET03-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah...",
+        "options": [
+          "←",
+          "↔",
+          "↖",
+          "↓",
+          "↙"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "←",
+        "option_explanations": {
+          "A": "Tepat: arah ← meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←.",
+          "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
+          "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←."
+      },
+      "source_b": {
+        "id": "SKD26-SET04-TIU-032",
+        "stem": "Pada indikator arah pada layar navigasi, urutannya ↘, ↓, ↙, ←, ... Arah berikutnya adalah...",
+        "options": [
+          "↖",
+          "↔",
+          "←",
+          "↑",
+          "↙"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "↖",
+        "option_explanations": {
+          "A": "Tepat: arah ↖ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖.",
+          "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
+          "C": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
+          "D": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
+          "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖."
+        },
+        "solution": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖."
+      },
+      "full_content_audit": "Kunci A (←) dan A (↖) benar untuk rotasi 45° searah jarum jam. Penjelasan sesuai. Item memakai pola rotasi yang sama dengan pasangan 015–017 dan 019."
+    },
+    {
+      "pair_id": "SME-V7-024",
+      "source_a": {
+        "id": "SKD26-SET05-TIU-021",
+        "stem": "Jika seorang peserta tersertifikasi telah menjalani pemeriksaan, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+        "options": [
+          "Peserta tersertifikasi pasti bermasalah",
+          "Laporan pemeriksaan dapat terbit tanpa pemeriksaan",
+          "Peserta tersertifikasi pasti telah diperiksa",
+          "Semua peserta tersertifikasi tidak dapat diperiksa",
+          "Peserta tersertifikasi belum diperiksa"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "Peserta tersertifikasi belum diperiksa",
+        "option_explanations": {
+          "A": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+          "B": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
+          "C": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
+          "D": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
+          "E": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; peserta tersertifikasi tersebut belum menjalani pemeriksaan."
+        },
+        "solution": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, peserta tersertifikasi tersebut belum menjalani pemeriksaan, berdasarkan hubungan dalam premis."
+      },
+      "source_b": {
+        "id": "SKD26-SET06-TIU-021",
+        "stem": "Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+        "options": [
+          "Produk lokal belum diperiksa",
+          "Produk lokal pasti bermasalah",
+          "Produk lokal pasti telah diperiksa",
+          "Semua produk lokal tidak dapat diperiksa",
+          "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "Produk lokal belum diperiksa",
+        "option_explanations": {
+          "A": "Tepat: jika pemeriksaan selalu diikuti penerbitan laporan, tetapi laporan tidak diterbitkan, maka berdasarkan modus tollens produk lokal tersebut belum diperiksa.",
+          "B": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+          "C": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
+          "D": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
+          "E": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan."
+        },
+        "solution": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, produk lokal tersebut belum diperiksa, berdasarkan hubungan dalam premis."
+      },
+      "full_content_audit": "Kunci E dan A benar: P→Q, ¬Q, maka ¬P (modus tollens). Distraktor tidak valid sebagai kesimpulan dan pembahasan umumnya tepat. Namun pilihan 'peserta tersertifikasi belum diperiksa' sebaiknya menyebut 'peserta tersebut' agar referen tunggal lebih jelas. Struktur item berulang dengan pasangan 027, 029, 031."
+    },
+    {
+      "pair_id": "SME-V7-027",
+      "source_a": {
+        "id": "SKD26-SET07-TIU-021",
+        "stem": "Jika sebuah laporan audit telah diperiksa, maka temuan hasil pemeriksaannya diterbitkan. Dalam kasus ini, temuan tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+        "options": [
+          "Laporan audit pasti telah diperiksa",
+          "Semua laporan audit tidak dapat diperiksa",
+          "Laporan audit pasti bermasalah",
+          "Temuan terdokumentasi tidak berkaitan dengan pemeriksaan",
+          "Laporan audit belum diperiksa"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "Laporan audit belum diperiksa",
+        "option_explanations": {
+          "A": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
+          "B": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
+          "C": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+          "D": "Tidak tepat: premis secara eksplisit menghubungkan pemeriksaan dengan penerbitan laporan; menyebut keduanya tidak berkaitan bertentangan dengan hubungan itu.",
+          "E": "Tepat: jika pemeriksaan diikuti penerbitan temuan, tetapi temuan tidak diterbitkan, maka berdasarkan modus tollens laporan audit tersebut belum diperiksa."
+        },
+        "solution": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena temuan hasil pemeriksaan tidak diterbitkan, laporan audit tersebut belum diperiksa, berdasarkan hubungan dalam premis."
+      },
+      "source_b": {
+        "id": "SKD26-SET09-TIU-021",
+        "stem": "Jika sebuah program prioritas telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+        "options": [
+          "Semua program prioritas tidak dapat diperiksa",
+          "Program prioritas pasti bermasalah",
+          "Laporan pemeriksaan dapat terbit tanpa pemeriksaan",
+          "Program prioritas pasti telah diperiksa",
+          "Program prioritas belum diperiksa"
+        ],
+        "key_index": 4,
+        "key_letter": "E",
+        "key_value": "Program prioritas belum diperiksa",
+        "option_explanations": {
+          "A": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
+          "B": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+          "C": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
+          "D": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
+          "E": "Tepat: jika pemeriksaan diikuti penerbitan laporan, tetapi laporan tidak diterbitkan, maka berdasarkan modus tollens program prioritas tersebut belum diperiksa."
+        },
+        "solution": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, program prioritas tersebut belum diperiksa, berdasarkan hubungan dalam premis."
+      },
+      "full_content_audit": "Kunci E pada keduanya benar menurut modus tollens. Pembahasan opsi A–E konsisten secara logis. Pada source A, premis menyebut temuan tidak diterbitkan, lalu kesimpulan menyebut laporan audit belum diperiksa; inferensi valid hanya karena relasi P→Q dinyatakan eksplisit. Redaksi bisa dibuat lebih paralel dan objek P/Q lebih eksplisit."
+    },
+    {
+      "pair_id": "SME-V7-029",
+      "source_a": {
+        "id": "SKD26-SET06-TIU-021",
+        "stem": "Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+        "options": [
+          "Produk lokal belum diperiksa",
+          "Produk lokal pasti bermasalah",
+          "Produk lokal pasti telah diperiksa",
+          "Semua produk lokal tidak dapat diperiksa",
+          "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "Produk lokal belum diperiksa",
+        "option_explanations": {
+          "A": "Tepat: jika pemeriksaan selalu diikuti penerbitan laporan, tetapi laporan tidak diterbitkan, maka berdasarkan modus tollens produk lokal tersebut belum diperiksa.",
+          "B": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+          "C": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
+          "D": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
+          "E": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan."
+        },
+        "solution": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, produk lokal tersebut belum diperiksa, berdasarkan hubungan dalam premis."
+      },
+      "source_b": {
+        "id": "SKD26-SET10-TIU-021",
+        "stem": "Jika sebuah peta risiko telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+        "options": [
+          "Laporan pemeriksaan dapat terbit tanpa pemeriksaan",
+          "Peta risiko belum diperiksa",
+          "Semua peta risiko tidak dapat diperiksa",
+          "Peta risiko pasti telah diperiksa",
+          "Peta risiko pasti bermasalah"
+        ],
+        "key_index": 1,
+        "key_letter": "B",
+        "key_value": "Peta risiko belum diperiksa",
+        "option_explanations": {
+          "A": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
+          "B": "Tepat: jika pemeriksaan diikuti penerbitan laporan, tetapi laporan tidak diterbitkan, maka berdasarkan modus tollens peta risiko tersebut belum diperiksa.",
+          "C": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
+          "D": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
+          "E": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan."
+        },
+        "solution": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, peta risiko tersebut belum diperiksa, berdasarkan hubungan dalam premis."
+      },
+      "full_content_audit": "Kunci A dan B benar menurut modus tollens. Kedua soal merupakan template yang sama; source A identik dengan source B pasangan 024. Opsi dan pembahasan hanya mengubah nama objek dan urutan opsi. Tidak menambah konstruk."
+    },
+    {
+      "pair_id": "SME-V7-031",
+      "source_a": {
+        "id": "SKD26-SET01-TIU-021",
+        "stem": "Jika suatu arsip digital telah diperiksa, maka dokumen terverifikasi diterbitkan. Pada kasus ini dokumen terverifikasi tidak diterbitkan. Kesimpulan logisnya adalah ...",
+        "options": [
+          "Arsip digital belum diperiksa",
+          "Semua arsip digital tidak dapat diperiksa",
+          "Arsip digital pasti bermasalah",
+          "Dokumen terverifikasi tidak berkaitan dengan pemeriksaan",
+          "Arsip digital pasti telah diperiksa"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "Arsip digital belum diperiksa",
+        "option_explanations": {
+          "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
+          "B": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
+          "C": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+          "D": "Tidak tepat: premis secara eksplisit menghubungkan pemeriksaan dengan penerbitan laporan; menyebut keduanya tidak berkaitan bertentangan dengan hubungan itu.",
+          "E": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens."
+        },
+        "solution": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten."
+      },
+      "source_b": {
+        "id": "SKD26-SET03-TIU-021",
+        "stem": "Jika suatu proposal yang layak telah diperiksa, maka dokumen lengkap diterbitkan. Pada kasus ini dokumen lengkap tidak diterbitkan. Kesimpulan logisnya adalah ...",
+        "options": [
+          "Proposal layak belum diperiksa",
+          "Proposal layak pasti telah diperiksa",
+          "Dokumen lengkap tidak berkaitan dengan pemeriksaan",
+          "Proposal layak pasti bermasalah",
+          "Semua proposal layak tidak dapat diperiksa"
+        ],
+        "key_index": 0,
+        "key_letter": "A",
+        "key_value": "Proposal layak belum diperiksa",
+        "option_explanations": {
+          "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; proposal yang layak tersebut belum diperiksa.",
+          "B": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
+          "C": "Tidak tepat: premis secara eksplisit menghubungkan pemeriksaan dengan penerbitan laporan; menyebut keduanya tidak berkaitan bertentangan dengan hubungan itu.",
+          "D": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
+          "E": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis."
+        },
+        "solution": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena dokumen lengkap tidak diterbitkan, proposal yang layak tersebut belum diperiksa, berdasarkan hubungan yang dinyatakan dalam premis."
+      },
+      "full_content_audit": "Kunci A pada keduanya benar menurut modus tollens. Pembahasan utama benar; source A memakai penjelasan sangat generik ('objek dalam soal') sedangkan source B menyebut proposal secara spesifik. Samakan spesifisitas pembahasan dan perjelas hubungan antara objek diperiksa dan dokumen terbit."
+    }
+  ]
+}
