@@ -186,10 +186,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href) {
   let report;
   if(benchmarkIndex>=0)report=benchmarkBank(Number(args[benchmarkIndex+1]||10000));
   else {
-    const file=args.find((arg)=>!arg.startsWith("--"))||"data/BelajarSKD_QuestionBank_v3_draft.json";
-    const thresholdIndex=args.indexOf("--threshold"),budgetIndex=args.indexOf("--budget-ms");
-    report=validateBank(loadInput(file),{threshold:thresholdIndex>=0?Number(args[thresholdIndex+1]):DEFAULT_THRESHOLD,
-      budgetMs:budgetIndex>=0?Number(args[budgetIndex+1]):30000});
+    const valueFor=(flag)=>{const index=args.indexOf(flag);if(index<0)return undefined;if(index+1>=args.length||args[index+1].startsWith("--"))throw new Error(flag+" requires a value.");return args[index+1];};
+    const file=args.find((arg,index)=>!arg.startsWith("--")&&args[index-1]!=="--threshold"&&args[index-1]!=="--budget-ms")||"data/BelajarSKD_QuestionBank_v3_draft.json";
+    report=validateBank(loadInput(file),{threshold:valueFor("--threshold")!==undefined?Number(valueFor("--threshold")):DEFAULT_THRESHOLD,
+      budgetMs:valueFor("--budget-ms")!==undefined?Number(valueFor("--budget-ms")):30000});
     report.source=file;
   }
   console.log(JSON.stringify(report,null,2));
