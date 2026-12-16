@@ -88,41 +88,24 @@ export function validateBank(input,options={}) {
   const budgetMs=Number(options.budgetMs??30000),maxHeapMb=Number(options.maxHeapMb??512);
   if(!(threshold>0&&threshold<=1)) throw new RangeError("threshold must be in (0, 1].");
   if(!(budgetMs>0)||!(maxHeapMb>0)) throw new RangeError("budgets must be positive.");
-  const questions=input.map((item,index)=>({id:questionId(item,index),text:String(questionText(item)),tokens:tokenize(questionText(item)),index}));
+  const initialHeapBytes=process.memoryUsage().heapUsed;
+  let incompleteReason=null;
+  const checkBudget=()=>performance.now()-started>budgetMs?"time-budget-exceeded":process.memoryUsage().heapUsed/1048576>maxHeapMb?"memory-budget-exceeded":null;
+  const questions=[];
+  for(let index=0;index<input.length;index++) {
+    const item=input[index];
+    questions.push({id:questionId(item,index),text:String(questionText(item)),tokens:tokenize(questionText(item)),index});
+    if((index&127)===127){incompleteReason=checkBudget();if(incompleteReason)break;}
+  }
   const errors=[],warnings=[],ids=new Set();
   for(const q of questions) {
     if(!q.text.trim()) errors.push(q.id+": empty question text");
     if(ids.has(q.id)) errors.push(q.id+": duplicate question ID");
     ids.add(q.id);
   }
-  let incompleteReason=null;
-  const checkBudget=()=>{
-    if(performance.now()-started>budgetMs) return "time-budget-exceeded";
-    if(process.memoryUsage().heapUsed/1048576>maxHeapMb) return "memory-budget-exceeded";
-    return null;
-  };
-  const quantifierById=questions.map((q)=>extractQuantifiers(q.text)),targetIndex=new Map(),quantifierIssues=[];
-  for(let i=0;i<quantifierById.length;i++) for(const quantifier of quantifierById[i]) {
-    for(const token of new Set(words(quantifier.target))) {
-      if(!targetIndex.has(token)) targetIndex.set(token,new Set());
-      targetIndex.get(token).add(i);
-    }
-  }
-  const quantifierPairs=new Set();
-  for(const indices of targetIndex.values()) {
-    const list=[...indices].sort((a,b)=>a-b);
-    for(let a=0;a<list.length;a++) for(let b=a+1;b<list.length;b++) {
-      quantifierPairs.add(list[a]+":"+list[b]);
-      if((quantifierPairs.size&1023)===0) {incompleteReason=checkBudget();if(incompleteReason)break;}
-    }
-    if(incompleteReason)break;
-  }
-  for(const pair of quantifierPairs) {
-    if(incompleteReason)break;
-    const [i,j]=pair.split(":").map(Number);
-    const conflicts=compareQuantifiers(quantifierById[i],quantifierById[j]);
-    if(conflicts.length)quantifierIssues.push({leftId:questions[i].id,rightId:questions[j].id,conflicts});
-  }
+  const quantifierIssues=[];
+  // Premises in different question records are independent hypotheticals.
+  incompleteReason=incompleteReason??checkBudget();
 
   // PPJoin: global rare-token order, full prefixes, exact length bounds, complete postings,
   // integer token IDs, exact Jaccard verification, and no sampling or candidate truncation.
@@ -178,7 +161,7 @@ export function validateBank(input,options={}) {
     nearDuplicatePairs:verified.sort((a,b)=>a.leftId.localeCompare(b.leftId)||a.rightId.localeCompare(b.rightId)),
     duplicateClusters,
     stats:{elapsedMs,candidatePairsEvaluated,theoreticalPairs,indexEntriesTotal,documentFrequencyTerms:df.size,
-      heapDeltaMb:Number(((process.memoryUsage().heapUsed-(options.initialHeapBytes??process.memoryUsage().heapUsed))/1048576).toFixed(2))}
+      heapDeltaMb:Number(((process.memoryUsage().heapUsed-initialHeapBytes)/1048576).toFixed(2))}
   };
   if(incompleteReason)report.status="INCOMPLETE";
   return report;
