@@ -11,6 +11,7 @@
     "audit:canonical-tkp": "node scripts/audit-canonical-tkp.mjs",
     "validate:bank": "node scripts/validate-bank.mjs",
     "benchmark:bank": "node scripts/validate-bank.mjs --benchmark 10000",
-    "calibrate:bank": "node scripts/calibrate-bank.mjs"
+    "calibrate:bank": "node scripts/calibrate-bank.mjs",
+    "validate:sme-pack": "node scripts/validate-sme-pack.mjs"
   }
 }
