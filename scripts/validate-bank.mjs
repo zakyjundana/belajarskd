@@ -53,11 +53,12 @@ function compareQuantifiers(left,right,leftText,rightText) {
 export function quantifierConflicts(leftText,rightText) {
   return compareQuantifiers(extractQuantifiers(leftText),extractQuantifiers(rightText),leftText,rightText);
 }
-function tokenize(value) {
+export function tokenize(value) {
   const tokens=words(value),set=new Set(tokens);
   for(let i=0;i<tokens.length-1;i++) set.add(tokens[i]+"_"+tokens[i+1]);
   return [...set].sort();
 }
+export function lexicalSimilarity(leftText,rightText) { return jaccard(tokenize(leftText),tokenize(rightText)); }
 function questionText(item) { return item?.question??item?.q??item?.stem??item?.prompt??""; }
 function questionId(item,index) { return String(item?.id??item?.question_id??("row-"+(index+1))); }
 function jaccard(a,b) {
