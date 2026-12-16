@@ -39,6 +39,12 @@ jobs:
       - name: Run unit tests
         run: npm test
 
+      - name: Validate canonical question bank
+        run: npm run validate:bank
+
+      - name: Run 10k question-bank validator benchmark
+        run: npm run benchmark:bank
+
       - name: Test question bank converter
         run: python -m unittest discover -s tests -p 'test_*.py' -v
 
