@@ -8,8 +8,8 @@ This pass was performed by an AI reviewer using only the item stems and A–E op
 ## Result
 - Items independently reviewed: **32/32**
 - Blind selections matching the separately stored provisional keys: **32/32**
-- Pass: **19**
-- Revise: **12**
+- Pass: **20**
+- Revise: **11**
 - Reject/redesign: **1**
 
 The 32/32 match is a consistency check between one AI blind pass and the provisional key. It is not proof of SME consensus, uniqueness under expert scrutiny, difficulty, discrimination, or functioning distractors.
@@ -53,7 +53,7 @@ The 32/32 match is a consistency check between one AI blind pass and the provisi
 | COMPASS-REFLECT-PAIR-002 | Prefer a diagram/coordinate definition for the mirror line; improve weak distractors. |
 | LOGIC-MP-002 | Make explicit that application R is submitted with file R. |
 
-The summary count above includes 11 named entries; the remaining revise flag is **PCT-REVERSE-DECREASE-002**? It is already listed. Correct total is **11 revise** when enumerated. (The JSON record currently contains 11 revise decisions; use the item-level JSON as the source of truth.)
+The item-level JSON contains 20 PASS, 11 REVISE, and 1 REJECT decisions.
 
 ### Reject / redesign (1)
 - **MATRIX-COUNT-002:** the row count rule directly gives the answer; three distractors use symbols outside the stated two-symbol alphabet and are trivially eliminated. Redesign the matrix around a meaningful positional or transformation rule and use plausible options from the relevant symbol set.
