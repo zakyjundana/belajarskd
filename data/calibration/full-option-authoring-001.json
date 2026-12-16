@@ -241,8 +241,8 @@
           "rationale": "Mengulang nilai setelah penurunan sebagai nilai sebelum penurunan mengabaikan perubahan 20%."
         }
       ],
-      "answer_key": "E",
-      "solution": "Mengulang nilai setelah penurunan sebagai nilai sebelum penurunan mengabaikan perubahan 20%.",
+      "answer_key": "D",
+      "solution": "Jika T adalah jumlah awal, 0,8T=360 sehingga T=360/0,8=450.",
       "status": "DRAFT_REQUIRES_SME_AND_PILOT",
       "canonical_status": "UNCHANGED"
     },
@@ -307,7 +307,7 @@
         {
           "label": "D",
           "text": "Unit B; 3,57 poin persentase",
-          "rationale": "Membagi selisih 5 dengan 140 atau basis lain, bukan melaporkan selisih langsung antara 35% dan 30%."
+          "rationale": "Membagi selisih 5 poin dengan jumlah denominator 150+160=310 atau basis gabungan yang tidak diminta; selisih poin persentase cukup 35%−30%=5."
         },
         {
           "label": "E",
@@ -365,8 +365,8 @@
       "options": [
         {
           "label": "A",
-          "text": "42%",
-          "rationale": "Mengalikan 84/120 dengan 0,6 atau salah menempatkan faktor; rasio yang benar 0,7."
+          "text": "60%",
+          "rationale": "Mengurangi 10 poin persentase secara sembarang dari rasio 70%; tidak ada dasar operasi tersebut pada data soal."
         },
         {
           "label": "B",
@@ -386,7 +386,7 @@
         {
           "label": "E",
           "text": "143%",
-          "rationale": "Membalik rasio menjadi 120/84 dan mengubahnya ke persen."
+          "rationale": "Menghitung rasio terbalik 120/84×100%≈142,86%; opsi ini juga menguji pembulatan rasio yang arahnya terbalik."
         }
       ],
       "answer_key": "C",
@@ -449,8 +449,8 @@
         },
         {
           "label": "C",
-          "text": "B, karena 60/460 lebih besar",
-          "rationale": "Pembagian dengan nilai akhir bukan cara menghitung kenaikan relatif dari basis awal."
+          "text": "B, karena anggaran B memiliki basis awal lebih besar",
+          "rationale": "Menganggap basis awal yang lebih besar otomatis menghasilkan kenaikan relatif lebih besar; justru kenaikan nominal sama pada basis B yang lebih besar menghasilkan persentase lebih kecil."
         },
         {
           "label": "D",
@@ -486,8 +486,8 @@
         },
         {
           "label": "C",
-          "text": "6,00 hari",
-          "rationale": "Mengabaikan kontribusi A setelah B bergabung dan menganggap B menyelesaikan sisa 5/8 sendiri dalam 3,75 hari; hasil ini pun bukan total yang tepat."
+          "text": "6,75 hari",
+          "rationale": "Mengabaikan kontribusi A setelah B bergabung: A bekerja sendiri 3 hari, lalu B sendiri menyelesaikan sisa 5/8 dalam 15/4 hari; total 3+15/4=6,75 hari."
         },
         {
           "label": "D",
@@ -555,8 +555,8 @@
         },
         {
           "label": "B",
-          "text": "4 jam",
-          "rationale": "Menggunakan laju salah satu mesin atau menganggap laju gabungan hanya 1/8 pekerjaan per jam."
+          "text": "3 jam",
+          "rationale": "Menggunakan A saja untuk sisa 1/2: pada laju 1/6 pekerjaan per jam diperlukan 3 jam, tanpa kontribusi B."
         },
         {
           "label": "C",
@@ -570,8 +570,8 @@
         },
         {
           "label": "E",
-          "text": "3 jam",
-          "rationale": "Menggunakan durasi mesin B untuk menyelesaikan seluruh sisa tanpa menghitung laju kedua mesin."
+          "text": "6 jam",
+          "rationale": "Menggunakan B saja untuk sisa 1/2: pada laju 1/12 pekerjaan per jam diperlukan 6 jam, tanpa kontribusi A."
         }
       ],
       "answer_key": "A",
@@ -634,13 +634,13 @@
         },
         {
           "label": "C",
-          "text": "3 hari",
-          "rationale": "Mengabaikan salah satu kontribusi dan menggunakan perkiraan tanpa menjumlahkan laju yang benar."
+          "text": "3,43 hari",
+          "rationale": "Mengabaikan tim C: 1/(1/6+1/8)=24/7≈3,43 hari."
         },
         {
           "label": "D",
           "text": "4 hari",
-          "rationale": "Menjumlahkan dua laju pertama saja: 1/6+1/8=7/24, yang menghasilkan 24/7≈3,43, bukan 4."
+          "rationale": "Menggunakan rata-rata dua waktu tercepat (6 dan 8 hari) atau pembulatan kasar, bukan penjumlahan laju ketiga tim."
         },
         {
           "label": "E",
@@ -666,8 +666,8 @@
         },
         {
           "label": "B",
-          "text": "↘",
-          "rationale": "Menerapkan 45° searah jarum jam dua kali, bukan menyelang-selingkan putaran kedua."
+          "text": "→",
+          "rationale": "Mengulang putaran pertama 45° searah jarum jam dua kali berturut-turut dari utara menghasilkan timur, bukan mengikuti putaran kedua yang berlawanan arah."
         },
         {
           "label": "C",
