@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "artifact_id": "REINSPECTION-12-001",
   "review_mode": "SECOND_AI_KEY_BLIND_REINSPECTION",
-  "source_blob_sha": "02a8873d680eeeec5bc351259df155a397684b92",
+  "source_blob_sha": "9a7098699a2921b0e984be151e74283144e4d68b",
   "summary": {
     "items_reinspected": 12,
     "keys_match": 12,
@@ -188,7 +188,7 @@
         "option_rationales_reproducible": true,
         "wording_or_rule_explicit": true
       },
-      "notes": "Each row/cell shifts the three-symbol cycle one place left; missing cell is ○△●."
+      "notes": "Rule is implicit rather than stated: rows and columns cycle the same three-symbol order. Each option is a permutation from the same symbol set; missing cell is ○△●."
     }
   ],
   "limitations": [
