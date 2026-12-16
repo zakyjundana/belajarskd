@@ -306,8 +306,8 @@
         },
         {
           "label": "D",
-          "text": "Unit B; 3,57 poin persentase",
-          "rationale": "Membagi selisih 5 poin dengan jumlah denominator 150+160=310 atau basis gabungan yang tidak diminta; selisih poin persentase cukup 35%−30%=5."
+          "text": "1,61 poin persentase",
+          "rationale": "Membagi selisih 5 dengan jumlah denominator 150+160 lalu mengubahnya ke persen (5/310×100≈1,61); basis gabungan ini tidak relevan untuk selisih dua proporsi."
         },
         {
           "label": "E",
@@ -672,7 +672,7 @@
         {
           "label": "C",
           "text": "↖",
-          "rationale": "Mengulang putaran berlawanan arah jarum jam dua kali atau membalik urutan transformasi."
+          "rationale": "Berhenti setelah dua putaran menghasilkan ↖; ini kesalahan hitung jumlah langkah karena soal meminta empat putaran."
         },
         {
           "label": "D",
