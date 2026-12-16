@@ -3,26 +3,32 @@ import assert from "node:assert/strict";
 import { validateBank, quantifierConflicts, benchmarkBank } from "../scripts/validate-bank.mjs";
 const q=(id,question)=>({id,question});
 
-test("universal and particular quantifiers conflict on the same target",()=>{
-  const result=quantifierConflicts("Semua pegawai negeri wajib menaati aturan.","Sebagian pegawai negeri mengabaikan aturan.");
-  assert.equal(result.length,1);
-  assert.equal(result[0].left.polarity,"universal");
-  assert.equal(result[0].right.polarity,"particular");
+test("universal and particular statements are not automatically contradictory",()=>{
+  assert.equal(quantifierConflicts("Semua pegawai hadir.","Sebagian pegawai hadir.").length,0);
 });
-test("longest phrase prevents tidak semua from being parsed as semua",()=>{
-  const result=quantifierConflicts("Semua pegawai mengikuti prosedur.","Tidak semua pegawai mengikuti prosedur.");
+test("universal and not-all conflict only for the exact same proposition",()=>{
+  const result=quantifierConflicts("Semua pegawai hadir tepat waktu.","Tidak semua pegawai hadir tepat waktu.");
   assert.equal(result.length,1);
-  assert.equal(result[0].right.phrase,"tidak semua");
-  assert.equal(result[0].right.polarity,"negative-universal");
 });
-test("tidak ada conflicts with ada for the same target",()=>{
-  const result=quantifierConflicts("Ada petugas yang memeriksa dokumen.","Tidak ada petugas yang memeriksa dokumen.");
-  assert.equal(result.length,1);
-  assert.equal(result[0].left.polarity,"existential");
-  assert.equal(result[0].right.polarity,"negative-universal");
+test("same subject with a different predicate is not a contradiction",()=>{
+  assert.equal(quantifierConflicts("Semua pegawai hadir.","Tidak semua pegawai memakai seragam.").length,0);
 });
-test("different target nouns do not produce a quantifier conflict",()=>{
-  assert.equal(quantifierConflicts("Semua pegawai hadir tepat waktu.","Sebagian dokumen belum lengkap.").length,0);
+test("existential and no-existence conflict for the same proposition",()=>{
+  assert.equal(quantifierConflicts("Ada petugas memeriksa dokumen.","Tidak ada petugas memeriksa dokumen.").length,1);
+});
+test("cross-question premises are never compared",()=>{
+  const report=validateBank([
+    q("A","Semua pegawai hadir tepat waktu."),
+    q("B","Tidak semua pegawai hadir tepat waktu.")
+  ]);
+  assert.deepEqual(report.quantifierIssues,[]);
+});
+test("different TIU symbols remain distinct tokens",()=>{
+  const report=validateBank([
+    q("ARROW","Urutan pola: → ↑ ← ↓."),
+    q("SHAPES","Urutan pola: ○ △ □ ◇.")
+  ],{threshold:0.5});
+  assert.equal(report.nearDuplicatePairs.length,0);
 });
 test("three near-duplicate items form one transitive cluster",()=>{
   const report=validateBank([
@@ -70,7 +76,7 @@ test("PPJoin candidates include every brute-force Jaccard match on a determinist
     if(intersection/(a.size+b.size-intersection)>=threshold)expected.push("R"+i+":R"+j);
   }
   const actual=report.nearDuplicatePairs.map((pair)=>pair.leftId+":"+pair.rightId);
-  for(const pair of expected)assert.ok(actual.includes(pair),"missing oracle pair "+pair);
+  assert.deepEqual(actual.sort(),expected.sort(),"PPJoin pair set must exactly match brute-force oracle");
 });
 test("large postings are fully evaluated without silent truncation",()=>{
   const rows=Array.from({length:180},(_,i)=>q("D"+i,"Semua petugas memeriksa dokumen warga sesuai prosedur pelayanan publik."));
