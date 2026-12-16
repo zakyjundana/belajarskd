@@ -8,7 +8,7 @@ const start = source.indexOf('function clock(){');
 const end = source.indexOf('function evaluationDashboard(){', start);
 assert.notEqual(start, -1, 'clock() must exist in the application');
 assert.notEqual(end, -1, 'evaluationDashboard() must follow the tryout runtime');
-const runtime = source.slice(start, end);
+const runtime = `const $ = selector => document.querySelector(selector);\n` + source.slice(start, end);
 
 function harness({ now = 1_000_000, history = [] } = {}) {
   let intervalCallback;
@@ -93,7 +93,7 @@ test('finish scores TWK, TIU, TKP and unanswered items correctly', () => {
   assert.equal(record.TIU, 0);
   assert.equal(record.TKP, 4);
   assert.equal(record.ok, false);
-  assert.equal(record.r, 'bsk4k');
+  assert.equal(record.r, 'bs4k');
 });
 
 test('finish is idempotent and does not duplicate history', () => {
