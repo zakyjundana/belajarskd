@@ -16,6 +16,11 @@ Question stems are reproduced from the canonical bank. Answer keys, options, and
 - `FIGURAL_HARD_NEGATIVE`: shared symbol vocabulary/instruction pattern; compare the actual matrix/sequence rule.
 - `LOW_SIMILARITY_CONTROL`: low lexical-overlap controls; still check semantic overlap.
 
+## Files for review
+- `sme-annotation-pack-001-blind.csv`: first-pass sheet. It deliberately omits machine similarity, retrieval stratum, and candidate rationale to reduce anchoring.
+- `sme-annotation-pack-001.json` and `sme-annotation-pack-001.csv`: source-linked master with retrieval metadata; keep these with the data steward, not in the blind reviewer handoff.
+- `sme-adjudication-sheet-001.csv`: records both independent judgments and the adjudicator's final decision after both reviews are locked.
+
 ## Reviewer protocol
 1. Two SMEs annotate independently; do not discuss cases before submitting initial labels.
 2. First pass should hide `machine_similarity` and candidate rationale if the review platform allows it. Source stems and IDs remain visible.
