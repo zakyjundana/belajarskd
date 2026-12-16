@@ -30,13 +30,14 @@
   "summary": {
     "all_23_pair_keys_checked": "No wrong answer key found in these 23 pairs.",
     "mathematical_results": "All reviewed percentage and work-rate results checked out.",
-    "figural_findings": "Direction rotation items have a wording error in pair 013 explanation: direction is labelled counterclockwise when the displayed sequence is clockwise. Other direction keys match their displayed sequences.",
+    "figural_findings": "Direction-series answer symbols and rotation labels match the displayed sequences: pair 013 rotates counterclockwise, while pairs 015–017 and 019–020 rotate clockwise. No direction-wording defect was found.",
     "matrix_findings": "Pair 018 is same cyclic 3-symbol matrix rule with symbol substitution.",
     "logical_findings": "All four modus-tollens families have correct keyed conclusions; they are structurally near-identical templates.",
     "quality_findings": [
       "Most percentage distractor explanations repeat the correct result instead of diagnosing the distractor's likely misconception.",
       "Repeated candidate edges share source items; 23 pair rows represent 37 unique questions, not 46 unique items.",
-      "Several families vary only numbers or names/starting phase; they add little construct coverage."
+      "Several families vary only numbers or names/starting phase; they add little construct coverage.",
+      "The direction sequences use repeated 45-degree rotations; several differ only by starting phase."
     ]
   },
   "pairs": [
@@ -662,7 +663,7 @@
         },
         "solution": "Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →."
       },
-      "full_content_audit": "Kunci D (↘) dan A (→) cocok dengan rotasi 45° searah jarum jam secara visual? Koreksi orientasi: urutan ↖→←→↙→↓→↘ dan ←→↙→↓→↘→→ bergerak searah jarum jam pada kompas. Namun pembahasan bank menyebut 'berlawanan arah jarum jam'; label arah pada pembahasan terbalik. Jawaban simbol tetap benar, tetapi penjelasan aturan harus dikoreksi."
+      "full_content_audit": "Kunci D (↘) dan A (→) benar. Urutan ↖→←→↙→↓→↘ dan ←→↙→↓→↘→→ bergerak satu langkah berlawanan arah jarum jam pada kompas. Pembahasan bank menyebut 'berlawanan arah jarum jam' dan itu benar; tidak ada kesalahan arah. Distraktor dan solusi sesuai."
     },
     {
       "pair_id": "SME-V7-015",
