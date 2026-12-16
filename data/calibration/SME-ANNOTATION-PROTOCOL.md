@@ -1,0 +1,68 @@
+# SME Annotation Pack V7 — Pack 001
+
+## Provenance and scope
+This pack contains 44 **unlabeled candidate pairs** drawn from the canonical `data/bank.json` on branch `feat/question-bank-validator-v7` (1,100 source items; source blob SHA: `21aabe08ada7739bc7b1d2915a79434594aecfff`). It does not copy the synthetic seed fixture. The pack is not a gold-standard dataset until independent human labels and adjudication are completed.
+
+Question stems are reproduced from the canonical bank. Answer keys, options, and explanations are intentionally omitted during first-pass annotation to reduce anchoring.
+
+## Strata
+- NUMERICAL_HARD_NEGATIVE: 12
+- FIGURAL_HARD_NEGATIVE: 8
+- POTENTIAL_NEAR_DUPLICATE: 12
+- LOW_SIMILARITY_CONTROL: 12
+
+- `POTENTIAL_NEAR_DUPLICATE`: lexical retrieval candidates; not pre-labeled duplicates.
+- `NUMERICAL_HARD_NEGATIVE`: same numerical topic/archetype with changed values; reviewers decide whether the change materially changes the task.
+- `FIGURAL_HARD_NEGATIVE`: shared symbol vocabulary/instruction pattern; compare the actual matrix/sequence rule.
+- `LOW_SIMILARITY_CONTROL`: low lexical-overlap controls; still check semantic overlap.
+
+## Reviewer protocol
+1. Two SMEs annotate independently; do not discuss cases before submitting initial labels.
+2. First pass should hide `machine_similarity` and candidate rationale if the review platform allows it. Source stems and IDs remain visible.
+3. Allowed labels:
+   - `DUPLICATE_OR_MATERIALLY_REDUNDANT`
+   - `RELATED_BUT_DISTINCT`
+   - `NOT_DUPLICATE`
+   - `UNCERTAIN`
+4. Record a concise rationale tied to the construct, solution path, constraints, and whether changed values/rules materially alter the task.
+5. Preserve reviewer confidence and timestamp. Never overwrite an initial judgment.
+
+## Adjudication
+Adjudication is required for any disagreement, any `UNCERTAIN`, or low-confidence judgments. An adjudicator records final label, reason, identity, and decision date. Do not resolve disagreement by averaging labels.
+
+## Gold-standard eligibility
+This pack is candidate material only. It becomes eligible for a calibration dataset only after:
+- both independent labels are complete;
+- all disagreements/uncertain cases are adjudicated;
+- source IDs and stems are unchanged from the cited source revision;
+- the dataset is split by question family/set into calibration and held-out evaluation partitions;
+- a reviewer lead approves the label policy and sample coverage.
+
+Machine similarity is a retrieval score, not a label. Stratum membership is not a label. No production threshold is recommended by this pack.
+
+---
+# SME Annotation Form — V7
+
+**Pair ID:**
+**Reviewer ID:**
+**Date:**
+
+## Independent decision
+- [ ] DUPLICATE_OR_MATERIALLY_REDUNDANT
+- [ ] RELATED_BUT_DISTINCT
+- [ ] NOT_DUPLICATE
+- [ ] UNCERTAIN
+
+**Confidence:** High / Medium / Low
+
+**Rationale (required):**
+- Same/different construct:
+- Same/different reasoning or solution path:
+- Material effect of changed values, conditions, symbols, or constraints:
+- Why the decision follows:
+
+## Adjudication (complete only when required)
+**Adjudicator ID:**
+**Final label:**
+**Reason for resolving disagreement:**
+**Decision date:**
