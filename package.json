@@ -10,6 +10,7 @@
     "audit:runtime-bank": "node scripts/audit-runtime-bank.mjs",
     "audit:canonical-tkp": "node scripts/audit-canonical-tkp.mjs",
     "validate:bank": "node scripts/validate-bank.mjs",
-    "benchmark:bank": "node scripts/validate-bank.mjs --benchmark 10000"
+    "benchmark:bank": "node scripts/validate-bank.mjs --benchmark 10000",
+    "calibrate:bank": "node scripts/calibrate-bank.mjs"
   }
 }
