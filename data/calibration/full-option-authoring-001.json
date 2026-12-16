@@ -703,8 +703,8 @@
         },
         {
           "label": "B",
-          "text": "↗",
-          "rationale": "Menganggap total putaran 270° berlawanan arah jarum jam, bukan searah."
+          "text": "→",
+          "rationale": "Menerapkan dua putaran pertama searah jarum jam (+135°), tetapi keliru membalik putaran terakhir menjadi 135° berlawanan arah; hasil bersihnya kembali ke timur."
         },
         {
           "label": "C",
@@ -719,7 +719,7 @@
         {
           "label": "E",
           "text": "↓",
-          "rationale": "Menghitung total sudut 270° dari utara atau memakai acuan awal yang salah."
+          "rationale": "Memperlakukan seluruh 270° sebagai putaran berlawanan arah jarum jam dari timur, yang menghasilkan selatan."
         }
       ],
       "answer_key": "A",
@@ -819,8 +819,8 @@
         },
         {
           "label": "C",
-          "text": "←",
-          "rationale": "Ini hanya satu arah kardinal di dekat arah awal."
+          "text": "→",
+          "rationale": "Memutar arah awal 135° alih-alih 180°, sehingga berhenti di tenggara."
         },
         {
           "label": "D",
