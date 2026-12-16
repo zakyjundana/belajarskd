@@ -11,9 +11,9 @@ const QUANTIFIERS = [...NEGATIVE_UNIVERSAL, ...PARTICULAR, ...UNIVERSAL, ...EXIS
 
 export function normalizeText(value) {
   return String(value ?? "").normalize("NFKC").toLocaleLowerCase("id-ID")
-    .replace(/[’‘\`]/g, "'").replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
+    .replace(/[’‘\`]/g, "'").trim().replace(/\s+/g, " ");
 }
-function words(value) { return normalizeText(value).split(" ").filter(Boolean); }
+function words(value) { return normalizeText(value).match(/[\p{L}\p{N}]+|[\p{S}]/gu) ?? []; }
 
 function extractQuantifiers(text) {
   const tokens=words(text), found=[], consumed=new Set();
@@ -26,7 +26,7 @@ function extractQuantifiers(text) {
     if(!phrase) continue;
     const parts=phrase.split(" ");
     for(let j=0;j<parts.length;j++) consumed.add(i+j);
-    const context=tokens.slice(Math.max(0,i-3),Math.min(tokens.length,i+parts.length+5));
+    const context=tokens;
     const target=tokens.slice(i+parts.length,i+parts.length+2)
       .filter((token)=>!["yang","akan","telah","sudah","dapat","harus","perlu","bisa","dalam","pada","di","ke","dari","untuk","dengan","secara","adalah"].includes(token));
     const preceding=tokens.slice(Math.max(0,i-2),i);
@@ -40,20 +40,18 @@ function extractQuantifiers(text) {
   }
   return found;
 }
-const OPPOSITES=new Set(["universal|particular","particular|universal","universal|negative-universal","negative-universal|universal","particular|negative-particular","negative-particular|particular","existential|negative-universal","negative-universal|existential"]);
-function compareQuantifiers(left,right) {
+const OPPOSITES=new Set(["universal|negative-universal","negative-universal|universal","existential|negative-universal","negative-universal|existential"]);
+function compareQuantifiers(left,right,leftText,rightText) {
   const conflicts=[];
+  const strip=(text,phrase)=>normalizeText(text).replace(new RegExp("\\b"+phrase.replace(/ /g,"\\s+")+"\\b","i"),"").trim();
   for(const a of left) for(const b of right) {
-    if(!a.target||!b.target) continue;
-    const at=new Set(words(a.target)),bt=new Set(words(b.target));
-    const overlap=[...at].filter((token)=>bt.has(token)).length;
-    if(overlap/Math.max(1,Math.min(at.size,bt.size))<0.5) continue;
-    if(OPPOSITES.has(a.polarity+"|"+b.polarity)) conflicts.push({left:a,right:b,reason:"same target with incompatible quantifier polarity"});
+    if(OPPOSITES.has(a.polarity+"|"+b.polarity)&&strip(leftText,a.phrase)===strip(rightText,b.phrase))
+      conflicts.push({left:a,right:b,reason:"same exact normalized proposition with incompatible quantifier"});
   }
   return conflicts;
 }
 export function quantifierConflicts(leftText,rightText) {
-  return compareQuantifiers(extractQuantifiers(leftText),extractQuantifiers(rightText));
+  return compareQuantifiers(extractQuantifiers(leftText),extractQuantifiers(rightText),leftText,rightText);
 }
 function tokenize(value) {
   const tokens=words(value),set=new Set(tokens);
@@ -175,7 +173,7 @@ export function validateBank(input,options={}) {
     status:incompleteReason?"INCOMPLETE":errors.length?"FAIL":warnings.length?"REVIEW":"PASS",
     incomplete:Boolean(incompleteReason),incompleteReason,threshold,thresholdCalibrated:false,
     similarityDefinition:"Jaccard over normalized word-unigram plus adjacent-word-bigram token sets; lexical overlap only, not arbitrary semantic paraphrases.",
-    quantifierScopeMethod:"Longest-phrase-first detection with a two-token target noun-phrase heuristic; flags are review candidates, not semantic verdicts.",
+    quantifierScopeMethod:"Cross-question contradiction detection disabled; standalone helper requires exact normalized proposition equality and remains heuristic.",
     questionCount:questions.length,errors,warnings,quantifierIssues,
     nearDuplicatePairs:verified.sort((a,b)=>a.leftId.localeCompare(b.leftId)||a.rightId.localeCompare(b.rightId)),
     duplicateClusters,
