@@ -386,8 +386,8 @@
         },
         {
           "label": "E",
-          "text": "7%",
-          "rationale": "Menggeser koma satu tempat saat mengubah rasio 0,7 menjadi persen, bukan dua tempat."
+          "text": "84%",
+          "rationale": "Membaca jumlah 84 berkas yang selesai seolah-olah langsung menyatakan 84%, tanpa membandingkannya dengan target 120."
         }
       ],
       "answer_key": "B",
@@ -682,8 +682,8 @@
         },
         {
           "label": "E",
-          "text": "↓",
-          "rationale": "Menganggap setiap rotasi sebagai 90° searah jarum jam sehingga empat langkah kembali ke utara; bukan hasil pola sudut yang ditentukan."
+          "text": "↑",
+          "rationale": "Menganggap setiap rotasi sebagai 90° searah jarum jam; setelah empat langkah hasilnya kembali ke utara, bukan barat."
         }
       ],
       "answer_key": "D",
@@ -756,8 +756,8 @@
         },
         {
           "label": "E",
-          "text": "←",
-          "rationale": "Menganggap hasil refleksi sumbu vertikal sebagai proyeksi ke arah barat, padahal komponen utara tetap ada dan hasilnya barat laut."
+          "text": "↑",
+          "rationale": "Memproyeksikan panah ke sumbu vertikal dan membuang komponen timurnya; itu menghasilkan utara, tetapi refleksi mempertahankan besar komponen timur dengan membalik arahnya."
         }
       ],
       "answer_key": "B",
@@ -991,12 +991,12 @@
       "draft_id": "LOGIC-MP-002",
       "source_id": "SKD26-SET05-TIU-021",
       "family": "LOGIC",
-      "stem": "Jika berkas lengkap, permohonan dapat diverifikasi. Berkas R lengkap. Apa kesimpulan yang pasti?",
+      "stem": "Jika suatu permohonan diajukan dengan berkas yang lengkap, permohonan itu dapat diverifikasi. Permohonan R diajukan dengan berkas R yang lengkap. Apa kesimpulan yang pasti?",
       "options": [
         {
           "label": "A",
           "text": "Permohonan R dapat diverifikasi.",
-          "rationale": "Bentuk P→Q dan P, sehingga Q (modus ponens)."
+          "rationale": "Permohonan R diajukan dengan berkas lengkap, sehingga memenuhi kondisi P; dari P→Q dan P, diperoleh Q (modus ponens)."
         },
         {
           "label": "B",
@@ -1020,7 +1020,7 @@
         }
       ],
       "answer_key": "A",
-      "solution": "Bentuk P→Q dan P, sehingga Q (modus ponens).",
+      "solution": "Permohonan R diajukan dengan berkas lengkap, sehingga memenuhi kondisi P; dari P→Q dan P, diperoleh Q (modus ponens).",
       "status": "DRAFT_REQUIRES_SME_AND_PILOT",
       "canonical_status": "UNCHANGED"
     },
