@@ -8,6 +8,8 @@
     "audit:tkp-scores": "node scripts/audit-tkp-scores.mjs",
     "audit:psychometrics": "node scripts/analyze-pilot-responses.mjs",
     "audit:runtime-bank": "node scripts/audit-runtime-bank.mjs",
-    "audit:canonical-tkp": "node scripts/audit-canonical-tkp.mjs"
+    "audit:canonical-tkp": "node scripts/audit-canonical-tkp.mjs",
+    "validate:bank": "node scripts/validate-bank.mjs",
+    "benchmark:bank": "node scripts/validate-bank.mjs --benchmark 10000"
   }
 }
