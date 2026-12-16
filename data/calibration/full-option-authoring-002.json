@@ -1,0 +1,1222 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_id": "FULL-OPTION-AUTHORING-002",
+  "status": "STAGING_REVISED_DRAFT_REQUIRES_SME_AND_PILOT",
+  "source_artifact": "REDESIGN-BACKLOG-002",
+  "branch": "feat/question-bank-validator-v7",
+  "guardrails": [
+    "Staging only; no canonical bank edits.",
+    "All 32 source IDs preserved for traceability.",
+    "Provisional drafts are not SME-approved or empirically validated.",
+    "Each item has five options and one intended key; verify independently before adoption.",
+    "Compass convention: ↑ north; clockwise follows ↑ ↗ → ↘ ↓ ↙ ← ↖."
+  ],
+  "summary": {
+    "items": 32,
+    "options_per_item": 5,
+    "option_explanations": 160,
+    "families": {
+      "PERCENTAGE": 12,
+      "WORK": 5,
+      "FIGURAL": 9,
+      "LOGIC": 6
+    },
+    "canonical_items_modified": 0,
+    "revision_items": 12
+  },
+  "items": [
+    {
+      "draft_id": "PCT-REV-002",
+      "source_id": "SKD26-SET05-TIU-004",
+      "family": "PERCENTAGE",
+      "stem": "Sebanyak 72 berkas merupakan 24% dari seluruh berkas yang diterima. Berapa jumlah seluruh berkas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "17,28",
+          "rationale": "Mengalikan 72 dengan 24% menghasilkan bagian dari 72, bukan keseluruhan."
+        },
+        {
+          "label": "B",
+          "text": "3",
+          "rationale": "Membagi 72 dengan 24 tanpa mengubah 24% menjadi 0,24 mengabaikan satuan persen."
+        },
+        {
+          "label": "C",
+          "text": "300",
+          "rationale": "Misalkan total T. 0,24T=72, sehingga T=72/0,24=300."
+        },
+        {
+          "label": "D",
+          "text": "1.728",
+          "rationale": "Mengalikan 72×24 memperlakukan 24% sebagai bilangan 24 dan tetap tidak mencari total."
+        },
+        {
+          "label": "E",
+          "text": "54,72",
+          "rationale": "Mengambil 76% dari 72 memakai komplemen pada basis yang salah; 76% adalah bagian selain 24% dari total, bukan pengali 72."
+        }
+      ],
+      "answer_key": "C",
+      "solution": "Misalkan total T. 0,24T=72, sehingga T=72/0,24=300.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-INCREASE-002",
+      "source_id": "SKD26-SET01-TIU-006",
+      "family": "PERCENTAGE",
+      "stem": "Jumlah layanan naik dari 250 menjadi 290. Berapa persentase kenaikannya terhadap jumlah awal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "13,79%",
+          "rationale": "Membagi kenaikan 40 dengan nilai akhir 290, bukan nilai awal 250."
+        },
+        {
+          "label": "B",
+          "text": "16%",
+          "rationale": "Kenaikan 40 dibanding basis awal 250: 40/250×100%=16%."
+        },
+        {
+          "label": "C",
+          "text": "40 layanan",
+          "rationale": "Ini selisih absolut, bukan persentase kenaikan yang diminta."
+        },
+        {
+          "label": "D",
+          "text": "116%",
+          "rationale": "Ini indeks nilai akhir terhadap awal (290/250×100%), bukan besarnya kenaikan."
+        },
+        {
+          "label": "E",
+          "text": "0,16%",
+          "rationale": "Nilai 0,16 adalah rasio desimal; mengubahnya ke persen memerlukan perkalian 100."
+        }
+      ],
+      "answer_key": "B",
+      "solution": "Kenaikan 40 dibanding basis awal 250: 40/250×100%=16%.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-DECREASE-002",
+      "source_id": "SKD26-SET09-TIU-006",
+      "family": "PERCENTAGE",
+      "stem": "Jumlah pengaduan turun dari 800 menjadi 680. Berapa persentase penurunannya terhadap jumlah awal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "15%",
+          "rationale": "Penurunan 120 dibagi jumlah awal 800: 120/800×100%=15%."
+        },
+        {
+          "label": "B",
+          "text": "17,65%",
+          "rationale": "Membagi penurunan 120 dengan nilai akhir 680, bukan nilai awal."
+        },
+        {
+          "label": "C",
+          "text": "120 pengaduan",
+          "rationale": "Menghitung selisih absolut, padahal yang diminta persentase."
+        },
+        {
+          "label": "D",
+          "text": "85%",
+          "rationale": "Menghitung proporsi yang tersisa: 680/800×100%=85%."
+        },
+        {
+          "label": "E",
+          "text": "0,15%",
+          "rationale": "Memperoleh rasio 0,15 tetapi menuliskannya sebagai persen tanpa mengalikan 100."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "Penurunan 120 dibagi jumlah awal 800: 120/800×100%=15%.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-POINTS-002",
+      "source_id": "SKD26-SET10-TIU-004",
+      "family": "PERCENTAGE",
+      "stem": "Tingkat kehadiran naik dari 40% menjadi 52%. Nyatakan kenaikan dalam poin persentase dan persentase relatif terhadap nilai awal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "12% dan 12%",
+          "rationale": "Selisih 12 adalah 12 poin persentase; kenaikan relatif harus dibandingkan dengan basis 40."
+        },
+        {
+          "label": "B",
+          "text": "30 poin persentase dan 12%",
+          "rationale": "Menukar besaran selisih poin dengan persentase relatif."
+        },
+        {
+          "label": "C",
+          "text": "23,08 poin persentase dan 30%",
+          "rationale": "30% relatif benar, tetapi 12/52×100% bukan selisih poin; selisihnya 52−40=12 poin."
+        },
+        {
+          "label": "D",
+          "text": "12 poin persentase dan 30%",
+          "rationale": "Selisihnya 12 poin; relatifnya 12/40×100%=30%."
+        },
+        {
+          "label": "E",
+          "text": "52 poin persentase dan 130%",
+          "rationale": "52% adalah nilai akhir; 130% adalah indeks akhir terhadap awal, bukan kenaikannya."
+        }
+      ],
+      "answer_key": "D",
+      "solution": "Selisihnya 12 poin; relatifnya 12/40×100%=30%.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-SEQUENTIAL-002",
+      "source_id": "SKD26-SET01-TIU-008",
+      "family": "PERCENTAGE",
+      "stem": "Harga Rp800.000 mendapat diskon 15%, lalu 10% dari harga setelah diskon pertama. Berapa harga akhirnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rp600.000",
+          "rationale": "Menjumlahkan diskon menjadi 25% dari harga awal; diskon berurutan tidak dijumlahkan langsung."
+        },
+        {
+          "label": "B",
+          "text": "Rp668.000",
+          "rationale": "Menghitung diskon kedua sebesar 10% dari nilai diskon pertama (10%×Rp120.000=Rp12.000), bukan 10% dari harga setelah diskon pertama."
+        },
+        {
+          "label": "C",
+          "text": "Rp612.000",
+          "rationale": "Setelah diskon pertama: 800.000×0,85=680.000; diskon kedua: 680.000×0,90=612.000."
+        },
+        {
+          "label": "D",
+          "text": "Rp680.000",
+          "rationale": "Hanya menerapkan diskon pertama dan mengabaikan diskon kedua."
+        },
+        {
+          "label": "E",
+          "text": "Rp720.000",
+          "rationale": "Hanya menerapkan diskon 10% dari harga awal dan mengabaikan diskon 15%."
+        }
+      ],
+      "answer_key": "C",
+      "solution": "Setelah diskon pertama: 800.000×0,85=680.000; diskon kedua: 680.000×0,90=612.000.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-REVERSE-DECREASE-002",
+      "source_id": "SKD26-SET06-TIU-008",
+      "family": "PERCENTAGE",
+      "stem": "Setelah turun 25%, jumlah peserta menjadi 360. Berapa jumlah peserta sebelum penurunan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "270",
+          "rationale": "Menghitung 75% dari nilai setelah penurunan (0,75×360), padahal 360 sudah merupakan 75% dari nilai awal."
+        },
+        {
+          "label": "B",
+          "text": "432",
+          "rationale": "Menambahkan 20% dari 360, meskipun penurunan dalam soal adalah 25% dan persentase perubahan berbasis nilai awal."
+        },
+        {
+          "label": "C",
+          "text": "400",
+          "rationale": "Membagi 360 dengan 0,9, seolah-olah penurunan yang terjadi 10%."
+        },
+        {
+          "label": "D",
+          "text": "450",
+          "rationale": "Membagi 360 dengan 0,8, seolah-olah penurunan yang terjadi 20%."
+        },
+        {
+          "label": "E",
+          "text": "480",
+          "rationale": "Misalkan nilai awal T. Setelah turun 25%, tersisa 75%: 0,75T=360, sehingga T=480."
+        }
+      ],
+      "answer_key": "E",
+      "solution": "Misalkan nilai awal T. Setelah turun 25%, tersisa 75%: 0,75T=360, sehingga T=480.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-REMAINING-002",
+      "source_id": "SKD26-SET08-TIU-008",
+      "family": "PERCENTAGE",
+      "stem": "Dari 600 dokumen, 35% sudah diverifikasi. Berapa dokumen yang belum diverifikasi?",
+      "options": [
+        {
+          "label": "A",
+          "text": "210",
+          "rationale": "Menghitung 35% yang sudah diverifikasi: 0,35×600=210."
+        },
+        {
+          "label": "B",
+          "text": "390",
+          "rationale": "Bagian belum diverifikasi 100%−35%=65%; 0,65×600=390."
+        },
+        {
+          "label": "C",
+          "text": "565",
+          "rationale": "Mengurangkan angka 35 langsung dari 600, padahal 35 menyatakan persen."
+        },
+        {
+          "label": "D",
+          "text": "35",
+          "rationale": "Menganggap 35% berarti 35 dokumen, bukan proporsi dari 600."
+        },
+        {
+          "label": "E",
+          "text": "420",
+          "rationale": "Membulatkan 35% menjadi 30%, lalu mengambil komplemennya 70%×600=420; pembulatan tidak diminta."
+        }
+      ],
+      "answer_key": "B",
+      "solution": "Bagian belum diverifikasi 100%−35%=65%; 0,65×600=390.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-COMPARISON-002",
+      "source_id": "SKD26-SET02-TIU-004",
+      "family": "PERCENTAGE",
+      "stem": "Unit A memproses 45 dari 150 berkas, Unit B 56 dari 160. Unit mana memiliki proporsi lebih tinggi dan berapa selisih poin persentasenya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Unit B; 5 poin persentase",
+          "rationale": "A=45/150=30%; B=56/160=35%; B lebih tinggi 5 poin persentase."
+        },
+        {
+          "label": "B",
+          "text": "Unit B; 11 poin persentase",
+          "rationale": "Menggunakan selisih jumlah berkas (56−45=11) sebagai selisih poin persentase."
+        },
+        {
+          "label": "C",
+          "text": "Unit A; 5 poin persentase",
+          "rationale": "Mendapat selisih yang benar tetapi membalik unit yang memiliki proporsi lebih tinggi."
+        },
+        {
+          "label": "D",
+          "text": "Unit B; 16,67%",
+          "rationale": "Menghitung kenaikan relatif B terhadap A: (35−30)/30×100%=16,67%, bukan selisih poin persentase yang diminta."
+        },
+        {
+          "label": "E",
+          "text": "Unit B; 35 poin persentase",
+          "rationale": "Menyalin proporsi Unit B sebesar 35% sebagai selisih antara kedua proporsi."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "A=45/150=30%; B=56/160=35%; B lebih tinggi 5 poin persentase.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-MULTISTEP-002",
+      "source_id": "SKD26-SET03-TIU-004",
+      "family": "PERCENTAGE",
+      "stem": "Dari 1.000 pendaftar, 20% tidak lolos administrasi. Dari yang lolos, 25% tidak hadir tes. Berapa peserta yang hadir tes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "550",
+          "rationale": "Mengurangkan 20% dan 25% langsung dari 1.000 mengabaikan bahwa tahap kedua memakai basis peserta yang lolos."
+        },
+        {
+          "label": "B",
+          "text": "650",
+          "rationale": "Menghitung 75% dari 1.000, sehingga mengabaikan 20% yang tidak lolos administrasi."
+        },
+        {
+          "label": "C",
+          "text": "750",
+          "rationale": "Mengurangi hanya 25% dari 1.000 dan mengabaikan tahap administrasi."
+        },
+        {
+          "label": "D",
+          "text": "600",
+          "rationale": "Setelah administrasi tersisa 80%×1.000=800; dari jumlah itu hadir 75%, yaitu 600."
+        },
+        {
+          "label": "E",
+          "text": "800",
+          "rationale": "Menghitung peserta yang lolos administrasi, tetapi belum mengurangi 25% yang tidak hadir."
+        }
+      ],
+      "answer_key": "D",
+      "solution": "Setelah administrasi tersisa 80%×1.000=800; dari jumlah itu hadir 75%, yaitu 600.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-TARGET-002",
+      "source_id": "SKD26-SET07-TIU-006",
+      "family": "PERCENTAGE",
+      "stem": "Sebuah tim menyelesaikan 84 dari target 120 berkas. Berapa persen target yang sudah selesai?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0,7%",
+          "rationale": "Mendapat rasio 0,7 lalu menambahkan tanda persen tanpa mengubahnya menjadi 70%."
+        },
+        {
+          "label": "B",
+          "text": "70%",
+          "rationale": "84/120×100%=70% dari target telah selesai."
+        },
+        {
+          "label": "C",
+          "text": "30%",
+          "rationale": "Menghitung bagian target yang belum selesai: (120−84)/120×100%=30%."
+        },
+        {
+          "label": "D",
+          "text": "143%",
+          "rationale": "Membalik rasio menjadi 120/84×100%≈142,86%."
+        },
+        {
+          "label": "E",
+          "text": "7%",
+          "rationale": "Menggeser koma satu tempat saat mengubah rasio 0,7 menjadi persen, bukan dua tempat."
+        }
+      ],
+      "answer_key": "B",
+      "solution": "84/120×100%=70% dari target telah selesai.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-REMAINING-TARGET-002",
+      "source_id": "SKD26-SET02-TIU-006",
+      "family": "PERCENTAGE",
+      "stem": "Target 500 layanan telah tercapai 68%. Berapa layanan lagi yang dibutuhkan untuk mencapai target?",
+      "options": [
+        {
+          "label": "A",
+          "text": "160",
+          "rationale": "Bagian yang belum tercapai 100%−68%=32%; 0,32×500=160 layanan."
+        },
+        {
+          "label": "B",
+          "text": "340",
+          "rationale": "Menghitung 68% yang sudah tercapai: 0,68×500=340."
+        },
+        {
+          "label": "C",
+          "text": "32",
+          "rationale": "Melaporkan persentase sisa 32 tanpa mengubahnya menjadi jumlah layanan."
+        },
+        {
+          "label": "D",
+          "text": "68",
+          "rationale": "Menganggap angka 68% sebagai 68 layanan."
+        },
+        {
+          "label": "E",
+          "text": "108,8",
+          "rationale": "Menerapkan 68% pada jumlah sisa 160 (0,68×160), padahal 68% adalah bagian yang sudah tercapai dari target 500."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "Bagian yang belum tercapai 100%−68%=32%; 0,32×500=160 layanan.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "PCT-MIXED-BASE-002",
+      "source_id": "SKD26-SET07-TIU-004",
+      "family": "PERCENTAGE",
+      "stem": "Anggaran A naik dari Rp400 juta menjadi Rp460 juta; anggaran B naik dari Rp500 juta menjadi Rp560 juta. Kenaikan relatif mana lebih besar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "B, karena nilai akhir B lebih besar",
+          "rationale": "Membandingkan besaran anggaran akhir, bukan persentase perubahan."
+        },
+        {
+          "label": "B",
+          "text": "Sama, karena keduanya naik Rp60 juta",
+          "rationale": "Membandingkan kenaikan nominal saja; basis awal kedua anggaran berbeda."
+        },
+        {
+          "label": "C",
+          "text": "B, karena anggaran B memiliki basis awal lebih besar",
+          "rationale": "Menganggap basis awal yang lebih besar otomatis menghasilkan kenaikan relatif lebih besar; justru kenaikan nominal sama pada basis B yang lebih besar menghasilkan persentase lebih kecil."
+        },
+        {
+          "label": "D",
+          "text": "A dan B sama-sama 12%",
+          "rationale": "Menggunakan basis 500 atau basis yang sama untuk keduanya, bukan basis masing-masing."
+        },
+        {
+          "label": "E",
+          "text": "A, karena 15% dibanding 12%",
+          "rationale": "A naik 60/400=15%; B naik 60/500=12%; kenaikan relatif A lebih besar."
+        }
+      ],
+      "answer_key": "E",
+      "solution": "A naik 60/400=15%; B naik 60/500=12%; kenaikan relatif A lebih besar.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "WORK-JOIN-002",
+      "source_id": "SKD26-SET03-TIU-016",
+      "family": "WORK",
+      "stem": "Tim A menyelesaikan pekerjaan dalam 8 hari dan bekerja sendiri 3 hari. Tim B (6 hari per pekerjaan) lalu bergabung. Berapa total waktu sejak A mulai?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3,43 hari",
+          "rationale": "Menganggap A dan B mulai bersamaan sehingga menghitung 1/(1/8+1/6)=24/7."
+        },
+        {
+          "label": "B",
+          "text": "36/7 ≈ 5,14 hari",
+          "rationale": "Dalam 3 hari A menyelesaikan 3/8; sisa 5/8. Laju gabungan 7/24, sehingga sisa perlu 15/7 hari; total 3+15/7=36/7."
+        },
+        {
+          "label": "C",
+          "text": "6,75 hari",
+          "rationale": "Mengabaikan kontribusi A setelah B bergabung: A bekerja sendiri 3 hari, lalu B sendiri menyelesaikan sisa 5/8 dalam 15/4 hari; total 3+15/4=6,75 hari."
+        },
+        {
+          "label": "D",
+          "text": "8 hari",
+          "rationale": "Mengabaikan bantuan B dan memakai waktu A seorang diri untuk seluruh pekerjaan."
+        },
+        {
+          "label": "E",
+          "text": "14 hari",
+          "rationale": "Menjumlahkan waktu penyelesaian A dan B, padahal mereka bekerja bersama pada tahap kedua."
+        }
+      ],
+      "answer_key": "B",
+      "solution": "Dalam 3 hari A menyelesaikan 3/8; sisa 5/8. Laju gabungan 7/24, sehingga sisa perlu 15/7 hari; total 3+15/7=36/7.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "WORK-LEAVE-002",
+      "source_id": "SKD26-SET01-TIU-016",
+      "family": "WORK",
+      "stem": "A dan B bersama menyelesaikan pekerjaan dalam 4 hari. Mereka bekerja bersama 2 hari, lalu B pergi. A sendiri memerlukan 6 hari untuk pekerjaan penuh. Berapa total waktu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 hari",
+          "rationale": "Menganggap laju gabungan tetap berlaku sampai selesai, meskipun B sudah pergi."
+        },
+        {
+          "label": "B",
+          "text": "6 hari",
+          "rationale": "Menggunakan waktu A sendiri untuk seluruh pekerjaan dan mengabaikan dua hari kerja bersama."
+        },
+        {
+          "label": "C",
+          "text": "3 hari",
+          "rationale": "Melaporkan hanya 3 hari fase ketika A bekerja sendiri untuk menyelesaikan sisa setengah pekerjaan, tetapi melupakan 2 hari kerja bersama; total waktu sejak awal adalah 5 hari."
+        },
+        {
+          "label": "D",
+          "text": "5 hari",
+          "rationale": "Dua hari bersama pada laju 1/4 menyelesaikan 1/2; sisa 1/2 oleh A pada laju 1/6 perlu 3 hari; total 5."
+        },
+        {
+          "label": "E",
+          "text": "8 hari",
+          "rationale": "Menambahkan waktu kerja penuh A dan waktu bersama tanpa memperhitungkan pekerjaan yang sudah diselesaikan."
+        }
+      ],
+      "answer_key": "D",
+      "solution": "Dua hari bersama pada laju 1/4 menyelesaikan 1/2; sisa 1/2 oleh A pada laju 1/6 perlu 3 hari; total 5.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "WORK-PARTIAL-002",
+      "source_id": "SKD26-SET01-TIU-018",
+      "family": "WORK",
+      "stem": "Mesin A menyelesaikan 1/3 pekerjaan dalam 2 jam. Mesin B menyelesaikan 1/4 pekerjaan dalam 3 jam. Jika keduanya bekerja bersama, berapa lama untuk menyelesaikan sisa pekerjaan 1/2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 jam",
+          "rationale": "Laju A=1/6 dan B=1/12 pekerjaan per jam; gabungan=1/4. Untuk sisa 1/2 diperlukan (1/2)/(1/4)=2 jam."
+        },
+        {
+          "label": "B",
+          "text": "3 jam",
+          "rationale": "Menggunakan A saja untuk sisa 1/2: pada laju 1/6 pekerjaan per jam diperlukan 3 jam, tanpa kontribusi B."
+        },
+        {
+          "label": "C",
+          "text": "5 jam",
+          "rationale": "Menjumlahkan waktu 2 dan 3 jam, padahal laju kerja digabungkan, bukan durasi."
+        },
+        {
+          "label": "D",
+          "text": "1/24 jam",
+          "rationale": "Mengalikan laju 1/6×1/12 dan memperlakukannya sebagai laju gabungan."
+        },
+        {
+          "label": "E",
+          "text": "6 jam",
+          "rationale": "Menggunakan B saja untuk sisa 1/2: pada laju 1/12 pekerjaan per jam diperlukan 6 jam, tanpa kontribusi A."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "Laju A=1/6 dan B=1/12 pekerjaan per jam; gabungan=1/4. Untuk sisa 1/2 diperlukan (1/2)/(1/4)=2 jam.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "WORK-RATECHANGE-002",
+      "source_id": "SKD26-SET02-TIU-016",
+      "family": "WORK",
+      "stem": "Tim A bekerja sendiri 2 hari dengan laju 1/10 pekerjaan per hari. Setelah itu produktivitasnya meningkat menjadi 1/5 pekerjaan per hari. Berapa total hari untuk menyelesaikan pekerjaan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 hari",
+          "rationale": "Menerapkan laju baru 1/5 untuk seluruh pekerjaan: 1÷1/5=5, seolah peningkatan berlaku sejak awal."
+        },
+        {
+          "label": "B",
+          "text": "10 hari",
+          "rationale": "Menggunakan laju lama 1/10 sepanjang pekerjaan dan mengabaikan peningkatan."
+        },
+        {
+          "label": "C",
+          "text": "6 hari",
+          "rationale": "Dua hari pertama menyelesaikan 2/10=1/5; sisa 4/5 pada laju 1/5 perlu 4 hari; total 6."
+        },
+        {
+          "label": "D",
+          "text": "7 hari",
+          "rationale": "Menghitung 5 hari sebagai waktu penuh pada laju baru lalu menambahkan 2 hari fase awal, sehingga fase awal terhitung ganda."
+        },
+        {
+          "label": "E",
+          "text": "4 hari",
+          "rationale": "Menghitung hanya fase setelah produktivitas meningkat dan melupakan dua hari pertama."
+        }
+      ],
+      "answer_key": "C",
+      "solution": "Dua hari pertama menyelesaikan 2/10=1/5; sisa 4/5 pada laju 1/5 perlu 4 hari; total 6.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "WORK-THREE-002",
+      "source_id": "SKD26-SET02-TIU-018",
+      "family": "WORK",
+      "stem": "Tim A, B, dan C masing-masing dapat menyelesaikan satu pekerjaan dalam 6, 8, dan 12 hari. Jika ketiganya bekerja bersama dengan laju tetap, berapa lama pekerjaan selesai?",
+      "options": [
+        {
+          "label": "A",
+          "text": "26 hari",
+          "rationale": "Menjumlahkan durasi 6+8+12, padahal laju kerja yang dijumlahkan."
+        },
+        {
+          "label": "B",
+          "text": "8,67 hari",
+          "rationale": "Mengambil rata-rata durasi (26/3), bukan menggabungkan laju."
+        },
+        {
+          "label": "C",
+          "text": "3,43 hari",
+          "rationale": "Mengabaikan tim C: 1/(1/6+1/8)=24/7≈3,43 hari."
+        },
+        {
+          "label": "D",
+          "text": "7 hari",
+          "rationale": "Mengambil rata-rata durasi dua tim tercepat, (6+8)/2=7 hari, dan mengabaikan bahwa yang harus dijumlahkan adalah laju ketiga tim."
+        },
+        {
+          "label": "E",
+          "text": "8/3 ≈ 2,67 hari",
+          "rationale": "Laju total 1/6+1/8+1/12=3/8 pekerjaan per hari; waktu=1÷3/8=8/3 hari."
+        }
+      ],
+      "answer_key": "E",
+      "solution": "Laju total 1/6+1/8+1/12=3/8 pekerjaan per hari; waktu=1÷3/8=8/3 hari.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-ALTERNATE-002",
+      "source_id": "SKD26-SET09-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Mulai dari arah utara (↑). Lakukan empat rotasi berurutan dengan pola yang berulang: 45° searah jarum jam, kemudian 90° berlawanan arah jarum jam. Arah panah setelah rotasi keempat adalah ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "↗",
+          "rationale": "Berhenti setelah rotasi pertama, yaitu 45° searah jarum jam dari utara."
+        },
+        {
+          "label": "B",
+          "text": "→",
+          "rationale": "Menerapkan rotasi pertama dua kali berturut-turut (45°+45°) dan mengabaikan rotasi berlawanan arah."
+        },
+        {
+          "label": "C",
+          "text": "↖",
+          "rationale": "Berhenti setelah dua rotasi: utara menjadi timur laut, lalu 90° berlawanan arah menjadi barat laut."
+        },
+        {
+          "label": "D",
+          "text": "←",
+          "rationale": "Urutannya: ↑→↗ (rotasi 1), ↖ (rotasi 2), ↑ (rotasi 3), lalu ← (rotasi 4)."
+        },
+        {
+          "label": "E",
+          "text": "↓",
+          "rationale": "Menganggap setiap rotasi sebagai 90° searah jarum jam sehingga empat langkah kembali ke utara; bukan hasil pola sudut yang ditentukan."
+        }
+      ],
+      "answer_key": "D",
+      "solution": "Urutannya: ↑→↗ (rotasi 1), ↖ (rotasi 2), ↑ (rotasi 3), lalu ← (rotasi 4).",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-ANGLE-002",
+      "source_id": "SKD26-SET10-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Jarum mulai → dan berputar searah jarum jam berturut-turut 45°, 90°, lalu 135°. Arah akhir?",
+      "options": [
+        {
+          "label": "A",
+          "text": "↑",
+          "rationale": "Dari timur: +45° menjadi tenggara; +90° menjadi barat daya; +135° menjadi utara."
+        },
+        {
+          "label": "B",
+          "text": "→",
+          "rationale": "Menerapkan dua putaran pertama searah jarum jam (+135°), tetapi keliru membalik putaran terakhir menjadi 135° berlawanan arah; hasil bersihnya kembali ke timur."
+        },
+        {
+          "label": "C",
+          "text": "←",
+          "rationale": "Berhenti setelah total 180° searah jarum jam (timur ke barat), mengabaikan 135° terakhir."
+        },
+        {
+          "label": "D",
+          "text": "↘",
+          "rationale": "Hanya menerapkan putaran pertama 45°."
+        },
+        {
+          "label": "E",
+          "text": "↓",
+          "rationale": "Memperlakukan seluruh 270° sebagai putaran berlawanan arah jarum jam dari timur, yang menghasilkan selatan."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "Dari timur: +45° menjadi tenggara; +90° menjadi barat daya; +135° menjadi utara.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-REFLECT-002",
+      "source_id": "SKD26-SET03-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Sebuah panah ↗ dicerminkan terhadap sumbu vertikal. Hasilnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "↘",
+          "rationale": "Mencerminkan terhadap sumbu horizontal (timur–barat), sehingga komponen utara berubah menjadi selatan."
+        },
+        {
+          "label": "B",
+          "text": "↖",
+          "rationale": "Refleksi terhadap sumbu vertikal (utara–selatan) membalik komponen kiri-kanan: timur laut menjadi barat laut."
+        },
+        {
+          "label": "C",
+          "text": "↙",
+          "rationale": "Membalik kedua komponen, setara rotasi 180°, bukan refleksi terhadap satu sumbu."
+        },
+        {
+          "label": "D",
+          "text": "↗",
+          "rationale": "Tidak melakukan transformasi dan mempertahankan arah awal."
+        },
+        {
+          "label": "E",
+          "text": "←",
+          "rationale": "Menganggap hasil refleksi sumbu vertikal sebagai proyeksi ke arah barat, padahal komponen utara tetap ada dan hasilnya barat laut."
+        }
+      ],
+      "answer_key": "B",
+      "solution": "Refleksi terhadap sumbu vertikal (utara–selatan) membalik komponen kiri-kanan: timur laut menjadi barat laut.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-TWO-STEP-002",
+      "source_id": "SKD26-SET05-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Mulai dari arah utara (↑). Putar panah 45° searah jarum jam, lalu cerminkan hasilnya terhadap sumbu horizontal (garis timur–barat). Arah akhir adalah ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "↗",
+          "rationale": "Melakukan rotasi 45° searah jarum jam tetapi tidak melakukan refleksi."
+        },
+        {
+          "label": "B",
+          "text": "↖",
+          "rationale": "Mencerminkan hasil rotasi terhadap sumbu vertikal, bukan sumbu horizontal."
+        },
+        {
+          "label": "C",
+          "text": "↘",
+          "rationale": "Setelah rotasi, ↑ menjadi ↗. Refleksi terhadap sumbu horizontal membalik komponen utara menjadi selatan, sehingga menjadi ↘."
+        },
+        {
+          "label": "D",
+          "text": "↙",
+          "rationale": "Menerapkan rotasi 45° berlawanan arah jarum jam lalu refleksi horizontal."
+        },
+        {
+          "label": "E",
+          "text": "↓",
+          "rationale": "Mengubah arah awal langsung 180° dan mengabaikan rotasi 45° serta refleksi yang diminta."
+        }
+      ],
+      "answer_key": "C",
+      "solution": "Setelah rotasi, ↑ menjadi ↗. Refleksi terhadap sumbu horizontal membalik komponen utara menjadi selatan, sehingga menjadi ↘.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-OPPOSITE-002",
+      "source_id": "SKD26-SET06-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Jika arah awal ↙, tentukan arah yang tepat berlawanan 180°.",
+      "options": [
+        {
+          "label": "A",
+          "text": "↖",
+          "rationale": "Ini arah yang bersebelahan 90° dari arah barat daya, bukan arah berlawanan."
+        },
+        {
+          "label": "B",
+          "text": "↓",
+          "rationale": "Ini arah kardinal yang berdekatan, bukan pasangan 180°."
+        },
+        {
+          "label": "C",
+          "text": "→",
+          "rationale": "Memutar arah awal 135° alih-alih 180°, sehingga berhenti di tenggara."
+        },
+        {
+          "label": "D",
+          "text": "↙",
+          "rationale": "Mengulang arah awal tanpa melakukan rotasi."
+        },
+        {
+          "label": "E",
+          "text": "↗",
+          "rationale": "Arah yang berlawanan 180° dari barat daya adalah timur laut."
+        }
+      ],
+      "answer_key": "E",
+      "solution": "Arah yang berlawanan 180° dari barat daya adalah timur laut.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-QUARTER-002",
+      "source_id": "SKD26-SET02-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Urutan arah: ↑, →, ↓, ... Jika setiap langkah merupakan putaran 90° searah jarum jam, arah berikutnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "←",
+          "rationale": "Pola bergerak utara→timur→selatan→barat, masing-masing seperempat putaran searah jarum jam."
+        },
+        {
+          "label": "B",
+          "text": "↗",
+          "rationale": "Menggunakan kenaikan 45° alih-alih 90°."
+        },
+        {
+          "label": "C",
+          "text": "→",
+          "rationale": "Mengulang arah sebelumnya tanpa menerapkan putaran berikutnya."
+        },
+        {
+          "label": "D",
+          "text": "↑",
+          "rationale": "Mengulang titik awal setelah hanya tiga posisi, bukan melanjutkan satu langkah."
+        },
+        {
+          "label": "E",
+          "text": "↙",
+          "rationale": "Menggunakan arah diagonal yang tidak sesuai dengan interval 90°."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "Pola bergerak utara→timur→selatan→barat, masing-masing seperempat putaran searah jarum jam.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-ALTERNATING-STEP-002",
+      "source_id": "SKD26-SET07-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Urutan: ↑, ↘, ↓, ↖, ↑, ... Jika langkah berulang +135° searah jarum jam lalu +45° searah jarum jam, arah berikutnya?",
+      "options": [
+        {
+          "label": "A",
+          "text": "↗",
+          "rationale": "Menerapkan langkah 45° pada posisi awal tanpa mengikuti urutan langkah yang sedang berlaku."
+        },
+        {
+          "label": "B",
+          "text": "←",
+          "rationale": "Menggunakan putaran 90° dari utara, bukan langkah 135°."
+        },
+        {
+          "label": "C",
+          "text": "↓",
+          "rationale": "Mengulang arah sebelumnya atau memakai langkah 180°."
+        },
+        {
+          "label": "D",
+          "text": "↘",
+          "rationale": "Setelah ↑, langkah berikutnya dalam siklus adalah +135° searah jarum jam, yaitu tenggara."
+        },
+        {
+          "label": "E",
+          "text": "↙",
+          "rationale": "Menerapkan +135° berlawanan arah jarum jam."
+        }
+      ],
+      "answer_key": "D",
+      "solution": "Setelah ↑, langkah berikutnya dalam siklus adalah +135° searah jarum jam, yaitu tenggara.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "COMPASS-REFLECT-PAIR-002",
+      "source_id": "SKD26-SET04-TIU-032",
+      "family": "FIGURAL",
+      "stem": "Gunakan bidang koordinat dengan sumbu-x positif ke timur dan sumbu-y positif ke utara. Panah awal mengarah ke barat (←). Jika dicerminkan terhadap garis y=x (garis diagonal timur laut–barat daya), arah hasilnya adalah ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "↓",
+          "rationale": "Refleksi terhadap y=x menukar koordinat (x,y). Vektor barat (−1,0) menjadi (0,−1), yaitu selatan."
+        },
+        {
+          "label": "B",
+          "text": "↑",
+          "rationale": "Mencerminkan terhadap garis diagonal y=−x, bukan y=x."
+        },
+        {
+          "label": "C",
+          "text": "→",
+          "rationale": "Mencerminkan terhadap sumbu-y (garis utara–selatan), bukan garis y=x."
+        },
+        {
+          "label": "D",
+          "text": "←",
+          "rationale": "Mencerminkan terhadap sumbu-x (garis timur–barat), yang mempertahankan arah barat; bukan garis y=x."
+        },
+        {
+          "label": "E",
+          "text": "↗",
+          "rationale": "Memutar panah 135° searah jarum jam alih-alih melakukan refleksi terhadap garis y=x."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "Refleksi terhadap y=x menukar koordinat (x,y). Vektor barat (−1,0) menjadi (0,−1), yaitu selatan.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "MATRIX-COUNT-002",
+      "source_id": "SKD26-SET09-TIU-035",
+      "family": "FIGURAL",
+      "stem": "Perhatikan matriks berikut. Setiap sel berisi tiga simbol yang disusun melingkar. Dari kiri ke kanan, susunan pada setiap sel bergeser satu posisi ke kiri; pola pergeseran yang sama berlaku pada setiap baris.\n\nBaris 1: ●○△ | ○△● | △●○\nBaris 2: ○△● | △●○ | ●○△\nBaris 3: △●○ | ●○△ | ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "●△○",
+          "rationale": "Menukar dua simbol terakhir dari susunan yang seharusnya; ini bukan pergeseran satu posisi ke kiri."
+        },
+        {
+          "label": "B",
+          "text": "○●△",
+          "rationale": "Menukar posisi pertama dan kedua dari susunan yang seharusnya."
+        },
+        {
+          "label": "C",
+          "text": "○△●",
+          "rationale": "Menggeser susunan ●○△ satu posisi ke kiri menghasilkan ○△●."
+        },
+        {
+          "label": "D",
+          "text": "△○●",
+          "rationale": "Membalik urutan susunan awal, bukan menggesernya satu posisi ke kiri."
+        },
+        {
+          "label": "E",
+          "text": "△●○",
+          "rationale": "Mengulang sel pertama pada baris ketiga, bukan menerapkan pergeseran satu posisi ke kiri."
+        }
+      ],
+      "answer_key": "C",
+      "solution": "Menggeser susunan ●○△ satu posisi ke kiri menghasilkan ○△●.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "LOGIC-MP-002",
+      "source_id": "SKD26-SET05-TIU-021",
+      "family": "LOGIC",
+      "stem": "Jika berkas lengkap, permohonan dapat diverifikasi. Berkas R lengkap. Apa kesimpulan yang pasti?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Permohonan R dapat diverifikasi.",
+          "rationale": "Bentuk P→Q dan P, sehingga Q (modus ponens)."
+        },
+        {
+          "label": "B",
+          "text": "Permohonan R pasti telah diverifikasi.",
+          "rationale": "Dapat diverifikasi menyatakan kemungkinan/kelayakan proses, bukan bukti proses sudah dilakukan."
+        },
+        {
+          "label": "C",
+          "text": "Jika permohonan dapat diverifikasi, berkas pasti lengkap.",
+          "rationale": "Ini membalik implikasi; P→Q tidak membuktikan Q→P."
+        },
+        {
+          "label": "D",
+          "text": "Semua permohonan dapat diverifikasi.",
+          "rationale": "Premis hanya menyebut berkas R yang lengkap, bukan seluruh permohonan."
+        },
+        {
+          "label": "E",
+          "text": "Permohonan R tidak dapat diverifikasi.",
+          "rationale": "Bertentangan dengan konsekuensi langsung dari dua premis."
+        }
+      ],
+      "answer_key": "A",
+      "solution": "Bentuk P→Q dan P, sehingga Q (modus ponens).",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "LOGIC-CHAIN-002",
+      "source_id": "SKD26-SET06-TIU-021",
+      "family": "LOGIC",
+      "stem": "Jika verifikasi selesai maka nomor registrasi terbit. Jika nomor registrasi terbit maka pemohon menerima notifikasi. Verifikasi selesai. Kesimpulan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nomor registrasi tidak terbit.",
+          "rationale": "Bertentangan dengan implikasi pertama ketika verifikasi selesai."
+        },
+        {
+          "label": "B",
+          "text": "Pemohon menerima notifikasi hanya jika verifikasi selesai.",
+          "rationale": "Membalik rantai implikasi; premis tidak menyatakan notifikasi hanya dapat terjadi karena verifikasi."
+        },
+        {
+          "label": "C",
+          "text": "Verifikasi selesai tetapi nomor registrasi belum tentu terbit.",
+          "rationale": "Mengabaikan bahwa implikasi pertama menjamin nomor terbit ketika verifikasi selesai."
+        },
+        {
+          "label": "D",
+          "text": "Pemohon menerima notifikasi.",
+          "rationale": "P→Q, Q→R, dan P menghasilkan Q lalu R."
+        },
+        {
+          "label": "E",
+          "text": "Semua pemohon menerima notifikasi.",
+          "rationale": "Kesimpulan hanya berlaku untuk pemohon dalam kasus yang memenuhi premis, bukan seluruh pemohon."
+        }
+      ],
+      "answer_key": "D",
+      "solution": "P→Q, Q→R, dan P menghasilkan Q lalu R.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "LOGIC-DISJ-002",
+      "source_id": "SKD26-SET07-TIU-021",
+      "family": "LOGIC",
+      "stem": "Rapat dilaksanakan daring atau luring, dan rapat tidak dilaksanakan daring. Kesimpulan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rapat tidak dilaksanakan daring maupun luring.",
+          "rationale": "Menyangkal kedua pilihan, padahal salah satu dari dua pilihan dinyatakan berlaku."
+        },
+        {
+          "label": "B",
+          "text": "Rapat dilaksanakan luring.",
+          "rationale": "Dari P∨Q dan ¬P, diperoleh Q (silogisme disjungtif)."
+        },
+        {
+          "label": "C",
+          "text": "Rapat dilaksanakan daring dan luring.",
+          "rationale": "Mengubah pilihan alternatif menjadi kedua-duanya tanpa dasar."
+        },
+        {
+          "label": "D",
+          "text": "Semua rapat berikutnya dilaksanakan luring.",
+          "rationale": "Premis hanya membahas rapat yang dimaksud, bukan rapat mendatang."
+        },
+        {
+          "label": "E",
+          "text": "Tidak dapat ditentukan cara rapat.",
+          "rationale": "Mengabaikan bahwa satu pilihan tersisa setelah pilihan daring disangkal."
+        }
+      ],
+      "answer_key": "B",
+      "solution": "Dari P∨Q dan ¬P, diperoleh Q (silogisme disjungtif).",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "LOGIC-UNIVERSAL-002",
+      "source_id": "SKD26-SET09-TIU-021",
+      "family": "LOGIC",
+      "stem": "Semua dokumen yang disahkan memiliki nomor registrasi. Dokumen X telah disahkan. Kesimpulan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semua dokumen bernomor registrasi telah disahkan.",
+          "rationale": "Membalik implikasi universal; dokumen tak disahkan bisa saja memiliki nomor."
+        },
+        {
+          "label": "B",
+          "text": "Dokumen X belum tentu memiliki nomor registrasi.",
+          "rationale": "Bertentangan dengan aturan yang berlaku bagi semua dokumen yang disahkan."
+        },
+        {
+          "label": "C",
+          "text": "Dokumen X memiliki nomor registrasi.",
+          "rationale": "X termasuk kelompok dokumen disahkan, sehingga sifat universal berlaku pada X."
+        },
+        {
+          "label": "D",
+          "text": "Hanya dokumen X yang memiliki nomor registrasi.",
+          "rationale": "Premis tidak membatasi kepemilikan nomor hanya pada X."
+        },
+        {
+          "label": "E",
+          "text": "Tidak ada dokumen lain yang disahkan.",
+          "rationale": "Premis tidak menyebut jumlah dokumen yang disahkan."
+        }
+      ],
+      "answer_key": "C",
+      "solution": "X termasuk kelompok dokumen disahkan, sehingga sifat universal berlaku pada X.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "LOGIC-NEGATION-002",
+      "source_id": "SKD26-SET10-TIU-021",
+      "family": "LOGIC",
+      "stem": "Pernyataan: “Jika server aktif maka portal dapat diakses.” Kondisi yang menyangkal pernyataan tersebut adalah ...",
+      "options": [
+        {
+          "label": "A",
+          "text": "Server tidak aktif dan portal dapat diakses.",
+          "rationale": "Jika server tidak aktif, implikasi tidak dilanggar; ini tidak menjadi contoh P benar dan Q salah."
+        },
+        {
+          "label": "B",
+          "text": "Server tidak aktif dan portal tidak dapat diakses.",
+          "rationale": "Antecedent salah; implikasi tetap tidak terbantahkan."
+        },
+        {
+          "label": "C",
+          "text": "Server aktif dan portal dapat diakses.",
+          "rationale": "Kedua bagian benar, sehingga pernyataan implikasi terpenuhi."
+        },
+        {
+          "label": "D",
+          "text": "Server tidak aktif atau portal dapat diakses.",
+          "rationale": "Disjungsi ini bukan negasi logis dari implikasi."
+        },
+        {
+          "label": "E",
+          "text": "Server aktif dan portal tidak dapat diakses.",
+          "rationale": "Negasi P→Q adalah P∧¬Q: kondisi awal terjadi tetapi akibat yang dijanjikan tidak terjadi."
+        }
+      ],
+      "answer_key": "E",
+      "solution": "Negasi P→Q adalah P∧¬Q: kondisi awal terjadi tetapi akibat yang dijanjikan tidak terjadi.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "draft_id": "LOGIC-QUANTIFIER-002",
+      "source_id": "SKD26-SET03-TIU-021",
+      "family": "LOGIC",
+      "stem": "Semua petugas loket A telah mengikuti pelatihan. Sebagian petugas terlatih menjadi mentor. Apa yang pasti tentang petugas loket A?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Semua petugas loket A menjadi mentor.",
+          "rationale": "Sebagian petugas terlatih menjadi mentor tidak berarti semua petugas terlatih, termasuk loket A, menjadi mentor."
+        },
+        {
+          "label": "B",
+          "text": "Tidak ada petugas loket A yang menjadi mentor.",
+          "rationale": "Premis tidak menyatakan kelompok mentor terpisah dari petugas loket A."
+        },
+        {
+          "label": "C",
+          "text": "Sebagian petugas loket A pasti menjadi mentor.",
+          "rationale": "Tidak diketahui apakah anggota subset mentor berasal dari loket A atau kelompok lain."
+        },
+        {
+          "label": "D",
+          "text": "Semua petugas loket A terlatih; status mereka sebagai mentor tidak dapat dipastikan.",
+          "rationale": "Kesimpulan pertama langsung dari premis universal; premis kedua tidak cukup menghubungkan loket A dengan subset mentor."
+        },
+        {
+          "label": "E",
+          "text": "Semua mentor berasal dari loket A.",
+          "rationale": "Membalik informasi sebagian petugas terlatih menjadi mentor menjadi klaim universal tentang asal seluruh mentor."
+        }
+      ],
+      "answer_key": "D",
+      "solution": "Kesimpulan pertama langsung dari premis universal; premis kedua tidak cukup menghubungkan loket A dengan subset mentor.",
+      "status": "DRAFT_REQUIRES_SME_AND_PILOT",
+      "canonical_status": "UNCHANGED"
+    }
+  ],
+  "supersedes": "FULL-OPTION-AUTHORING-001",
+  "revision_scope": "Resolve all 11 REVISE findings and redesign the 1 REJECT item from BLIND-REVIEW-32-AI-001.",
+  "revision_notes": [
+    "Replaced weak/untraceable distractors in six percentage items.",
+    "Rewrote compass sequence/axis language and replaced weak transformation distractors.",
+    "Made LOGIC-MP subject linkage explicit.",
+    "Redesigned MATRIX-COUNT around cyclic positional transformation with five plausible permutations.",
+    "All keys and calculations independently rechecked; canonical bank remains unchanged."
+  ]
+}
