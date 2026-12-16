@@ -24,7 +24,7 @@
 "","COMPASS-QUARTER-002","SKD26-SET02-TIU-032","FIGURAL","Urutan arah: ↑, →, ↓, ... Jika setiap langkah merupakan putaran 90° searah jarum jam, arah berikutnya?","←","↗","→","↑","↙","","","","","","","",""
 "","COMPASS-ALTERNATING-STEP-002","SKD26-SET07-TIU-032","FIGURAL","Urutan: ↑, ↘, ↓, ↖, ↑, ... Jika langkah berulang +135° searah jarum jam lalu +45° searah jarum jam, arah berikutnya?","↗","←","↓","↘","↙","","","","","","","",""
 "","COMPASS-REFLECT-PAIR-002","SKD26-SET04-TIU-032","FIGURAL","Gunakan bidang koordinat dengan sumbu-x positif ke timur dan sumbu-y positif ke utara. Panah awal mengarah ke barat (←). Jika dicerminkan terhadap garis y=x (garis diagonal timur laut–barat daya), arah hasilnya adalah ...","↓","↑","→","←","↗","","","","","","","",""
-"","MATRIX-COUNT-002","SKD26-SET09-TIU-035","FIGURAL","Perhatikan matriks berikut. Setiap sel berisi tiga simbol yang disusun melingkar. Dari kiri ke kanan, susunan pada setiap sel bergeser satu posisi ke kiri; pola pergeseran yang sama berlaku pada setiap baris.
+"","MATRIX-COUNT-002","SKD26-SET09-TIU-035","FIGURAL","Perhatikan matriks berikut. Setiap sel berisi tiga simbol berbeda yang dipilih dari ●, ○, dan △. Tentukan susunan simbol yang tepat untuk menggantikan tanda tanya.
 
 Baris 1: ●○△ | ○△● | △●○
 Baris 2: ○△● | △●○ | ●○△
