@@ -260,3 +260,35 @@ The counts in sections 2 and 8 describe the earlier snapshot. Starting from PR #
 The same normalization in `npm run audit:questions` now yields 1,100 distinct summaries and zero repeated groups. The raw records and the records after loading all editorial scripts were compared by ID. The other 298 summaries, prompts, option order, keys, TKP weights and A–E notes were unchanged. Only the two repetition counters were updated in the embedded audit summary. The canonical bank and its compact browser export are unchanged.
 
 Shared principles and reasoning patterns remain intentional. The 14 work-rate groups still reuse numerical inputs. Distinct wording does not establish independent item difficulty or validate the TKP rubric. Independent review and empirical validation remain pending.
+
+## 11. Batch 02 work-rate redesign, 17 December 2026
+
+At 426cf4e, 32 of 40 work-rate items fell into 14 repeated ordered pairs. Counting (6, 4) with (4, 6) and (6, 3) with (3, 6) left 20 distinct unordered pairs. Both (4, 4) and (3, 6) yield 2.00 days. With only 19 different rounded durations, at least 21 records needed to change to give each item a distinct result.
+
+The revision retains 19 items intact. The 21 below specify simultaneous starts, separate work and final rounding. For solo times A and B in days, the combined daily rate is 1/A + 1/B. The key uses AB/(A+B) rounded once to hundredths. Distractors model errors such as assuming equal rates, double-counting a contribution or giving one worker a head start. Each option has its own explanation.
+
+| ID | Old A / B (days) | New A / B (days) | Retained key | Days |
+| --- | --- | --- | --- | ---: |
+| SKD26-SET01-TIU-018 | 6 / 4 | 6 / 17 | B | 4.43 |
+| SKD26-SET02-TIU-017 | 6 / 3 | 6 / 11 | D | 3.88 |
+| SKD26-SET03-TIU-018 | 3 / 6 | 8 / 13 | E | 4.95 |
+| SKD26-SET05-TIU-016 | 3 / 4 | 7 / 15 | B | 4.77 |
+| SKD26-SET05-TIU-017 | 4 / 6 | 11 / 14 | D | 6.16 |
+| SKD26-SET05-TIU-018 | 5 / 8 | 3 / 13 | A | 2.44 |
+| SKD26-SET06-TIU-016 | 4 / 5 | 3 / 16 | C | 2.53 |
+| SKD26-SET06-TIU-017 | 5 / 7 | 9 / 14 | C | 5.48 |
+| SKD26-SET06-TIU-018 | 6 / 3 | 4 / 8 | D | 2.67 |
+| SKD26-SET07-TIU-016 | 5 / 6 | 7 / 11 | C | 4.28 |
+| SKD26-SET07-TIU-017 | 6 / 8 | 10 / 12 | D | 5.45 |
+| SKD26-SET07-TIU-018 | 2 / 4 | 3 / 14 | C | 2.47 |
+| SKD26-SET08-TIU-016 | 6 / 7 | 9 / 10 | C | 4.74 |
+| SKD26-SET08-TIU-017 | 2 / 3 | 5 / 13 | D | 3.61 |
+| SKD26-SET08-TIU-018 | 3 / 5 | 3 / 11 | E | 2.36 |
+| SKD26-SET09-TIU-016 | 2 / 8 | 3 / 18 | B | 2.57 |
+| SKD26-SET09-TIU-017 | 3 / 4 | 8 / 10 | A | 4.44 |
+| SKD26-SET09-TIU-018 | 4 / 6 | 12 / 17 | A | 7.03 |
+| SKD26-SET10-TIU-016 | 3 / 3 | 7 / 9 | E | 3.94 |
+| SKD26-SET10-TIU-017 | 4 / 5 | 5 / 16 | E | 3.81 |
+| SKD26-SET10-TIU-018 | 5 / 7 | 9 / 16 | C | 5.76 |
+
+All 40 unordered pairs and all 40 rounded results are now distinct. The key letters match the previous Batch 02 revision and the corresponding canonical IDs. The editorial fallback and the canonical v3 bank have separate content. No canonical data, compact export, TKP weights or review status changed. Distinct values do not establish independent difficulty or SME approval.

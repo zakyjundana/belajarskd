@@ -12,6 +12,7 @@ const BANK_SCRIPTS = [
   "legacy-tiu-rationales",
   "legacy-tkp-rationales",
   "batch-02-editorial-explanations",
+  "batch-02-objective-option-explanations",
   "batch-02-tkp-calibration"
 ];
 
@@ -157,8 +158,19 @@ test("all 120 option orders retain each matrix answer and its original A-E notes
   const { sandbox } = await loadApp(okResponse(bank));
   const matrices = sandbox.__BANK.filter(item => item.k === "fma");
   assert.equal(matrices.length, 10);
+  verifyOptionOrders(sandbox, matrices, "Tepat:");
+});
+
+test("all 120 option orders preserve Batch 02 work-rate answers and feedback when v3 is unavailable", async () => {
+  const { sandbox } = await loadApp(async () => ({ ok: false, status: 503 }));
+  const rates = sandbox.__Q.filter(q => q.id?.startsWith("SKD26-SET") && q.q.includes("bekerja bersama dengan laju tetap"));
+  assert.equal(rates.length, 40);
+  verifyOptionOrders(sandbox, rates, "Tepat.");
+});
+
+function verifyOptionOrders(sandbox, questions, prefix) {
   sandbox.Math = Object.create(Math);
-  for (const raw of matrices) {
+  for (const raw of questions) {
     const orders = new Set();
     for (let seed = 0; seed < 120; seed++) {
       // Enumerate the 5 × 4 × 3 × 2 possible Fisher-Yates choices in this VM only.
@@ -178,12 +190,12 @@ test("all 120 option orders retain each matrix answer and its original A-E notes
         const note = item.raw.option_explanations["ABCDE"[original]];
         assert.equal(item.o[display], raw.o[original], raw.id);
         assert.ok(note.includes(item.o[display]), raw.id);
-        assert.equal(note.startsWith("Tepat:"), display === item.a, raw.id);
+        assert.equal(note.startsWith(prefix), display === item.a, raw.id);
       }
     }
     assert.equal(orders.size, 120, raw.id);
   }
-});
+}
 
 test("Set 08 invalid scores or notes reject the whole import and preserve playable fallback", async () => {
   for (const corrupt of [

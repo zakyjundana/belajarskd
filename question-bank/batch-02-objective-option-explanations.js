@@ -383,11 +383,11 @@
   },
   "SKD26-SET01-TIU-018": {
     "option_explanations": {
-      "A": "Waktu pada opsi 3.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.90 hari.",
-      "B": "Tepat. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari.",
-      "C": "Waktu pada opsi 2.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.90 hari.",
-      "D": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.00 hari.",
-      "E": "Waktu pada opsi 3.40 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.40 hari."
+      "A": "Tidak tepat. Pilihan 3.00 hari terlalu singkat. Membagi 6 dengan dua menganggap B secepat A. B memerlukan 17 hari sendiri sehingga waktu bersama lebih lama.",
+      "B": "Tepat. Untuk memetakan area survei, laju gabungan adalah 1/6 + 1/17 = 23/102 pekerjaan per hari. Kebalikannya memberi waktu 102/23 hari, dibulatkan menjadi 4.43 hari.",
+      "C": "Tidak tepat. Pilihan 2.55 hari terlalu singkat. Laju 2/6 + 1/17 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/6 pekerjaan per hari.",
+      "D": "Tidak tepat. Pilihan 5.10 hari terlalu lama. Laju 1/6 + 1/34 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/17 pekerjaan setiap hari.",
+      "E": "Tidak tepat. Pilihan 5.75 hari terlalu lama. Merata-ratakan 6 dan 17 lalu membagi dua mengabaikan perbedaan laju. Yang dijumlahkan adalah 1/6 dan 1/17 pekerjaan per hari."
     }
   },
   "SKD26-SET01-TIU-019": {
@@ -959,11 +959,11 @@
   },
   "SKD26-SET02-TIU-017": {
     "option_explanations": {
-      "A": "Waktu pada opsi 1.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 1.60 hari.",
-      "B": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 2.50 hari.",
-      "C": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.00 hari.",
-      "D": "Tepat. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari.",
-      "E": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.50 hari."
+      "A": "Tidak tepat. Pilihan 6.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 6/11 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "B": "Tidak tepat. Pilihan 2.87 hari terlalu singkat. Menjumlahkan 1/6 dan 2/11 menggandakan laju B. Bagian B per hari hanya 1/11.",
+      "C": "Tidak tepat. Pilihan 4.25 hari terlalu lama. Merata-ratakan 6 dan 11 lalu membagi dua mengabaikan perbedaan laju. Yang dijumlahkan adalah 1/6 dan 1/11 pekerjaan per hari.",
+      "D": "Tepat. Untuk memindai arsip, laju gabungan adalah 1/6 + 1/11 = 17/66 pekerjaan per hari. Kebalikannya memberi waktu 66/17 hari, dibulatkan menjadi 3.88 hari.",
+      "E": "Tidak tepat. Pilihan 5.50 hari terlalu lama. Membagi 11 dengan dua menyamakan laju A dengan B. A lebih cepat, sehingga keduanya selesai lebih awal."
     }
   },
   "SKD26-SET02-TIU-018": {
@@ -1553,11 +1553,11 @@
   },
   "SKD26-SET03-TIU-018": {
     "option_explanations": {
-      "A": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.00 hari.",
-      "B": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.50 hari.",
-      "C": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 2.50 hari.",
-      "D": "Waktu pada opsi 1.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 1.60 hari.",
-      "E": "Tepat. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari."
+      "A": "Tidak tepat. Pilihan 3.59 hari terlalu singkat. Menjumlahkan 1/8 dan 2/13 menggandakan laju B. Bagian B per hari hanya 1/13.",
+      "B": "Tidak tepat. Pilihan 4.33 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "C": "Tidak tepat. Pilihan 7.43 hari terlalu lama. Pada penyebut 104, bagian B bernilai 8/104. Memakai 1/104 untuk B membuat laju gabungan terlalu kecil.",
+      "D": "Tidak tepat. Pilihan 4.00 hari terlalu singkat. Membagi 8 dengan dua menganggap B secepat A. B memerlukan 13 hari sendiri sehingga waktu bersama lebih lama.",
+      "E": "Tepat. Untuk mengecat pagar, laju gabungan adalah 1/8 + 1/13 = 21/104 pekerjaan per hari. Kebalikannya memberi waktu 104/21 hari, dibulatkan menjadi 4.95 hari."
     }
   },
   "SKD26-SET03-TIU-019": {
@@ -2705,29 +2705,29 @@
   },
   "SKD26-SET05-TIU-016": {
     "option_explanations": {
-      "A": "Waktu pada opsi 2.71 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.71 hari.",
-      "B": "Tepat. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari.",
-      "C": "Waktu pada opsi 2.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.21 hari.",
-      "D": "Waktu pada opsi 3.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 3.21 hari.",
-      "E": "Waktu pada opsi 1.31 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 1.31 hari."
+      "A": "Tidak tepat. Pilihan 4.09 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "B": "Tepat. Untuk mencetak formulir, laju gabungan adalah 1/7 + 1/15 = 22/105 pekerjaan per hari. Kebalikannya memberi waktu 105/22 hari, dibulatkan menjadi 4.77 hari.",
+      "C": "Tidak tepat. Pilihan 5.50 hari terlalu lama. Merata-ratakan 7 dan 15 lalu membagi dua mengabaikan perbedaan laju. Yang dijumlahkan adalah 1/7 dan 1/15 pekerjaan per hari.",
+      "D": "Tidak tepat. Pilihan 3.50 hari terlalu singkat. Membagi 7 dengan dua menganggap B secepat A. B memerlukan 15 hari sendiri sehingga waktu bersama lebih lama.",
+      "E": "Tidak tepat. Pilihan 5.68 hari terlalu lama. Laju 1/7 + 1/30 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/15 pekerjaan setiap hari."
     }
   },
   "SKD26-SET05-TIU-017": {
     "option_explanations": {
-      "A": "Waktu pada opsi 2.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.90 hari.",
-      "B": "Waktu pada opsi 3.40 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.40 hari.",
-      "C": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.00 hari.",
-      "D": "Tepat. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari.",
-      "E": "Waktu pada opsi 3.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.90 hari."
+      "A": "Tidak tepat. Pilihan 5.50 hari terlalu singkat. Membagi 11 dengan dua menganggap B secepat A. B memerlukan 14 hari sendiri sehingga waktu bersama lebih lama.",
+      "B": "Tidak tepat. Pilihan 4.28 hari terlalu singkat. Menjumlahkan 1/11 dan 2/14 menggandakan laju B. Bagian B per hari hanya 1/14.",
+      "C": "Tidak tepat. Pilihan 3.95 hari terlalu singkat. Laju 2/11 + 1/14 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/11 pekerjaan per hari.",
+      "D": "Tepat. Untuk mengemas beras, laju gabungan adalah 1/11 + 1/14 = 25/154 pekerjaan per hari. Kebalikannya memberi waktu 154/25 hari, dibulatkan menjadi 6.16 hari.",
+      "E": "Tidak tepat. Pilihan 6.25 hari terlalu lama. Merata-ratakan 11 dan 14 lalu membagi dua mengabaikan perbedaan laju. Yang dijumlahkan adalah 1/11 dan 1/14 pekerjaan per hari."
     }
   },
   "SKD26-SET05-TIU-018": {
     "option_explanations": {
-      "A": "Tepat. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari.",
-      "B": "Waktu pada opsi 4.58 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 4.58 hari.",
-      "C": "Waktu pada opsi 4.08 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 4.08 hari.",
-      "D": "Waktu pada opsi 2.68 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 2.68 hari.",
-      "E": "Waktu pada opsi 3.58 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 3.58 hari."
+      "A": "Tepat. Untuk menggiling jagung, laju gabungan adalah 1/3 + 1/13 = 16/39 pekerjaan per hari. Kebalikannya memberi waktu 39/16 hari, dibulatkan menjadi 2.44 hari.",
+      "B": "Tidak tepat. Pilihan 2.79 hari terlalu lama. Pada penyebut 39, bagian B bernilai 3/39. Memakai 1/39 untuk B membuat laju gabungan terlalu kecil.",
+      "C": "Tidak tepat. Pilihan 2.69 hari terlalu lama. Laju 1/3 + 1/26 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/13 pekerjaan setiap hari.",
+      "D": "Tidak tepat. Pilihan 1.63 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "E": "Tidak tepat. Pilihan 3.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 3/13 pekerjaan sehingga target sudah tercapai lebih awal."
     }
   },
   "SKD26-SET05-TIU-019": {
@@ -3290,29 +3290,29 @@
   },
   "SKD26-SET06-TIU-016": {
     "option_explanations": {
-      "A": "Waktu pada opsi 1.82 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 1.82 hari.",
-      "B": "Waktu pada opsi 2.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 2.72 hari.",
-      "C": "Tepat. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari.",
-      "D": "Waktu pada opsi 3.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.72 hari.",
-      "E": "Waktu pada opsi 3.22 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.22 hari."
+      "A": "Tidak tepat. Pilihan 1.68 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "B": "Tidak tepat. Pilihan 1.37 hari terlalu singkat. Laju 2/3 + 1/16 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/3 pekerjaan per hari.",
+      "C": "Tepat. Untuk menyortir benih, laju gabungan adalah 1/3 + 1/16 = 19/48 pekerjaan per hari. Kebalikannya memberi waktu 48/19 hari, dibulatkan menjadi 2.53 hari.",
+      "D": "Tidak tepat. Pilihan 2.74 hari terlalu lama. Laju 1/3 + 1/32 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/16 pekerjaan setiap hari.",
+      "E": "Tidak tepat. Pilihan 2.82 hari terlalu lama. Pada penyebut 48, bagian B bernilai 3/48. Memakai 1/48 untuk B membuat laju gabungan terlalu kecil."
     }
   },
   "SKD26-SET06-TIU-017": {
     "option_explanations": {
-      "A": "Waktu pada opsi 3.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.42 hari.",
-      "B": "Waktu pada opsi 2.52 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 2.52 hari.",
-      "C": "Tepat. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari.",
-      "D": "Waktu pada opsi 4.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 4.42 hari.",
-      "E": "Waktu pada opsi 3.92 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.92 hari."
+      "A": "Tidak tepat. Pilihan 4.87 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "B": "Tidak tepat. Pilihan 5.75 hari terlalu lama. Merata-ratakan 9 dan 14 lalu membagi dua mengabaikan perbedaan laju. Yang dijumlahkan adalah 1/9 dan 1/14 pekerjaan per hari.",
+      "C": "Tepat. Untuk membersihkan lahan, laju gabungan adalah 1/9 + 1/14 = 23/126 pekerjaan per hari. Kebalikannya memberi waktu 126/23 hari, dibulatkan menjadi 5.48 hari.",
+      "D": "Tidak tepat. Pilihan 3.41 hari terlalu singkat. Laju 2/9 + 1/14 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/9 pekerjaan per hari.",
+      "E": "Tidak tepat. Pilihan 9.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 9/14 pekerjaan sehingga target sudah tercapai lebih awal."
     }
   },
   "SKD26-SET06-TIU-018": {
     "option_explanations": {
-      "A": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.50 hari.",
-      "B": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 2.50 hari.",
-      "C": "Waktu pada opsi 1.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 1.60 hari.",
-      "D": "Tepat. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari.",
-      "E": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.00 hari."
+      "A": "Tidak tepat. Pilihan 3.56 hari terlalu lama. Pada penyebut 32, bagian B bernilai 4/32. Memakai 1/32 untuk B membuat laju gabungan terlalu kecil.",
+      "B": "Tidak tepat. Pilihan 4.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 4/8 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "C": "Tidak tepat. Pilihan 3.20 hari terlalu lama. Laju 1/4 + 1/16 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/8 pekerjaan setiap hari.",
+      "D": "Tepat. Untuk menanam bibit, laju gabungan adalah 1/4 + 1/8 = 12/32 pekerjaan per hari. Kebalikannya memberi waktu 32/12 hari, dibulatkan menjadi 2.67 hari.",
+      "E": "Tidak tepat. Pilihan 2.00 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan."
     }
   },
   "SKD26-SET06-TIU-019": {
@@ -3875,29 +3875,29 @@
   },
   "SKD26-SET07-TIU-016": {
     "option_explanations": {
-      "A": "Waktu pada opsi 4.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 4.23 hari.",
-      "B": "Waktu pada opsi 3.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 3.73 hari.",
-      "C": "Tepat. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari.",
-      "D": "Waktu pada opsi 2.33 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 2.33 hari.",
-      "E": "Waktu pada opsi 3.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 3.23 hari."
+      "A": "Tidak tepat. Pilihan 5.50 hari terlalu lama. Membagi 11 dengan dua menyamakan laju A dengan B. A lebih cepat, sehingga keduanya selesai lebih awal.",
+      "B": "Tidak tepat. Pilihan 3.67 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "C": "Tepat. Untuk memeriksa berkas, laju gabungan adalah 1/7 + 1/11 = 18/77 pekerjaan per hari. Kebalikannya memberi waktu 77/18 hari, dibulatkan menjadi 4.28 hari.",
+      "D": "Tidak tepat. Pilihan 3.50 hari terlalu singkat. Membagi 7 dengan dua menganggap B secepat A. B memerlukan 11 hari sendiri sehingga waktu bersama lebih lama.",
+      "E": "Tidak tepat. Pilihan 3.08 hari terlalu singkat. Menjumlahkan 1/7 dan 2/11 menggandakan laju B. Bagian B per hari hanya 1/11."
     }
   },
   "SKD26-SET07-TIU-017": {
     "option_explanations": {
-      "A": "Waktu pada opsi 3.03 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 3.03 hari.",
-      "B": "Waktu pada opsi 4.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 4.93 hari.",
-      "C": "Waktu pada opsi 3.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 3.93 hari.",
-      "D": "Tepat. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari.",
-      "E": "Waktu pada opsi 4.43 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 4.43 hari."
+      "A": "Tidak tepat. Pilihan 10.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 10/12 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "B": "Tidak tepat. Pilihan 6.00 hari terlalu lama. Membagi 12 dengan dua menyamakan laju A dengan B. A lebih cepat, sehingga keduanya selesai lebih awal.",
+      "C": "Tidak tepat. Pilihan 3.75 hari terlalu singkat. Menjumlahkan 1/10 dan 2/12 menggandakan laju B. Bagian B per hari hanya 1/12.",
+      "D": "Tepat. Untuk memasukkan data, laju gabungan adalah 1/10 + 1/12 = 22/120 pekerjaan per hari. Kebalikannya memberi waktu 120/22 hari, dibulatkan menjadi 5.45 hari.",
+      "E": "Tidak tepat. Pilihan 3.53 hari terlalu singkat. Laju 2/10 + 1/12 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/10 pekerjaan per hari."
     }
   },
   "SKD26-SET07-TIU-018": {
     "option_explanations": {
-      "A": "Waktu pada opsi 2.33 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 2.33 hari.",
-      "B": "Waktu pada opsi 1.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 1.83 hari.",
-      "C": "Tepat. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari.",
-      "D": "Waktu pada opsi 2.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 2.83 hari.",
-      "E": "Waktu pada opsi 0.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 0.93 hari."
+      "A": "Tidak tepat. Pilihan 1.50 hari terlalu singkat. Membagi 3 dengan dua menganggap B secepat A. B memerlukan 14 hari sendiri sehingga waktu bersama lebih lama.",
+      "B": "Tidak tepat. Pilihan 1.35 hari terlalu singkat. Laju 2/3 + 1/14 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/3 pekerjaan per hari.",
+      "C": "Tepat. Untuk memberi label inventaris, laju gabungan adalah 1/3 + 1/14 = 17/42 pekerjaan per hari. Kebalikannya memberi waktu 42/17 hari, dibulatkan menjadi 2.47 hari.",
+      "D": "Tidak tepat. Pilihan 2.10 hari terlalu singkat. Menjumlahkan 1/3 dan 2/14 menggandakan laju B. Bagian B per hari hanya 1/14.",
+      "E": "Tidak tepat. Pilihan 2.71 hari terlalu lama. Laju 1/3 + 1/28 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/14 pekerjaan setiap hari."
     }
   },
   "SKD26-SET07-TIU-019": {
@@ -4460,29 +4460,29 @@
   },
   "SKD26-SET08-TIU-016": {
     "option_explanations": {
-      "A": "Waktu pada opsi 2.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 2.83 hari.",
-      "B": "Waktu pada opsi 3.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 3.73 hari.",
-      "C": "Tepat. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari.",
-      "D": "Waktu pada opsi 4.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 4.73 hari.",
-      "E": "Waktu pada opsi 4.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 4.23 hari."
+      "A": "Tidak tepat. Pilihan 8.18 hari terlalu lama. Pada penyebut 90, bagian B bernilai 9/90. Memakai 1/90 untuk B membuat laju gabungan terlalu kecil.",
+      "B": "Tidak tepat. Pilihan 3.10 hari terlalu singkat. Laju 2/9 + 1/10 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/9 pekerjaan per hari.",
+      "C": "Tepat. Untuk memeriksa laporan, laju gabungan adalah 1/9 + 1/10 = 19/90 pekerjaan per hari. Kebalikannya memberi waktu 90/19 hari, dibulatkan menjadi 4.74 hari.",
+      "D": "Tidak tepat. Pilihan 6.21 hari terlalu lama. Laju 1/9 + 1/20 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/10 pekerjaan setiap hari.",
+      "E": "Tidak tepat. Pilihan 5.00 hari terlalu lama. Membagi 10 dengan dua menyamakan laju A dengan B. A lebih cepat, sehingga keduanya selesai lebih awal."
     }
   },
   "SKD26-SET08-TIU-017": {
     "option_explanations": {
-      "A": "Waktu pada opsi 2.70 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 2.70 hari.",
-      "B": "Waktu pada opsi 0.80 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 0.80 hari.",
-      "C": "Waktu pada opsi 1.70 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 1.70 hari.",
-      "D": "Tepat. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari.",
-      "E": "Waktu pada opsi 2.20 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 2.20 hari."
+      "A": "Tidak tepat. Pilihan 2.50 hari terlalu singkat. Membagi 5 dengan dua menganggap B secepat A. B memerlukan 13 hari sendiri sehingga waktu bersama lebih lama.",
+      "B": "Tidak tepat. Pilihan 5.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 5/13 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "C": "Tidak tepat. Pilihan 4.64 hari terlalu lama. Pada penyebut 65, bagian B bernilai 5/65. Memakai 1/65 untuk B membuat laju gabungan terlalu kecil.",
+      "D": "Tepat. Untuk mencocokkan faktur, laju gabungan adalah 1/5 + 1/13 = 18/65 pekerjaan per hari. Kebalikannya memberi waktu 65/18 hari, dibulatkan menjadi 3.61 hari.",
+      "E": "Tidak tepat. Pilihan 2.10 hari terlalu singkat. Laju 2/5 + 1/13 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/5 pekerjaan per hari."
     }
   },
   "SKD26-SET08-TIU-018": {
     "option_explanations": {
-      "A": "Waktu pada opsi 1.48 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 1.48 hari.",
-      "B": "Waktu pada opsi 2.38 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 2.38 hari.",
-      "C": "Waktu pada opsi 3.38 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 3.38 hari.",
-      "D": "Waktu pada opsi 2.88 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 2.88 hari.",
-      "E": "Tepat. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari."
+      "A": "Tidak tepat. Pilihan 3.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 3/11 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "B": "Tidak tepat. Pilihan 1.94 hari terlalu singkat. Menjumlahkan 1/3 dan 2/11 menggandakan laju B. Bagian B per hari hanya 1/11.",
+      "C": "Tidak tepat. Pilihan 2.64 hari terlalu lama. Laju 1/3 + 1/22 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/11 pekerjaan setiap hari.",
+      "D": "Tidak tepat. Pilihan 1.57 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "E": "Tepat. Untuk memverifikasi tanda terima, laju gabungan adalah 1/3 + 1/11 = 14/33 pekerjaan per hari. Kebalikannya memberi waktu 33/14 hari, dibulatkan menjadi 2.36 hari."
     }
   },
   "SKD26-SET08-TIU-019": {
@@ -5045,29 +5045,29 @@
   },
   "SKD26-SET09-TIU-016": {
     "option_explanations": {
-      "A": "Waktu pada opsi 1.20 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 1.20 hari.",
-      "B": "Tepat. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari.",
-      "C": "Waktu pada opsi 2.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 2.10 hari.",
-      "D": "Waktu pada opsi 2.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 2.60 hari.",
-      "E": "Waktu pada opsi 3.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 3.10 hari."
+      "A": "Tidak tepat. Pilihan 2.84 hari terlalu lama. Pada penyebut 54, bagian B bernilai 3/54. Memakai 1/54 untuk B membuat laju gabungan terlalu kecil.",
+      "B": "Tepat. Untuk mengindeks dokumen, laju gabungan adalah 1/3 + 1/18 = 21/54 pekerjaan per hari. Kebalikannya memberi waktu 54/21 hari, dibulatkan menjadi 2.57 hari.",
+      "C": "Tidak tepat. Pilihan 1.38 hari terlalu singkat. Laju 2/3 + 1/18 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/3 pekerjaan per hari.",
+      "D": "Tidak tepat. Pilihan 3.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 3/18 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "E": "Tidak tepat. Pilihan 2.77 hari terlalu lama. Laju 1/3 + 1/36 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/18 pekerjaan setiap hari."
     }
   },
   "SKD26-SET09-TIU-017": {
     "option_explanations": {
-      "A": "Tepat. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari.",
-      "B": "Waktu pada opsi 2.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.21 hari.",
-      "C": "Waktu pada opsi 1.31 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 1.31 hari.",
-      "D": "Waktu pada opsi 3.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 3.21 hari.",
-      "E": "Waktu pada opsi 2.71 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.71 hari."
+      "A": "Tepat. Untuk menyalin rekaman, laju gabungan adalah 1/8 + 1/10 = 18/80 pekerjaan per hari. Kebalikannya memberi waktu 80/18 hari, dibulatkan menjadi 4.44 hari.",
+      "B": "Tidak tepat. Pilihan 3.89 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "C": "Tidak tepat. Pilihan 8.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 8/10 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "D": "Tidak tepat. Pilihan 3.08 hari terlalu singkat. Menjumlahkan 1/8 dan 2/10 menggandakan laju B. Bagian B per hari hanya 1/10.",
+      "E": "Tidak tepat. Pilihan 2.86 hari terlalu singkat. Laju 2/8 + 1/10 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/8 pekerjaan per hari."
     }
   },
   "SKD26-SET09-TIU-018": {
     "option_explanations": {
-      "A": "Tepat. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari.",
-      "B": "Waktu pada opsi 3.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.90 hari.",
-      "C": "Waktu pada opsi 2.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.90 hari.",
-      "D": "Waktu pada opsi 3.40 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.40 hari.",
-      "E": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.00 hari."
+      "A": "Tepat. Untuk mengelompokkan surat, laju gabungan adalah 1/12 + 1/17 = 29/204 pekerjaan per hari. Kebalikannya memberi waktu 204/29 hari, dibulatkan menjadi 7.03 hari.",
+      "B": "Tidak tepat. Pilihan 4.98 hari terlalu singkat. Menjumlahkan 1/12 dan 2/17 menggandakan laju B. Bagian B per hari hanya 1/17.",
+      "C": "Tidak tepat. Pilihan 4.43 hari terlalu singkat. Laju 2/12 + 1/17 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/12 pekerjaan per hari.",
+      "D": "Tidak tepat. Pilihan 7.25 hari terlalu lama. Merata-ratakan 12 dan 17 lalu membagi dua mengabaikan perbedaan laju. Yang dijumlahkan adalah 1/12 dan 1/17 pekerjaan per hari.",
+      "E": "Tidak tepat. Pilihan 8.87 hari terlalu lama. Laju 1/12 + 1/34 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/17 pekerjaan setiap hari."
     }
   },
   "SKD26-SET09-TIU-019": {
@@ -5630,29 +5630,29 @@
   },
   "SKD26-SET10-TIU-016": {
     "option_explanations": {
-      "A": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 2.00 hari.",
-      "B": "Waktu pada opsi 1.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 1.10 hari.",
-      "C": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 3.00 hari.",
-      "D": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 2.50 hari.",
-      "E": "Tepat. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari."
+      "A": "Tidak tepat. Pilihan 2.52 hari terlalu singkat. Laju 2/7 + 1/9 menghitung kontribusi A dua kali. A hanya menyelesaikan 1/7 pekerjaan per hari.",
+      "B": "Tidak tepat. Pilihan 4.50 hari terlalu lama. Membagi 9 dengan dua menyamakan laju A dengan B. A lebih cepat, sehingga keduanya selesai lebih awal.",
+      "C": "Tidak tepat. Pilihan 3.38 hari terlalu singkat. Ini waktu untuk menyelesaikan sisa pekerjaan jika A sudah bekerja sehari. Saat keduanya mulai, seluruh pekerjaan masih harus diselesaikan.",
+      "D": "Tidak tepat. Pilihan 3.50 hari terlalu singkat. Membagi 7 dengan dua menganggap B secepat A. B memerlukan 9 hari sendiri sehingga waktu bersama lebih lama.",
+      "E": "Tepat. Untuk memproses permohonan, laju gabungan adalah 1/7 + 1/9 = 16/63 pekerjaan per hari. Kebalikannya memberi waktu 63/16 hari, dibulatkan menjadi 3.94 hari."
     }
   },
   "SKD26-SET10-TIU-017": {
     "option_explanations": {
-      "A": "Waktu pada opsi 2.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 2.72 hari.",
-      "B": "Waktu pada opsi 3.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.72 hari.",
-      "C": "Waktu pada opsi 1.82 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 1.82 hari.",
-      "D": "Waktu pada opsi 3.22 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.22 hari.",
-      "E": "Tepat. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari."
+      "A": "Tidak tepat. Pilihan 4.32 hari terlalu lama. Laju 1/5 + 1/32 hanya memperhitungkan separuh kontribusi B. B menyelesaikan 1/16 pekerjaan setiap hari.",
+      "B": "Tidak tepat. Pilihan 3.08 hari terlalu singkat. Menjumlahkan 1/5 dan 2/16 menggandakan laju B. Bagian B per hari hanya 1/16.",
+      "C": "Tidak tepat. Pilihan 5.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 5/16 pekerjaan sehingga target sudah tercapai lebih awal.",
+      "D": "Tidak tepat. Pilihan 4.71 hari terlalu lama. Pada penyebut 80, bagian B bernilai 5/80. Memakai 1/80 untuk B membuat laju gabungan terlalu kecil.",
+      "E": "Tepat. Untuk menangani tiket bantuan, laju gabungan adalah 1/5 + 1/16 = 21/80 pekerjaan per hari. Kebalikannya memberi waktu 80/21 hari, dibulatkan menjadi 3.81 hari."
     }
   },
   "SKD26-SET10-TIU-018": {
     "option_explanations": {
-      "A": "Waktu pada opsi 3.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.42 hari.",
-      "B": "Waktu pada opsi 3.92 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.92 hari.",
-      "C": "Tepat. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari.",
-      "D": "Waktu pada opsi 4.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 4.42 hari.",
-      "E": "Waktu pada opsi 2.52 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 2.52 hari."
+      "A": "Tidak tepat. Pilihan 4.50 hari terlalu singkat. Membagi 9 dengan dua menganggap B secepat A. B memerlukan 16 hari sendiri sehingga waktu bersama lebih lama.",
+      "B": "Tidak tepat. Pilihan 8.00 hari terlalu lama. Membagi 16 dengan dua menyamakan laju A dengan B. A lebih cepat, sehingga keduanya selesai lebih awal.",
+      "C": "Tepat. Untuk meninjau pengaduan, laju gabungan adalah 1/9 + 1/16 = 25/144 pekerjaan per hari. Kebalikannya memberi waktu 144/25 hari, dibulatkan menjadi 5.76 hari.",
+      "D": "Tidak tepat. Pilihan 4.24 hari terlalu singkat. Menjumlahkan 1/9 dan 2/16 menggandakan laju B. Bagian B per hari hanya 1/16.",
+      "E": "Tidak tepat. Pilihan 9.00 hari terlalu lama. Ini waktu A bekerja sendiri. Dalam waktu yang sama, B mampu menyelesaikan 9/16 pekerjaan sehingga target sudah tercapai lebih awal."
     }
   },
   "SKD26-SET10-TIU-019": {
