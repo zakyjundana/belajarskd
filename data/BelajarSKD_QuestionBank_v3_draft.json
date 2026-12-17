@@ -2257,43 +2257,43 @@
           "section": "TIU",
           "number": 19,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua arsip digital memenuhi kriteria dokumen terverifikasi. Sebagian berkas layanan termasuk arsip digital. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap berkas digital merupakan berkas bernomor registrasi. Paling sedikit satu berkas pengaduan merupakan berkas digital. Apa yang dapat dipastikan dari kedua pernyataan tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian arsip digital bukan dokumen terverifikasi"
+              "text": "Setiap berkas pengaduan merupakan berkas bernomor registrasi."
             },
             {
               "key": "B",
-              "text": "Tidak ada berkas layanan yang memenuhi kriteria dokumen terverifikasi"
+              "text": "Setiap berkas bernomor registrasi merupakan berkas digital."
             },
             {
               "key": "C",
-              "text": "Semua dokumen terverifikasi termasuk berkas layanan"
+              "text": "Setidaknya satu berkas pengaduan merupakan berkas bernomor registrasi tetapi bukan berkas digital."
             },
             {
               "key": "D",
-              "text": "Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi"
+              "text": "Setidaknya satu berkas pengaduan merupakan berkas digital sekaligus berkas bernomor registrasi."
             },
             {
               "key": "E",
-              "text": "Semua berkas layanan memenuhi kriteria dokumen terverifikasi"
+              "text": "Paling sedikit satu berkas bernomor registrasi bukan berkas digital."
             }
           ],
           "answer": "D",
-          "explanation": "Sebagian berkas layanan termasuk arsip digital, dan semua arsip digital memenuhi kriteria dokumen terverifikasi; maka sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
+          "explanation": "Berkas pengaduan yang berbentuk digital mendapat nomor registrasi karena aturan itu berlaku bagi semua berkas digital. Kesimpulan ini cukup didukung oleh satu berkas pengaduan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Premis universal menyatakan semua arsip digital memenuhi kriteria dokumen terverifikasi. Karena itu, pernyataan bahwa sebagian anggota kelompok arsip digital bukan dokumen terverifikasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
-            "B": "Premis sudah menjamin keberadaan sebagian anggota berkas layanan yang dokumen terverifikasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
-            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan berkas layanan dengan dokumen terverifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen terverifikasi termasuk berkas layanan. Kesimpulan yang sah adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
-            "D": "Tepat: Sebagian berkas layanan termasuk arsip digital, dan semua arsip digital memenuhi kriteria dokumen terverifikasi; maka sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
-            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota berkas layanan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”."
+            "A": "Tidak tepat: Aturan mencakup setiap berkas digital, sedangkan belum tentu semua berkas pengaduan merupakan berkas digital. Satu contoh tidak cukup untuk mencakup seluruh kelompok.",
+            "B": "Tidak tepat: Setiap berkas digital merupakan berkas bernomor registrasi. Tidak ada ketentuan bahwa setiap berkas bernomor registrasi harus merupakan berkas digital.",
+            "C": "Tidak tepat: Contoh berkas pengaduan dalam premis justru termasuk kelompok berkas digital. Tidak ada bukti bahwa ada berkas pengaduan lain yang termasuk berkas bernomor registrasi tanpa menjadi berkas digital.",
+            "D": "Tepat: Aturan untuk semua berkas digital berlaku juga pada contoh berkas pengaduan yang disebutkan. Contoh itu pasti termasuk berkas bernomor registrasi.",
+            "E": "Tidak tepat: Kelompok berkas bernomor registrasi dapat sama persis dengan kelompok berkas digital. Tidak ada jaminan anggota di luar kelompok berkas digital."
           }
         },
         {
@@ -2349,43 +2349,43 @@
           "section": "TIU",
           "number": 21,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Jika suatu arsip digital telah diperiksa, maka dokumen terverifikasi diterbitkan. Pada kasus ini dokumen terverifikasi tidak diterbitkan. Kesimpulan logisnya adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu dokumen permohonan bukan dokumen bertanda tangan. Semua dokumen yang disetujui adalah dokumen bertanda tangan. Simpulan manakah yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Arsip digital belum diperiksa"
+              "text": "Setidaknya satu dokumen permohonan bukan dokumen yang disetujui."
             },
             {
               "key": "B",
-              "text": "Semua arsip digital tidak dapat diperiksa"
+              "text": "Tidak satu pun dokumen permohonan merupakan dokumen yang disetujui."
             },
             {
               "key": "C",
-              "text": "Arsip digital pasti bermasalah"
+              "text": "Semua dokumen bertanda tangan adalah dokumen yang disetujui."
             },
             {
               "key": "D",
-              "text": "Dokumen terverifikasi tidak berkaitan dengan pemeriksaan"
+              "text": "Setidaknya satu dokumen permohonan adalah dokumen yang disetujui."
             },
             {
               "key": "E",
-              "text": "Arsip digital pasti telah diperiksa"
+              "text": "Setidaknya satu dokumen bertanda tangan bukan dokumen yang disetujui."
             }
           ],
           "answer": "A",
-          "explanation": "Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
+          "explanation": "Dokumen permohonan tanpa tanda tangan tidak mungkin termasuk dokumen yang disetujui. Jika disetujui, dokumen yang sama wajib bertanda tangan. Ini tidak menentukan nasib dokumen permohonan lainnya.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; objek dalam soal belum diperiksa.",
-            "B": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
-            "C": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
-            "D": "Tidak tepat: premis secara eksplisit menghubungkan pemeriksaan dengan penerbitan laporan; menyebut keduanya tidak berkaitan bertentangan dengan hubungan itu.",
-            "E": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens."
+            "A": "Tepat: Jika contoh dokumen permohonan tadi termasuk dokumen yang disetujui, contoh itu wajib menjadi dokumen bertanda tangan. Ini bertentangan dengan premis.",
+            "B": "Tidak tepat: Contoh dokumen permohonan di luar kelompok dokumen bertanda tangan tidak mewakili seluruh kelompok dokumen permohonan. Kemungkinan adanya irisan kedua kelompok tetap terbuka.",
+            "C": "Tidak tepat: Menjadi dokumen bertanda tangan adalah syarat untuk menjadi dokumen yang disetujui. Membalik syarat itu menjadi jaminan tidak didukung premis.",
+            "D": "Tidak tepat: Tidak disebutkan contoh dokumen permohonan yang merupakan dokumen yang disetujui. Premis justru memberi satu contoh yang tidak memenuhi syarat.",
+            "E": "Tidak tepat: Semua dokumen bertanda tangan bisa saja merupakan dokumen yang disetujui. Tidak ada contoh yang memastikan adanya pengecualian."
           }
         },
         {
@@ -2395,43 +2395,43 @@
           "section": "TIU",
           "number": 22,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Sebagian arsip digital memiliki karakteristik dokumen terverifikasi. Semua yang memiliki karakteristik dokumen terverifikasi juga memenuhi kriteria berkas layanan. Kesimpulannya ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu arsip digital bukan arsip terverifikasi. Semua arsip digital adalah arsip layanan. Simpulan manakah yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Semua berkas layanan adalah arsip digital"
+              "text": "Setidaknya satu arsip layanan adalah arsip terverifikasi."
             },
             {
               "key": "B",
-              "text": "Semua arsip digital memenuhi kriteria berkas layanan"
+              "text": "Semua arsip layanan adalah arsip digital."
             },
             {
               "key": "C",
-              "text": "Sebagian dokumen terverifikasi bukan berkas layanan"
+              "text": "Setidaknya satu arsip digital adalah arsip terverifikasi."
             },
             {
               "key": "D",
-              "text": "Tidak ada arsip digital memenuhi kriteria berkas layanan"
+              "text": "Setidaknya satu arsip layanan bukan arsip digital."
             },
             {
               "key": "E",
-              "text": "Sebagian arsip digital memenuhi kriteria berkas layanan"
+              "text": "Setidaknya satu arsip layanan merupakan arsip digital tetapi bukan arsip terverifikasi."
             }
           ],
           "answer": "E",
-          "explanation": "Sebagian arsip digital memiliki karakteristik dokumen terverifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
+          "explanation": "Arsip digital yang belum memiliki status terverifikasi itu juga tercatat sebagai arsip layanan. Jadi ada arsip layanan yang bukan arsip terverifikasi. Premis tidak menyebut adanya arsip lain dengan status sebaliknya.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan arsip digital dengan berkas layanan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh berkas layanan termasuk arsip digital. Kesimpulan yang sah adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
-            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota arsip digital. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
-            "C": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”, bukan klaim negatif pada opsi ini.",
-            "D": "Premis sudah menjamin keberadaan sebagian anggota arsip digital yang berkas layanan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
-            "E": "Tepat: Sebagian arsip digital memiliki karakteristik dokumen terverifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C."
+            "A": "Tidak tepat: Adanya arsip layanan di luar kelompok arsip terverifikasi tidak membuktikan adanya arsip layanan di dalam kelompok itu.",
+            "B": "Tidak tepat: Aturan memasukkan setiap arsip digital ke kelompok arsip layanan. Arah sebaliknya tidak diberikan.",
+            "C": "Tidak tepat: Premis memberi contoh arsip digital yang bukan arsip terverifikasi. Tidak ada informasi bahwa ada arsip digital lain yang merupakan arsip terverifikasi.",
+            "D": "Tidak tepat: Kelompok arsip layanan bisa sama persis dengan kelompok arsip digital. Belum tentu ada anggota tambahan.",
+            "E": "Tepat: Contoh arsip digital itu sekaligus merupakan arsip layanan dan bukan arsip terverifikasi."
           }
         },
         {
@@ -7329,43 +7329,43 @@
           "section": "TIU",
           "number": 19,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua analis data memenuhi kriteria petugas evaluasi. Sebagian pegawai unit termasuk analis data. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap anggota tim evaluasi merupakan pegawai unit pusat. Setidaknya satu analis data merupakan anggota tim evaluasi. Pernyataan manakah yang harus benar berdasarkan kedua premis?",
           "options": [
             {
               "key": "A",
-              "text": "Semua pegawai unit memenuhi kriteria petugas evaluasi"
+              "text": "Setiap pegawai unit pusat merupakan analis data."
             },
             {
               "key": "B",
-              "text": "Semua petugas evaluasi termasuk pegawai unit"
+              "text": "Setidaknya satu analis data merupakan pegawai unit pusat tetapi bukan anggota tim evaluasi."
             },
             {
               "key": "C",
-              "text": "Sebagian pegawai unit memenuhi kriteria petugas evaluasi"
+              "text": "Setidaknya satu analis data merupakan pegawai unit pusat."
             },
             {
               "key": "D",
-              "text": "Sebagian analis data bukan petugas evaluasi"
+              "text": "Setiap analis data merupakan anggota tim evaluasi."
             },
             {
               "key": "E",
-              "text": "Tidak ada pegawai unit yang memenuhi kriteria petugas evaluasi"
+              "text": "Setidaknya satu pegawai unit pusat bukan anggota tim evaluasi."
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian pegawai unit termasuk analis data, dan semua analis data memenuhi kriteria petugas evaluasi; maka sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
+          "explanation": "Analis data yang menjadi anggota tim evaluasi juga merupakan pegawai unit pusat. Aturan tentang seluruh anggota tim berlaku pada analis itu, tetapi belum tentu pada analis lainnya.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai unit. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
-            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai unit dengan petugas evaluasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh petugas evaluasi termasuk pegawai unit. Kesimpulan yang sah adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
-            "C": "Tepat: Sebagian pegawai unit termasuk analis data, dan semua analis data memenuhi kriteria petugas evaluasi; maka sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
-            "D": "Premis universal menyatakan semua analis data memenuhi kriteria petugas evaluasi. Karena itu, pernyataan bahwa sebagian anggota kelompok analis data bukan petugas evaluasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
-            "E": "Premis sudah menjamin keberadaan sebagian anggota pegawai unit yang petugas evaluasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”."
+            "A": "Tidak tepat: Satu analis data yang juga merupakan pegawai unit pusat tidak berarti setiap pegawai unit pusat harus merupakan analis data.",
+            "B": "Tidak tepat: Contoh analis data dalam premis justru termasuk kelompok anggota tim evaluasi. Tidak ada bukti bahwa ada analis data lain yang termasuk pegawai unit pusat tanpa menjadi anggota tim evaluasi.",
+            "C": "Tepat: Aturan untuk semua anggota tim evaluasi berlaku juga pada contoh analis data yang disebutkan. Contoh itu pasti termasuk pegawai unit pusat.",
+            "D": "Tidak tepat: Premis hanya menyebut adanya analis data yang merupakan anggota tim evaluasi, tanpa menyatakan hal itu berlaku bagi semua analis data.",
+            "E": "Tidak tepat: Kelompok pegawai unit pusat dapat sama persis dengan kelompok anggota tim evaluasi. Tidak ada jaminan anggota di luar kelompok anggota tim evaluasi."
           }
         },
         {
@@ -12435,43 +12435,43 @@
           "section": "TIU",
           "number": 19,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua proposal layak memenuhi kriteria dokumen lengkap. Sebagian pengajuan termasuk proposal layak. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap proposal penelitian merupakan proposal yang ditelaah. Paling sedikit satu proposal penelitian bukan proposal pendanaan. Pernyataan manakah yang harus benar berdasarkan kedua premis?",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian proposal layak bukan dokumen lengkap"
+              "text": "Tidak satu pun proposal yang ditelaah merupakan proposal pendanaan."
             },
             {
               "key": "B",
-              "text": "Semua pengajuan memenuhi kriteria dokumen lengkap"
+              "text": "Paling sedikit satu proposal yang ditelaah merupakan proposal pendanaan."
             },
             {
               "key": "C",
-              "text": "Tidak ada pengajuan yang memenuhi kriteria dokumen lengkap"
+              "text": "Paling sedikit satu proposal pendanaan bukan proposal penelitian."
             },
             {
               "key": "D",
-              "text": "Semua dokumen lengkap termasuk pengajuan"
+              "text": "Setiap proposal yang ditelaah merupakan proposal penelitian."
             },
             {
               "key": "E",
-              "text": "Sebagian pengajuan memenuhi kriteria dokumen lengkap"
+              "text": "Paling sedikit satu proposal yang ditelaah bukan proposal pendanaan."
             }
           ],
           "answer": "E",
-          "explanation": "Sebagian pengajuan termasuk proposal layak, dan semua proposal layak memenuhi kriteria dokumen lengkap; maka sebagian pengajuan memenuhi kriteria dokumen lengkap.",
+          "explanation": "Pilih proposal penelitian yang bukan proposal pendanaan menurut premis. Proposal itu ikut ditelaah karena semua proposal penelitian ditelaah. Satu contoh ini cukup untuk memastikan adanya proposal yang ditelaah di luar kelompok pendanaan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Premis universal menyatakan semua proposal layak memenuhi kriteria dokumen lengkap. Karena itu, pernyataan bahwa sebagian anggota kelompok proposal layak bukan dokumen lengkap bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
-            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota pengajuan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
-            "C": "Premis sudah menjamin keberadaan sebagian anggota pengajuan yang dokumen lengkap. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
-            "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengajuan dengan dokumen lengkap tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen lengkap termasuk pengajuan. Kesimpulan yang sah adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
-            "E": "Tepat: Sebagian pengajuan termasuk proposal layak, dan semua proposal layak memenuhi kriteria dokumen lengkap; maka sebagian pengajuan memenuhi kriteria dokumen lengkap."
+            "A": "Tidak tepat: Satu proposal yang ditelaah di luar kelompok proposal pendanaan tidak cukup untuk menyatakan bahwa kedua kelompok terpisah sepenuhnya.",
+            "B": "Tidak tepat: Adanya proposal yang ditelaah di luar kelompok proposal pendanaan tidak membuktikan adanya proposal yang ditelaah di dalam kelompok itu.",
+            "C": "Tidak tepat: Keberadaan proposal penelitian di luar kelompok proposal pendanaan tidak menjamin adanya proposal pendanaan di luar kelompok proposal penelitian.",
+            "D": "Tidak tepat: Aturan memasukkan setiap proposal penelitian ke kelompok proposal yang ditelaah. Arah sebaliknya tidak diberikan.",
+            "E": "Tepat: Contoh proposal penelitian itu sekaligus merupakan proposal yang ditelaah dan bukan proposal pendanaan."
           }
         },
         {
@@ -12527,43 +12527,43 @@
           "section": "TIU",
           "number": 21,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Jika suatu proposal yang layak telah diperiksa, maka dokumen lengkap diterbitkan. Pada kasus ini dokumen lengkap tidak diterbitkan. Kesimpulan logisnya adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu proposal daerah merupakan proposal terpilih. Setiap proposal terpilih merupakan proposal yang didanai. Apa yang dapat dipastikan dari kedua pernyataan tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Proposal layak belum diperiksa"
+              "text": "Setidaknya satu proposal daerah merupakan proposal yang didanai."
             },
             {
               "key": "B",
-              "text": "Proposal layak pasti telah diperiksa"
+              "text": "Setiap proposal daerah merupakan proposal terpilih."
             },
             {
               "key": "C",
-              "text": "Dokumen lengkap tidak berkaitan dengan pemeriksaan"
+              "text": "Setiap proposal yang didanai merupakan proposal daerah."
             },
             {
               "key": "D",
-              "text": "Proposal layak pasti bermasalah"
+              "text": "Setidaknya satu proposal yang didanai bukan proposal terpilih."
             },
             {
               "key": "E",
-              "text": "Semua proposal layak tidak dapat diperiksa"
+              "text": "Setidaknya satu proposal daerah merupakan proposal yang didanai tetapi bukan proposal terpilih."
             }
           ],
           "answer": "A",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena dokumen lengkap tidak diterbitkan, proposal yang layak tersebut belum diperiksa, berdasarkan hubungan yang dinyatakan dalam premis.",
+          "explanation": "Ada proposal daerah yang terpilih. Karena semua proposal terpilih mendapat pendanaan, proposal daerah tersebut juga mendapat pendanaan. Tidak ada jaminan bahwa semua proposal daerah terpilih.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; proposal yang layak tersebut belum diperiksa.",
-            "B": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
-            "C": "Tidak tepat: premis secara eksplisit menghubungkan pemeriksaan dengan penerbitan laporan; menyebut keduanya tidak berkaitan bertentangan dengan hubungan itu.",
-            "D": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
-            "E": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis."
+            "A": "Tepat: Aturan untuk semua proposal terpilih berlaku juga pada contoh proposal daerah yang disebutkan. Contoh itu pasti termasuk proposal yang didanai.",
+            "B": "Tidak tepat: Premis hanya menyebut adanya proposal daerah yang merupakan proposal terpilih, tanpa menyatakan hal itu berlaku bagi semua proposal daerah.",
+            "C": "Tidak tepat: Satu proposal daerah yang juga merupakan proposal yang didanai tidak berarti setiap proposal yang didanai harus merupakan proposal daerah.",
+            "D": "Tidak tepat: Kelompok proposal yang didanai dapat sama persis dengan kelompok proposal terpilih. Tidak ada jaminan anggota di luar kelompok proposal terpilih.",
+            "E": "Tidak tepat: Contoh proposal daerah dalam premis justru termasuk kelompok proposal terpilih. Tidak ada bukti bahwa ada proposal daerah lain yang termasuk proposal yang didanai tanpa menjadi proposal terpilih."
           }
         },
         {
@@ -12619,43 +12619,43 @@
           "section": "TIU",
           "number": 23,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua proposal layak termasuk kelompok dokumen lengkap. Sebagian pengajuan tidak termasuk kelompok dokumen lengkap. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Semua pengajuan yang diterima adalah pengajuan dengan lampiran lengkap. Paling sedikit satu pengajuan daring bukan pengajuan dengan lampiran lengkap. Simpulan manakah yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian pengajuan tidak termasuk proposal layak"
+              "text": "Setidaknya satu pengajuan daring bukan pengajuan dengan lampiran lengkap dan bukan pengajuan yang diterima."
             },
             {
               "key": "B",
-              "text": "Tidak ada pengajuan yang termasuk dokumen lengkap"
+              "text": "Semua pengajuan dengan lampiran lengkap adalah pengajuan yang diterima."
             },
             {
               "key": "C",
-              "text": "Sebagian proposal layak termasuk pengajuan"
+              "text": "Paling sedikit satu pengajuan daring adalah pengajuan dengan lampiran lengkap."
             },
             {
               "key": "D",
-              "text": "Semua dokumen lengkap termasuk proposal layak"
+              "text": "Tidak satu pun pengajuan daring merupakan pengajuan yang diterima."
             },
             {
               "key": "E",
-              "text": "Semua pengajuan termasuk proposal layak"
+              "text": "Paling sedikit satu pengajuan yang diterima bukan pengajuan daring."
             }
           ],
           "answer": "A",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Pengajuan daring yang lampirannya tidak lengkap tidak dapat termasuk dalam kelompok yang diterima. Kelengkapan lampiran merupakan syarat penerimaan, bukan jaminan penerimaan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-            "B": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pengajuan tidak termasuk proposal layak”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
-            "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian pengajuan tidak termasuk proposal layak”.",
-            "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian pengajuan tidak termasuk proposal layak”.",
-            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota pengajuan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengajuan tidak termasuk proposal layak”."
+            "A": "Tepat: Jika contoh pengajuan daring tadi termasuk pengajuan yang diterima, contoh itu wajib menjadi pengajuan dengan lampiran lengkap. Ini bertentangan dengan premis.",
+            "B": "Tidak tepat: Menjadi pengajuan dengan lampiran lengkap adalah syarat untuk menjadi pengajuan yang diterima. Membalik syarat itu menjadi jaminan tidak didukung premis.",
+            "C": "Tidak tepat: Premis hanya menjamin ada pengajuan daring yang bukan pengajuan dengan lampiran lengkap. Tidak diketahui apakah ada anggota yang termasuk keduanya.",
+            "D": "Tidak tepat: Contoh pengajuan daring di luar kelompok pengajuan dengan lampiran lengkap tidak mewakili seluruh kelompok pengajuan daring. Kemungkinan adanya irisan kedua kelompok tetap terbuka.",
+            "E": "Tidak tepat: Contoh yang diberikan adalah pengajuan daring di luar kelompok pengajuan yang diterima. Contoh itu tidak menunjukkan adanya pengajuan yang diterima di luar kelompok pengajuan daring."
           }
         },
         {
@@ -17633,43 +17633,43 @@
           "section": "TIU",
           "number": 21,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Jika sebuah sensor aktif telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu sensor luar ruangan merupakan sensor aktif. Setiap sensor aktif merupakan sensor yang dipantau. Pernyataan manakah yang harus benar berdasarkan kedua premis?",
           "options": [
             {
               "key": "A",
-              "text": "Sensor aktif pasti telah diperiksa"
+              "text": "Setiap sensor yang dipantau merupakan sensor aktif."
             },
             {
               "key": "B",
-              "text": "Semua sensor aktif tidak dapat diperiksa"
+              "text": "Setidaknya satu sensor luar ruangan merupakan sensor yang dipantau tetapi bukan sensor aktif."
             },
             {
               "key": "C",
-              "text": "Sensor aktif pasti bermasalah"
+              "text": "Setiap sensor luar ruangan merupakan sensor yang dipantau."
             },
             {
               "key": "D",
-              "text": "Sensor aktif belum diperiksa"
+              "text": "Setidaknya satu sensor luar ruangan merupakan sensor yang dipantau."
             },
             {
               "key": "E",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Setidaknya satu sensor aktif bukan sensor luar ruangan."
             }
           ],
           "answer": "D",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, sensor aktif tersebut belum diperiksa, berdasarkan hubungan yang dinyatakan dalam premis.",
+          "explanation": "Sensor luar ruangan yang aktif ikut dipantau berdasarkan aturan untuk semua sensor aktif. Lokasi sensor lain yang dipantau tidak disebutkan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
-            "B": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
-            "C": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
-            "D": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; sensor aktif tersebut belum diperiksa.",
-            "E": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan."
+            "A": "Tidak tepat: Setiap sensor aktif merupakan sensor yang dipantau. Tidak ada ketentuan bahwa setiap sensor yang dipantau harus merupakan sensor aktif.",
+            "B": "Tidak tepat: Contoh sensor luar ruangan dalam premis justru termasuk kelompok sensor aktif. Tidak ada bukti bahwa ada sensor luar ruangan lain yang termasuk sensor yang dipantau tanpa menjadi sensor aktif.",
+            "C": "Tidak tepat: Aturan mencakup setiap sensor aktif, sedangkan belum tentu semua sensor luar ruangan merupakan sensor aktif. Satu contoh tidak cukup untuk mencakup seluruh kelompok.",
+            "D": "Tepat: Aturan untuk semua sensor aktif berlaku juga pada contoh sensor luar ruangan yang disebutkan. Contoh itu pasti termasuk sensor yang dipantau.",
+            "E": "Tidak tepat: Bisa saja semua sensor aktif termasuk sensor luar ruangan. Adanya anggota bersama tidak mengharuskan ada sensor aktif di luar kelompok sensor luar ruangan."
           }
         },
         {
@@ -22693,43 +22693,43 @@
           "section": "TIU",
           "number": 20,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan. Semua pegawai termasuk peserta tersertifikasi. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap pegawai bersertifikat merupakan pegawai yang lulus pelatihan dasar. Setidaknya satu pegawai cabang bukan pegawai yang lulus pelatihan dasar. Apa yang dapat dipastikan dari kedua pernyataan tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada pegawai yang termasuk pelatihan lanjutan"
+              "text": "Setidaknya satu pegawai cabang bukan pegawai bersertifikat."
             },
             {
               "key": "B",
-              "text": "Semua pelatihan lanjutan termasuk pegawai"
+              "text": "Setidaknya satu pegawai cabang merupakan pegawai bersertifikat."
             },
             {
               "key": "C",
-              "text": "Sebagian pegawai termasuk pelatihan lanjutan"
+              "text": "Setiap pegawai yang lulus pelatihan dasar merupakan pegawai bersertifikat."
             },
             {
               "key": "D",
-              "text": "Semua pegawai termasuk pelatihan lanjutan"
+              "text": "Tidak satu pun pegawai cabang merupakan pegawai bersertifikat."
             },
             {
               "key": "E",
-              "text": "Tidak dapat diketahui hubungan peserta tersertifikasi dan pegawai"
+              "text": "Setidaknya satu pegawai yang lulus pelatihan dasar bukan pegawai bersertifikat."
             }
           ],
           "answer": "A",
-          "explanation": "Karena semua pegawai termasuk peserta tersertifikasi dan tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan, maka tidak ada pegawai yang termasuk pelatihan lanjutan.",
+          "explanation": "Pegawai cabang yang tidak lulus pelatihan dasar tidak mungkin bersertifikat menurut aturan ini. Cukup ada satu pegawai cabang seperti itu untuk menarik simpulan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: Karena semua pegawai termasuk peserta tersertifikasi dan tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan, maka tidak ada pegawai yang termasuk pelatihan lanjutan.",
-            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai dengan pelatihan lanjutan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pelatihan lanjutan termasuk pegawai. Kesimpulan yang sah adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
-            "C": "Premis menyimpulkan bahwa tidak ada anggota pegawai yang pelatihan lanjutan. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
-            "D": "Premis menyimpulkan bahwa tidak ada anggota pegawai yang pelatihan lanjutan. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
-            "E": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”."
+            "A": "Tepat: Jika contoh pegawai cabang tadi termasuk pegawai bersertifikat, contoh itu wajib menjadi pegawai yang lulus pelatihan dasar. Ini bertentangan dengan premis.",
+            "B": "Tidak tepat: Tidak disebutkan contoh pegawai cabang yang merupakan pegawai bersertifikat. Premis justru memberi satu contoh yang tidak memenuhi syarat.",
+            "C": "Tidak tepat: Menjadi pegawai yang lulus pelatihan dasar adalah syarat untuk menjadi pegawai bersertifikat. Membalik syarat itu menjadi jaminan tidak didukung premis.",
+            "D": "Tidak tepat: Contoh pegawai cabang di luar kelompok pegawai yang lulus pelatihan dasar tidak mewakili seluruh kelompok pegawai cabang. Kemungkinan adanya irisan kedua kelompok tetap terbuka.",
+            "E": "Tidak tepat: Semua pegawai yang lulus pelatihan dasar bisa saja merupakan pegawai bersertifikat. Tidak ada contoh yang memastikan adanya pengecualian."
           }
         },
         {
@@ -22739,43 +22739,43 @@
           "section": "TIU",
           "number": 21,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Jika seorang peserta tersertifikasi telah menjalani pemeriksaan, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu peserta bersertifikat bukan peserta kelas lanjutan. Setiap peserta bersertifikat merupakan peserta terdaftar. Apa yang dapat dipastikan dari kedua pernyataan tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Peserta tersertifikasi pasti bermasalah"
+              "text": "Setidaknya satu peserta bersertifikat merupakan peserta kelas lanjutan."
             },
             {
               "key": "B",
-              "text": "Laporan pemeriksaan dapat terbit tanpa pemeriksaan"
+              "text": "Setidaknya satu peserta terdaftar bukan peserta bersertifikat."
             },
             {
               "key": "C",
-              "text": "Peserta tersertifikasi pasti telah diperiksa"
+              "text": "Setiap peserta terdaftar merupakan peserta bersertifikat."
             },
             {
               "key": "D",
-              "text": "Semua peserta tersertifikasi tidak dapat diperiksa"
+              "text": "Setidaknya satu peserta terdaftar merupakan peserta kelas lanjutan."
             },
             {
               "key": "E",
-              "text": "Peserta tersertifikasi belum diperiksa"
+              "text": "Setidaknya satu peserta terdaftar bukan peserta kelas lanjutan."
             }
           ],
           "answer": "E",
-          "explanation": "Bentuk: jika P maka Q; bukan Q; maka bukan P (modus tollens). Karena laporan hasil pemeriksaan tidak diterbitkan, peserta tersertifikasi tersebut belum menjalani pemeriksaan, berdasarkan hubungan dalam premis.",
+          "explanation": "Peserta bersertifikat yang tidak mengikuti kelas lanjutan tetap terdaftar. Orang yang sama menjadi contoh peserta terdaftar di luar kelas lanjutan. Keikutsertaan peserta lain tidak ditentukan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: premis hanya menghubungkan pemeriksaan dengan penerbitan laporan. Tidak ada informasi bahwa objek tersebut bermasalah, sehingga sifat itu tidak dapat disimpulkan.",
-            "B": "Tidak tepat: premis menyatakan bahwa pemeriksaan diikuti penerbitan laporan, bukan bahwa laporan dapat terbit tanpa pemeriksaan. Opsi ini membalik hubungan yang diberikan.",
-            "C": "Tidak tepat: fakta menyatakan laporan tidak diterbitkan. Menyimpulkan objek pasti telah diperiksa bertentangan dengan modus tollens.",
-            "D": "Tidak tepat: satu kasus laporan yang tidak terbit tidak membuktikan bahwa semua objek sejenis tidak dapat diperiksa; klaim universal melampaui premis.",
-            "E": "Tepat: bentuknya jika P maka Q, sedangkan fakta menyatakan Q tidak terjadi. Dengan modus tollens, P tidak terjadi; peserta tersertifikasi tersebut belum menjalani pemeriksaan."
+            "A": "Tidak tepat: Premis memberi contoh peserta bersertifikat yang bukan peserta kelas lanjutan. Tidak ada informasi bahwa ada peserta bersertifikat lain yang merupakan peserta kelas lanjutan.",
+            "B": "Tidak tepat: Kelompok peserta terdaftar bisa sama persis dengan kelompok peserta bersertifikat. Belum tentu ada anggota tambahan.",
+            "C": "Tidak tepat: Aturan memasukkan setiap peserta bersertifikat ke kelompok peserta terdaftar. Arah sebaliknya tidak diberikan.",
+            "D": "Tidak tepat: Adanya peserta terdaftar di luar kelompok peserta kelas lanjutan tidak membuktikan adanya peserta terdaftar di dalam kelompok itu.",
+            "E": "Tepat: Contoh peserta bersertifikat itu sekaligus merupakan peserta terdaftar dan bukan peserta kelas lanjutan."
           }
         },
         {
@@ -22831,43 +22831,43 @@
           "section": "TIU",
           "number": 23,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua peserta tersertifikasi termasuk kelompok pelatihan lanjutan. Sebagian pegawai tidak termasuk kelompok pelatihan lanjutan. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu peserta kelas malam adalah peserta yang lulus ujian. Semua peserta yang lulus ujian adalah peserta penerima sertifikat. Simpulan manakah yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian peserta tersertifikasi termasuk pegawai"
+              "text": "Setidaknya satu peserta penerima sertifikat bukan peserta yang lulus ujian."
             },
             {
               "key": "B",
-              "text": "Semua pegawai termasuk peserta tersertifikasi"
+              "text": "Semua peserta penerima sertifikat adalah peserta kelas malam."
             },
             {
               "key": "C",
-              "text": "Sebagian pegawai tidak termasuk peserta tersertifikasi"
+              "text": "Setidaknya satu peserta kelas malam merupakan peserta yang lulus ujian sekaligus peserta penerima sertifikat."
             },
             {
               "key": "D",
-              "text": "Semua pelatihan lanjutan termasuk peserta tersertifikasi"
+              "text": "Setidaknya satu peserta kelas malam merupakan peserta penerima sertifikat tetapi bukan peserta yang lulus ujian."
             },
             {
               "key": "E",
-              "text": "Tidak ada pegawai yang termasuk pelatihan lanjutan"
+              "text": "Semua peserta kelas malam adalah peserta penerima sertifikat."
             }
           ],
           "answer": "C",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Setidaknya satu peserta kelas malam lulus ujian. Peserta itu menerima sertifikat karena semua peserta yang lulus mendapatkannya. Sertifikat peserta lain tidak memberi informasi tentang jadwal kelasnya.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
-            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
-            "C": "Tepat: Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-            "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
-            "E": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok."
+            "A": "Tidak tepat: Kelompok peserta penerima sertifikat dapat sama persis dengan kelompok peserta yang lulus ujian. Tidak ada jaminan anggota di luar kelompok peserta yang lulus ujian.",
+            "B": "Tidak tepat: Satu peserta kelas malam yang juga merupakan peserta penerima sertifikat tidak berarti setiap peserta penerima sertifikat harus merupakan peserta kelas malam.",
+            "C": "Tepat: Aturan untuk semua peserta yang lulus ujian berlaku juga pada contoh peserta kelas malam yang disebutkan. Contoh itu pasti termasuk peserta penerima sertifikat.",
+            "D": "Tidak tepat: Contoh peserta kelas malam dalam premis justru termasuk kelompok peserta yang lulus ujian. Tidak ada bukti bahwa ada peserta kelas malam lain yang termasuk peserta penerima sertifikat tanpa menjadi peserta yang lulus ujian.",
+            "E": "Tidak tepat: Aturan mencakup setiap peserta yang lulus ujian, sedangkan belum tentu semua peserta kelas malam merupakan peserta yang lulus ujian. Satu contoh tidak cukup untuk mencakup seluruh kelompok."
           }
         },
         {
@@ -27937,43 +27937,43 @@
           "section": "TIU",
           "number": 23,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua produk lokal termasuk kelompok barang berstandar. Sebagian komoditas tidak termasuk kelompok barang berstandar. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap produk berlabel biru merupakan produk yang diuji. Paling sedikit satu produk lokal merupakan produk berlabel biru. Pernyataan manakah yang harus benar berdasarkan kedua premis?",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada komoditas yang termasuk barang berstandar"
+              "text": "Setiap produk lokal merupakan produk yang diuji."
             },
             {
               "key": "B",
-              "text": "Semua barang berstandar termasuk produk lokal"
+              "text": "Setidaknya satu produk yang diuji merupakan produk berlabel biru tetapi bukan produk lokal."
             },
             {
               "key": "C",
-              "text": "Sebagian produk lokal termasuk komoditas"
+              "text": "Setiap produk yang diuji merupakan produk berlabel biru."
             },
             {
               "key": "D",
-              "text": "Sebagian komoditas tidak termasuk produk lokal"
+              "text": "Paling sedikit satu produk lokal merupakan produk yang diuji."
             },
             {
               "key": "E",
-              "text": "Semua komoditas termasuk produk lokal"
+              "text": "Paling sedikit satu produk lokal bukan produk yang diuji."
             }
           ],
           "answer": "D",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Produk lokal berlabel biru yang disebut dalam premis termasuk produk yang diuji. Aturan pengujian hanya mencakup semua produk berlabel biru dan tidak menentukan label setiap produk lokal.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian komoditas tidak termasuk produk lokal”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
-            "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian komoditas tidak termasuk produk lokal”.",
-            "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian komoditas tidak termasuk produk lokal”.",
-            "D": "Tepat: Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-            "E": "Premis hanya menjamin hubungan itu pada sebagian anggota komoditas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian komoditas tidak termasuk produk lokal”."
+            "A": "Tidak tepat: Aturan mencakup setiap produk berlabel biru, sedangkan belum tentu semua produk lokal merupakan produk berlabel biru. Satu contoh tidak cukup untuk mencakup seluruh kelompok.",
+            "B": "Tidak tepat: Kelompok produk berlabel biru bisa seluruhnya terdiri dari produk lokal. Keberadaan produk yang diuji yang merupakan produk berlabel biru tetapi bukan produk lokal tidak dijamin.",
+            "C": "Tidak tepat: Setiap produk berlabel biru merupakan produk yang diuji. Tidak ada ketentuan bahwa setiap produk yang diuji harus merupakan produk berlabel biru.",
+            "D": "Tepat: Aturan untuk semua produk berlabel biru berlaku juga pada contoh produk lokal yang disebutkan. Contoh itu pasti termasuk produk yang diuji.",
+            "E": "Tidak tepat: Semua produk lokal mungkin termasuk produk yang diuji. Premis tidak memberi contoh yang berada di luar kelompok produk yang diuji."
           }
         },
         {
@@ -32905,43 +32905,43 @@
           "section": "TIU",
           "number": 20,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Tidak ada laporan audit yang termasuk temuan terdokumentasi. Semua hasil pemeriksaan termasuk laporan audit. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu laporan lapangan merupakan laporan yang diverifikasi. Setiap laporan yang diverifikasi merupakan laporan bernomor seri. Apa yang dapat dipastikan dari kedua pernyataan tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Tidak dapat diketahui hubungan laporan audit dan hasil pemeriksaan"
+              "text": "Setiap laporan lapangan merupakan laporan yang diverifikasi."
             },
             {
               "key": "B",
-              "text": "Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi"
+              "text": "Setidaknya satu laporan lapangan merupakan laporan bernomor seri."
             },
             {
               "key": "C",
-              "text": "Semua temuan terdokumentasi termasuk hasil pemeriksaan"
+              "text": "Setidaknya satu laporan bernomor seri bukan laporan yang diverifikasi."
             },
             {
               "key": "D",
-              "text": "Semua hasil pemeriksaan termasuk temuan terdokumentasi"
+              "text": "Setiap laporan bernomor seri merupakan laporan lapangan."
             },
             {
               "key": "E",
-              "text": "Sebagian hasil pemeriksaan termasuk temuan terdokumentasi"
+              "text": "Setidaknya satu laporan lapangan merupakan laporan bernomor seri tetapi bukan laporan yang diverifikasi."
             }
           ],
           "answer": "B",
-          "explanation": "Karena semua hasil pemeriksaan termasuk laporan audit dan tidak ada laporan audit yang termasuk temuan terdokumentasi, maka tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
+          "explanation": "Laporan lapangan yang sudah diverifikasi memiliki nomor seri. Aturan berlaku pada laporan itu tanpa perlu menganggap semua laporan lapangan sudah diverifikasi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
-            "B": "Tepat: Karena semua hasil pemeriksaan termasuk laporan audit dan tidak ada laporan audit yang termasuk temuan terdokumentasi, maka tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
-            "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan hasil pemeriksaan dengan temuan terdokumentasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh temuan terdokumentasi termasuk hasil pemeriksaan. Kesimpulan yang sah adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
-            "D": "Premis menyimpulkan bahwa tidak ada anggota hasil pemeriksaan yang temuan terdokumentasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
-            "E": "Premis menyimpulkan bahwa tidak ada anggota hasil pemeriksaan yang temuan terdokumentasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”."
+            "A": "Tidak tepat: Premis hanya menyebut adanya laporan lapangan yang merupakan laporan yang diverifikasi, tanpa menyatakan hal itu berlaku bagi semua laporan lapangan.",
+            "B": "Tepat: Aturan untuk semua laporan yang diverifikasi berlaku juga pada contoh laporan lapangan yang disebutkan. Contoh itu pasti termasuk laporan bernomor seri.",
+            "C": "Tidak tepat: Kelompok laporan bernomor seri dapat sama persis dengan kelompok laporan yang diverifikasi. Tidak ada jaminan anggota di luar kelompok laporan yang diverifikasi.",
+            "D": "Tidak tepat: Satu laporan lapangan yang juga merupakan laporan bernomor seri tidak berarti setiap laporan bernomor seri harus merupakan laporan lapangan.",
+            "E": "Tidak tepat: Contoh laporan lapangan dalam premis justru termasuk kelompok laporan yang diverifikasi. Tidak ada bukti bahwa ada laporan lapangan lain yang termasuk laporan bernomor seri tanpa menjadi laporan yang diverifikasi."
           }
         },
         {
@@ -32997,43 +32997,43 @@
           "section": "TIU",
           "number": 22,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Sebagian laporan audit juga merupakan temuan terdokumentasi. Semua temuan terdokumentasi memenuhi kriteria hasil pemeriksaan. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Semua laporan yang diterbitkan adalah laporan yang ditandatangani. Setidaknya satu laporan pemeriksaan bukan laporan yang ditandatangani. Simpulan manakah yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian temuan terdokumentasi bukan hasil pemeriksaan"
+              "text": "Tidak satu pun laporan pemeriksaan merupakan laporan yang diterbitkan."
             },
             {
               "key": "B",
-              "text": "Semua hasil pemeriksaan adalah laporan audit"
+              "text": "Setidaknya satu laporan pemeriksaan adalah laporan yang ditandatangani."
             },
             {
               "key": "C",
-              "text": "Sebagian laporan audit memenuhi kriteria hasil pemeriksaan"
+              "text": "Setidaknya satu laporan pemeriksaan bukan laporan yang diterbitkan."
             },
             {
               "key": "D",
-              "text": "Semua laporan audit memenuhi kriteria hasil pemeriksaan"
+              "text": "Setidaknya satu laporan yang ditandatangani bukan laporan yang diterbitkan."
             },
             {
               "key": "E",
-              "text": "Tidak ada laporan audit memenuhi kriteria hasil pemeriksaan"
+              "text": "Semua laporan yang ditandatangani adalah laporan yang diterbitkan."
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian laporan audit juga merupakan temuan terdokumentasi. Semua temuan terdokumentasi memenuhi kriteria hasil pemeriksaan. Karena itu, sebagian laporan audit memenuhi kriteria hasil pemeriksaan.",
+          "explanation": "Laporan pemeriksaan tanpa tanda tangan tidak dapat menjadi laporan terbitan karena setiap laporan yang diterbitkan harus ditandatangani. Status laporan pemeriksaan lainnya tidak dapat dipastikan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”, bukan klaim negatif pada opsi ini.",
-            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan laporan audit dengan hasil pemeriksaan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh hasil pemeriksaan termasuk laporan audit. Kesimpulan yang sah adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
-            "C": "Tepat: sebagian laporan audit merupakan temuan terdokumentasi, dan semua temuan terdokumentasi memenuhi kriteria hasil pemeriksaan; jadi sebagian laporan audit memenuhi kriteria hasil pemeriksaan.",
-            "D": "Premis hanya menjamin hubungan itu pada sebagian anggota laporan audit. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
-            "E": "Premis sudah menjamin keberadaan sebagian anggota laporan audit yang hasil pemeriksaan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”."
+            "A": "Tidak tepat: Contoh laporan pemeriksaan di luar kelompok laporan yang ditandatangani tidak mewakili seluruh kelompok laporan pemeriksaan. Kemungkinan adanya irisan kedua kelompok tetap terbuka.",
+            "B": "Tidak tepat: Premis hanya menjamin ada laporan pemeriksaan yang bukan laporan yang ditandatangani. Tidak diketahui apakah ada anggota yang termasuk keduanya.",
+            "C": "Tepat: Jika contoh laporan pemeriksaan tadi termasuk laporan yang diterbitkan, contoh itu wajib menjadi laporan yang ditandatangani. Ini bertentangan dengan premis.",
+            "D": "Tidak tepat: Semua laporan yang ditandatangani bisa saja merupakan laporan yang diterbitkan. Tidak ada contoh yang memastikan adanya pengecualian.",
+            "E": "Tidak tepat: Menjadi laporan yang ditandatangani adalah syarat untuk menjadi laporan yang diterbitkan. Membalik syarat itu menjadi jaminan tidak didukung premis."
           }
         },
         {
@@ -33043,43 +33043,43 @@
           "section": "TIU",
           "number": 23,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua laporan audit termasuk kelompok temuan terdokumentasi. Sebagian hasil pemeriksaan tidak termasuk kelompok temuan terdokumentasi. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Semua laporan audit adalah laporan yang diarsipkan. Setidaknya satu laporan audit bukan laporan yang dipublikasikan. Simpulan manakah yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Semua hasil pemeriksaan termasuk laporan audit"
+              "text": "Semua laporan yang diarsipkan adalah laporan audit."
             },
             {
               "key": "B",
-              "text": "Sebagian laporan audit termasuk hasil pemeriksaan"
+              "text": "Setidaknya satu laporan yang diarsipkan adalah laporan yang dipublikasikan."
             },
             {
               "key": "C",
-              "text": "Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi"
+              "text": "Setidaknya satu laporan yang dipublikasikan bukan laporan audit."
             },
             {
               "key": "D",
-              "text": "Semua temuan terdokumentasi termasuk laporan audit"
+              "text": "Tidak satu pun laporan yang diarsipkan merupakan laporan yang dipublikasikan."
             },
             {
               "key": "E",
-              "text": "Sebagian hasil pemeriksaan tidak termasuk laporan audit"
+              "text": "Setidaknya satu laporan yang diarsipkan merupakan laporan audit tetapi bukan laporan yang dipublikasikan."
             }
           ],
           "answer": "E",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Laporan audit yang tidak dipublikasikan termasuk dalam arsip karena setiap laporan audit diarsipkan. Dengan demikian, ada laporan dalam arsip yang tidak dipublikasikan. Status publikasi laporan lain tidak diketahui.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota hasil pemeriksaan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
-            "B": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
-            "C": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
-            "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
-            "E": "Tepat: Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A."
+            "A": "Tidak tepat: Aturan memasukkan setiap laporan audit ke kelompok laporan yang diarsipkan. Arah sebaliknya tidak diberikan.",
+            "B": "Tidak tepat: Adanya laporan yang diarsipkan di luar kelompok laporan yang dipublikasikan tidak membuktikan adanya laporan yang diarsipkan di dalam kelompok itu.",
+            "C": "Tidak tepat: Keberadaan laporan audit di luar kelompok laporan yang dipublikasikan tidak menjamin adanya laporan yang dipublikasikan di luar kelompok laporan audit.",
+            "D": "Tidak tepat: Satu laporan yang diarsipkan di luar kelompok laporan yang dipublikasikan tidak cukup untuk menyatakan bahwa kedua kelompok terpisah sepenuhnya.",
+            "E": "Tepat: Contoh laporan audit itu sekaligus merupakan laporan yang diarsipkan dan bukan laporan yang dipublikasikan."
           }
         },
         {
@@ -38011,43 +38011,43 @@
           "section": "TIU",
           "number": 20,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Tidak ada akun resmi yang termasuk akses terotorisasi. Semua pengguna termasuk akun resmi. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu akun unit daerah merupakan akun yang terverifikasi. Setiap akun yang terverifikasi merupakan akun dengan akses portal. Pernyataan manakah yang harus benar berdasarkan kedua premis?",
           "options": [
             {
               "key": "A",
-              "text": "Semua akses terotorisasi termasuk pengguna"
+              "text": "Setiap akun dengan akses portal merupakan akun yang terverifikasi."
             },
             {
               "key": "B",
-              "text": "Tidak dapat diketahui hubungan akun resmi dan pengguna"
+              "text": "Setiap akun unit daerah merupakan akun dengan akses portal."
             },
             {
               "key": "C",
-              "text": "Semua pengguna termasuk akses terotorisasi"
+              "text": "Setidaknya satu akun dengan akses portal merupakan akun yang terverifikasi tetapi bukan akun unit daerah."
             },
             {
               "key": "D",
-              "text": "Sebagian pengguna termasuk akses terotorisasi"
+              "text": "Setidaknya satu akun unit daerah bukan akun dengan akses portal."
             },
             {
               "key": "E",
-              "text": "Tidak ada pengguna yang termasuk akses terotorisasi"
+              "text": "Setidaknya satu akun unit daerah merupakan akun yang terverifikasi sekaligus akun dengan akses portal."
             }
           ],
           "answer": "E",
-          "explanation": "Karena semua pengguna termasuk akun resmi dan tidak ada akun resmi yang termasuk akses terotorisasi, maka tidak ada pengguna yang termasuk akses terotorisasi.",
+          "explanation": "Akun unit daerah yang terverifikasi memperoleh akses portal berdasarkan aturan untuk semua akun terverifikasi. Tidak diperlukan asumsi tentang pemilik akun atau tentang akun lain.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengguna dengan akses terotorisasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh akses terotorisasi termasuk pengguna. Kesimpulan yang sah adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
-            "B": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
-            "C": "Premis menyimpulkan bahwa tidak ada anggota pengguna yang akses terotorisasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pengguna yang termasuk akses terotorisasi”.",
-            "D": "Premis menyimpulkan bahwa tidak ada anggota pengguna yang akses terotorisasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada pengguna yang termasuk akses terotorisasi”.",
-            "E": "Tepat: Karena semua pengguna termasuk akun resmi dan tidak ada akun resmi yang termasuk akses terotorisasi, maka tidak ada pengguna yang termasuk akses terotorisasi."
+            "A": "Tidak tepat: Setiap akun yang terverifikasi merupakan akun dengan akses portal. Tidak ada ketentuan bahwa setiap akun dengan akses portal harus merupakan akun yang terverifikasi.",
+            "B": "Tidak tepat: Aturan mencakup setiap akun yang terverifikasi, sedangkan belum tentu semua akun unit daerah merupakan akun yang terverifikasi. Satu contoh tidak cukup untuk mencakup seluruh kelompok.",
+            "C": "Tidak tepat: Kelompok akun yang terverifikasi bisa seluruhnya terdiri dari akun unit daerah. Keberadaan akun dengan akses portal yang merupakan akun yang terverifikasi tetapi bukan akun unit daerah tidak dijamin.",
+            "D": "Tidak tepat: Semua akun unit daerah mungkin termasuk akun dengan akses portal. Premis tidak memberi contoh yang berada di luar kelompok akun dengan akses portal.",
+            "E": "Tepat: Aturan untuk semua akun yang terverifikasi berlaku juga pada contoh akun unit daerah yang disebutkan. Contoh itu pasti termasuk akun dengan akses portal."
           }
         },
         {
@@ -43071,43 +43071,43 @@
           "section": "TIU",
           "number": 19,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua program prioritas memenuhi kriteria kegiatan terukur. Sebagian rencana kerja termasuk program prioritas. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap program yang didanai merupakan program dengan target terukur. Paling sedikit satu program daerah bukan program dengan target terukur. Apa yang dapat dipastikan dari kedua pernyataan tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Semua rencana kerja memenuhi kriteria kegiatan terukur"
+              "text": "Paling sedikit satu program dengan target terukur bukan program yang didanai."
             },
             {
               "key": "B",
-              "text": "Tidak ada rencana kerja yang memenuhi kriteria kegiatan terukur"
+              "text": "Tidak satu pun program daerah merupakan program yang didanai."
             },
             {
               "key": "C",
-              "text": "Sebagian program prioritas bukan kegiatan terukur"
+              "text": "Paling sedikit satu program daerah merupakan program yang didanai."
             },
             {
               "key": "D",
-              "text": "Sebagian rencana kerja memenuhi kriteria kegiatan terukur"
+              "text": "Setidaknya satu program daerah bukan program dengan target terukur dan bukan program yang didanai."
             },
             {
               "key": "E",
-              "text": "Semua kegiatan terukur termasuk rencana kerja"
+              "text": "Setiap program dengan target terukur merupakan program yang didanai."
             }
           ],
           "answer": "D",
-          "explanation": "Sebagian rencana kerja termasuk program prioritas, dan semua program prioritas memenuhi kriteria kegiatan terukur; maka sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
+          "explanation": "Program daerah tanpa target terukur tidak mungkin memperoleh pendanaan berdasarkan syarat yang diberikan. Premis tidak menyatakan bahwa target terukur saja menjamin pendanaan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota rencana kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
-            "B": "Premis sudah menjamin keberadaan sebagian anggota rencana kerja yang kegiatan terukur. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
-            "C": "Premis universal menyatakan semua program prioritas memenuhi kriteria kegiatan terukur. Karena itu, pernyataan bahwa sebagian anggota kelompok program prioritas bukan kegiatan terukur bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
-            "D": "Tepat: Sebagian rencana kerja termasuk program prioritas, dan semua program prioritas memenuhi kriteria kegiatan terukur; maka sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
-            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan rencana kerja dengan kegiatan terukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh kegiatan terukur termasuk rencana kerja. Kesimpulan yang sah adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”."
+            "A": "Tidak tepat: Semua program dengan target terukur bisa saja merupakan program yang didanai. Tidak ada contoh yang memastikan adanya pengecualian.",
+            "B": "Tidak tepat: Contoh program daerah di luar kelompok program dengan target terukur tidak mewakili seluruh kelompok program daerah. Kemungkinan adanya irisan kedua kelompok tetap terbuka.",
+            "C": "Tidak tepat: Tidak disebutkan contoh program daerah yang merupakan program yang didanai. Premis justru memberi satu contoh yang tidak memenuhi syarat.",
+            "D": "Tepat: Jika contoh program daerah tadi termasuk program yang didanai, contoh itu wajib menjadi program dengan target terukur. Ini bertentangan dengan premis.",
+            "E": "Tidak tepat: Menjadi program dengan target terukur adalah syarat untuk menjadi program yang didanai. Membalik syarat itu menjadi jaminan tidak didukung premis."
           }
         },
         {
@@ -43117,43 +43117,43 @@
           "section": "TIU",
           "number": 20,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Tidak ada program prioritas yang termasuk kegiatan terukur. Semua rencana kerja termasuk program prioritas. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu program prioritas bukan program dengan indikator tahunan. Setiap program prioritas merupakan program yang dievaluasi. Pernyataan manakah yang harus benar berdasarkan kedua premis?",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian rencana kerja termasuk kegiatan terukur"
+              "text": "Setidaknya satu program yang dievaluasi merupakan program dengan indikator tahunan."
             },
             {
               "key": "B",
-              "text": "Semua kegiatan terukur termasuk rencana kerja"
+              "text": "Setidaknya satu program yang dievaluasi bukan program prioritas."
             },
             {
               "key": "C",
-              "text": "Tidak ada rencana kerja yang termasuk kegiatan terukur"
+              "text": "Setidaknya satu program yang dievaluasi bukan program dengan indikator tahunan."
             },
             {
               "key": "D",
-              "text": "Tidak dapat diketahui hubungan program prioritas dan rencana kerja"
+              "text": "Tidak satu pun program yang dievaluasi merupakan program dengan indikator tahunan."
             },
             {
               "key": "E",
-              "text": "Semua rencana kerja termasuk kegiatan terukur"
+              "text": "Setidaknya satu program prioritas merupakan program dengan indikator tahunan."
             }
           ],
           "answer": "C",
-          "explanation": "Karena semua rencana kerja termasuk program prioritas dan tidak ada program prioritas yang termasuk kegiatan terukur, maka tidak ada rencana kerja yang termasuk kegiatan terukur.",
+          "explanation": "Program prioritas tanpa indikator tahunan tetap dievaluasi. Program itulah contoh yang diperlukan. Evaluasi tidak dengan sendirinya menjamin adanya program lain dengan indikator tahunan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Premis menyimpulkan bahwa tidak ada anggota rencana kerja yang kegiatan terukur. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
-            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan rencana kerja dengan kegiatan terukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh kegiatan terukur termasuk rencana kerja. Kesimpulan yang sah adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
-            "C": "Tepat: Karena semua rencana kerja termasuk program prioritas dan tidak ada program prioritas yang termasuk kegiatan terukur, maka tidak ada rencana kerja yang termasuk kegiatan terukur.",
-            "D": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
-            "E": "Premis menyimpulkan bahwa tidak ada anggota rencana kerja yang kegiatan terukur. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada rencana kerja yang termasuk kegiatan terukur”."
+            "A": "Tidak tepat: Adanya program yang dievaluasi di luar kelompok program dengan indikator tahunan tidak membuktikan adanya program yang dievaluasi di dalam kelompok itu.",
+            "B": "Tidak tepat: Kelompok program yang dievaluasi bisa sama persis dengan kelompok program prioritas. Belum tentu ada anggota tambahan.",
+            "C": "Tepat: Contoh program prioritas itu sekaligus merupakan program yang dievaluasi dan bukan program dengan indikator tahunan.",
+            "D": "Tidak tepat: Satu program yang dievaluasi di luar kelompok program dengan indikator tahunan tidak cukup untuk menyatakan bahwa kedua kelompok terpisah sepenuhnya.",
+            "E": "Tidak tepat: Premis memberi contoh program prioritas yang bukan program dengan indikator tahunan. Tidak ada informasi bahwa ada program prioritas lain yang merupakan program dengan indikator tahunan."
           }
         },
         {
@@ -43209,43 +43209,43 @@
           "section": "TIU",
           "number": 22,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Sebagian program prioritas merupakan kegiatan terukur. Semua kegiatan terukur memenuhi kriteria rencana kerja. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setidaknya satu program kesehatan adalah program prioritas. Semua program prioritas adalah program yang dipantau. Simpulan manakah yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Sebagian kegiatan terukur bukan rencana kerja"
+              "text": "Semua program yang dipantau adalah program kesehatan."
             },
             {
               "key": "B",
-              "text": "Sebagian program prioritas memenuhi kriteria rencana kerja"
+              "text": "Setidaknya satu program kesehatan adalah program yang dipantau."
             },
             {
               "key": "C",
-              "text": "Semua program prioritas memenuhi kriteria rencana kerja"
+              "text": "Setidaknya satu program kesehatan merupakan program yang dipantau tetapi bukan program prioritas."
             },
             {
               "key": "D",
-              "text": "Tidak ada program prioritas memenuhi kriteria rencana kerja"
+              "text": "Semua program kesehatan adalah program yang dipantau."
             },
             {
               "key": "E",
-              "text": "Semua rencana kerja adalah program prioritas"
+              "text": "Setidaknya satu program yang dipantau bukan program prioritas."
             }
           ],
           "answer": "B",
-          "explanation": "Sebagian program prioritas merupakan kegiatan terukur. Semua kegiatan terukur memenuhi kriteria rencana kerja. Karena itu, sebagian program prioritas memenuhi kriteria rencana kerja.",
+          "explanation": "Program kesehatan yang berstatus prioritas ikut dipantau. Premis menjamin keberadaan satu program seperti itu tanpa membatasi pemantauan hanya pada program prioritas.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”, bukan klaim negatif pada opsi ini.",
-            "B": "Tepat: sebagian program prioritas merupakan kegiatan terukur, dan semua kegiatan terukur memenuhi kriteria rencana kerja; jadi sebagian program prioritas memenuhi kriteria rencana kerja.",
-            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota program prioritas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
-            "D": "Premis sudah menjamin keberadaan sebagian anggota program prioritas yang rencana kerja. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
-            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan program prioritas dengan rencana kerja tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh rencana kerja termasuk program prioritas. Kesimpulan yang sah adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”."
+            "A": "Tidak tepat: Satu program kesehatan yang juga merupakan program yang dipantau tidak berarti setiap program yang dipantau harus merupakan program kesehatan.",
+            "B": "Tepat: Aturan untuk semua program prioritas berlaku juga pada contoh program kesehatan yang disebutkan. Contoh itu pasti termasuk program yang dipantau.",
+            "C": "Tidak tepat: Contoh program kesehatan dalam premis justru termasuk kelompok program prioritas. Tidak ada bukti bahwa ada program kesehatan lain yang termasuk program yang dipantau tanpa menjadi program prioritas.",
+            "D": "Tidak tepat: Aturan mencakup setiap program prioritas, sedangkan belum tentu semua program kesehatan merupakan program prioritas. Satu contoh tidak cukup untuk mencakup seluruh kelompok.",
+            "E": "Tidak tepat: Kelompok program yang dipantau dapat sama persis dengan kelompok program prioritas. Tidak ada jaminan anggota di luar kelompok program prioritas."
           }
         },
         {
@@ -48315,43 +48315,43 @@
           "section": "TIU",
           "number": 22,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Sebagian peta risiko menunjukkan bahaya teridentifikasi. Semua peta yang menunjukkan bahaya teridentifikasi memenuhi kriteria lokasi kerja. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap lokasi yang dipetakan merupakan lokasi yang diperiksa. Setidaknya satu lokasi kerja merupakan lokasi yang dipetakan. Pernyataan manakah yang harus benar berdasarkan kedua premis?",
           "options": [
             {
               "key": "A",
-              "text": "Semua peta risiko memenuhi kriteria lokasi kerja"
+              "text": "Setidaknya satu lokasi kerja merupakan lokasi yang diperiksa tetapi bukan lokasi yang dipetakan."
             },
             {
               "key": "B",
-              "text": "Sebagian bahaya teridentifikasi bukan lokasi kerja"
+              "text": "Setiap lokasi yang diperiksa merupakan lokasi yang dipetakan."
             },
             {
               "key": "C",
-              "text": "Sebagian peta risiko memenuhi kriteria lokasi kerja"
+              "text": "Setidaknya satu lokasi kerja merupakan lokasi yang dipetakan sekaligus lokasi yang diperiksa."
             },
             {
               "key": "D",
-              "text": "Tidak ada peta risiko memenuhi kriteria lokasi kerja"
+              "text": "Setidaknya satu lokasi yang diperiksa bukan lokasi yang dipetakan."
             },
             {
               "key": "E",
-              "text": "Semua lokasi kerja adalah peta risiko"
+              "text": "Setiap lokasi kerja merupakan lokasi yang diperiksa."
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian peta risiko menunjukkan bahaya teridentifikasi. Semua peta yang menunjukkan bahaya teridentifikasi memenuhi kriteria lokasi kerja. Karena itu, sebagian peta risiko memenuhi kriteria lokasi kerja.",
+          "explanation": "Lokasi kerja yang telah dipetakan termasuk lokasi yang diperiksa. Aturan pemeriksaan berlaku untuk setiap lokasi yang dipetakan, termasuk lokasi kerja tersebut.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #46 — kuantor eksistensial eksplisit dan penjelasan per opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Premis hanya menjamin hubungan itu pada sebagian anggota peta risiko. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
-            "B": "Opsi ini menambahkan penyangkalan atau membatasi hubungan yang tidak dibuktikan oleh premis. Perhatikan arah relasi dan kuantor “sebagian/semua”; kesimpulan yang konsisten dengan premis adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”, bukan klaim negatif pada opsi ini.",
-            "C": "Tepat: sebagian peta risiko menunjukkan bahaya teridentifikasi, dan semua peta dengan kondisi itu memenuhi kriteria lokasi kerja; jadi sebagian peta risiko memenuhi kriteria lokasi kerja.",
-            "D": "Premis sudah menjamin keberadaan sebagian anggota peta risiko yang lokasi kerja. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
-            "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan peta risiko dengan lokasi kerja tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh lokasi kerja termasuk peta risiko. Kesimpulan yang sah adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”."
+            "A": "Tidak tepat: Contoh lokasi kerja dalam premis justru termasuk kelompok lokasi yang dipetakan. Tidak ada bukti bahwa ada lokasi kerja lain yang termasuk lokasi yang diperiksa tanpa menjadi lokasi yang dipetakan.",
+            "B": "Tidak tepat: Setiap lokasi yang dipetakan merupakan lokasi yang diperiksa. Tidak ada ketentuan bahwa setiap lokasi yang diperiksa harus merupakan lokasi yang dipetakan.",
+            "C": "Tepat: Aturan untuk semua lokasi yang dipetakan berlaku juga pada contoh lokasi kerja yang disebutkan. Contoh itu pasti termasuk lokasi yang diperiksa.",
+            "D": "Tidak tepat: Kelompok lokasi yang diperiksa dapat sama persis dengan kelompok lokasi yang dipetakan. Tidak ada jaminan anggota di luar kelompok lokasi yang dipetakan.",
+            "E": "Tidak tepat: Aturan mencakup setiap lokasi yang dipetakan, sedangkan belum tentu semua lokasi kerja merupakan lokasi yang dipetakan. Satu contoh tidak cukup untuk mencakup seluruh kelompok."
           }
         },
         {
