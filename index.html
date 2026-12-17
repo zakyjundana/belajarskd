@@ -130,6 +130,8 @@ main.wrap{padding-top:40px;padding-bottom:80px}
 .board .k5{background:light-dark(#cfe9d7,#1f3a29)}.board .k4{background:light-dark(#e2f1e6,#1d2f23)}.board .k3{background:light-dark(#f1ede4,#2b2823)}.board .k2,.board .k1{background:light-dark(#f8e3e3,#3a2120)}
 .legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--sec);margin-top:12px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .sect{margin-top:64px}
+.support-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--line2);border-radius:10px;color:var(--ink);background:var(--card);font-size:15px;font-weight:500;text-decoration:none}
+.support-link:hover,.support-link:focus-visible{border-color:var(--red);color:var(--red)}
 .plist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,296px),1fr));gap:24px 40px;align-items:start}
 .plist h3{font-size:15px;color:var(--sec);font-weight:500;padding:8px 0;border-bottom:1px solid var(--line2)}
 .prow{display:grid;grid-template-columns:minmax(0,1fr) 72px 44px;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
@@ -173,6 +175,12 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
  <section class="sect"><div class="head"><div><h2>Progres latihan</h2><p class="sm mut" id="progress-sync-status" role="status" aria-live="polite" style="margin-top:4px">Progres latihan tersimpan di perangkat dan disinkronkan ke akun saat tersedia.</p></div></div><div class="plist" id="prog"></div></section>
  <section class="sect"><div class="head"><div><h2>Riwayat latihan</h2><p class="sm mut" style="margin-top:4px">Sesi latihan tersimpan terpisah dari hasil tryout.</p></div></div><div id="practice-hist"></div></section>
  <section class="sect"><div class="head"><h2>Riwayat tryout</h2></div><div id="hist"></div></section>
+ <aside class="sect head" aria-label="Dukungan sukarela">
+  <div><h2>Bantu kami menjaga akses belajar tetap gratis</h2>
+   <p class="sm mut" style="margin-top:4px">Dukungan sukarela lewat Trakteer membantu membiayai server dan materi belajar baru.</p>
+  </div>
+  <a class="support-link" href="https://trakteer.id/zaky_jundana/support" target="_blank" rel="noopener noreferrer">Dukung Pengembangan</a>
+ </aside>
 </section>
 
 <style>
