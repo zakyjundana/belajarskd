@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_id": "PROPOSED-BANK-REVISION-001",
+  "status": "DRAFT_NOT_APPLIED",
+  "source": {
+    "canonical_bank_blob_sha": "21aabe08ada7739bc7b1d2915a79434594aecfff",
+    "full_content_review_blob_sha": "563eea9dd8761fe4a396e5f590e5734648709572",
+    "pair_count": 23,
+    "unique_item_count": 37
+  },
+  "guardrails": [
+    "No canonical bank data modified.",
+    "AI proposal is not SME ground truth.",
+    "No item is approved for adoption until independent SME review and runtime QA."
+  ],
+  "summary": {
+    "families": 5,
+    "retain_candidates": 5,
+    "redesign_candidates": 32
+  },
+  "items": [
+    {
+      "source_id": "SKD26-SET01-TIU-004",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "RETAIN_AS_REPRESENTATIVE_CANDIDATE",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET05-TIU-004",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 320 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET01-TIU-006",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET09-TIU-006",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 440 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET03-TIU-015",
+      "family": "COMBINED_WORK_RATE",
+      "current_stem": "Regu A menyelesaikan pekerjaan dalam 5 hari dan regu B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+      "proposed_action": "RETAIN_AS_REPRESENTATIVE_CANDIDATE",
+      "redesign_direction": "Staggered start, worker joins/leaves, partial completion, or changing work rate.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET03-TIU-016",
+      "family": "COMBINED_WORK_RATE",
+      "current_stem": "Regu A menyelesaikan pekerjaan dalam 6 hari dan regu B dalam 8 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Staggered start, worker joins/leaves, partial completion, or changing work rate.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET01-TIU-016",
+      "family": "COMBINED_WORK_RATE",
+      "current_stem": "Tim A menyelesaikan pekerjaan dalam 4 hari dan tim B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa lama pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Staggered start, worker joins/leaves, partial completion, or changing work rate.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET01-TIU-018",
+      "family": "COMBINED_WORK_RATE",
+      "current_stem": "Tim A menyelesaikan pekerjaan dalam 6 hari dan tim B dalam 17 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Staggered start, worker joins/leaves, partial completion, or changing work rate.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET10-TIU-004",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 440 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET01-TIU-008",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 340 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET06-TIU-008",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 440 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET08-TIU-008",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 520 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET02-TIU-004",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 280 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET03-TIU-004",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 300 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET07-TIU-006",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 404 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET02-TIU-006",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 320 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET02-TIU-016",
+      "family": "COMBINED_WORK_RATE",
+      "current_stem": "Unit A menyelesaikan pekerjaan dalam 5 hari dan unit B dalam 7 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Staggered start, worker joins/leaves, partial completion, or changing work rate.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET02-TIU-018",
+      "family": "COMBINED_WORK_RATE",
+      "current_stem": "Unit A menyelesaikan pekerjaan dalam 2 hari dan unit B dalam 5 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Staggered start, worker joins/leaves, partial completion, or changing work rate.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET07-TIU-004",
+      "family": "PERCENTAGE_DIRECT",
+      "current_stem": "Sebuah unit menerima 360 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Reverse percentage, percentage change, percentage-point comparison, or sequential percentage change; avoid a changed-total clone.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET09-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada panel navigasi alternatif, urutannya ↖, ←, ↙, ↓, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET10-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada panel navigasi alternatif, urutannya ←, ↙, ↓, ↘, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET01-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada layar navigasi, urutannya ↑, ↗, →, ↘, ... Arah berikutnya adalah...",
+      "proposed_action": "RETAIN_AS_REPRESENTATIVE_CANDIDATE",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET03-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET05-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada layar navigasi, urutannya ↓, ↙, ←, ↖, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET06-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada layar navigasi, urutannya ↙, ←, ↖, ↑, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET02-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada layar navigasi, urutannya ↗, →, ↘, ↓, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET04-TIU-035",
+      "family": "CYCLIC_SYMBOL_MATRIX",
+      "current_stem": "Lengkapi pola matriks:<br>○  △  □<br>△  □  ○<br>□  ○  ?<br>Simbol yang tepat untuk tanda tanya adalah...",
+      "proposed_action": "RETAIN_AS_REPRESENTATIVE_CANDIDATE",
+      "redesign_direction": "A distinct, unambiguous matrix rule with consistent row/column evidence.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET09-TIU-035",
+      "family": "CYCLIC_SYMBOL_MATRIX",
+      "current_stem": "Lengkapi pola matriks:<br>◇  ○  △<br>○  △  ◇<br>△  ◇  ?<br>Simbol yang tepat untuk tanda tanya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "A distinct, unambiguous matrix rule with consistent row/column evidence.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET07-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada layar navigasi, urutannya ←, ↖, ↑, ↗, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET04-TIU-032",
+      "family": "COMPASS_ROTATION",
+      "current_stem": "Pada indikator arah pada layar navigasi, urutannya ↘, ↓, ↙, ←, ... Arah berikutnya adalah...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "Alternating turns, changing angular increments, reflection, or multi-step transform.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET05-TIU-021",
+      "family": "MODUS_TOLLENS",
+      "current_stem": "Jika seorang peserta tersertifikasi telah menjalani pemeriksaan, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "A different valid inference form such as modus ponens, disjunctive syllogism, or a two-premise chain.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET06-TIU-021",
+      "family": "MODUS_TOLLENS",
+      "current_stem": "Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "A different valid inference form such as modus ponens, disjunctive syllogism, or a two-premise chain.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET07-TIU-021",
+      "family": "MODUS_TOLLENS",
+      "current_stem": "Jika sebuah laporan audit telah diperiksa, maka temuan hasil pemeriksaannya diterbitkan. Dalam kasus ini, temuan tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "A different valid inference form such as modus ponens, disjunctive syllogism, or a two-premise chain.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET09-TIU-021",
+      "family": "MODUS_TOLLENS",
+      "current_stem": "Jika sebuah program prioritas telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "A different valid inference form such as modus ponens, disjunctive syllogism, or a two-premise chain.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET10-TIU-021",
+      "family": "MODUS_TOLLENS",
+      "current_stem": "Jika sebuah peta risiko telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "A different valid inference form such as modus ponens, disjunctive syllogism, or a two-premise chain.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET01-TIU-021",
+      "family": "MODUS_TOLLENS",
+      "current_stem": "Jika suatu arsip digital telah diperiksa, maka dokumen terverifikasi diterbitkan. Pada kasus ini dokumen terverifikasi tidak diterbitkan. Kesimpulan logisnya adalah ...",
+      "proposed_action": "RETAIN_AS_REPRESENTATIVE_CANDIDATE",
+      "redesign_direction": "A different valid inference form such as modus ponens, disjunctive syllogism, or a two-premise chain.",
+      "canonical_status": "UNCHANGED"
+    },
+    {
+      "source_id": "SKD26-SET03-TIU-021",
+      "family": "MODUS_TOLLENS",
+      "current_stem": "Jika suatu proposal yang layak telah diperiksa, maka dokumen lengkap diterbitkan. Pada kasus ini dokumen lengkap tidak diterbitkan. Kesimpulan logisnya adalah ...",
+      "proposed_action": "REDESIGN_IN_STAGING",
+      "redesign_direction": "A different valid inference form such as modus ponens, disjunctive syllogism, or a two-premise chain.",
+      "canonical_status": "UNCHANGED"
+    }
+  ]
+}

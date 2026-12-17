@@ -85,6 +85,38 @@ test("high-priority TWK corrections are mirrored into the live compact bank with
   assert.equal(get("SKD26-SET01-TWK-015").options.find((option) => option.key === "A").text, "Rapat koordinasi akan dilaksanakan pada hari Selasa, 12 Januari 2027.");
 });
 
+function verifyMonthlyStatements(q) {
+  const months = q.question.match(/Januari (\d+), Februari (\d+), dan Maret (\d+)/);
+  assert.ok(months, q.id);
+  const [jan, feb, mar] = months.slice(1).map(Number);
+  const [a, b, c, d, e] = q.options.map(o => o.text);
+  assert.equal(a, "Jumlah layanan selalu meningkat setiap bulan");
+  const delta = Number(b.match(/^Jumlah layanan Maret (\d+) lebih banyak daripada Januari$/)[1]);
+  assert.equal(c, "Jumlah layanan tertinggi terjadi pada Februari");
+  const decrease = Number(d.match(/^Penurunan Februari ke Maret sebesar (\d+)%$/)[1]);
+  assert.equal(e, "Jumlah layanan Januari dan Maret sama");
+  const truth = [
+    jan < feb && feb < mar,
+    mar - jan === delta,
+    feb > Math.max(jan, mar),
+    (feb - mar) * 100 === feb * decrease,
+    jan === mar
+  ];
+  assert.deepEqual(q.options.filter((_, i) => truth[i]).map(o => o.key), ["C"]);
+  assert.equal(q.answer, "C");
+  assert.match(q.option_explanations.B, /160 − 150 = 10/);
+  assert.match(q.option_explanations.D, /3,03%/);
+  for (const o of q.options) {
+    assert.ok(q.option_explanations[o.key].startsWith(o.key === q.answer ? "Tepat:" : "Tidak tepat:"));
+  }
+  const item = compactGet(q.id);
+  assert.equal(item.q, q.question);
+  assert.deepEqual(item.o, q.options.map(o => o.text));
+  assert.equal(item.a, 2);
+  assert.equal(item.p, q.explanation);
+  assert.deepEqual(item.option_explanations, q.option_explanations);
+}
+
 test("all 190 arithmetic TIU items reproduce the keyed answer", () => {
   const tiu = questions.filter((question) => question.section === "TIU");
   const checked = new Map();
@@ -95,9 +127,37 @@ test("all 190 arithmetic TIU items reproduce the keyed answer", () => {
     assert.ok(match, question.id + " keyed option must contain a numeric result");
     return Number(match[0].replace(",", "."));
   };
+  // Independent calculations for the revised rate and ratio scenarios.
+  const scenarios = {
+    "02-016": ([days, elapsed, numerator, denominator]) =>
+      (1 - elapsed / days) / (1 / days + numerator / denominator),
+    "02-018": ([both, first]) => 1 / (1 / both - 1 / first),
+    "03-016": ([total, first, second, together]) =>
+      together + (total - together * (first + second)) / first,
+    "03-018": ([total, first, second]) => {
+      const cycles = Math.floor(total / (first + second));
+      const rest = total % (first + second);
+      return 2 * cycles + (rest === 0 ? 0 : rest <= first ? 1 : 2);
+    },
+    "04-018": ([workers, days, elapsed, extra]) => workers * (days - elapsed) / (workers + extra),
+    "07-014": ([a, b, gap]) => (a - b / 2) * gap / (b - a),
+    "09-018": ([flow, capacity, drain, initial]) => (capacity - initial) / (flow - drain),
+    "10-013": ([a, b, moved, c, d]) => moved * a / (c * (a + b) / (c + d) - a),
+    "10-018": ([total, days, done, outage]) => (total - total * done / days) / (days - done - outage)
+  };
   for (const question of tiu) {
+    if (question.id === "SKD26-SET10-TIU-029") {
+      assert.equal(question.topic, "Numerik – Interpretasi data");
+      verifyMonthlyStatements(question);
+      checked.set(question.topic, (checked.get(question.topic) || 0) + 1);
+      continue;
+    }
     let expected = null;
-    if (question.topic === "Numerik – Persentase") {
+    const solve = scenarios[question.id.slice(-10).replace("-TIU-", "-")];
+    if (solve) {
+      expected = solve(question.question.match(/\d+/g).map(Number));
+      assert.equal(question.options.filter(o => Number.parseFloat(o.text) === Math.round(expected)).length, 1, question.id);
+    } else if (question.topic === "Numerik – Persentase") {
       const total = question.question.match(/(?:menerima|Dari)\s+(\d+)\s+(?:berkas|permohonan)/i);
       const rate = question.question.match(/(\d+)%\s+(?:berkas|belum lengkap)/i);
       if (total && rate) {
@@ -228,4 +288,60 @@ test("TWK Set 09 Pancasila naming explanation separates the 1945 speech from the
   assert.match(question.explanation, /sidang BPUPKI pada 1 Juni 1945/);
   assert.match(question.explanation, /Keppres Nomor 24 Tahun 2016/);
   assert.equal(compactGet("SKD26-SET09-TWK-005").p, escapeHtml(question.explanation));
+});
+
+test("every matrix fits its rule in all eight given cells and exactly one missing-cell option", () => {
+  const arrows = [..."↑↗→↘↓↙←↖"];
+  const rotate = (symbols, step) => (r, c) => symbols[(c + step * r + 3) % 3];
+  const reflect = { "↑": "↓", "↗": "↘", "↙": "↖", "→": "→", "↘": "↗" };
+  const arrowPair = (r, c) => {
+    const pair = ["↑↗", "↙→", "↘↑"][r];
+    if (c === 0) return pair;
+    const swapped = [...pair].reverse();
+    return c === 1 ? swapped.join("") : swapped.map(a => reflect[a]).join("");
+  };
+  const dotCell = (r, c) => {
+    // A filled circle represents one bit. Combine both axes independently.
+    const seed = [[0b0011, 0b0101], [0b0100, 0b1000]];
+    const row = i => c === 2 ? seed[i][0] ^ seed[i][1] : seed[i][c];
+    const bits = r === 2 ? row(0) ^ row(1) : row(r);
+    return [8, 4, 2, 1].map(bit => bits & bit ? "●" : "○").join("");
+  };
+  const rules = [
+    rotate("●▲■", 1),
+    (r, c) => arrows[2 * (r + c) % 8],
+    (r, c) => "●▲■"[r].repeat(c + 1),
+    (r, c) => "○△□"[r] + "■▲●"[c],
+    (r, c) => arrows[r + c],
+    rotate("●▲■", -1),
+    (r, c) => "●▲■"[r].repeat([r + 1, [3, 4, 2][r], (r + 1) * [3, 4, 2][r]][c]),
+    arrowPair,
+    dotCell,
+    (r, c) => "●○"[(r + c) % 2].repeat(r + c + 1)
+  ];
+  rules.forEach((rule, index) => {
+    const id = "SKD26-SET" + String(index + 1).padStart(2, "0") + "-TIU-035";
+    const q = get(id);
+    assert.equal(new Set(q.options.map(o => o.text)).size, 5, id);
+    const grid = q.question.split("\n").slice(1, 4).map(line => line.trim().split(/\s+/));
+    for (let r = 0; r < 3; r++) {
+      assert.deepEqual(grid[r], [0, 1, 2].map(c => r === 2 && c === 2 ? "?" : rule(r, c)), id);
+    }
+    assert.deepEqual(q.options.filter(o => o.text === rule(2, 2)).map(o => o.key), [q.answer], id);
+  });
+});
+
+test("Set 09 matrix distractors distinguish union, equality and one-way changes", () => {
+  const q = get("SKD26-SET09-TIU-035");
+  const [left, right] = q.question.split("\n")[3].split(/\s+/);
+  const compare = predicate => [...left].map((value, i) =>
+    predicate(value === "●", right[i] === "●") ? "●" : "○"
+  ).join("");
+  assert.deepEqual(q.options.map(o => o.text), [
+    compare((a, b) => a || b),
+    compare((a, b) => a === b),
+    compare((a, b) => a !== b),
+    compare((a, b) => a && !b),
+    compare((a, b) => !a && b)
+  ]);
 });

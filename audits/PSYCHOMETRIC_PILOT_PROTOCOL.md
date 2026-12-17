@@ -11,6 +11,12 @@ Mengumpulkan respons tryout secara sukarela untuk menilai:
 - rerata dan variasi skor editorial TKP 1–5;
 - sinyal item yang perlu ditinjau ulang.
 
+## Pemetaan indeks opsi
+
+Ekspor web menyertakan penanda `compact` pada kolom `option_index_basis`. Kedua alat analisis menerjemahkan urutan skor TKP pada bank ringkas ke huruf sumber A–E sebelum menghitung hasil. Untuk input manual berbasis huruf sumber, gunakan `canonical`. Kosongkan indeks bila peserta melewati soal.
+
+Ekspor lama tanpa penanda dengan sesi berbentuk `pilot-…-SET01` hingga `pilot-…-SET10` dibaca sebagai indeks ringkas. Baris lainnya tanpa penanda diasumsikan kanonis. Verifikasi versi bank dan asal indeks sebelum memasukkan CSV lama. Gunakan hanya baris TKP Set 08 untuk analisis khusus Set 08.
+
 ## Pengumpulan data melalui website
 
 Halaman Tryout menyediakan **Mode Pilot Anonim**. Mode ini memakai **paket tetap**: satu dari 10 set kanonis bank v3 (`SKD26-SET01` s.d. `SET10`). Setiap set berisi 110 soal ber-ID stabil dengan komposisi TWK 30, TIU 35, dan TKP 45.
@@ -18,7 +24,7 @@ Halaman Tryout menyediakan **Mode Pilot Anonim**. Mode ini memakai **paket tetap
 - Paket dipilih secara deterministik dari ID peserta anonim, sehingga peserta yang sama selalu mendapat paket yang sama, sedangkan peserta berbeda tersebar ke 10 paket.
 - Urutan soal diacak di dalam masing-masing subtes, dan pilihan jawaban diacak seperti tryout biasa.
 - ID sesi diberi akhiran nama paket (misalnya `-SET03`).
-- Setelah peserta menyelesaikan sesi, yang diekspor adalah indeks opsi asli bank (0–4).
+- Setelah peserta menyelesaikan sesi, yang diekspor adalah indeks sebelum pengacakan pada bank ringkas (0–4).
 
 Alasan memakai paket tetap: bila tiap peserta mendapat soal acak dari 1.100 butir, setiap soal hanya akan dijawab segelintir orang, sehingga statistik per butir tidak dapat dihitung. Selain itu, kategori generator `hit`/`fan` tidak memiliki butir ber-ID. Dengan paket tetap, setiap butir dalam satu paket dijawab oleh semua peserta yang mendapat paket itu, sehingga skor sisa subtes untuk *item-rest correlation* dihitung pada himpunan soal yang sama.
 
@@ -37,7 +43,7 @@ Pada perangkat bersama, peserta berikutnya perlu memakai tombol **Ganti ID peser
 
 Gunakan satu baris per respons soal dengan kolom:
 
-\`participant_id,session_id,question_id,option_index\`
+\`participant_id,session_id,question_id,option_index,option_index_basis\`
 
 - \`participant_id\`: kode pseudonim acak, bukan nama/email/NIK.
 - \`session_id\`: pengenal satu sesi tryout.

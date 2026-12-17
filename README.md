@@ -1,5 +1,7 @@
 # Belajar SKD
 
+**Kandidat beta latihan mandiri.** Skor TKP memakai rubrik editorial. Bank masih menunggu validasi ahli independen dan kalibrasi empiris. Lihat [syarat rilis beta #61 dan validasi penuh](docs/rilis-beta-61.md).
+
 Website belajar mandiri untuk persiapan Seleksi Kompetensi Dasar (SKD) CPNS. Materi, latihan, tryout, dan riwayat progres dikelola dalam satu aplikasi yang berjalan di Cloudflare Pages.
 
 ## Fitur

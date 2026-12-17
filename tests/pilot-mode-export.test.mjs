@@ -69,3 +69,52 @@ test("pilot question selection deduplicates overlay records by stable ID", () =>
   assert.equal(JSON.stringify(selected.map((item) => item.id)), JSON.stringify(["Q1", "Q2"]));
   assert.equal(selected[0].version, "overlay");
 });
+
+import { loadQuestionBanks, analyzePilot } from "../scripts/analyze-pilot-responses.mjs";
+import { loadSet08Registry, analyzeSet08Pilot } from "../scripts/analyze-tkp-set08-pilot.mjs";
+
+test("browser CSV, general analytics and Set 08 agree for every compact option", () => {
+  const bank = JSON.parse(read("data/bank.json"));
+  const source = JSON.parse(read("data/BelajarSKD_QuestionBank_v3_draft.json"));
+  const byId = new Map(source.sets.flatMap(s => s.questions).map(q => [q.id, q]));
+  const all = loadQuestionBanks();
+  const set08 = loadSet08Registry();
+  const items = bank.items.map(q => ({ id: q.id, optionIndexes: [3, 2, 4, 0, 1] }));
+  assert.equal(items.length, 1100);
+  for (let display = 0; display < 5; display++) {
+    const answers = items.map(() => display);
+    const rows = parseCsv(capture.createCsv({ items, answers, participant: "p-test", session: "s-test" }).csv);
+    const general = analyzePilot(all, rows);
+    const special = analyzeSet08Pilot(set08, rows.filter(r => set08.has(r.question_id)));
+    assert.deepEqual(special.errors, []);
+    const reports = new Map(general.itemReports.map(r => [r.questionId, r]));
+    for (const [i, raw] of bank.items.entries()) {
+      const q = byId.get(raw.id);
+      const compactIndex = items[i].optionIndexes[display];
+      const index = raw.tkp ? "ABCDE".indexOf(Object.keys(q.scoring)
+        .find(k => q.scoring[k] === raw.scores[compactIndex])) : compactIndex;
+      const option = reports.get(raw.id).options[index];
+      assert.equal(option.selectedCount, 1, raw.id);
+      assert.equal(option.optionText, q.options[index].text, raw.id);
+      if (raw.tkp) assert.equal(option.assignedEditorialScore, raw.scores[compactIndex], raw.id);
+      else assert.equal(option.isKey, raw.a === compactIndex, raw.id);
+      if (set08.has(raw.id)) {
+        const report = special.items.find(r => r.questionId === raw.id);
+        assert.equal(report.options[index].selectedCount, 1, raw.id);
+        assert.equal(report.meanScoreIncludingOmissions, raw.scores[compactIndex], raw.id);
+      }
+    }
+  }
+});
+
+test("legacy browser sessions map compact positions while manual source rows retain letters", () => {
+  const registry = loadSet08Registry();
+  const q = [...registry.values()].find(item => item.scores[0] !== 5);
+  const row = { participant_id: "P", session_id: "pilot-fixture-SET08", question_id: q.id, option_index: "0" };
+  const mean = input => analyzeSet08Pilot(registry, [input]).items.find(r => r.questionId === q.id).meanScoreIncludingOmissions;
+  assert.equal(mean(row), 5);
+  assert.equal(mean({ ...row, session_id: "manual" }), q.scores[0]);
+  assert.equal(mean({ ...row, option_index_basis: "canonical" }), q.scores[0]);
+  assert.equal(mean({ ...row, option_index: "" }), 0);
+  assert.throws(() => mean({ ...row, option_index_basis: "display" }), /Unknown pilot option mapping/);
+});

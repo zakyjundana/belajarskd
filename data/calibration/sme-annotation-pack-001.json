@@ -1,0 +1,1928 @@
+{
+  "schema_version": "1.0",
+  "pack_id": "belajarskd-v7-sme-annotation-pack-001-r4",
+  "provenance": "REAL_CANONICAL_BANK_UNLABELED_CANDIDATES",
+  "source": {
+    "repository": "zakyjundana/belajarskd",
+    "branch": "codex/skd-pr-integration",
+    "path": "data/bank.json",
+    "blob_sha": "7c6774aabcf38209ffd98c6e33489dd0a007aa9f",
+    "bank_status": "draft_requires_SME_review",
+    "item_count": 1100
+  },
+  "generated_at_utc": "2026-12-17",
+  "generation": {
+    "method": "Deterministic stratified candidate sampling from within-section question pairs",
+    "thresholds": "stratum-specific candidate filters; no threshold recommendation",
+    "random_seed": "0x12345678",
+    "note": "Scores and strata are for sampling only. They are not SME labels or duplicate decisions.",
+    "refresh": "R4 retains the original sample for regression review. Prior strata are historical and must be resampled before threshold calibration. Do not carry labels across revisions."
+  },
+  "instructions": {
+    "review_independently": true,
+    "hide_machine_similarity_during_first_pass": true,
+    "review_options": [
+      "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "RELATED_BUT_DISTINCT",
+      "NOT_DUPLICATE",
+      "UNCERTAIN"
+    ],
+    "label_policy": "Mark DUPLICATE only when the pair tests materially the same underlying task/construct and reasoning, not merely because the wording or template is similar. Numerical parameter changes should be considered for whether they create a meaningfully distinct item; do not auto-label as negative. Figural items must be compared by actual rule/pattern, not shared symbols. Use UNCERTAIN when the source stem lacks enough information.",
+    "adjudication": "Any disagreement, UNCERTAIN label, or confidence below the agreed threshold requires adjudication. Record the final decision and rationale; preserve both initial judgments."
+  },
+  "pair_count": 44,
+  "pairs": [
+    {
+      "pair_id": "SME-V7-001",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-004",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET05-TIU-004",
+        "section": "TIU",
+        "set": "SET05",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 320 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-002",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-006",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-006",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 440 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-003",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Revised numerical reasoning. Reassess the operations required in each scenario independently.",
+      "machine_similarity": 0.089109,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET03-TIU-015",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Regu A menyelesaikan pekerjaan dalam 5 hari dan regu B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET03-TIU-016",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Dua regu memeriksa 240 berkas tanpa tumpang tindih. Regu pertama memeriksa 30 berkas sehari dan regu kedua 20. Setelah bekerja bersama selama 3 hari, regu kedua pindah tugas. Berapa lama seluruh pemeriksaan sejak hari pertama?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-004",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.803571,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-016",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Tim A menyelesaikan pekerjaan dalam 4 hari dan tim B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa lama pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET01-TIU-018",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Tim A menyelesaikan pekerjaan dalam 6 hari dan tim B dalam 17 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-005",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-004",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET10-TIU-004",
+        "section": "TIU",
+        "set": "SET10",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 440 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-006",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-008",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 340 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET06-TIU-008",
+        "section": "TIU",
+        "set": "SET06",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 440 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-007",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-008",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 340 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET08-TIU-008",
+        "section": "TIU",
+        "set": "SET08",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 520 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-008",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TIU-004",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 280 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET03-TIU-004",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 300 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-009",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-006",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET07-TIU-006",
+        "section": "TIU",
+        "set": "SET07",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 404 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-010",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-006",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET02-TIU-006",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 320 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-011",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Revised numerical reasoning. Reassess the operations required in each scenario independently.",
+      "machine_similarity": 0.091743,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TIU-016",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Tim pertama mampu mendata seluruh arsip dalam 5 hari. Setelah tim itu bekerja sendiri selama 2 hari, tim kedua ikut membantu dengan kecepatan tetap 1/10 arsip per hari. Berapa hari lagi hingga pendataan selesai?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET02-TIU-018",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Dua mesin bersama-sama mencetak satu pesanan dalam 6 hari. Mesin pertama dapat mencetak pesanan itu sendirian dalam 10 hari. Dengan laju konstan, berapa hari yang diperlukan mesin kedua jika digunakan sendiri?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-012",
+      "stratum": "NUMERICAL_HARD_NEGATIVE",
+      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
+      "machine_similarity": 0.793103,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-004",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET07-TIU-004",
+        "section": "TIU",
+        "set": "SET07",
+        "topic": "Numerik – Persentase",
+        "stem": "Sebuah unit menerima 360 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-013",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.05618,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET09-TIU-032",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Figural – Analogi arah",
+        "stem": "Sebuah filter gambar hanya memutar objek. Dua hasil pengujian ditunjukkan berikut ini.\n← menjadi ↓\n↑ menjadi ←\nApa hasil penerapan filter yang sama pada ↙?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET10-TIU-032",
+        "section": "TIU",
+        "set": "SET10",
+        "topic": "Figural – Analogi arah",
+        "stem": "Tanda di sisi kanan gerbang merupakan hasil rotasi tetap dari tanda di sisi kiri.\n↑ menjadi ↘\n→ menjadi ↙\nGerbang terakhir memiliki tanda ↖ di kiri. Tentukan tanda di kanan."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-014",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
+      "machine_similarity": 0.75,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-035",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Figural – Matriks simbol",
+        "stem": "Lengkapi pola matriks:\n●  ▲  ■\n▲  ■  ●\n■  ●  ?\nSimbol yang tepat untuk tanda tanya adalah..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET03-TIU-035",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Figural – Matriks simbol",
+        "stem": "Lengkapi pola matriks:\n●  ●●  ●●●\n▲  ▲▲  ▲▲▲\n■  ■■  ?\nSimbol yang tepat untuk tanda tanya adalah..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-015",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.05814,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-032",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Figural – Analogi arah",
+        "stem": "Pada peta, arah awal dan hasil pemutaran ditulis berpasangan.\n↘ menjadi ↙\n↙ menjadi ↖\nTentukan hasil untuk → jika besar dan arah putarannya tetap."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET03-TIU-032",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Figural – Analogi arah",
+        "stem": "Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.\n↓ menjadi ↖\n← menjadi ↗\nKartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-016",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.047619,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET05-TIU-032",
+        "section": "TIU",
+        "set": "SET05",
+        "topic": "Figural – Analogi arah",
+        "stem": "Dua pasang ubin memperlihatkan putaran yang identik.\n↑ menjadi ↗\n→ menjadi ↘\nUbin ketiga mula-mula berarah ↖. Pilih orientasi akhirnya."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET06-TIU-032",
+        "section": "TIU",
+        "set": "SET06",
+        "topic": "Figural – Analogi arah",
+        "stem": "Robot berbelok dengan sudut dan arah putar yang tetap pada setiap perintah.\n↙ menjadi →\n↖ menjadi ↓\nJika robot menghadap ↓, tentukan arah setelah satu perintah."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-017",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.071429,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TIU-032",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Figural – Analogi arah",
+        "stem": "Sebuah kenop mengubah arah penunjuk dengan satu putaran tetap.\n↖ menjadi ←\n↗ menjadi ↑\nKe mana penunjuk menghadap setelah kenop bekerja pada ←?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET03-TIU-032",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Figural – Analogi arah",
+        "stem": "Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.\n↓ menjadi ↖\n← menjadi ↗\nKartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-018",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.217822,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET04-TIU-035",
+        "section": "TIU",
+        "set": "SET04",
+        "topic": "Figural – Matriks simbol",
+        "stem": "Perhatikan kedua simbol di setiap sel. Gunakan pola baris dan kolom untuk melengkapi matriks.\n○■ ○▲ ○●\n△■ △▲ △●\n□■ □▲ ?\nPasangan simbol yang tepat untuk mengisi tanda tanya adalah ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-035",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Figural – Matriks simbol",
+        "stem": "Setiap sel berisi empat lingkaran. Bandingkan posisi yang sama pada dua sel pertama di setiap baris untuk menentukan sel ketiga.\n○○●● ○●○● ○●●○\n○●○○ ●○○○ ●●○○\n○●●● ●●○● ?\nKelompok lingkaran yang tepat untuk mengisi tanda tanya adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-019",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.071429,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-032",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Figural – Analogi arah",
+        "stem": "Pada peta, arah awal dan hasil pemutaran ditulis berpasangan.\n↘ menjadi ↙\n↙ menjadi ↖\nTentukan hasil untuk → jika besar dan arah putarannya tetap."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET07-TIU-032",
+        "section": "TIU",
+        "set": "SET07",
+        "topic": "Figural – Analogi arah",
+        "stem": "Perhatikan dua contoh dari kolom masukan ke kolom keluaran.\n↗ menjadi ↘\n↘ menjadi ↙\nRotasi kedua baris sama. Keluaran apa yang sesuai untuk masukan ↑?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-020",
+      "stratum": "FIGURAL_HARD_NEGATIVE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.053191,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET03-TIU-032",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Figural – Analogi arah",
+        "stem": "Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.\n↓ menjadi ↖\n← menjadi ↗\nKartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET04-TIU-032",
+        "section": "TIU",
+        "set": "SET04",
+        "topic": "Figural – Analogi arah",
+        "stem": "Bandingkan arah jarum sebelum dan sesudah tombol ditekan sekali.\n→ menjadi ↑\n↓ menjadi →\nJika jarum menunjuk ↗, bagaimana posisinya setelah satu tekanan dengan rotasi yang sama?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-021",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.138462,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TWK-010",
+        "section": "TWK",
+        "set": "SET02",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Anda menyunting pengumuman jam buka loket. Layanan dimulai pukul delapan pagi di Jakarta. Kalimat mana yang menuliskan waktu tersebut dengan tepat?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET07-TWK-009",
+        "section": "TWK",
+        "set": "SET07",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Anda memeriksa daftar pembelian dalam laporan kegiatan. Kalimat mana yang menggunakan tanda baca pada singkatan dengan tepat?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-022",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.095238,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET03-TWK-010",
+        "section": "TWK",
+        "set": "SET03",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Penulisan kata yang tepat terdapat pada kalimat ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET07-TWK-009",
+        "section": "TWK",
+        "set": "SET07",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Anda memeriksa daftar pembelian dalam laporan kegiatan. Kalimat mana yang menggunakan tanda baca pada singkatan dengan tepat?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-023",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
+      "machine_similarity": 0.6,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET03-TWK-006",
+        "section": "TWK",
+        "set": "SET03",
+        "topic": "Empat Konsensus Dasar Negara",
+        "stem": "Lambang kepala banteng pada perisai Garuda Pancasila melambangkan sila ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET04-TWK-006",
+        "section": "TWK",
+        "set": "SET04",
+        "topic": "Empat Konsensus Dasar Negara",
+        "stem": "Lambang rantai pada perisai Garuda Pancasila melambangkan sila ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-024",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.013158,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET05-TIU-021",
+        "section": "TIU",
+        "set": "SET05",
+        "topic": "Verbal – Silogisme",
+        "stem": "Setidaknya satu peserta bersertifikat bukan peserta kelas lanjutan. Setiap peserta bersertifikat merupakan peserta terdaftar. Apa yang dapat dipastikan dari kedua pernyataan tersebut?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET06-TIU-021",
+        "section": "TIU",
+        "set": "SET06",
+        "topic": "Verbal – Silogisme",
+        "stem": "Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-025",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.042857,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET09-TIU-019",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Verbal – Silogisme",
+        "stem": "Setiap program yang didanai merupakan program dengan target terukur. Paling sedikit satu program daerah bukan program dengan target terukur. Apa yang dapat dipastikan dari kedua pernyataan tersebut?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-023",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Verbal – Silogisme",
+        "stem": "Semua program prioritas termasuk kelompok kegiatan terukur. Sebagian rencana kerja tidak termasuk kelompok kegiatan terukur. Kesimpulan yang pasti adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-026",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
+      "machine_similarity": 0.611111,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET04-TIU-019",
+        "section": "TIU",
+        "set": "SET04",
+        "topic": "Verbal – Silogisme",
+        "stem": "Semua sensor aktif memenuhi kriteria perangkat terpantau. Sebagian alat ukur termasuk sensor aktif. Kesimpulan yang pasti adalah ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET04-TIU-023",
+        "section": "TIU",
+        "set": "SET04",
+        "topic": "Verbal – Silogisme",
+        "stem": "Semua sensor aktif termasuk perangkat terpantau. Sebagian alat ukur tidak termasuk perangkat terpantau. Kesimpulan yang pasti adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-027",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
+      "machine_similarity": 0.6,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET07-TIU-021",
+        "section": "TIU",
+        "set": "SET07",
+        "topic": "Verbal – Silogisme",
+        "stem": "Jika sebuah laporan audit telah diperiksa, maka temuan hasil pemeriksaannya diterbitkan. Dalam kasus ini, temuan tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-021",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Verbal – Silogisme",
+        "stem": "Jika sebuah program prioritas telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-028",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
+      "machine_similarity": 0.6,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET06-TWK-009",
+        "section": "TWK",
+        "set": "SET06",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Penggunaan tanda titik dua yang tepat terdapat pada kalimat ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET10-TWK-009",
+        "section": "TWK",
+        "set": "SET10",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Penggunaan tanda petik yang tepat terdapat pada kalimat ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-029",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
+      "machine_similarity": 0.772727,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET06-TIU-021",
+        "section": "TIU",
+        "set": "SET06",
+        "topic": "Verbal – Silogisme",
+        "stem": "Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET10-TIU-021",
+        "section": "TIU",
+        "set": "SET10",
+        "topic": "Verbal – Silogisme",
+        "stem": "Jika sebuah peta risiko telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-030",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "Historical sample retained after stem revision. Reassess the current task and construct independently.",
+      "machine_similarity": 0.381818,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET10-TIU-019",
+        "section": "TIU",
+        "set": "SET10",
+        "topic": "Verbal – Silogisme",
+        "stem": "Setiap lokasi yang dipetakan merupakan lokasi yang diaudit. Setidaknya satu lokasi proyek merupakan lokasi yang dipetakan. Pernyataan mana yang pasti benar berdasarkan kedua premis tersebut?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET10-TIU-023",
+        "section": "TIU",
+        "set": "SET10",
+        "topic": "Verbal – Silogisme",
+        "stem": "Semua gedung prioritas merupakan gedung yang diperiksa. Setidaknya satu gedung kantor bukan gedung yang diperiksa. Pernyataan mana yang pasti benar berdasarkan kedua premis tersebut?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-031",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.0625,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-021",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Verbal – Silogisme",
+        "stem": "Setidaknya satu dokumen permohonan bukan dokumen bertanda tangan. Semua dokumen yang disetujui adalah dokumen bertanda tangan. Simpulan manakah yang pasti benar?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET03-TIU-021",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Verbal – Silogisme",
+        "stem": "Setidaknya satu proposal daerah merupakan proposal terpilih. Setiap proposal terpilih merupakan proposal yang didanai. Apa yang dapat dipastikan dari kedua pernyataan tersebut?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-032",
+      "stratum": "POTENTIAL_NEAR_DUPLICATE",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.056604,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TWK-010",
+        "section": "TWK",
+        "set": "SET02",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Anda menyunting pengumuman jam buka loket. Layanan dimulai pukul delapan pagi di Jakarta. Kalimat mana yang menuliskan waktu tersebut dengan tepat?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET03-TWK-008",
+        "section": "TWK",
+        "set": "SET03",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Penulisan huruf kapital yang tepat terdapat pada kalimat ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-033",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TKP-035",
+        "section": "TKP",
+        "set": "SET02",
+        "topic": "Profesionalisme",
+        "stem": "Anda diminta menjadi mentor bagi CPNS baru. Anda ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET08-TKP-030",
+        "section": "TKP",
+        "set": "SET08",
+        "topic": "Teknologi Informasi dan Komunikasi",
+        "stem": "Anda diminta mengamankan dokumen keuangan digital unit. Anda ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-034",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TIU-031",
+        "section": "TIU",
+        "set": "SET01",
+        "topic": "Numerik – Interpretasi data",
+        "stem": "Unit A menyelesaikan 160 berkas, unit B 122 berkas, dan unit C 102 berkas. Berapa total berkas yang selesai?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-017",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Unit kerja A menyelesaikan pekerjaan dalam 8 hari dan unit kerja B dalam 10 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-035",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TIU-029",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Numerik – Interpretasi data",
+        "stem": "Unit A menyelesaikan 145 berkas, unit B 109 berkas, dan unit C 89 berkas. Berapa total berkas yang selesai?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-017",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Unit kerja A menyelesaikan pekerjaan dalam 8 hari dan unit kerja B dalam 10 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-036",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TIU-031",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Numerik – Interpretasi data",
+        "stem": "Unit A menyelesaikan 167 berkas, unit B 127 berkas, dan unit C 105 berkas. Berapa total berkas yang selesai?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-016",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Unit kerja A menyelesaikan pekerjaan dalam 3 hari dan unit kerja B dalam 18 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-037",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.014286,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET04-TWK-007",
+        "section": "TWK",
+        "set": "SET04",
+        "topic": "Bahasa Indonesia – Kata baku",
+        "stem": "Naskah laporan memuat daftar istilah yang akan dipakai di seluruh kantor. Sebagai penyunting, Anda harus memilih satu baris yang seluruh katanya baku menurut KBBI. Baris mana yang dapat dipakai tanpa perbaikan?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET06-TWK-010",
+        "section": "TWK",
+        "set": "SET06",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Penulisan gabungan kata yang tepat terdapat pada kalimat ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-038",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET03-TWK-029",
+        "section": "TWK",
+        "set": "SET03",
+        "topic": "Bela Negara",
+        "stem": "Desa Anda menerima dana untuk membangun pos siaga bencana, dan ada usulan memindahkan dana ke perbaikan balai desa. Sikap yang tepat adalah ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET05-TWK-021",
+        "section": "TWK",
+        "set": "SET05",
+        "topic": "Integritas",
+        "stem": "Atasan meminta Anda membuat kuitansi perjalanan dinas dengan nilai lebih besar daripada biaya sebenarnya untuk menutup kebutuhan kantor. Sikap yang tepat adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-039",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET04-TWK-009",
+        "section": "TWK",
+        "set": "SET04",
+        "topic": "Bahasa Indonesia – Kaidah EYD",
+        "stem": "Pada kalimat majemuk setara dengan kata hubung “tetapi”, penempatan tanda koma yang tepat adalah ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET04-TWK-029",
+        "section": "TWK",
+        "set": "SET04",
+        "topic": "Bela Negara",
+        "stem": "Seorang mahasiswa ingin bela negara, tetapi tidak berminat mendaftar komponen cadangan. Saran yang tepat adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-040",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Revised numerical reasoning. Reassess the operations required in each scenario independently.",
+      "machine_similarity": 0.023256,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TIU-031",
+        "section": "TIU",
+        "set": "SET02",
+        "topic": "Numerik – Interpretasi data",
+        "stem": "Unit A menyelesaikan 167 berkas, unit B 127 berkas, dan unit C 105 berkas. Berapa total berkas yang selesai?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-018",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Sebuah pompa memasukkan 45 liter air per menit ke bak berkapasitas 900 liter. Saluran pembuangan yang terbuka mengeluarkan 15 liter per menit. Jika bak mula-mula berisi 180 liter, berapa menit sampai penuh?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-041",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET01-TWK-001",
+        "section": "TWK",
+        "set": "SET01",
+        "topic": "Pancasila – Ketuhanan",
+        "stem": "Forum warga lintas agama menyusun agenda peringatan hari besar keagamaan. Sikap yang paling sesuai dengan sila pertama Pancasila dan UUD 1945 adalah ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET07-TWK-030",
+        "section": "TWK",
+        "set": "SET07",
+        "topic": "Bela Negara",
+        "stem": "Seorang pegawai diminta menjadi panitia peringatan Hari Bela Negara, tetapi ia menganggap kegiatan itu seremonial belaka. Sikap yang paling tepat adalah ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-042",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.039474,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET02-TKP-004",
+        "section": "TKP",
+        "set": "SET02",
+        "topic": "Pelayanan Publik",
+        "stem": "Atasan meminta Anda mendahulukan rekanan kantor yang datang terlambat. Anda ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET04-TKP-036",
+        "section": "TKP",
+        "set": "SET04",
+        "topic": "Profesionalisme",
+        "stem": "Atasan menunjukkan catatan bahwa Anda tiga kali terlambat membuka loket bulan ini. Rekan piket harus melayani dua antrean sekaligus. Anda bisa mengatur ulang jadwal keberangkatan mulai besok. Bagaimana Anda menanggapi teguran itu?"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-043",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET04-TKP-041",
+        "section": "TKP",
+        "set": "SET04",
+        "topic": "Anti Radikalisme",
+        "stem": "Anak Anda bercerita bahwa mentor kegiatan di luar sekolah mengajarkan anak-anak untuk melakukan kekerasan terhadap kelompok lain. Anda ..."
+      },
+      "source_b": {
+        "question_id": "SKD26-SET05-TKP-021",
+        "section": "TKP",
+        "set": "SET05",
+        "topic": "Sosial Budaya",
+        "stem": "Warga mengeluhkan suara pengeras suara kegiatan kelompok lain di sekitar kantor. Anda ..."
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    },
+    {
+      "pair_id": "SME-V7-044",
+      "stratum": "LOW_SIMILARITY_CONTROL",
+      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
+      "machine_similarity": 0.12,
+      "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
+      "source_a": {
+        "question_id": "SKD26-SET03-TIU-029",
+        "section": "TIU",
+        "set": "SET03",
+        "topic": "Numerik – Interpretasi data",
+        "stem": "Unit A menyelesaikan 152 berkas, unit B 114 berkas, dan unit C 92 berkas. Berapa total berkas yang selesai?"
+      },
+      "source_b": {
+        "question_id": "SKD26-SET09-TIU-017",
+        "section": "TIU",
+        "set": "SET09",
+        "topic": "Numerik – Kecepatan kerja",
+        "stem": "Unit kerja A menyelesaikan pekerjaan dalam 8 hari dan unit kerja B dalam 10 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+      },
+      "reviewer_1": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "reviewer_2": {
+        "reviewer_id": "",
+        "label": "",
+        "rationale": "",
+        "confidence": "",
+        "reviewed_at": ""
+      },
+      "adjudication": {
+        "required": false,
+        "adjudicator_id": "",
+        "final_label": "",
+        "reason": "",
+        "decision_at": ""
+      },
+      "label_definition": "BLANK_PENDING_SME; do not infer a label from stratum or machine similarity"
+    }
+  ]
+}

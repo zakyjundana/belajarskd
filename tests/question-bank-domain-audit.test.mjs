@@ -98,7 +98,7 @@ test("all ten figural matrices have distinct reasoning patterns and correct keye
   const items=questions.filter(question=>question.k==="fma");
   assert.equal(items.length,10);
   assert.equal(new Set(items.map(question=>question.p)).size,10);
-  const expected=["▲","↑","■■■","△","↓","●","■■■■■■","↘","○","●●●●●"];
+  const expected=["▲","↑","■■■","□●","↓","●","■■■■■■","↓↗","●○●○","●●●●●"];
   for(let i=0;i<10;i++){
     assert.equal(items[i].o[items[i].a],expected[i],items[i].id);
     assert.match(items[i].q,/<table>/);

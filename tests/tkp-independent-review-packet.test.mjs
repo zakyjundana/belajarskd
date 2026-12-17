@@ -86,3 +86,9 @@ test("review matrix covers all 45 canonical archetypes with ten source variants 
     assert.ok(row.review_focus.length > 40, row.archetype_id);
   }
 });
+
+test("review template preserves the final qualification field for every reviewer", () => {
+  const lines = read("question-bank/tkp-independent-review-response-template.csv").trimEnd().split(/\r?\n/);
+  assert.equal(lines.length, 451);
+  for (const row of lines.slice(1)) assert.ok(row.endsWith(",".repeat(15)), row.slice(0, 20));
+});

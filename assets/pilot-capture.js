@@ -2,7 +2,7 @@
    Nothing is sent to the server. Export requires an explicit user click. */
 (function initialisePilotCapture() {
   const STORAGE_KEY = "belajarskd.pilotParticipantId";
-  const HEADER = ["participant_id", "session_id", "question_id", "option_index"];
+  const HEADER = ["participant_id", "session_id", "question_id", "option_index", "option_index_basis"];
 
   function randomId(prefix) {
     const token = globalThis.crypto?.randomUUID
@@ -51,16 +51,16 @@
       const item = items[index];
       if (!item || typeof item.id !== "string" || !item.id.trim()) continue;
       const displayIndex = answers?.[index];
-      let canonicalIndex = "";
+      let compactIndex = "";
       if (displayIndex !== undefined && displayIndex !== null) {
         const mapped = Array.isArray(item.optionIndexes)
           ? item.optionIndexes[displayIndex]
           : displayIndex;
         if (Number.isInteger(mapped) && mapped >= 0 && mapped <= 4) {
-          canonicalIndex = String(mapped);
+          compactIndex = String(mapped);
         }
       }
-      rows.push([participant, session, item.id, canonicalIndex].map(csvCell).join(","));
+      rows.push([participant, session, item.id, compactIndex, "compact"].map(csvCell).join(","));
     }
     if (rows.length === 1) throw new Error("No stable question IDs were found in this pilot session.");
     const safeSession = String(session).replace(/[^A-Za-z0-9_-]/g, "-").slice(0, 80);

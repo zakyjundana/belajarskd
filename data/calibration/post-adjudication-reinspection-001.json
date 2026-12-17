@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_id": "POST-ADJUDICATION-REINSPECTION-001",
+  "review_mode": "AI_KEY_BLIND_REINSPECTION",
+  "source_blob_sha": "fe5d17c76768f16c797c0f495610f521da81530c",
+  "summary": {
+    "items_reinspected": 8,
+    "independent_key_matches": 8,
+    "unresolved_findings": 0,
+    "full_set_regression_items": 32,
+    "structural_errors": 0,
+    "accepted_items_24_unchanged": true
+  },
+  "items": [
+    {
+      "draft_id": "WORK-JOIN-002",
+      "blind_selected_option": "B",
+      "provisional_key": "B",
+      "key_match": true,
+      "independent_check": "3/8 completed in 3 days; remaining 5/8 at combined rate 7/24 per day takes 15/7 days; total 36/7 days."
+    },
+    {
+      "draft_id": "WORK-THREE-002",
+      "blind_selected_option": "E",
+      "provisional_key": "E",
+      "key_match": true,
+      "independent_check": "Combined rate 1/6 + 1/8 + 1/12 = 3/8; time 8/3 days."
+    },
+    {
+      "draft_id": "PCT-INCREASE-002",
+      "blind_selected_option": "B",
+      "provisional_key": "B",
+      "key_match": true,
+      "independent_check": "Increase 40 divided by initial 250 gives 16%."
+    },
+    {
+      "draft_id": "PCT-DECREASE-002",
+      "blind_selected_option": "A",
+      "provisional_key": "A",
+      "key_match": true,
+      "independent_check": "Decrease 120 divided by initial 800 gives 15%."
+    },
+    {
+      "draft_id": "PCT-POINTS-002",
+      "blind_selected_option": "D",
+      "provisional_key": "D",
+      "key_match": true,
+      "independent_check": "Difference 12 percentage points; relative increase 12/40 = 30%."
+    },
+    {
+      "draft_id": "PCT-COMPARISON-002",
+      "blind_selected_option": "A",
+      "provisional_key": "A",
+      "key_match": true,
+      "independent_check": "A is 30%; B is 35%; B is higher by 5 percentage points."
+    },
+    {
+      "draft_id": "PCT-MIXED-BASE-002",
+      "blind_selected_option": "E",
+      "provisional_key": "E",
+      "key_match": true,
+      "independent_check": "A increase 60/400 = 15%; B increase 60/500 = 12%; A is higher."
+    },
+    {
+      "draft_id": "COMPASS-OPPOSITE-002",
+      "blind_selected_option": "E",
+      "provisional_key": "E",
+      "key_match": true,
+      "independent_check": "The opposite direction to southwest is northeast."
+    }
+  ],
+  "full_set_regression": {
+    "total_items": 32,
+    "unique_ids": 32,
+    "option_count": 160,
+    "five_options_each": true,
+    "one_key_each": true,
+    "all_option_rationales_present": true,
+    "solutions_synchronized": true,
+    "canonical_status_all_unchanged": true,
+    "accepted_items_24_unchanged": true
+  },
+  "limitations": [
+    "AI reinspection is not an additional human SME review.",
+    "This report does not authorize pilot administration.",
+    "No empirical candidate-response data is available."
+  ]
+}
