@@ -85,6 +85,38 @@ test("high-priority TWK corrections are mirrored into the live compact bank with
   assert.equal(get("SKD26-SET01-TWK-015").options.find((option) => option.key === "A").text, "Rapat koordinasi akan dilaksanakan pada hari Selasa, 12 Januari 2027.");
 });
 
+function verifyMonthlyStatements(q) {
+  const months = q.question.match(/Januari (\d+), Februari (\d+), dan Maret (\d+)/);
+  assert.ok(months, q.id);
+  const [jan, feb, mar] = months.slice(1).map(Number);
+  const [a, b, c, d, e] = q.options.map(o => o.text);
+  assert.equal(a, "Jumlah layanan selalu meningkat setiap bulan");
+  const delta = Number(b.match(/^Jumlah layanan Maret (\d+) lebih banyak daripada Januari$/)[1]);
+  assert.equal(c, "Jumlah layanan tertinggi terjadi pada Februari");
+  const decrease = Number(d.match(/^Penurunan Februari ke Maret sebesar (\d+)%$/)[1]);
+  assert.equal(e, "Jumlah layanan Januari dan Maret sama");
+  const truth = [
+    jan < feb && feb < mar,
+    mar - jan === delta,
+    feb > Math.max(jan, mar),
+    (feb - mar) * 100 === feb * decrease,
+    jan === mar
+  ];
+  assert.deepEqual(q.options.filter((_, i) => truth[i]).map(o => o.key), ["C"]);
+  assert.equal(q.answer, "C");
+  assert.match(q.option_explanations.B, /160 − 150 = 10/);
+  assert.match(q.option_explanations.D, /3,03%/);
+  for (const o of q.options) {
+    assert.ok(q.option_explanations[o.key].startsWith(o.key === q.answer ? "Tepat:" : "Tidak tepat:"));
+  }
+  const item = compactGet(q.id);
+  assert.equal(item.q, q.question);
+  assert.deepEqual(item.o, q.options.map(o => o.text));
+  assert.equal(item.a, 2);
+  assert.equal(item.p, q.explanation);
+  assert.deepEqual(item.option_explanations, q.option_explanations);
+}
+
 test("all 190 arithmetic TIU items reproduce the keyed answer", () => {
   const tiu = questions.filter((question) => question.section === "TIU");
   const checked = new Map();
@@ -96,6 +128,12 @@ test("all 190 arithmetic TIU items reproduce the keyed answer", () => {
     return Number(match[0].replace(",", "."));
   };
   for (const question of tiu) {
+    if (question.id === "SKD26-SET10-TIU-029") {
+      assert.equal(question.topic, "Numerik – Interpretasi data");
+      verifyMonthlyStatements(question);
+      checked.set(question.topic, (checked.get(question.topic) || 0) + 1);
+      continue;
+    }
     let expected = null;
     if (question.topic === "Numerik – Persentase") {
       const total = question.question.match(/(?:menerima|Dari)\s+(\d+)\s+(?:berkas|permohonan)/i);
@@ -228,4 +266,30 @@ test("TWK Set 09 Pancasila naming explanation separates the 1945 speech from the
   assert.match(question.explanation, /sidang BPUPKI pada 1 Juni 1945/);
   assert.match(question.explanation, /Keppres Nomor 24 Tahun 2016/);
   assert.equal(compactGet("SKD26-SET09-TWK-005").p, escapeHtml(question.explanation));
+});
+
+test("every matrix fits its rule in all eight given cells and exactly one missing-cell option", () => {
+  const arrows = [..."↑↗→↘↓↙←↖"];
+  const rotate = (symbols, step) => (r, c) => symbols[(c + step * r + 3) % 3];
+  const rules = [
+    rotate("●▲■", 1),
+    (r, c) => arrows[2 * (r + c) % 8],
+    (r, c) => "●▲■"[r].repeat(c + 1),
+    rotate("○△□", 1),
+    (r, c) => arrows[r + c],
+    rotate("●▲■", -1),
+    (r, c) => "●▲■"[r].repeat(r + c + 2),
+    (r, c) => arrows[(r + c + 7) % 8],
+    rotate("◇○△", 1),
+    (r, c) => "●○"[(r + c) % 2].repeat(r + c + 1)
+  ];
+  rules.forEach((rule, index) => {
+    const id = "SKD26-SET" + String(index + 1).padStart(2, "0") + "-TIU-035";
+    const q = get(id);
+    const grid = q.question.split("\n").slice(1, 4).map(line => line.trim().split(/\s+/));
+    for (let r = 0; r < 3; r++) {
+      assert.deepEqual(grid[r], [0, 1, 2].map(c => r === 2 && c === 2 ? "?" : rule(r, c)), id);
+    }
+    assert.deepEqual(q.options.filter(o => o.text === rule(2, 2)).map(o => o.key), [q.answer], id);
+  });
 });

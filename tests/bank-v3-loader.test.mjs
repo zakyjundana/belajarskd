@@ -140,3 +140,19 @@ test("bank.json stays marked as a draft pending SME review", async () => {
   assert.equal(bank.status, "draft_requires_SME_review");
   assert.equal(bank.items.length, 1100);
 });
+
+test("Set 10 TIU 029 uses only the canonical statements and notes after replacing Batch 02", async () => {
+  const id = "SKD26-SET10-TIU-029";
+  const bank = JSON.parse(await read("data/bank.json"));
+  const { sandbox } = await loadApp(okResponse(bank));
+  assert.equal(sandbox.__Q.some(row => row.id === id), false);
+  const rows = sandbox.__BANK.filter(row => row.id === id);
+  assert.equal(rows.length, 1);
+  const item = sandbox.__inst(rows[0]);
+  assert.equal(item.o[item.a], "Jumlah layanan tertinggi terjadi pada Februari");
+  assert.equal(item.optionIndexes[item.a], 2);
+  for (const [display, original] of item.optionIndexes.entries()) {
+    const note = item.raw.option_explanations["ABCDE"[original]];
+    assert.equal(note.startsWith("Tepat:"), display === item.a);
+  }
+});

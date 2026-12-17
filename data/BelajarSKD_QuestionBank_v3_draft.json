@@ -48642,42 +48642,42 @@
           "number": 29,
           "topic": "Numerik – Interpretasi data",
           "difficulty": "Sedang",
-          "question": "Unit A menyelesaikan 201 berkas, unit B 149 berkas, dan unit C 113 berkas. Berapa total berkas yang selesai?",
+          "question": "Sebuah unit mencatat jumlah layanan selesai: Januari 150, Februari 165, dan Maret 160. Kesimpulan yang paling tepat berdasarkan data tersebut adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "458"
+              "text": "Jumlah layanan selalu meningkat setiap bulan"
             },
             {
               "key": "B",
-              "text": "470"
+              "text": "Jumlah layanan Maret 15 lebih banyak daripada Januari"
             },
             {
               "key": "C",
-              "text": "451"
+              "text": "Jumlah layanan tertinggi terjadi pada Februari"
             },
             {
               "key": "D",
-              "text": "463"
+              "text": "Penurunan Februari ke Maret sebesar 10%"
             },
             {
               "key": "E",
-              "text": "476"
+              "text": "Jumlah layanan Januari dan Maret sama"
             }
           ],
-          "answer": "D",
-          "explanation": "Total = 201 + 149 + 113 = 463 berkas.",
+          "answer": "C",
+          "explanation": "Jumlah layanan naik dari 150 pada Januari menjadi 165 pada Februari, lalu turun menjadi 160 pada Maret. Februari mencatat jumlah tertinggi. Selisih Maret dan Januari adalah 10 layanan, sedangkan kenaikan 15 layanan terjadi dari Januari ke Februari.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Revisi TIU #46: interpretasi data bulanan. Distraktor selisih memakai perbandingan bulan yang keliru agar hanya satu pernyataan benar.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: untuk memperoleh total yang diminta, hitung 201+149+113=463 berkas. Angka 458 bukan hasil operasi pada data tersebut.",
-            "B": "Tidak tepat: untuk memperoleh total yang diminta, hitung 201+149+113=463 berkas. Angka 470 bukan hasil operasi pada data tersebut.",
-            "C": "Tidak tepat: untuk memperoleh total yang diminta, hitung 201+149+113=463 berkas. Angka 451 bukan hasil operasi pada data tersebut.",
-            "D": "Tepat: soal meminta total jumlah. Perhitungannya 201+149+113=463 berkas; opsi ini sama dengan hasil perhitungan.",
-            "E": "Tidak tepat: untuk memperoleh total yang diminta, hitung 201+149+113=463 berkas. Angka 476 bukan hasil operasi pada data tersebut."
+            "A": "Tidak tepat: jumlah layanan turun dari 165 pada Februari menjadi 160 pada Maret, sehingga tidak selalu meningkat.",
+            "B": "Tidak tepat: selisih Maret dan Januari adalah 160 − 150 = 10 layanan. Selisih 15 layanan diperoleh jika membandingkan Februari dengan Januari.",
+            "C": "Tepat: 165 layanan pada Februari melebihi 150 pada Januari dan 160 pada Maret.",
+            "D": "Tidak tepat: penurunan 5 layanan dihitung terhadap 165 layanan pada Februari. Persentasenya 5 ÷ 165 × 100% ≈ 3,03%, bukan 10%.",
+            "E": "Tidak tepat: Januari mencatat 150 layanan dan Maret 160 layanan. Jumlah keduanya berbeda 10 layanan."
           }
         },
         {
