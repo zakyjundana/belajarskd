@@ -4046,11 +4046,11 @@
   },
   "SKD26-SET07-TIU-035": {
     "option_explanations": {
-      "A": "Tidak tepat: ■■■■■ berisi 5 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
-      "B": "Tepat: ■■■■■■ melengkapi pola karena jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk.",
-      "C": "Tidak tepat: ■■■■■■■ berisi 7 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
-      "D": "Tidak tepat: ▲▲▲▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
-      "E": "Tidak tepat: ●●●●●● memakai bentuk/isian ●, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■."
+      "A": "Tidak tepat: ■■■■■ menjumlahkan 3 dan 2 padahal operasi yang cocok pada kedua baris adalah perkalian.",
+      "B": "Tepat: ■■■■■■ memuat enam persegi karena dua kelompok pada baris terakhir menghasilkan 3 × 2 = 6.",
+      "C": "Tidak tepat: ■■■■■■■ memuat tujuh persegi sedangkan 3 × 2 menghasilkan enam.",
+      "D": "Tidak tepat: ▲▲▲▲▲▲ memuat enam segitiga sedangkan baris terakhir menggunakan persegi.",
+      "E": "Tidak tepat: ●●●●●● memuat enam lingkaran sedangkan jenis simbol harus tetap persegi."
     }
   },
   "SKD26-SET08-TWK-001": {

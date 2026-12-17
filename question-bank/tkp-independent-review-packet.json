@@ -1,9 +1,9 @@
 {
-  "packet_id": "BELAJAR-SKD-CANONICAL-V3-TKP-BLIND-REVIEW-2026-12-R2",
+  "packet_id": "BELAJAR-SKD-CANONICAL-V3-TKP-BLIND-REVIEW-2026-12-R3",
   "created_at": "2026-12-17",
   "source_file": "data/BelajarSKD_QuestionBank_v3_draft.json",
   "source_version": "3.0.0-draft",
-  "source_blob_sha": "cf68beef2e8efb81ddb6dcc40d91491223792b35",
+  "source_blob_sha": "d88420cf345e8110c6599d27ea1a7e48e325d447",
   "status": "blind_external_review_material",
   "official_score_key": false,
   "scoring_note": "Paket ini diambil langsung dari 450 soal TKP sumber kanonis v3 yang dikonversi ke website. Urutan opsi diacak secara deterministik per soal. Paket tidak memuat skor internal, pembahasan, urutan jawaban terbaik, tingkat kesulitan, maupun prioritas review. Beri skor mandiri 1–5 untuk setiap opsi dan jelaskan alasannya. Skor latihan bukan kunci resmi BKN/PANRB.",
@@ -90,7 +90,7 @@
         },
         {
           "label": "E",
-          "text": "Mengambil alih seluruh tugas tanpa berdiskusi sehingga koordinasi makin kabur."
+          "text": "Bersedia mengambil bagian pekerjaan yang terhambat, tetapi belum berdiskusi untuk membagi ulang tanggung jawab dengan rekan."
         }
       ]
     },
@@ -134,7 +134,7 @@
         },
         {
           "label": "B",
-          "text": "Menunda pekerjaan sulit agar angka harian terlihat tinggi."
+          "text": "Menyusun daftar pekerjaan tertunda dan meminta penyesuaian target, tetapi belum menyertakan analisis kapasitas atau usulan tahapan."
         },
         {
           "label": "C",
@@ -146,7 +146,7 @@
         },
         {
           "label": "E",
-          "text": "Meminta semua anggota bekerja lebih cepat tanpa mengubah proses."
+          "text": "Menyusun pembagian tugas untuk mengejar target, tetapi belum memeriksa hambatan proses atau dampaknya pada mutu."
         }
       ]
     },
@@ -158,7 +158,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Membalas dengan nada sama agar warga memahami batas kesopanan."
+          "text": "Menjaga nada tetap tenang dan menyampaikan inti perubahan sesuai aturan, tetapi belum memeriksa pemahaman warga atau menunjukkan kanal klarifikasi."
         },
         {
           "label": "B",
@@ -314,7 +314,7 @@
         },
         {
           "label": "E",
-          "text": "Mengubah formulir sendiri tanpa persetujuan dan tanpa menguji dampak."
+          "text": "Mendokumentasikan kendala dan mengusulkan perbaikan formulir kepada pemilik proses, tetapi belum menyiapkan uji dampak atau memeriksa seluruh persyaratan."
         }
       ]
     },
@@ -330,7 +330,7 @@
         },
         {
           "label": "B",
-          "text": "Berpura-pura memahami agar tidak dianggap kurang kompeten."
+          "text": "Mencoba menjalankan tugas mengikuti arahan awal, tetapi belum memeriksa pedoman atau meminta klarifikasi pada bagian yang berisiko."
         },
         {
           "label": "C",
@@ -366,7 +366,7 @@
         },
         {
           "label": "D",
-          "text": "Merangkum kebutuhan dengan kata-kata sendiri, lalu meminta pemohon mengonfirmasi sebelum menjelaskan pilihan bantuan."
+          "text": "Memberi waktu kepada pemohon untuk menyampaikan masalahnya dan mendengarkan, tetapi belum mengajukan pertanyaan klarifikasi untuk memastikan kebutuhan yang sebenarnya."
         },
         {
           "label": "E",
@@ -410,11 +410,11 @@
       "options": [
         {
           "label": "A",
-          "text": "Melayani keduanya bergantian tanpa memeriksa urutan kedatangan."
+          "text": "Memberi nomor antrean baru kepada pemohon yang dikenal."
         },
         {
           "label": "B",
-          "text": "Meminta petugas yang tidak memiliki hubungan dengan pemohon meninjau urutan layanan, tetapi belum menjelaskan dasar urutan kepada kedua pemohon."
+          "text": "Mengalihkan penilaian kepada petugas yang tidak memiliki hubungan pribadi, lalu memastikan kriteria dan pengalihan peran dicatat secara terbuka."
         },
         {
           "label": "C",
@@ -466,7 +466,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Mengirim permintaan berulang tanpa menyepakati tenggat atau format."
+          "text": "Mengirim permintaan data dengan format yang jelas, tetapi belum menyepakati tenggat, penanggung jawab, atau mekanisme eskalasi bersama."
         },
         {
           "label": "B",
@@ -502,7 +502,7 @@
         },
         {
           "label": "C",
-          "text": "Menolak otomatis tanpa memberi kesempatan klarifikasi."
+          "text": "Menahan proses ketika menemukan selisih dan meminta klarifikasi pemohon, tetapi belum membantu memeriksa dokumen sumber melalui prosedur resmi."
         },
         {
           "label": "D",
@@ -534,7 +534,7 @@
         },
         {
           "label": "D",
-          "text": "Membuat daftar seluruh tugas dan mulai dari yang paling cepat selesai, tanpa menilai urgensi atau dampak."
+          "text": "Membuat daftar tugas dan mengumpulkan informasi tenggat, tetapi belum mengurutkannya berdasarkan urgensi dan dampak atau membagi pekerjaan."
         },
         {
           "label": "E",
@@ -566,7 +566,7 @@
         },
         {
           "label": "E",
-          "text": "Menolak tanpa menjelaskan dasar aturan."
+          "text": "Menolak pengecualian karena persyaratan wajib, tetapi belum menjelaskan dasar aturan atau mencari alternatif yang sah."
         }
       ]
     },
@@ -594,7 +594,7 @@
         },
         {
           "label": "E",
-          "text": "Mempertahankan kecepatan karena target jumlah lebih penting."
+          "text": "Mencatat jenis kesalahan dan menyampaikan temuan sementara sambil menjaga proses tetap berjalan, tetapi belum memperbaiki kontrol mutu."
         }
       ]
     },
@@ -638,7 +638,7 @@
         },
         {
           "label": "B",
-          "text": "Memberi instruksi singkat tanpa menjelaskan perubahan prioritas."
+          "text": "Menyampaikan prioritas baru dan tugas awal secara jelas, tetapi belum menjelaskan alasan perubahan atau membuka ruang masukan tim."
         },
         {
           "label": "C",
@@ -674,7 +674,7 @@
         },
         {
           "label": "D",
-          "text": "Menawarkan pendamping yang dipilih atau disetujui pengguna untuk membantu saat itu, tetapi belum mengusulkan perbaikan aksesibilitas sistem."
+          "text": "Menawarkan bantuan langsung untuk menyelesaikan kebutuhan pengguna saat ini, tetapi belum memastikan alternatif akses yang setara atau melaporkan kebutuhan perbaikan sistem."
         },
         {
           "label": "E",
@@ -690,7 +690,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Menolak perubahan tanpa menilai kemungkinan mitigasi."
+          "text": "Menunda penerapan sampai risiko ditelaah lebih lanjut, tetapi belum mengusulkan uji terbatas, kontrol, atau rencana pemulihan."
         },
         {
           "label": "B",
@@ -706,7 +706,7 @@
         },
         {
           "label": "E",
-          "text": "Menguji perubahan pada satu unit terlebih dahulu dan memantau hasil, tetapi belum menetapkan kontrol data dan mekanisme pemulihan."
+          "text": "Menerapkan penuh karena manfaat kecepatan sudah terlihat."
         }
       ]
     },
@@ -730,7 +730,7 @@
         },
         {
           "label": "D",
-          "text": "Memilih tugas termudah agar daftar cepat berkurang."
+          "text": "Mengurutkan tugas berdasarkan tenggat terdekat, tetapi belum mempertimbangkan dampak atau ketergantungan antarpekerjaan."
         },
         {
           "label": "E",
@@ -762,7 +762,7 @@
         },
         {
           "label": "E",
-          "text": "Memberi teguran ulang tanpa memeriksa proses."
+          "text": "Melakukan pembinaan kepada pelaksana dan mengingatkan SOP, tetapi belum menelaah faktor proses atau kontrol yang membuat kesalahan berulang."
         }
       ]
     },
@@ -774,11 +774,11 @@
       "options": [
         {
           "label": "A",
-          "text": "Menjelaskan mandat pimpinan dan melanjutkan persiapan, sambil menjadwalkan dialog dengan kelompok terdampak sebelum pelaksanaan penuh."
+          "text": "Memaksa program berjalan karena sudah disetujui pimpinan."
         },
         {
           "label": "B",
-          "text": "Menghentikan program tanpa menggali alasan penolakan."
+          "text": "Menangguhkan sementara program untuk mencegah dampak yang belum dipahami, tetapi belum berdialog dengan kelompok yang menyampaikan penolakan."
         },
         {
           "label": "C",
@@ -834,7 +834,7 @@
         },
         {
           "label": "B",
-          "text": "Mengingatkan rekan secara pribadi dan meminta konfirmasi setelah koreksi dilakukan, tetapi belum menetapkan eskalasi bila risiko belum tertangani."
+          "text": "Mengingatkan rekan secara pribadi bahwa kesalahan perlu diperbaiki, tetapi belum memastikan koreksi dilakukan atau risiko dieskalasi."
         },
         {
           "label": "C",
@@ -918,7 +918,7 @@
         },
         {
           "label": "B",
-          "text": "Menghindari diskusi hingga salah satu unit menyerah."
+          "text": "Mengusulkan pembagian sementara yang sama agar kegiatan tetap berjalan, tetapi belum membandingkan urgensi dan dampak kebutuhan kedua unit."
         },
         {
           "label": "C",
@@ -926,7 +926,7 @@
         },
         {
           "label": "D",
-          "text": "Mengusulkan pembagian sementara yang seimbang sambil mengumpulkan data kebutuhan tiap unit, tetapi belum menetapkan prioritas berdasarkan dampak layanan."
+          "text": "Membagi sumber daya sama rata tanpa melihat kebutuhan."
         },
         {
           "label": "E",
@@ -998,7 +998,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Menunggu sampai ada orang yang melaporkan insiden."
+          "text": "Menjauhkan pengunjung dari titik bahaya dan meminta laporan dibuat, tetapi belum mengamankan area atau memastikan petugas kompeten segera menangani."
         },
         {
           "label": "B",
@@ -1010,7 +1010,7 @@
         },
         {
           "label": "D",
-          "text": "Memasang tanda dan menjaga jarak dari kabel, tetapi belum melaporkan bahaya tersebut kepada petugas berwenang."
+          "text": "Menutup kabel dengan kertas dan melanjutkan kegiatan."
         },
         {
           "label": "E",
@@ -1054,7 +1054,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Mengumpulkan masukan dari beberapa kelompok pengguna yang berbeda, tetapi belum menilai dampak secara terpilah atau menguji penyesuaian."
+          "text": "Hanya meminta masukan dari pengguna yang paling aktif."
         },
         {
           "label": "B",
@@ -1062,7 +1062,7 @@
         },
         {
           "label": "C",
-          "text": "Menganggap satu pengalaman pengguna mewakili semua kelompok."
+          "text": "Mencatat pengalaman satu pengguna sebagai sinyal awal dan mempertimbangkan penyesuaian, tetapi belum membandingkannya dengan pengalaman kelompok terdampak lain."
         },
         {
           "label": "D",
@@ -1138,7 +1138,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Mengabaikan laporan karena bukti belum lengkap."
+          "text": "Mencatat pengaduan dan meminta informasi tambahan, tetapi belum memulai verifikasi awal atau meneruskan laporan melalui kanal pengawasan."
         },
         {
           "label": "B",
@@ -1154,7 +1154,7 @@
         },
         {
           "label": "E",
-          "text": "Mencatat pengaduan dan meminta bukti tambahan sambil memulai verifikasi awal yang dapat dilakukan."
+          "text": "Meminta pelapor menyelesaikan sendiri dengan petugas terlapor."
         }
       ]
     },
@@ -1194,7 +1194,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Menganggap keberlanjutan sebagai urusan periode berikutnya."
+          "text": "Mencatat risiko berakhirnya pendanaan untuk dibahas pada periode berikutnya, tetapi belum mengidentifikasi langkah keberlanjutan yang dapat dimulai sekarang."
         },
         {
           "label": "B",
@@ -1210,7 +1210,7 @@
         },
         {
           "label": "E",
-          "text": "Menggunakan sebagian anggaran untuk memperluas kegiatan setelah mengecek kapasitas, tetapi belum menyusun rencana pendanaan setelah proyek berakhir."
+          "text": "Menghabiskan anggaran tahun berjalan untuk memperluas kegiatan tanpa rencana lanjut."
         }
       ]
     },

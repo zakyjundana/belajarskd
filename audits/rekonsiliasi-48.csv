@@ -1,0 +1,49 @@
+id,opsi,teks,skor_lama,skor_editorial
+SKD26-SET01-TKP-003,C,Menyampaikan keluhan tentang rekan di grup tanpa menawarkan bantuan.,1,2
+SKD26-SET01-TKP-003,E,Membiarkan keterlambatan karena bagian itu bukan tanggung jawab pribadi.,2,1
+SKD26-SET01-TKP-005,B,Meminta target dihapus tanpa menyampaikan analisis kapasitas.,3,2
+SKD26-SET01-TKP-005,C,Mengejar jumlah selesai dengan mengurangi pemeriksaan mutu.,2,1
+SKD26-SET01-TKP-006,A,Mengulang istilah teknis dari aturan tanpa memeriksa pemahaman warga.,4,3
+SKD26-SET01-TKP-006,B,Mengakhiri percakapan dan meminta warga membaca pengumuman sendiri.,3,1
+SKD26-SET01-TKP-011,B,Mengeluh kepada rekan tetapi tidak mengumpulkan bukti.,4,3
+SKD26-SET01-TKP-011,C,Menghapus kolom yang dianggap tidak perlu tanpa memeriksa dasar hukum.,1,2
+SKD26-SET01-TKP-011,E,Membiarkan karena proses tersebut sudah lama digunakan.,3,1
+SKD26-SET01-TKP-012,C,Mengerjakan dengan cara sendiri tanpa memeriksa standar.,4,1
+SKD26-SET01-TKP-013,B,Mengalihkan pemohon ke loket lain tanpa penjelasan.,1,3
+SKD26-SET01-TKP-013,C,Meminta pemohon datang kembali dengan pendamping tanpa menilai kebutuhan.,3,2
+SKD26-SET01-TKP-013,D,Mempercepat percakapan agar antrean segera berkurang.,2,1
+SKD26-SET01-TKP-015,B,Meminta pemohon lain memahami situasi tanpa alasan resmi.,2,3
+SKD26-SET01-TKP-016,A,Menghapus kanal keluhan agar jumlah aduan turun.,1,2
+SKD26-SET01-TKP-016,D,Menganggap keluhan berulang sebagai tanda pengguna kurang teliti.,2,1
+SKD26-SET01-TKP-017,B,Membuat data pengganti sendiri tanpa validasi.,1,2
+SKD26-SET01-TKP-017,C,Menunda seluruh permohonan sampai unit lain menghubungi.,2,1
+SKD26-SET01-TKP-018,A,Mengabaikan selisih karena hanya satu digit.,2,3
+SKD26-SET01-TKP-018,E,Meminta pemohon mengirim dokumen melalui akun pribadi.,3,2
+SKD26-SET01-TKP-019,B,Menyembunyikan keterlambatan sampai tenggat lewat.,1,2
+SKD26-SET01-TKP-019,C,Mengambil seluruh pekerjaan sendiri tanpa koordinasi.,3,1
+SKD26-SET01-TKP-019,D,Mengurangi pemeriksaan kualitas agar semua cepat selesai.,2,3
+SKD26-SET01-TKP-020,B,Menyuruh pemohon mencari petugas lain yang lebih longgar.,3,2
+SKD26-SET01-TKP-020,C,Meloloskan berkas karena pemohon sedang terburu-buru.,2,3
+SKD26-SET01-TKP-021,A,Menghentikan seluruh layanan tanpa rencana pemulihan.,2,1
+SKD26-SET01-TKP-021,B,Menambah pemeriksaan tanpa melihat penyebab dan kapasitas.,4,3
+SKD26-SET01-TKP-021,C,Menyembunyikan kesalahan agar indikator mutu tidak turun.,1,2
+SKD26-SET01-TKP-023,A,Mengambil semua keputusan tanpa mendengar informasi lapangan.,3,1
+SKD26-SET01-TKP-023,B,Membiarkan tiap anggota menentukan arah sendiri.,2,3
+SKD26-SET01-TKP-023,E,Menyalahkan tim karena target lama tidak tercapai.,1,2
+SKD26-SET01-TKP-024,B,Menggunakan perangkat milik pribadi tanpa izin dan prosedur.,3,2
+SKD26-SET01-TKP-024,D,Meminta pengguna menunggu sampai sistem diperbarui tanpa alternatif.,2,3
+SKD26-SET01-TKP-025,B,Menunggu kesalahan terjadi sebelum menyiapkan kontrol.,1,2
+SKD26-SET01-TKP-025,E,Membiarkan petugas menangani risiko masing-masing.,2,3
+SKD26-SET01-TKP-026,B,Mengerjakan tugas yang paling disukai terlebih dahulu.,2,3
+SKD26-SET01-TKP-026,C,Menunda semua tugas sampai pimpinan menentukan urutan.,1,2
+SKD26-SET01-TKP-026,E,Membagi waktu sama rata tanpa melihat tenggat dan dampak.,3,1
+SKD26-SET01-TKP-027,B,Memindahkan pegawai tanpa memperbaiki proses.,2,1
+SKD26-SET01-TKP-027,D,Menghapus catatan kesalahan agar reputasi unit terjaga.,1,2
+SKD26-SET01-TKP-028,B,Hanya berdialog dengan warga yang mendukung.,2,3
+SKD26-SET01-TKP-030,B,Menutupi kesalahan demi menjaga hubungan pertemanan.,1,2
+SKD26-SET01-TKP-030,D,Langsung menyebarkan nama rekan di media sosial.,2,1
+SKD26-SET01-TKP-033,A,Memaksakan kebutuhan unit sendiri karena target lebih tinggi.,3,1
+SKD26-SET01-TKP-036,A,Memperbaiki sendiri tanpa kompetensi atau alat yang sesuai.,2,3
+SKD26-SET01-TKP-038,C,Mempertahankan aturan sama persis meski menciptakan hambatan yang tidak perlu.,3,2
+SKD26-SET01-TKP-041,E,Menganggap laporan benar dan langsung menghukum petugas.,2,3
+SKD26-SET01-TKP-043,E,Mengurangi dokumentasi agar program mudah diubah.,2,3

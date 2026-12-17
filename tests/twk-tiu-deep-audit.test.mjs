@@ -127,6 +127,24 @@ test("all 190 arithmetic TIU items reproduce the keyed answer", () => {
     assert.ok(match, question.id + " keyed option must contain a numeric result");
     return Number(match[0].replace(",", "."));
   };
+  // Independent calculations for the revised rate and ratio scenarios.
+  const scenarios = {
+    "02-016": ([days, elapsed, numerator, denominator]) =>
+      (1 - elapsed / days) / (1 / days + numerator / denominator),
+    "02-018": ([both, first]) => 1 / (1 / both - 1 / first),
+    "03-016": ([total, first, second, together]) =>
+      together + (total - together * (first + second)) / first,
+    "03-018": ([total, first, second]) => {
+      const cycles = Math.floor(total / (first + second));
+      const rest = total % (first + second);
+      return 2 * cycles + (rest === 0 ? 0 : rest <= first ? 1 : 2);
+    },
+    "04-018": ([workers, days, elapsed, extra]) => workers * (days - elapsed) / (workers + extra),
+    "07-014": ([a, b, gap]) => (a - b / 2) * gap / (b - a),
+    "09-018": ([flow, capacity, drain, initial]) => (capacity - initial) / (flow - drain),
+    "10-013": ([a, b, moved, c, d]) => moved * a / (c * (a + b) / (c + d) - a),
+    "10-018": ([total, days, done, outage]) => (total - total * done / days) / (days - done - outage)
+  };
   for (const question of tiu) {
     if (question.id === "SKD26-SET10-TIU-029") {
       assert.equal(question.topic, "Numerik – Interpretasi data");
@@ -135,7 +153,11 @@ test("all 190 arithmetic TIU items reproduce the keyed answer", () => {
       continue;
     }
     let expected = null;
-    if (question.topic === "Numerik – Persentase") {
+    const solve = scenarios[question.id.slice(-10).replace("-TIU-", "-")];
+    if (solve) {
+      expected = solve(question.question.match(/\d+/g).map(Number));
+      assert.equal(question.options.filter(o => Number.parseFloat(o.text) === Math.round(expected)).length, 1, question.id);
+    } else if (question.topic === "Numerik – Persentase") {
       const total = question.question.match(/(?:menerima|Dari)\s+(\d+)\s+(?:berkas|permohonan)/i);
       const rate = question.question.match(/(\d+)%\s+(?:berkas|belum lengkap)/i);
       if (total && rate) {
@@ -292,7 +314,7 @@ test("every matrix fits its rule in all eight given cells and exactly one missin
     (r, c) => "○△□"[r] + "■▲●"[c],
     (r, c) => arrows[r + c],
     rotate("●▲■", -1),
-    (r, c) => "●▲■"[r].repeat(r + c + 2),
+    (r, c) => "●▲■"[r].repeat([r + 1, [3, 4, 2][r], (r + 1) * [3, 4, 2][r]][c]),
     arrowPair,
     dotCell,
     (r, c) => "●○"[(r + c) % 2].repeat(r + c + 1)

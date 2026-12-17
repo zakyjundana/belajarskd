@@ -3142,7 +3142,7 @@
             },
             {
               "key": "B",
-              "text": "Mengambil alih seluruh tugas tanpa berdiskusi sehingga koordinasi makin kabur."
+              "text": "Bersedia mengambil bagian pekerjaan yang terhambat, tetapi belum berdiskusi untuk membagi ulang tanggung jawab dengan rekan."
             },
             {
               "key": "C",
@@ -3158,18 +3158,19 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Memahami hambatan, membantu, dan mengeskalasi risiko. Skor 4 (B): Menjaga tenggat, tetapi tanpa koordinasi. Skor 3 (A): Eskalasi prematur tanpa klarifikasi, tetapi lewat jalur yang benar. Skor 2 (E): Pasif terhadap risiko bersama. Skor 1 (C): Mengeluh di grup merusak hubungan tanpa menyelesaikan masalah.",
+          "explanation": "Skor 5 (D): Menggali hambatan, menyepakati bantuan serta pembagian tugas, lalu memberi tahu koordinator menggabungkan kepedulian, kolaborasi, dan akuntabilitas tenggat.\nSkor 4 (B): Bersedia mengambil bagian pekerjaan yang terhambat menunjukkan inisiatif, tetapi tanpa menyepakati ulang peran dengan rekan dapat membuat pembagian tugas kabur.\nSkor 3 (A): Melapor tanpa lebih dulu mencari tahu hambatan atau mencoba koordinasi dapat membawa masalah ke perhatian pimpinan, tetapi terlalu dini dan belum mengupayakan solusi bersama.\nSkor 2 (C): Mengeluhkan rekan di grup tanpa menawarkan bantuan memperkeruh suasana dan tidak menangani penyebab keterlambatan.\nSkor 1 (E): Membiarkan keterlambatan karena menganggapnya bukan tanggung jawab pribadi mengabaikan target tim dan risiko pekerjaan tidak selesai.",
           "scoring": {
             "A": 3,
             "B": 4,
-            "C": 1,
+            "C": 2,
             "D": 5,
-            "E": 2
+            "E": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-004",
@@ -3228,7 +3229,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Menunda pekerjaan sulit agar angka harian terlihat tinggi."
+              "text": "Menyusun daftar pekerjaan tertunda dan meminta penyesuaian target, tetapi belum menyertakan analisis kapasitas atau usulan tahapan."
             },
             {
               "key": "B",
@@ -3240,7 +3241,7 @@
             },
             {
               "key": "D",
-              "text": "Meminta semua anggota bekerja lebih cepat tanpa mengubah proses."
+              "text": "Menyusun pembagian tugas untuk mengejar target, tetapi belum memeriksa hambatan proses atau dampaknya pada mutu."
             },
             {
               "key": "E",
@@ -3248,18 +3249,19 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Prioritas, tahapan terukur, dan pemantauan mutu. Skor 4 (D): Berupaya meningkatkan kecepatan, tetapi tanpa perbaikan proses. Skor 3 (B): Meminta peninjauan target tanpa analisis; komunikatif tetapi lemah. Skor 2 (C): Mengorbankan mutu demi jumlah. Skor 1 (A): Memanipulasi angka capaian.",
+          "explanation": "Skor 5 (E): Memetakan prioritas dan hambatan, menyusun tahapan kerja terukur, serta memantau mutu menjaga target dan kualitas secara seimbang.\nSkor 4 (A): Menyusun daftar pekerjaan tertunda dan meminta penyesuaian target merupakan langkah awal yang konstruktif, tetapi belum didukung analisis kapasitas, prioritas, atau tahapan kerja yang realistis.\nSkor 3 (D): Membagi tugas dan meminta tim bekerja lebih cepat menunjukkan koordinasi awal, tetapi belum mengidentifikasi hambatan proses atau risiko bahwa mutu ikut turun.\nSkor 2 (B): Meminta target dihapus tanpa analisis kapasitas atau alternatif perbaikan belum menunjukkan tanggung jawab untuk menyusun cara mencapai hasil dengan sumber daya yang tersedia.\nSkor 1 (C): Mengurangi pemeriksaan mutu demi mengejar jumlah selesai mempertaruhkan akurasi dan manfaat layanan. Kecepatan tidak dapat menggantikan hasil kerja yang dapat dipercaya.",
           "scoring": {
-            "A": 1,
-            "B": 3,
-            "C": 2,
-            "D": 4,
+            "A": 4,
+            "B": 2,
+            "C": 1,
+            "D": 3,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-006",
@@ -3289,22 +3291,23 @@
             },
             {
               "key": "E",
-              "text": "Membalas dengan nada sama agar warga memahami batas kesopanan."
+              "text": "Menjaga nada tetap tenang dan menyampaikan inti perubahan sesuai aturan, tetapi belum memeriksa pemahaman warga atau menunjukkan kanal klarifikasi."
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Mendengar, menjelaskan sederhana, dan memberi kanal klarifikasi. Skor 4 (A): Informatif tetapi kurang memeriksa pemahaman. Skor 3 (B): Mengakhiri percakapan tanpa penyelesaian. Skor 2 (D): Menyalahkan rekan tanpa menyelesaikan masalah. Skor 1 (E): Membalas dengan nada tinggi memperburuk konflik.",
+          "explanation": "Skor 5 (C): Mendengar tanpa menyela, menjelaskan dengan bahasa yang mudah dipahami dan bukti resmi, lalu memberi kanal klarifikasi menangani emosi sekaligus kebutuhan informasi warga.\nSkor 4 (E): Menjaga nada tetap tenang dan menyampaikan inti perubahan sesuai aturan merupakan langkah yang lebih konstruktif, tetapi belum memeriksa pemahaman warga atau menunjukkan kanal klarifikasi.\nSkor 3 (A): Mengacu pada aturan menjaga ketepatan informasi, tetapi mengulang istilah teknis tanpa menyesuaikan bahasa dan memeriksa pemahaman belum menyelesaikan kesalahpahaman.\nSkor 2 (D): Menyalahkan petugas lain tanpa memeriksa informasi yang keliru mengalihkan tanggung jawab dan tidak membantu warga memahami persyaratan yang berlaku.\nSkor 1 (B): Mengakhiri percakapan tanpa membantu klarifikasi meninggalkan kebutuhan warga, memperbesar ketegangan, dan membuat informasi resmi tidak benar-benar dapat diakses.",
           "scoring": {
-            "A": 4,
-            "B": 3,
+            "A": 3,
+            "B": 1,
             "C": 5,
             "D": 2,
-            "E": 1
+            "E": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-007",
@@ -3501,7 +3504,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Mengubah formulir sendiri tanpa persetujuan dan tanpa menguji dampak."
+              "text": "Mendokumentasikan kendala dan mengusulkan perbaikan formulir kepada pemilik proses, tetapi belum menyiapkan uji dampak atau memeriksa seluruh persyaratan."
             },
             {
               "key": "B",
@@ -3521,18 +3524,19 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Bukti, usulan sesuai aturan, uji bersama pemilik proses. Skor 4 (B): Mengenali masalah, tetapi tanpa bukti dan tindakan. Skor 3 (E): Tidak bertindak, tetapi tidak menimbulkan pelanggaran. Skor 2 (A): Perubahan sepihak tanpa persetujuan dan uji dampak. Skor 1 (C): Menghapus kolom tanpa memeriksa dasar hukum; berisiko paling besar.",
+          "explanation": "Skor 5 (D): Mendokumentasikan duplikasi, mengusulkan perbaikan berbasis kebutuhan dan aturan, lalu menguji solusi bersama pemilik proses merupakan tindakan yang terukur dan dapat dipertanggungjawabkan.\nSkor 4 (A): Mendokumentasikan kendala dan mengusulkan perbaikan kepada pemilik proses merupakan inisiatif konstruktif, tetapi belum menyiapkan uji dampak atau memeriksa seluruh persyaratan yang berlaku.\nSkor 3 (B): Mengeluh kepada rekan tanpa mengumpulkan bukti dapat menunjukkan adanya masalah, tetapi tidak memberi dasar yang cukup untuk menilai atau memperbaiki proses.\nSkor 2 (C): Menghapus kolom formulir tanpa memeriksa dasar hukum dapat menghilangkan informasi wajib dan mengganggu validitas layanan.\nSkor 1 (E): Membiarkan proses berulang hanya karena sudah lama digunakan mempertahankan beban yang sebenarnya dapat dikurangi dan mengabaikan peluang perbaikan.",
           "scoring": {
-            "A": 2,
-            "B": 4,
-            "C": 1,
+            "A": 4,
+            "B": 3,
+            "C": 2,
             "D": 5,
-            "E": 3
+            "E": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-012",
@@ -3558,7 +3562,7 @@
             },
             {
               "key": "D",
-              "text": "Berpura-pura memahami agar tidak dianggap kurang kompeten."
+              "text": "Mencoba menjalankan tugas mengikuti arahan awal, tetapi belum memeriksa pedoman atau meminta klarifikasi pada bagian yang berisiko."
             },
             {
               "key": "E",
@@ -3566,18 +3570,19 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Memahami standar, belajar, dan komunikasi risiko. Skor 4 (C): Tetap bertanggung jawab, tetapi tanpa memeriksa standar. Skor 3 (B): Menolak tanpa memeriksa dukungan. Skor 2 (A): Melempar seluruh tugas. Skor 1 (D): Tidak jujur tentang kemampuan; risiko kesalahan tersembunyi.",
+          "explanation": "Skor 5 (E): Memastikan tujuan dan standar, mempelajari pedoman, meminta arahan pada bagian kritis, serta menyampaikan progres dan risiko sejak awal menunjukkan profesionalisme dan akuntabilitas.\nSkor 4 (D): Mengikuti arahan awal menunjukkan kemauan mencoba, tetapi tanpa memeriksa pedoman atau meminta klarifikasi pada bagian berisiko, hasil kerja masih dapat keliru.\nSkor 3 (B): Menolak tugas sebelum memeriksa standar, dukungan, atau ruang konsultasi membuat pekerjaan terhenti dan belum menunjukkan upaya profesional untuk belajar.\nSkor 2 (A): Menyerahkan seluruh tugas kepada rekan berpengalaman dapat mengurangi risiko kesalahan sesaat, tetapi menghindari tanggung jawab dan tidak membangun kompetensi sendiri.\nSkor 1 (C): Mengerjakan dengan cara sendiri tanpa memeriksa standar berisiko menghasilkan pekerjaan yang tidak sesuai ketentuan dan sulit dipertanggungjawabkan.",
           "scoring": {
             "A": 2,
             "B": 3,
-            "C": 4,
-            "D": 1,
+            "C": 1,
+            "D": 4,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-013",
@@ -3607,23 +3612,23 @@
             },
             {
               "key": "E",
-              "text": "Merangkum kebutuhan dengan kata-kata sendiri, lalu meminta pemohon mengonfirmasi sebelum menjelaskan pilihan bantuan."
+              "text": "Memberi waktu kepada pemohon untuk menyampaikan masalahnya dan mendengarkan, tetapi belum mengajukan pertanyaan klarifikasi untuk memastikan kebutuhan yang sebenarnya."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Memberi waktu, mengajukan pertanyaan klarifikasi dengan sopan, memastikan kebutuhan dipahami, lalu menjelaskan pilihan bantuan. Skor 4 (E): Merangkum dan meminta konfirmasi membantu memeriksa pemahaman, tetapi belum menggali kebutuhan melalui pertanyaan klarifikasi. Skor 3 (C): Menawarkan pendamping dapat membantu, tetapi meminta pemohon kembali tanpa menilai kebutuhan menunda layanan. Skor 2 (D): Mempercepat percakapan mengutamakan antrean daripada pemahaman. Skor 1 (B): Mengalihkan tanpa penjelasan berisiko membuat pemohon dipingpong.",
+          "explanation": "Skor 5 (A): Memberi ruang bicara, mengklarifikasi dengan sopan, memastikan pemahaman, dan menjelaskan pilihan bantuan menunjukkan empati yang menghormati pemohon sekaligus menghasilkan tindak lanjut tepat.\nSkor 4 (E): Memberi waktu dan mendengarkan pemohon menunjukkan perhatian, tetapi belum mengajukan pertanyaan klarifikasi untuk memastikan kebutuhan yang sebenarnya sebelum menyimpulkan.\nSkor 3 (B): Mengalihkan pemohon mungkin mengarahkannya ke layanan yang lebih sesuai, tetapi tanpa penjelasan tentang alasan, tujuan, atau langkah berikutnya pemohon tetap kebingungan.\nSkor 2 (C): Meminta pemohon membawa pendamping tanpa menilai kebutuhannya memindahkan beban komunikasi kepada pemohon dan dapat mengurangi kemandirian serta martabatnya.\nSkor 1 (D): Memotong interaksi demi mengurangi antrean mengutamakan kecepatan petugas daripada kebutuhan pemohon dan berisiko menghasilkan layanan yang keliru.",
           "scoring": {
             "A": 5,
-            "B": 1,
-            "C": 3,
-            "D": 2,
+            "B": 3,
+            "C": 2,
+            "D": 1,
             "E": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "KALIBRASI SKOR WAJIB: opsi B, C, dan D termasuk 3 konflik skor lintas bank. Reviewer perlu membandingkan dampak pengalihan tanpa penjelasan, meminta pendamping tanpa asesmen, dan mempercepat percakapan; jangan mengikuti bank alternatif secara otomatis."
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-014",
@@ -3694,26 +3699,27 @@
             },
             {
               "key": "D",
-              "text": "Melayani keduanya bergantian tanpa memeriksa urutan kedatangan."
+              "text": "Memberi nomor antrean baru kepada pemohon yang dikenal."
             },
             {
               "key": "E",
-              "text": "Meminta petugas yang tidak memiliki hubungan dengan pemohon meninjau urutan layanan, tetapi belum menjelaskan dasar urutan kepada kedua pemohon."
+              "text": "Mengalihkan penilaian kepada petugas yang tidak memiliki hubungan pribadi, lalu memastikan kriteria dan pengalihan peran dicatat secara terbuka."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Menggunakan kriteria antrean dan urgensi yang sama, mencatat pengecualian sah, dan menjelaskan urutan secara transparan. Skor 4 (E): Meminta petugas independen meninjau urutan mengurangi konflik kepentingan, tetapi belum memberi penjelasan transparan kepada pemohon. Skor 3 (D): Melayani bergantian tanpa memeriksa urutan kedatangan mengabaikan kriteria antrean yang sah. Skor 2 (B): Meminta pemohon lain memahami situasi tanpa dasar resmi. Skor 1 (C): Mendahulukan kenalan merupakan favoritisme.",
+          "explanation": "Skor 5 (A): Memakai kriteria yang sama, mendokumentasikan pengecualian yang memang sah, dan menjelaskan urutan secara terbuka menjaga perlakuan setara.\nSkor 4 (E): Mengalihkan penilaian kepada petugas yang tidak memiliki hubungan pribadi menghindari konflik langsung, tetapi pengalihan tetap perlu dicatat dan memakai kriteria layanan yang sama.\nSkor 3 (B): Meminta pemohon lain memahami situasi tanpa dasar atau penjelasan resmi belum menjamin urutan yang adil dan transparan.\nSkor 2 (D): Memberi nomor antrean baru kepada kenalan mengubah urutan layanan tanpa dasar yang sah dan menciptakan perlakuan khusus.\nSkor 1 (C): Mendahulukan kenalan karena hubungan pribadi merupakan favoritisme dan menyimpang dari kriteria urgensi serta kelengkapan yang setara.",
           "scoring": {
             "A": 5,
-            "B": 2,
+            "B": 3,
             "C": 1,
-            "D": 3,
+            "D": 2,
             "E": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-016",
@@ -3747,18 +3753,19 @@
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Memperbaiki akar masalah dan menguji pemahaman pengguna. Skor 4 (E): Responsif per kasus, tetapi tanpa perbaikan sistem. Skor 3 (C): Mengulang panduan yang sama. Skor 2 (D): Sikap meremehkan pengguna. Skor 1 (A): Menutup kanal keluhan merugikan hak pengguna.",
+          "explanation": "Skor 5 (B): Menelusuri titik kebingungan, memperbaiki petunjuk bersama pemilik proses, dan menguji pemahaman pengguna menangani akar masalah sekaligus mengevaluasi hasilnya.\nSkor 4 (E): Menjawab setiap keluhan secara individual membantu kasus tertentu, tetapi belum mengurangi kebingungan yang berulang pada seluruh pengguna.\nSkor 3 (C): Meminta pengguna membaca panduan yang sama dapat memberi rujukan, tetapi belum memeriksa bagian yang membingungkan atau memperbaiki petunjuk yang tidak jelas.\nSkor 2 (A): Menghapus kanal keluhan menurunkan keterlihatan masalah, bukan memperbaiki pengalaman pengguna, dan menghilangkan masukan yang diperlukan untuk evaluasi layanan.\nSkor 1 (D): Menganggap keluhan sebagai tanda pengguna kurang teliti menyalahkan pengguna dan mengabaikan tanggung jawab instansi untuk menyediakan informasi yang mudah dipahami.",
           "scoring": {
-            "A": 1,
+            "A": 2,
             "B": 5,
             "C": 3,
-            "D": 2,
+            "D": 1,
             "E": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-017",
@@ -3784,7 +3791,7 @@
             },
             {
               "key": "D",
-              "text": "Mengirim permintaan berulang tanpa menyepakati tenggat atau format."
+              "text": "Mengirim permintaan data dengan format yang jelas, tetapi belum menyepakati tenggat, penanggung jawab, atau mekanisme eskalasi bersama."
             },
             {
               "key": "E",
@@ -3792,18 +3799,19 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Kesepakatan format, penanggung jawab, tenggat, eskalasi. Skor 4 (D): Aktif meminta, tetapi tanpa kesepakatan. Skor 3 (A): Menyalahkan unit lain. Skor 2 (C): Pasif menunda permohonan. Skor 1 (B): Fabrikasi data; pelanggaran integritas.",
+          "explanation": "Skor 5 (E): Menyepakati format, penanggung jawab, tenggat, serta mekanisme eskalasi bersama kedua unit menciptakan koordinasi yang jelas dan dapat dipantau.\nSkor 4 (D): Mengirim permintaan dengan format data yang jelas membantu mengurangi salah paham, tetapi belum menyepakati tenggat, penanggung jawab, atau jalur eskalasi.\nSkor 3 (A): Menyalahkan unit lain tanpa klarifikasi belum menghasilkan data dan kesepakatan kerja, serta dapat memperburuk koordinasi antarunit.\nSkor 2 (B): Membuat data pengganti tanpa validasi berisiko memasukkan informasi yang salah ke proses layanan dan tidak dapat dipertanggungjawabkan.\nSkor 1 (C): Menunda seluruh permohonan sampai unit lain menghubungi membuat layanan mandek dan tidak melakukan upaya koordinasi yang diperlukan.",
           "scoring": {
             "A": 3,
-            "B": 1,
-            "C": 2,
+            "B": 2,
+            "C": 1,
             "D": 4,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-018",
@@ -3829,7 +3837,7 @@
             },
             {
               "key": "D",
-              "text": "Menolak otomatis tanpa memberi kesempatan klarifikasi."
+              "text": "Menahan proses ketika menemukan selisih dan meminta klarifikasi pemohon, tetapi belum membantu memeriksa dokumen sumber melalui prosedur resmi."
             },
             {
               "key": "E",
@@ -3837,18 +3845,19 @@
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Verifikasi sumber, klarifikasi prosedural, koreksi tercatat. Skor 4 (D): Aman tetapi kaku; tanpa kesempatan klarifikasi. Skor 3 (E): Verifikasi lewat kanal tidak resmi; risiko data pribadi. Skor 2 (A): Mengabaikan selisih berisiko kesalahan data. Skor 1 (B): Mengubah data identitas berdasarkan perkiraan; pemalsuan.",
+          "explanation": "Skor 5 (C): Memeriksa dokumen sumber dan sistem, meminta klarifikasi melalui jalur resmi, lalu mencatat koreksi memastikan ketepatan tanpa mengorbankan layanan.\nSkor 4 (D): Menahan proses dan meminta klarifikasi mencegah data yang belum cocok diproses, tetapi petugas masih perlu membantu memeriksa dokumen sumber melalui prosedur resmi.\nSkor 3 (A): Mengabaikan selisih satu digit membiarkan potensi ketidakcocokan identitas masuk ke proses berikutnya, meskipun tidak mengarang angka pengganti.\nSkor 2 (E): Mengirim dokumen melalui akun pribadi mengabaikan kanal resmi dan dapat membuka data identitas kepada pihak atau sistem yang tidak berwenang.\nSkor 1 (B): Mengganti nomor identitas berdasarkan perkiraan berarti mengarang data resmi dan dapat mengaitkan layanan dengan orang yang salah.",
           "scoring": {
-            "A": 2,
+            "A": 3,
             "B": 1,
             "C": 5,
             "D": 4,
-            "E": 3
+            "E": 2
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-019",
@@ -3862,7 +3871,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Membuat daftar seluruh tugas dan mulai dari yang paling cepat selesai, tanpa menilai urgensi atau dampak."
+              "text": "Membuat daftar tugas dan mengumpulkan informasi tenggat, tetapi belum mengurutkannya berdasarkan urgensi dan dampak atau membagi pekerjaan."
             },
             {
               "key": "B",
@@ -3882,18 +3891,19 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Menyusun prioritas berdasarkan urgensi dan dampak, membagi pekerjaan secara realistis, serta mengomunikasikan risiko kapasitas. Skor 4 (A): Membuat daftar dan mulai bekerja memberi struktur awal, tetapi memilih tugas yang cepat selesai tanpa menilai urgensi dapat membuat pekerjaan kritis terlambat. Skor 3 (C): Mengambil seluruh pekerjaan sendiri menunjukkan tanggung jawab, tetapi tanpa koordinasi dan pembagian realistis. Skor 2 (D): Mengurangi pemeriksaan kualitas mengorbankan hasil. Skor 1 (B): Menyembunyikan keterlambatan tidak jujur dan menghalangi mitigasi.",
+          "explanation": "Skor 5 (E): Menyusun prioritas berdasarkan urgensi dan dampak, membagi pekerjaan secara realistis, serta mengomunikasikan risiko kapasitas membantu tim memenuhi tenggat dengan mutu terjaga.\nSkor 4 (A): Menyusun daftar tugas dan mengumpulkan informasi tenggat merupakan langkah awal yang berguna, tetapi belum mengurutkan pekerjaan menurut urgensi serta dampak atau membagi kapasitas secara realistis.\nSkor 3 (D): Mengurangi pemeriksaan kualitas demi kecepatan dapat menghasilkan pekerjaan yang salah dan menambah beban perbaikan di kemudian hari.\nSkor 2 (B): Menyembunyikan keterlambatan menghalangi tim mengambil tindakan korektif dan dapat membuat risiko tenggat semakin besar.\nSkor 1 (C): Mengambil seluruh pekerjaan sendiri tanpa koordinasi membuat beban tidak realistis, menghambat kolaborasi, dan meningkatkan risiko kesalahan.",
           "scoring": {
             "A": 4,
-            "B": 1,
-            "C": 3,
-            "D": 2,
+            "B": 2,
+            "C": 1,
+            "D": 3,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-020",
@@ -3919,7 +3929,7 @@
             },
             {
               "key": "D",
-              "text": "Menolak tanpa menjelaskan dasar aturan."
+              "text": "Menolak pengecualian karena persyaratan wajib, tetapi belum menjelaskan dasar aturan atau mencari alternatif yang sah."
             },
             {
               "key": "E",
@@ -3927,18 +3937,19 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Menjelaskan dasar dan mencari jalur sah. Skor 4 (D): Patuh, tetapi tanpa penjelasan. Skor 3 (B): Mendorong pemohon mencari celah, tetapi tidak melanggar sendiri. Skor 2 (C): Melanggar persyaratan wajib. Skor 1 (E): Pungutan liar; pelanggaran terberat.",
+          "explanation": "Skor 5 (A): Menjelaskan dasar aturan, memeriksa mekanisme pengecualian yang sah, dan memberi alternatif sesuai ketentuan menyeimbangkan kepatuhan dengan pelayanan.\nSkor 4 (D): Menolak pengecualian menjaga kepatuhan, tetapi belum menjelaskan dasar persyaratan atau mencari jalur alternatif yang memang diperbolehkan.\nSkor 3 (C): Meloloskan berkas karena pemohon terburu-buru berangkat dari empati, tetapi mengabaikan persyaratan wajib tanpa dasar pengecualian yang sah.\nSkor 2 (B): Mengarahkan pemohon mencari petugas yang lebih longgar mendorong penghindaran aturan dan perlakuan tidak setara antarpetugas.\nSkor 1 (E): Meminta imbalan untuk meloloskan pengecualian adalah penyalahgunaan kewenangan dan praktik koruptif.",
           "scoring": {
             "A": 5,
-            "B": 3,
-            "C": 2,
+            "B": 2,
+            "C": 3,
             "D": 4,
             "E": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-021",
@@ -3964,7 +3975,7 @@
             },
             {
               "key": "D",
-              "text": "Mempertahankan kecepatan karena target jumlah lebih penting."
+              "text": "Mencatat jenis kesalahan dan menyampaikan temuan sementara sambil menjaga proses tetap berjalan, tetapi belum memperbaiki kontrol mutu."
             },
             {
               "key": "E",
@@ -3972,18 +3983,19 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Analisis akar masalah, perbaikan kontrol, pemantauan. Skor 4 (B): Langkah perbaikan parsial meski tanpa analisis penyebab. Skor 3 (D): Mengabaikan mutu demi kecepatan. Skor 2 (A): Menghentikan layanan tanpa rencana. Skor 1 (C): Menyembunyikan kesalahan; tidak jujur.",
+          "explanation": "Skor 5 (E): Menganalisis sumber kesalahan, memperbaiki kontrol, dan memantau mutu setelah perubahan diterapkan mengatasi akar masalah serta memastikan hasil perbaikan.\nSkor 4 (D): Mencatat jenis kesalahan dan menyampaikan temuan sementara membantu visibilitas masalah, tetapi belum mengubah kontrol mutu atau memantau efek perbaikan.\nSkor 3 (B): Menambah pemeriksaan dapat menjadi kontrol awal, tetapi tanpa analisis penyebab dan kapasitas, pemeriksaan tambahan mungkin tidak menyasar sumber kesalahan.\nSkor 2 (C): Menyembunyikan kesalahan untuk menjaga indikator melanggar akuntabilitas dan menghilangkan kesempatan memperbaiki mutu layanan.\nSkor 1 (A): Menghentikan seluruh layanan tanpa rencana pemulihan membuat pengguna kehilangan akses dan tidak menangani sumber kesalahan secara terarah.",
           "scoring": {
-            "A": 2,
-            "B": 4,
-            "C": 1,
-            "D": 3,
+            "A": 1,
+            "B": 3,
+            "C": 2,
+            "D": 4,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-022",
@@ -4050,7 +4062,7 @@
             },
             {
               "key": "C",
-              "text": "Memberi instruksi singkat tanpa menjelaskan perubahan prioritas."
+              "text": "Menyampaikan prioritas baru dan tugas awal secara jelas, tetapi belum menjelaskan alasan perubahan atau membuka ruang masukan tim."
             },
             {
               "key": "D",
@@ -4062,18 +4074,19 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Menjelaskan alasan, menyusun ulang peran, dan memantau. Skor 4 (C): Memberi arah tanpa konteks. Skor 3 (A): Memberi arah, tetapi tanpa mendengar lapangan. Skor 2 (B): Tanpa arah bersama. Skor 1 (E): Menyalahkan tim.",
+          "explanation": "Skor 5 (D): Menjelaskan alasan perubahan, menyusun ulang tujuan dan peran bersama, lalu memantau pelaksanaan memberi arah, keterlibatan, dan akuntabilitas yang seimbang.\nSkor 4 (C): Menyampaikan prioritas baru dan tugas awal dengan jelas membantu tim mulai bergerak, tetapi belum menjelaskan alasan perubahan atau membuka ruang masukan.\nSkor 3 (B): Membiarkan setiap anggota menentukan arah sendiri memberi ruang inisiatif, tetapi tanpa tujuan bersama dapat membuat pekerjaan saling bertentangan.\nSkor 2 (E): Menyalahkan tim karena target lama tidak tercapai tidak membantu memahami perubahan kondisi atau menetapkan cara kerja baru.\nSkor 1 (A): Mengambil semua keputusan tanpa mendengar informasi lapangan menghilangkan masukan penting dan berisiko membuat tim menjalankan prioritas yang tidak realistis.",
           "scoring": {
-            "A": 3,
-            "B": 2,
+            "A": 1,
+            "B": 3,
             "C": 4,
             "D": 5,
-            "E": 1
+            "E": 2
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-024",
@@ -4095,7 +4108,7 @@
             },
             {
               "key": "C",
-              "text": "Menawarkan pendamping yang dipilih atau disetujui pengguna untuk membantu saat itu, tetapi belum mengusulkan perbaikan aksesibilitas sistem."
+              "text": "Menawarkan bantuan langsung untuk menyelesaikan kebutuhan pengguna saat ini, tetapi belum memastikan alternatif akses yang setara atau melaporkan kebutuhan perbaikan sistem."
             },
             {
               "key": "D",
@@ -4107,19 +4120,19 @@
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Menyediakan bantuan dan alternatif akses yang setara, lalu melaporkan kebutuhan aksesibilitas untuk perbaikan sistem. Skor 4 (C): Menawarkan pendamping yang disetujui pengguna memberi bantuan langsung, tetapi belum mengatasi hambatan sistemik atau menyediakan alternatif akses mandiri. Skor 3 (B): Perangkat pribadi tanpa izin dan prosedur berisiko pada privasi serta keamanan. Skor 2 (D): Meminta pengguna menunggu pembaruan tanpa alternatif menghentikan akses layanan. Skor 1 (A): Mengarahkan pengguna ke layanan yang tidak setara tidak memenuhi aksesibilitas.",
+          "explanation": "Skor 5 (E): Menyediakan dukungan dan alternatif yang setara sekarang, lalu melaporkan hambatan untuk perbaikan sistem, menjaga akses langsung sekaligus mendorong layanan yang inklusif.\nSkor 4 (C): Memberikan bantuan langsung untuk menyelesaikan kebutuhan saat ini merupakan langkah awal, tetapi belum menyediakan alternatif akses yang setara atau mengusulkan perbaikan sistem.\nSkor 3 (D): Menunggu perbaikan sistem mengakui adanya hambatan akses dan menghindari jalan pintas yang tidak aman, tetapi tanpa bantuan sementara kebutuhan pengguna tetap tidak terpenuhi.\nSkor 2 (B): Memakai perangkat pribadi tanpa izin atau prosedur dapat mengekspos data dan melewati kontrol instansi, meskipun maksudnya membantu pengguna.\nSkor 1 (A): Mengarahkan pengguna ke layanan yang tidak setara mengurangi hak aksesnya dan menjadikan disabilitas sebagai alasan untuk menerima mutu layanan yang lebih rendah.",
           "scoring": {
             "A": 1,
-            "B": 3,
+            "B": 2,
             "C": 4,
-            "D": 2,
+            "D": 3,
             "E": 5
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "KALIBRASI SKOR WAJIB: skor 4 pada kewajiban membawa pendamping setiap kali perlu ditinjau karena dapat mengurangi kemandirian pengguna tunanetra. Konflik skor B dan D juga harus dinilai dengan memperhatikan privasi serta keberlanjutan akses."
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-025",
@@ -4141,11 +4154,11 @@
             },
             {
               "key": "C",
-              "text": "Menguji perubahan pada satu unit terlebih dahulu dan memantau hasil, tetapi belum menetapkan kontrol data dan mekanisme pemulihan."
+              "text": "Menerapkan penuh karena manfaat kecepatan sudah terlihat."
             },
             {
               "key": "D",
-              "text": "Menolak perubahan tanpa menilai kemungkinan mitigasi."
+              "text": "Menunda penerapan sampai risiko ditelaah lebih lanjut, tetapi belum mengusulkan uji terbatas, kontrol, atau rencana pemulihan."
             },
             {
               "key": "E",
@@ -4153,19 +4166,19 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Mengidentifikasi risiko, menetapkan kontrol dan uji terbatas, serta menyiapkan pemantauan dan pemulihan. Skor 4 (C): Uji terbatas dan pemantauan merupakan langkah kehati-hatian, tetapi belum cukup tanpa kontrol data dan mekanisme pemulihan. Skor 3 (D): Menolak perubahan tanpa menilai mitigasi menghindari risiko, tetapi tidak mengevaluasi opsi yang lebih proporsional. Skor 2 (E): Menyerahkan risiko kepada tiap petugas tanpa koordinasi membuat kontrol tidak konsisten. Skor 1 (B): Menunggu kesalahan terjadi sebelum menyiapkan kontrol bersifat reaktif.",
+          "explanation": "Skor 5 (A): Mengidentifikasi risiko, menguji secara terbatas, menetapkan kontrol, dan menyiapkan pemantauan serta pemulihan memungkinkan inovasi tanpa mengabaikan keselamatan data.\nSkor 4 (D): Menunda perubahan sampai risiko ditelaah merupakan kehati-hatian yang tepat, tetapi belum menghasilkan uji terbatas, kontrol, atau rencana pemulihan.\nSkor 3 (E): Membiarkan tiap petugas mengelola risiko sendiri memberi ruang inisiatif, tetapi tidak membangun standar kontrol, pemilik risiko, atau pemantauan bersama.\nSkor 2 (B): Menunggu sampai kesalahan terjadi baru menyiapkan kontrol bersifat reaktif dan membiarkan pengguna menanggung risiko yang sudah dapat diperkirakan.\nSkor 1 (C): Menerapkan penuh meski risiko kesalahan data sudah diketahui mengekspos seluruh layanan sebelum kontrol dan pemulihan disiapkan.",
           "scoring": {
             "A": 5,
-            "B": 1,
-            "C": 4,
-            "D": 3,
-            "E": 2
+            "B": 2,
+            "C": 1,
+            "D": 4,
+            "E": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "KALIBRASI SKOR WAJIB: skor 4 untuk penerapan penuh meskipun risiko kesalahan data sudah diketahui tampak tidak selaras dengan prinsip pengendalian risiko. Jangan mengubah skor sebelum blind review dan rekonsiliasi tertulis."
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-026",
@@ -4179,7 +4192,7 @@
           "options": [
             {
               "key": "A",
-              "text": "Memilih tugas termudah agar daftar cepat berkurang."
+              "text": "Mengurutkan tugas berdasarkan tenggat terdekat, tetapi belum mempertimbangkan dampak atau ketergantungan antarpekerjaan."
             },
             {
               "key": "B",
@@ -4199,18 +4212,19 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Rekap yang dibutuhkan guru harus didahulukan. Data gudang perlu diminta sejak awal dan benturan tenggat perlu dibicarakan. Skor 4 (A): Tugas ringan bisa selesai sambil menunggu data, tetapi tugas termudah belum tentu rekap yang dibutuhkan sebelum siang. Skor 3 (E): Pembagian rata memberi waktu bagi semua tugas, tetapi mengabaikan batas waktu rekap dan ketergantungan pada gudang. Skor 2 (B): Selera pribadi tidak mencerminkan kebutuhan guru atau ketersediaan data. Skor 1 (C): Menunggu tanpa bekerja menyia-nyiakan kewenangan mengatur urutan dan mengancam tenggat terdekat.",
+          "explanation": "Skor 5 (D): Mengurutkan tugas berdasarkan urgensi, dampak, dan ketergantungan serta mengomunikasikan keterbatasan kapasitas menghasilkan rencana kerja yang realistis.\nSkor 4 (A): Mengurutkan berdasarkan tenggat terdekat memberi struktur awal, tetapi belum mempertimbangkan dampak dan ketergantungan pekerjaan yang dapat mengubah urutan prioritas.\nSkor 3 (B): Mengerjakan tugas yang disukai lebih dahulu memakai preferensi pribadi, bukan urgensi, dampak, atau kebutuhan pengguna.\nSkor 2 (C): Menunda semua tugas sampai pimpinan menentukan urutan dapat menghabiskan waktu dan belum menunjukkan analisis prioritas awal.\nSkor 1 (E): Membagi waktu sama rata tanpa melihat tenggat dan dampak berisiko membuat tugas paling penting terlambat atau tidak selesai.",
           "scoring": {
             "A": 4,
-            "B": 2,
-            "C": 1,
+            "B": 3,
+            "C": 2,
             "D": 5,
-            "E": 3
+            "E": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "Konteks dan tugas diperjelas",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-027",
@@ -4232,7 +4246,7 @@
             },
             {
               "key": "C",
-              "text": "Memberi teguran ulang tanpa memeriksa proses."
+              "text": "Melakukan pembinaan kepada pelaksana dan mengingatkan SOP, tetapi belum menelaah faktor proses atau kontrol yang membuat kesalahan berulang."
             },
             {
               "key": "D",
@@ -4244,18 +4258,19 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Akar masalah sistemik dan uji efektivitas. Skor 4 (C): Tindakan tanpa analisis proses. Skor 3 (E): Fokus individu semata. Skor 2 (B): Memindahkan masalah, bukan memperbaikinya. Skor 1 (D): Menghapus catatan; menutupi masalah.",
+          "explanation": "Skor 5 (A): Meninjau penyebab sistemik, melibatkan pelaksana, memperbarui kontrol, dan memeriksa efektivitas perbaikan mencegah pengulangan melalui perubahan proses yang terukur.\nSkor 4 (C): Melakukan pembinaan dan mengingatkan SOP memberi tindak lanjut kepada pelaksana, tetapi belum menelaah faktor proses atau kontrol yang menyebabkan kesalahan berulang.\nSkor 3 (E): Menganggap kesalahan sebagai kelalaian individu semata mengabaikan kemungkinan kelemahan proses, alat, beban, atau kontrol kerja.\nSkor 2 (D): Menghapus catatan kesalahan demi reputasi unit menghilangkan jejak pembelajaran dan menghambat akuntabilitas.\nSkor 1 (B): Memindahkan pegawai tanpa memperbaiki proses hanya memindahkan masalah dan tidak mengurangi kemungkinan kesalahan yang sama terulang.",
           "scoring": {
             "A": 5,
-            "B": 2,
+            "B": 1,
             "C": 4,
-            "D": 1,
+            "D": 2,
             "E": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-028",
@@ -4277,11 +4292,11 @@
             },
             {
               "key": "C",
-              "text": "Menjelaskan mandat pimpinan dan melanjutkan persiapan, sambil menjadwalkan dialog dengan kelompok terdampak sebelum pelaksanaan penuh."
+              "text": "Memaksa program berjalan karena sudah disetujui pimpinan."
             },
             {
               "key": "D",
-              "text": "Menghentikan program tanpa menggali alasan penolakan."
+              "text": "Menangguhkan sementara program untuk mencegah dampak yang belum dipahami, tetapi belum berdialog dengan kelompok yang menyampaikan penolakan."
             },
             {
               "key": "E",
@@ -4289,19 +4304,19 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Berdialog dengan kelompok terdampak, memetakan kebutuhan dan kekhawatiran, lalu menyesuaikan rancangan berdasarkan bukti. Skor 4 (C): Menjaga mandat dan menjadwalkan dialog sebelum pelaksanaan penuh, tetapi belum menggunakan hasil dialog untuk menyesuaikan rancangan. Skor 3 (D): Menghentikan program tanpa menggali alasan penolakan tidak menghasilkan pemahaman atau alternatif. Skor 2 (B): Hanya mendengar warga yang mendukung menghasilkan masukan bias. Skor 1 (E): Menganggap penolakan sebagai ketidakpatuhan menutup ruang dialog.",
+          "explanation": "Skor 5 (A): Mengajak kelompok terdampak berdialog, menguji kebutuhan dan kekhawatiran, lalu menyesuaikan rancangan berdasarkan bukti membangun kepercayaan dan ketepatan program.\nSkor 4 (D): Menangguhkan program sementara dapat mencegah dampak yang belum dipahami, tetapi tanpa dialog dan pemetaan alasan penolakan, akar masalah tetap belum terselesaikan.\nSkor 3 (B): Hanya berdialog dengan pendukung program menghasilkan masukan yang bias dan tidak mengungkap alasan kelompok yang terdampak atau menolak.\nSkor 2 (C): Memaksakan program hanya karena persetujuan pimpinan mengabaikan kebutuhan lapangan dan partisipasi warga yang terkena dampak.\nSkor 1 (E): Melabeli penolakan sebagai ketidakpatuhan menutup ruang dialog dan mengabaikan kebutuhan warga yang seharusnya dipahami.",
           "scoring": {
             "A": 5,
-            "B": 2,
-            "C": 4,
-            "D": 3,
+            "B": 3,
+            "C": 2,
+            "D": 4,
             "E": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "KALIBRASI SKOR WAJIB: skor 4 pada pemaksaan program karena persetujuan pimpinan berpotensi terlalu tinggi ketika kebutuhan warga belum dipahami. Reviewer perlu membedakan mandat internal dari responsivitas kepada masyarakat."
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-029",
@@ -4369,7 +4384,7 @@
             },
             {
               "key": "C",
-              "text": "Mengingatkan rekan secara pribadi dan meminta konfirmasi setelah koreksi dilakukan, tetapi belum menetapkan eskalasi bila risiko belum tertangani."
+              "text": "Mengingatkan rekan secara pribadi bahwa kesalahan perlu diperbaiki, tetapi belum memastikan koreksi dilakukan atau risiko dieskalasi."
             },
             {
               "key": "D",
@@ -4381,18 +4396,19 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Menyampaikan fakta secara profesional, membantu koreksi segera, dan melakukan eskalasi bila risiko tidak ditangani. Skor 4 (C): Mengingatkan secara pribadi dan meminta konfirmasi mendorong koreksi, tetapi belum memastikan jalur eskalasi jika risiko tetap ada. Skor 3 (E): Mengabaikan dampak menghindari keterlibatan dan tidak melindungi pengguna. Skor 2 (D): Menyebarkan nama rekan di media sosial tidak proporsional dan merusak proses. Skor 1 (B): Menutupi kesalahan demi pertemanan membiarkan pengguna dirugikan.",
+          "explanation": "Skor 5 (A): Menyampaikan fakta secara profesional, membantu koreksi segera, dan mengeskalasi bila risiko tidak ditangani menjaga pengguna sekaligus proses yang adil.\nSkor 4 (C): Mengingatkan rekan secara pribadi menunjukkan upaya awal memperbaiki keadaan, tetapi belum memastikan koreksi dilakukan atau risiko dieskalasi.\nSkor 3 (E): Menganggap dampak kesalahan bukan urusan sendiri mengabaikan tanggung jawab profesional ketika pengguna berpotensi dirugikan.\nSkor 2 (B): Menutupi kesalahan untuk melindungi pertemanan mengutamakan hubungan pribadi di atas kepentingan pengguna dan integritas kerja.\nSkor 1 (D): Menyebarkan nama rekan di media sosial memperluas paparan dan mempermalukan seseorang tanpa proses koreksi atau penanganan resmi.",
           "scoring": {
             "A": 5,
-            "B": 1,
+            "B": 2,
             "C": 4,
-            "D": 2,
+            "D": 1,
             "E": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-031",
@@ -4500,7 +4516,7 @@
             },
             {
               "key": "B",
-              "text": "Mengusulkan pembagian sementara yang seimbang sambil mengumpulkan data kebutuhan tiap unit, tetapi belum menetapkan prioritas berdasarkan dampak layanan."
+              "text": "Membagi sumber daya sama rata tanpa melihat kebutuhan."
             },
             {
               "key": "C",
@@ -4512,22 +4528,23 @@
             },
             {
               "key": "E",
-              "text": "Menghindari diskusi hingga salah satu unit menyerah."
+              "text": "Mengusulkan pembagian sementara yang sama agar kegiatan tetap berjalan, tetapi belum membandingkan urgensi dan dampak kebutuhan kedua unit."
             }
           ],
           "answer": "C",
-          "explanation": "Skor 5 (C): Menetapkan kriteria dampak, mencari opsi berbagi, dan mendokumentasikan kesepakatan. Skor 4 (B): Pembagian sementara yang seimbang dapat meredakan perselisihan sambil mengumpulkan data, tetapi belum memprioritaskan dampak layanan. Skor 3 (A): Memaksakan kebutuhan unit sendiri tidak kolaboratif. Skor 2 (D): Senioritas bukan dasar pembagian sumber daya. Skor 1 (E): Menghindari diskusi sampai salah satu pihak menyerah.",
+          "explanation": "Skor 5 (C): Menyepakati kriteria berdasarkan dampak, mencari peluang berbagi, dan mendokumentasikan hasil memberi keputusan yang transparan serta dapat dijalankan.\nSkor 4 (E): Pembagian sementara yang sama dapat menjaga kegiatan tetap berjalan, tetapi tanpa membandingkan urgensi dan dampak belum tentu menghasilkan alokasi yang adil.\nSkor 3 (B): Memaksakan kebutuhan unit sendiri berdasarkan target menunjukkan advokasi kepentingan, tetapi mengabaikan urgensi serta dampak unit lain.\nSkor 2 (D): Memberikan seluruh sumber daya kepada unit yang lebih senior memakai hierarki, bukan kebutuhan dan manfaat layanan, sebagai dasar keputusan.\nSkor 1 (A): Menghindari pembicaraan sampai salah satu pihak menyerah bukan negosiasi; cara ini menunda penyelesaian dan merusak kerja sama.",
           "scoring": {
-            "A": 3,
-            "B": 4,
+            "A": 1,
+            "B": 3,
             "C": 5,
             "D": 2,
-            "E": 1
+            "E": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-034",
@@ -4640,7 +4657,7 @@
             },
             {
               "key": "C",
-              "text": "Memasang tanda dan menjaga jarak dari kabel, tetapi belum melaporkan bahaya tersebut kepada petugas berwenang."
+              "text": "Menutup kabel dengan kertas dan melanjutkan kegiatan."
             },
             {
               "key": "D",
@@ -4648,22 +4665,23 @@
             },
             {
               "key": "E",
-              "text": "Menunggu sampai ada orang yang melaporkan insiden."
+              "text": "Menjauhkan pengunjung dari titik bahaya dan meminta laporan dibuat, tetapi belum mengamankan area atau memastikan petugas kompeten segera menangani."
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Mengamankan area, memberi peringatan, dan segera melaporkan agar petugas berwenang memperbaiki dengan aman. Skor 4 (C): Tanda dan pembatasan jarak mengurangi risiko langsung, tetapi bahaya belum diteruskan untuk perbaikan. Skor 3 (E): Menunggu laporan orang lain bersifat pasif. Skor 2 (A): Memperbaiki tanpa kompetensi atau alat sesuai dapat membahayakan diri. Skor 1 (D): Memindahkan kabel tanpa memutus atau mengamankan sumber listrik sangat berbahaya.",
+          "explanation": "Skor 5 (B): Mengamankan area, memberi peringatan, dan segera meminta petugas kompeten menangani sumber bahaya mengutamakan pencegahan cedera.\nSkor 4 (E): Menjauhkan pengunjung dan meminta laporan mengurangi paparan awal, tetapi area belum diamankan dan penanganan teknis belum dipastikan segera.\nSkor 3 (A): Mencoba memperbaiki tanpa kompetensi dapat memperburuk bahaya; tindakan perbaikan harus dilakukan oleh petugas yang berwenang dan terlatih.\nSkor 2 (C): Menutup kabel dengan kertas lalu melanjutkan kegiatan memberi rasa aman palsu dan membiarkan bahaya listrik tetap ada.\nSkor 1 (D): Memindahkan kabel yang masih bertegangan tanpa mengisolasi sumber listrik menimbulkan risiko sengatan dan cedera langsung.",
           "scoring": {
-            "A": 2,
+            "A": 3,
             "B": 5,
-            "C": 4,
+            "C": 2,
             "D": 1,
-            "E": 3
+            "E": 4
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-037",
@@ -4727,7 +4745,7 @@
             },
             {
               "key": "B",
-              "text": "Mengumpulkan masukan dari beberapa kelompok pengguna yang berbeda, tetapi belum menilai dampak secara terpilah atau menguji penyesuaian."
+              "text": "Hanya meminta masukan dari pengguna yang paling aktif."
             },
             {
               "key": "C",
@@ -4735,7 +4753,7 @@
             },
             {
               "key": "D",
-              "text": "Menganggap satu pengalaman pengguna mewakili semua kelompok."
+              "text": "Mencatat pengalaman satu pengguna sebagai sinyal awal dan mempertimbangkan penyesuaian, tetapi belum membandingkannya dengan pengalaman kelompok terdampak lain."
             },
             {
               "key": "E",
@@ -4743,18 +4761,19 @@
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Mengumpulkan masukan terpilah dan menilai penyesuaian yang adil tanpa mengubah tujuan layanan. Skor 4 (B): Masukan dari beberapa kelompok lebih beragam, tetapi belum dianalisis secara terpilah atau diuji sebagai penyesuaian. Skor 3 (C): Mempertahankan aturan sama persis dapat mengabaikan hambatan yang tidak perlu. Skor 2 (D): Satu pengalaman tidak mewakili semua kelompok. Skor 1 (E): Menghapus kebijakan tanpa mengukur dampak.",
+          "explanation": "Skor 5 (A): Mengumpulkan masukan terpilah dan menilai penyesuaian berdasarkan dampak menjaga tujuan layanan sekaligus memastikan keputusan mempertimbangkan kelompok yang berbeda.\nSkor 4 (D): Mencatat pengalaman satu pengguna sebagai sinyal awal dan mempertimbangkan penyesuaian menunjukkan keterbukaan, tetapi belum membandingkannya dengan pengalaman kelompok terdampak lain.\nSkor 3 (B): Meminta masukan pengguna aktif membuka ruang partisipasi, tetapi sampelnya bias dan dapat melewatkan hambatan kelompok yang kurang terdengar.\nSkor 2 (C): Mempertahankan aturan tanpa mempertimbangkan hambatan yang dapat dihindari mengabaikan kebutuhan berbeda dan membuat akses tidak setara.\nSkor 1 (E): Menghapus kebijakan tanpa menilai dampak dan konsekuensi dapat menciptakan masalah baru serta menghilangkan dasar keputusan yang dapat dipertanggungjawabkan.",
           "scoring": {
             "A": 5,
-            "B": 4,
-            "C": 3,
-            "D": 2,
+            "B": 3,
+            "C": 2,
+            "D": 4,
             "E": 1
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-039",
@@ -4866,11 +4885,11 @@
             },
             {
               "key": "C",
-              "text": "Mencatat pengaduan dan meminta bukti tambahan sambil memulai verifikasi awal yang dapat dilakukan."
+              "text": "Meminta pelapor menyelesaikan sendiri dengan petugas terlapor."
             },
             {
               "key": "D",
-              "text": "Mengabaikan laporan karena bukti belum lengkap."
+              "text": "Mencatat pengaduan dan meminta informasi tambahan, tetapi belum memulai verifikasi awal atau meneruskan laporan melalui kanal pengawasan."
             },
             {
               "key": "E",
@@ -4878,18 +4897,19 @@
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Mencatat netral, menjaga kerahasiaan pelapor, memeriksa bukti, dan meneruskan ke kanal pengawasan. Skor 4 (C): Meminta bukti tambahan sambil memulai verifikasi awal menjaga proses tetap berjalan, tetapi belum memastikan kerahasiaan dan eskalasi melalui kanal pengawasan. Skor 3 (D): Mengabaikan laporan membiarkan dugaan pungli tanpa pemeriksaan. Skor 2 (E): Menghukum tanpa proses atau kewenangan melanggar asas pemeriksaan yang adil. Skor 1 (A): Membuka identitas pelapor dapat memicu intimidasi dan menghambat pelaporan.",
+          "explanation": "Skor 5 (B): Mencatat secara netral, menjaga identitas pelapor, memeriksa bukti, dan meneruskan ke pengawasan menjaga kerahasiaan sekaligus proses yang adil.\nSkor 4 (D): Mencatat aduan dan meminta informasi tambahan merupakan awal yang berguna, tetapi belum melakukan verifikasi awal atau meneruskan laporan melalui kanal pengawasan.\nSkor 3 (E): Menganggap tuduhan terbukti dan langsung menghukum mengabaikan asas pemeriksaan yang adil serta hak pihak yang dilaporkan untuk diverifikasi.\nSkor 2 (C): Meminta pelapor menyelesaikan sendiri dengan petugas terlapor dapat membuat pelapor menghadapi pihak yang diadukan dan tidak menjamin pemeriksaan independen.\nSkor 1 (A): Menyebarkan identitas pelapor kepada pihak lain memperbesar risiko intimidasi atau pembalasan dan melanggar kerahasiaan.",
           "scoring": {
             "A": 1,
             "B": 5,
-            "C": 4,
-            "D": 3,
-            "E": 2
+            "C": 2,
+            "D": 4,
+            "E": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
-          "review_status": "perlu_tinjauan_SME"
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
+          "review_status": "perlu_tinjauan_SME",
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-042",
@@ -4952,11 +4972,11 @@
             },
             {
               "key": "B",
-              "text": "Menggunakan sebagian anggaran untuk memperluas kegiatan setelah mengecek kapasitas, tetapi belum menyusun rencana pendanaan setelah proyek berakhir."
+              "text": "Menghabiskan anggaran tahun berjalan untuk memperluas kegiatan tanpa rencana lanjut."
             },
             {
               "key": "C",
-              "text": "Menganggap keberlanjutan sebagai urusan periode berikutnya."
+              "text": "Mencatat risiko berakhirnya pendanaan untuk dibahas pada periode berikutnya, tetapi belum mengidentifikasi langkah keberlanjutan yang dapat dimulai sekarang."
             },
             {
               "key": "D",
@@ -4968,19 +4988,19 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Menyusun rencana keberlanjutan, memperkuat kapasitas pelaksana, mengidentifikasi sumber daya, dan menetapkan indikator jangka panjang. Skor 4 (B): Perluasan setelah mengecek kapasitas memberi manfaat jangka pendek, tetapi belum menjamin sumber daya setelah proyek berakhir. Skor 3 (C): Menyerahkan keberlanjutan kepada periode berikutnya tidak menyiapkan transisi. Skor 2 (E): Mengurangi dokumentasi melemahkan evaluasi dan serah terima. Skor 1 (A): Menghentikan program tanpa evaluasi manfaat mengabaikan kebutuhan penerima.",
+          "explanation": "Skor 5 (D): Menyusun rencana lanjutan, memperkuat kapasitas pelaksana, dan menetapkan sumber daya serta indikator jangka panjang menjaga manfaat program.\nSkor 4 (C): Mengenali risiko pendanaan dan memasukkannya ke agenda periode berikutnya menunjukkan kesadaran, tetapi belum menyusun langkah keberlanjutan yang dapat dimulai sekarang.\nSkor 3 (E): Mengurangi dokumentasi agar program mudah diubah justru melemahkan serah terima, pembelajaran, dan akuntabilitas perubahan.\nSkor 2 (B): Memperluas kegiatan dengan menghabiskan anggaran tanpa rencana sesudah proyek berakhir dapat menciptakan kewajiban yang tidak mampu dipertahankan.\nSkor 1 (A): Menghentikan program tanpa mengevaluasi manfaat mengabaikan hasil yang sudah dicapai dan tidak memberi dasar untuk keputusan keberlanjutan.",
           "scoring": {
             "A": 1,
-            "B": 4,
-            "C": 3,
+            "B": 2,
+            "C": 4,
             "D": 5,
-            "E": 2
+            "E": 3
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rubrik editorial Batch 02 diselaraskan per teks opsi",
           "review_status": "perlu_tinjauan_SME",
-          "review_note": "KALIBRASI SKOR WAJIB: skor 4 pada menghabiskan anggaran untuk ekspansi tanpa rencana lanjutan tampak terlalu tinggi pada skenario risiko berhentinya pendanaan. Reviewer perlu menguji apakah manfaat jangka pendek cukup untuk mengatasi risiko keberlanjutan."
+          "review_note": "KALIBRASI SKOR WAJIB: cek kembali urutan skor dan pembeda antarpilihan pada skenario ini. Pemetaan editorial belum divalidasi secara empiris."
         },
         {
           "id": "SKD26-SET01-TKP-044",
@@ -7192,42 +7212,42 @@
           "number": 16,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Unit A menyelesaikan pekerjaan dalam 5 hari dan unit B dalam 7 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+          "question": "Tim pertama mampu mendata seluruh arsip dalam 5 hari. Setelah tim itu bekerja sendiri selama 2 hari, tim kedua ikut membantu dengan kecepatan tetap 1/10 arsip per hari. Berapa hari lagi hingga pendataan selesai?",
           "options": [
             {
               "key": "A",
-              "text": "4,42 hari"
+              "text": "1 hari"
             },
             {
               "key": "B",
-              "text": "2,92 hari"
+              "text": "2 hari"
             },
             {
               "key": "C",
-              "text": "2,52 hari"
+              "text": "3 hari"
             },
             {
               "key": "D",
-              "text": "3,92 hari"
+              "text": "4 hari"
             },
             {
               "key": "E",
-              "text": "3,42 hari"
+              "text": "6 hari"
             }
           ],
           "answer": "B",
-          "explanation": "Laju gabungan = 1/5 + 1/7 = 12/35 pekerjaan per hari. Waktu = 35/12 hari ≈ 2,92 hari.",
+          "explanation": "Sisa arsip 1 − 2/5 = 3/5. Laju bersama 1/5 + 1/10 = 3/10 per hari. Waktu tambahan (3/5) ÷ (3/10) = 2 hari.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: bila waktu 4,42 hari dipilih, hasil laju gabungan 4,42×(1/5+1/7)=1,515 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari.",
-            "B": "Tepat: laju gabungan adalah 1/5+1/7=0,3429 pekerjaan per hari. Waktu total 1÷0,3429=2,92 hari, sesuai opsi ini.",
-            "C": "Tidak tepat: bila waktu 2,52 hari dipilih, hasil laju gabungan 2,52×(1/5+1/7)=0,864 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari.",
-            "D": "Tidak tepat: bila waktu 3,92 hari dipilih, hasil laju gabungan 3,92×(1/5+1/7)=1,344 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari.",
-            "E": "Tidak tepat: bila waktu 3,42 hari dipilih, hasil laju gabungan 3,42×(1/5+1/7)=1,173 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,92 hari."
+            "A": "Tidak tepat: Dalam sehari kedua tim hanya menyelesaikan 3/10 arsip. Sisa arsip 1 − 2/5 = 3/5. Laju bersama 1/5 + 1/10 = 3/10 per hari. Waktu tambahan (3/5) ÷ (3/10) = 2 hari.",
+            "B": "Tepat: Sisa arsip 1 − 2/5 = 3/5. Laju bersama 1/5 + 1/10 = 3/10 per hari. Waktu tambahan (3/5) ÷ (3/10) = 2 hari.",
+            "C": "Tidak tepat: Tiga hari diperlukan jika tim pertama tetap bekerja sendiri. Sisa arsip 1 − 2/5 = 3/5. Laju bersama 1/5 + 1/10 = 3/10 per hari. Waktu tambahan (3/5) ÷ (3/10) = 2 hari.",
+            "D": "Tidak tepat: Empat hari adalah waktu total sejak awal. Sisa arsip 1 − 2/5 = 3/5. Laju bersama 1/5 + 1/10 = 3/10 per hari. Waktu tambahan (3/5) ÷ (3/10) = 2 hari.",
+            "E": "Tidak tepat: Enam hari dibutuhkan bila hanya tim kedua yang melanjutkan. Sisa arsip 1 − 2/5 = 3/5. Laju bersama 1/5 + 1/10 = 3/10 per hari. Waktu tambahan (3/5) ÷ (3/10) = 2 hari."
           }
         },
         {
@@ -7284,42 +7304,42 @@
           "number": 18,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Unit A menyelesaikan pekerjaan dalam 2 hari dan unit B dalam 5 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+          "question": "Dua mesin bersama-sama mencetak satu pesanan dalam 6 hari. Mesin pertama dapat mencetak pesanan itu sendirian dalam 10 hari. Dengan laju konstan, berapa hari yang diperlukan mesin kedua jika digunakan sendiri?",
           "options": [
             {
               "key": "A",
-              "text": "2,93 hari"
+              "text": "4 hari"
             },
             {
               "key": "B",
-              "text": "2,43 hari"
+              "text": "8 hari"
             },
             {
               "key": "C",
-              "text": "1,43 hari"
+              "text": "15 hari"
             },
             {
               "key": "D",
-              "text": "1,03 hari"
+              "text": "16 hari"
             },
             {
               "key": "E",
-              "text": "1,93 hari"
+              "text": "60 hari"
             }
           ],
           "answer": "C",
-          "explanation": "Laju gabungan = 1/2 + 1/5 = 7/10 pekerjaan per hari. Waktu = 10/7 hari ≈ 1,43 hari.",
+          "explanation": "Laju mesin kedua adalah 1/6 − 1/10 = 2/30 = 1/15 pesanan per hari. Satu pesanan membutuhkan 15 hari.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: bila waktu 2,93 hari dipilih, hasil laju gabungan 2,93×(1/2+1/5)=2,051 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari.",
-            "B": "Tidak tepat: bila waktu 2,43 hari dipilih, hasil laju gabungan 2,43×(1/2+1/5)=1,701 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari.",
-            "C": "Tepat: laju gabungan adalah 1/2+1/5=0,7000 pekerjaan per hari. Waktu total 1÷0,7000=1,43 hari, sesuai opsi ini.",
-            "D": "Tidak tepat: bila waktu 1,03 hari dipilih, hasil laju gabungan 1,03×(1/2+1/5)=0,721 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari.",
-            "E": "Tidak tepat: bila waktu 1,93 hari dipilih, hasil laju gabungan 1,93×(1/2+1/5)=1,351 pekerjaan, bukan satu pekerjaan. Waktu yang benar 1,43 hari."
+            "A": "Tidak tepat: Selisih waktu tidak sama dengan waktu kerja mesin kedua. Laju mesin kedua adalah 1/6 − 1/10 = 2/30 = 1/15 pesanan per hari. Satu pesanan membutuhkan 15 hari.",
+            "B": "Tidak tepat: Merata-ratakan dua durasi tidak memisahkan laju mesin. Laju mesin kedua adalah 1/6 − 1/10 = 2/30 = 1/15 pesanan per hari. Satu pesanan membutuhkan 15 hari.",
+            "C": "Tepat: Laju mesin kedua adalah 1/6 − 1/10 = 2/30 = 1/15 pesanan per hari. Satu pesanan membutuhkan 15 hari.",
+            "D": "Tidak tepat: Menjumlahkan kedua durasi mengabaikan kerja serentak. Laju mesin kedua adalah 1/6 − 1/10 = 2/30 = 1/15 pesanan per hari. Satu pesanan membutuhkan 15 hari.",
+            "E": "Tidak tepat: Enam puluh hanya hasil kali dua penyebut. Laju mesin kedua adalah 1/6 − 1/10 = 2/30 = 1/15 pesanan per hari. Satu pesanan membutuhkan 15 hari."
           }
         },
         {
@@ -12298,42 +12318,42 @@
           "number": 16,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Regu A menyelesaikan pekerjaan dalam 6 hari dan regu B dalam 8 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+          "question": "Dua regu memeriksa 240 berkas tanpa tumpang tindih. Regu pertama memeriksa 30 berkas sehari dan regu kedua 20. Setelah bekerja bersama selama 3 hari, regu kedua pindah tugas. Berapa lama seluruh pemeriksaan sejak hari pertama?",
           "options": [
             {
               "key": "A",
-              "text": "3,43 hari"
+              "text": "6 hari"
             },
             {
               "key": "B",
-              "text": "4,93 hari"
+              "text": "3 hari"
             },
             {
               "key": "C",
-              "text": "3,03 hari"
+              "text": "5 hari"
             },
             {
               "key": "D",
-              "text": "3,93 hari"
+              "text": "8 hari"
             },
             {
               "key": "E",
-              "text": "4,43 hari"
+              "text": "9 hari"
             }
           ],
           "answer": "A",
-          "explanation": "Laju gabungan = 1/6 + 1/8 = 14/48 pekerjaan per hari. Waktu = 48/14 hari ≈ 3,43 hari.",
+          "explanation": "Dalam 3 hari selesai 3 × (30 + 20) = 150 berkas. Sisa 90 membutuhkan 90 ÷ 30 = 3 hari. Totalnya 6 hari.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: laju gabungan adalah 1/6+1/8=0,2917 pekerjaan per hari. Waktu total 1÷0,2917=3,43 hari, sesuai opsi ini.",
-            "B": "Tidak tepat: bila waktu 4,93 hari dipilih, hasil laju gabungan 4,93×(1/6+1/8)=1,438 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari.",
-            "C": "Tidak tepat: bila waktu 3,03 hari dipilih, hasil laju gabungan 3,03×(1/6+1/8)=0,884 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari.",
-            "D": "Tidak tepat: bila waktu 3,93 hari dipilih, hasil laju gabungan 3,93×(1/6+1/8)=1,146 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari.",
-            "E": "Tidak tepat: bila waktu 4,43 hari dipilih, hasil laju gabungan 4,43×(1/6+1/8)=1,292 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,43 hari."
+            "A": "Tepat: Dalam 3 hari selesai 3 × (30 + 20) = 150 berkas. Sisa 90 membutuhkan 90 ÷ 30 = 3 hari. Totalnya 6 hari.",
+            "B": "Tidak tepat: Tiga hari baru menyelesaikan tahap bersama. Dalam 3 hari selesai 3 × (30 + 20) = 150 berkas. Sisa 90 membutuhkan 90 ÷ 30 = 3 hari. Totalnya 6 hari.",
+            "C": "Tidak tepat: Lima hari menyisakan 30 berkas setelah regu kedua pindah. Dalam 3 hari selesai 3 × (30 + 20) = 150 berkas. Sisa 90 membutuhkan 90 ÷ 30 = 3 hari. Totalnya 6 hari.",
+            "D": "Tidak tepat: Delapan hari mengabaikan kontribusi regu kedua. Dalam 3 hari selesai 3 × (30 + 20) = 150 berkas. Sisa 90 membutuhkan 90 ÷ 30 = 3 hari. Totalnya 6 hari.",
+            "E": "Tidak tepat: Sembilan hari melebihi waktu kerja regu pertama sendirian. Dalam 3 hari selesai 3 × (30 + 20) = 150 berkas. Sisa 90 membutuhkan 90 ÷ 30 = 3 hari. Totalnya 6 hari."
           }
         },
         {
@@ -12390,42 +12410,42 @@
           "number": 18,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Regu A menyelesaikan pekerjaan dalam 4 hari dan regu B dalam 15 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+          "question": "Regu P dan Q bergantian mengemas 210 kotak, satu regu per hari. P mengemas 40 kotak per hari dan Q mengemas 30. Jika P mulai lebih dahulu, pada akhir hari keberapa semua kotak selesai?",
           "options": [
             {
               "key": "A",
-              "text": "4,16 hari"
+              "text": "3"
             },
             {
               "key": "B",
-              "text": "4,66 hari"
+              "text": "4"
             },
             {
               "key": "C",
-              "text": "3,66 hari"
+              "text": "5"
             },
             {
               "key": "D",
-              "text": "2,76 hari"
+              "text": "7"
             },
             {
               "key": "E",
-              "text": "3,16 hari"
+              "text": "6"
             }
           ],
           "answer": "E",
-          "explanation": "Laju gabungan = 1/4 + 1/15 = 19/60 pekerjaan per hari. Waktu = 60/19 hari ≈ 3,16 hari.",
+          "explanation": "Satu siklus dua hari menghasilkan 40 + 30 = 70 kotak. Diperlukan 210 ÷ 70 = 3 siklus atau 6 hari.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: bila waktu 4,16 hari dipilih, hasil laju gabungan 4,16×(1/4+1/15)=1,317 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,16 hari.",
-            "B": "Tidak tepat: bila waktu 4,66 hari dipilih, hasil laju gabungan 4,66×(1/4+1/15)=1,476 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,16 hari.",
-            "C": "Tidak tepat: bila waktu 3,66 hari dipilih, hasil laju gabungan 3,66×(1/4+1/15)=1,159 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,16 hari.",
-            "D": "Tidak tepat: bila waktu 2,76 hari dipilih, hasil laju gabungan 2,76×(1/4+1/15)=0,874 pekerjaan, bukan satu pekerjaan. Waktu yang benar 3,16 hari.",
-            "E": "Tepat: laju gabungan adalah 1/4+1/15=0,3167 pekerjaan per hari. Waktu total 1÷0,3167=3,16 hari, sesuai opsi ini."
+            "A": "Tidak tepat: Tiga hari menghasilkan 110 kotak. Satu siklus dua hari menghasilkan 40 + 30 = 70 kotak. Diperlukan 210 ÷ 70 = 3 siklus atau 6 hari.",
+            "B": "Tidak tepat: Dua siklus menghasilkan 140 kotak. Satu siklus dua hari menghasilkan 40 + 30 = 70 kotak. Diperlukan 210 ÷ 70 = 3 siklus atau 6 hari.",
+            "C": "Tidak tepat: Setelah lima hari baru 180 kotak selesai. Satu siklus dua hari menghasilkan 40 + 30 = 70 kotak. Diperlukan 210 ÷ 70 = 3 siklus atau 6 hari.",
+            "D": "Tidak tepat: Hari ketujuh sudah melewati target. Satu siklus dua hari menghasilkan 40 + 30 = 70 kotak. Diperlukan 210 ÷ 70 = 3 siklus atau 6 hari.",
+            "E": "Tepat: Satu siklus dua hari menghasilkan 40 + 30 = 70 kotak. Diperlukan 210 ÷ 70 = 3 siklus atau 6 hari."
           }
         },
         {
@@ -17496,42 +17516,42 @@
           "number": 18,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Operator A menyelesaikan pekerjaan dalam 4 hari dan operator B dalam 7 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+          "question": "6 operator dengan produktivitas sama memerlukan 8 hari untuk menyelesaikan satu proyek. Setelah 2 hari, 3 operator tambahan bergabung. Jika pekerjaan dapat dibagi rata, berapa hari lagi yang diperlukan?",
           "options": [
             {
               "key": "A",
-              "text": "2,15 hari"
+              "text": "2 hari"
             },
             {
               "key": "B",
-              "text": "4,05 hari"
+              "text": "3 hari"
             },
             {
               "key": "C",
-              "text": "3,05 hari"
+              "text": "6 hari"
             },
             {
               "key": "D",
-              "text": "3,55 hari"
+              "text": "8 hari"
             },
             {
               "key": "E",
-              "text": "2,55 hari"
+              "text": "4 hari"
             }
           ],
           "answer": "E",
-          "explanation": "Laju gabungan = 1/4 + 1/7 = 11/28 pekerjaan per hari. Waktu = 28/11 hari ≈ 2,55 hari.",
+          "explanation": "Sisa beban adalah 6 × (8 − 2) = 36 hari-orang. Dengan 9 operator, sisa waktu 36 ÷ 9 = 4 hari.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: bila waktu 2,15 hari dipilih, hasil laju gabungan 2,15×(1/4+1/7)=0,845 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,55 hari.",
-            "B": "Tidak tepat: bila waktu 4,05 hari dipilih, hasil laju gabungan 4,05×(1/4+1/7)=1,591 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,55 hari.",
-            "C": "Tidak tepat: bila waktu 3,05 hari dipilih, hasil laju gabungan 3,05×(1/4+1/7)=1,198 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,55 hari.",
-            "D": "Tidak tepat: bila waktu 3,55 hari dipilih, hasil laju gabungan 3,55×(1/4+1/7)=1,395 pekerjaan, bukan satu pekerjaan. Waktu yang benar 2,55 hari.",
-            "E": "Tepat: laju gabungan adalah 1/4+1/7=0,3929 pekerjaan per hari. Waktu total 1÷0,3929=2,55 hari, sesuai opsi ini."
+            "A": "Tidak tepat: Dua hari dengan sembilan operator hanya menghasilkan 18 hari-orang. Sisa beban adalah 6 × (8 − 2) = 36 hari-orang. Dengan 9 operator, sisa waktu 36 ÷ 9 = 4 hari.",
+            "B": "Tidak tepat: Tiga hari hanya menyediakan 27 hari-orang. Sisa beban adalah 6 × (8 − 2) = 36 hari-orang. Dengan 9 operator, sisa waktu 36 ÷ 9 = 4 hari.",
+            "C": "Tidak tepat: Enam hari mengabaikan tambahan operator. Sisa beban adalah 6 × (8 − 2) = 36 hari-orang. Dengan 9 operator, sisa waktu 36 ÷ 9 = 4 hari.",
+            "D": "Tidak tepat: Delapan hari adalah rencana awal. Sisa beban adalah 6 × (8 − 2) = 36 hari-orang. Dengan 9 operator, sisa waktu 36 ÷ 9 = 4 hari.",
+            "E": "Tepat: Sisa beban adalah 6 × (8 − 2) = 36 hari-orang. Dengan 9 operator, sisa waktu 36 ÷ 9 = 4 hari."
           }
         },
         {
@@ -28494,7 +28514,7 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sulit",
-          "question": "Lengkapi pola matriks:\n●  ▲  ■\n■  ●  ▲\n▲  ■  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Pada papan berikut, simbol berpindah secara siklis antarbaris.\n●  ▲  ■\n■  ●  ▲\n▲  ■  ?\nPeriksa susunan kolom dan tentukan bentuk yang belum muncul di kolom kanan.",
           "options": [
             {
               "key": "A",
@@ -28522,7 +28542,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
+          "v3_change": "Penalaran matriks diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Tidak tepat: ■ sudah muncul di baris atau kolom terakhir; setiap baris memuat ●, ▲, ■ tepat satu kali dan bergeser satu posisi ke kanan dari baris sebelumnya, sehingga sel kosong harus ●.",
@@ -32630,42 +32650,42 @@
           "number": 14,
           "topic": "Numerik – Perbandingan",
           "difficulty": "Sedang",
-          "question": "Sebanyak 91 paket dibagi ke kelompok A dan B dengan perbandingan 6:7. Berapa paket di kelompok A?",
+          "question": "Gudang A dan B menyimpan paket dengan rasio 6 : 8. Gudang B memiliki 14 paket lebih banyak daripada A. Berapa paket yang harus dikirim dari A agar sisa di A menjadi setengah jumlah di B jika kiriman diberikan ke gudang C?",
           "options": [
             {
               "key": "A",
-              "text": "55"
+              "text": "7"
             },
             {
               "key": "B",
-              "text": "42"
+              "text": "14"
             },
             {
               "key": "C",
-              "text": "37"
+              "text": "21"
             },
             {
               "key": "D",
-              "text": "49"
+              "text": "28"
             },
             {
               "key": "E",
-              "text": "30"
+              "text": "42"
             }
           ],
           "answer": "B",
-          "explanation": "Total bagian = 6 + 7 = 13. Satu bagian = 91 : 13 = 7. Kelompok A = 6 × 7 = 42 paket.",
+          "explanation": "Selisih dua bagian bernilai 14 paket sehingga satu bagian bernilai 7. A berisi 42 dan B 56. Agar A tersisa 28, kirim 42 − 28 = 14 paket.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: kelompok A harus berjumlah 6×(91÷13)=42. Angka 55 tidak memenuhi pembagian total menurut rasio 6:7.",
-            "B": "Tepat: total bagian 6+7=13; satu bagian 91÷13=7. Kelompok A berisi 6 bagian, yaitu 42.",
-            "C": "Tidak tepat: kelompok A harus berjumlah 6×(91÷13)=42. Angka 37 tidak memenuhi pembagian total menurut rasio 6:7.",
-            "D": "Tidak tepat: kelompok A harus berjumlah 6×(91÷13)=42. Angka 49 tidak memenuhi pembagian total menurut rasio 6:7.",
-            "E": "Tidak tepat: kelompok A harus berjumlah 6×(91÷13)=42. Angka 30 tidak memenuhi pembagian total menurut rasio 6:7."
+            "A": "Tidak tepat: Tujuh hanya nilai satu bagian. Selisih dua bagian bernilai 14 paket sehingga satu bagian bernilai 7. A berisi 42 dan B 56. Agar A tersisa 28, kirim 42 − 28 = 14 paket.",
+            "B": "Tepat: Selisih dua bagian bernilai 14 paket sehingga satu bagian bernilai 7. A berisi 42 dan B 56. Agar A tersisa 28, kirim 42 − 28 = 14 paket.",
+            "C": "Tidak tepat: Dua puluh satu adalah target bila jumlah B hanya 42. Selisih dua bagian bernilai 14 paket sehingga satu bagian bernilai 7. A berisi 42 dan B 56. Agar A tersisa 28, kirim 42 − 28 = 14 paket.",
+            "D": "Tidak tepat: Dua puluh delapan adalah jumlah yang harus tersisa. Selisih dua bagian bernilai 14 paket sehingga satu bagian bernilai 7. A berisi 42 dan B 56. Agar A tersisa 28, kirim 42 − 28 = 14 paket.",
+            "E": "Tidak tepat: Empat puluh dua adalah isi awal gudang A. Selisih dua bagian bernilai 14 paket sehingga satu bagian bernilai 7. A berisi 42 dan B 56. Agar A tersisa 28, kirim 42 − 28 = 14 paket."
           }
         },
         {
@@ -33600,7 +33620,7 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sulit",
-          "question": "Lengkapi pola matriks:\n●●  ●●●  ●●●●\n▲▲▲  ▲▲▲▲  ▲▲▲▲▲\n■■■■  ■■■■■  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Satu aturan hitung berlaku pada ketiga baris berikut.\n●  ●●●  ●●●\n▲▲  ▲▲▲▲  ▲▲▲▲▲▲▲▲\n■■■  ■■  ?\nKelompok mana yang melengkapi hasil operasi dua sel pertama di baris terbawah?",
           "options": [
             {
               "key": "A",
@@ -33624,18 +33644,18 @@
             }
           ],
           "answer": "B",
-          "explanation": "Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi.",
+          "explanation": "Kalikan banyak simbol di dua sel pertama pada setiap baris. Lingkaran memberi 1 × 3 = 3 dan segitiga memberi 2 × 4 = 8. Baris terakhir memerlukan 3 × 2 = 6 persegi.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
+          "v3_change": "Penalaran matriks diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: ■■■■■ berisi 5 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
-            "B": "Tepat: ■■■■■■ melengkapi pola karena jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk.",
-            "C": "Tidak tepat: ■■■■■■■ berisi 7 simbol, padahal yang dibutuhkan 6; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
-            "D": "Tidak tepat: ▲▲▲▲▲▲ memakai bentuk/isian ▲, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■.",
-            "E": "Tidak tepat: ●●●●●● memakai bentuk/isian ●, padahal yang dibutuhkan ■; jumlah simbol bertambah 1 ke kanan dan 1 ke bawah, dan setiap baris memakai satu bentuk, sehingga sel kosong harus ■■■■■■."
+            "A": "Tidak tepat: ■■■■■ menjumlahkan 3 dan 2 padahal operasi yang cocok pada kedua baris adalah perkalian.",
+            "B": "Tepat: ■■■■■■ memuat enam persegi karena dua kelompok pada baris terakhir menghasilkan 3 × 2 = 6.",
+            "C": "Tidak tepat: ■■■■■■■ memuat tujuh persegi sedangkan 3 × 2 menghasilkan enam.",
+            "D": "Tidak tepat: ▲▲▲▲▲▲ memuat enam segitiga sedangkan baris terakhir menggunakan persegi.",
+            "E": "Tidak tepat: ●●●●●● memuat enam lingkaran sedangkan jenis simbol harus tetap persegi."
           }
         },
         {
@@ -43026,42 +43046,42 @@
           "number": 18,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Unit kerja A menyelesaikan pekerjaan dalam 7 hari dan unit kerja B dalam 18 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+          "question": "Sebuah pompa memasukkan 45 liter air per menit ke bak berkapasitas 900 liter. Saluran pembuangan yang terbuka mengeluarkan 15 liter per menit. Jika bak mula-mula berisi 180 liter, berapa menit sampai penuh?",
           "options": [
             {
               "key": "A",
-              "text": "5,04 hari"
+              "text": "24 menit"
             },
             {
               "key": "B",
-              "text": "6,54 hari"
+              "text": "12 menit"
             },
             {
               "key": "C",
-              "text": "5,54 hari"
+              "text": "16 menit"
             },
             {
               "key": "D",
-              "text": "6,04 hari"
+              "text": "20 menit"
             },
             {
               "key": "E",
-              "text": "4,64 hari"
+              "text": "30 menit"
             }
           ],
           "answer": "A",
-          "explanation": "Laju gabungan = 1/7 + 1/18 = 25/126 pekerjaan per hari. Waktu = 126/25 hari ≈ 5,04 hari.",
+          "explanation": "Tambahan air yang diperlukan 900 − 180 = 720 liter. Laju bersih 45 − 15 = 30 liter per menit. Waktu 720 ÷ 30 = 24 menit.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: laju gabungan adalah 1/7+1/18=0,1984 pekerjaan per hari. Waktu total 1÷0,1984=5,04 hari, sesuai opsi ini.",
-            "B": "Tidak tepat: bila waktu 6,54 hari dipilih, hasil laju gabungan 6,54×(1/7+1/18)=1,298 pekerjaan, bukan satu pekerjaan. Waktu yang benar 5,04 hari.",
-            "C": "Tidak tepat: bila waktu 5,54 hari dipilih, hasil laju gabungan 5,54×(1/7+1/18)=1,099 pekerjaan, bukan satu pekerjaan. Waktu yang benar 5,04 hari.",
-            "D": "Tidak tepat: bila waktu 6,04 hari dipilih, hasil laju gabungan 6,04×(1/7+1/18)=1,198 pekerjaan, bukan satu pekerjaan. Waktu yang benar 5,04 hari.",
-            "E": "Tidak tepat: bila waktu 4,64 hari dipilih, hasil laju gabungan 4,64×(1/7+1/18)=0,921 pekerjaan, bukan satu pekerjaan. Waktu yang benar 5,04 hari."
+            "A": "Tepat: Tambahan air yang diperlukan 900 − 180 = 720 liter. Laju bersih 45 − 15 = 30 liter per menit. Waktu 720 ÷ 30 = 24 menit.",
+            "B": "Tidak tepat: Pembuangan mengurangi laju pengisian. Tambahan air yang diperlukan 900 − 180 = 720 liter. Laju bersih 45 − 15 = 30 liter per menit. Waktu 720 ÷ 30 = 24 menit.",
+            "C": "Tidak tepat: Enam belas menit mengabaikan air yang keluar. Tambahan air yang diperlukan 900 − 180 = 720 liter. Laju bersih 45 − 15 = 30 liter per menit. Waktu 720 ÷ 30 = 24 menit.",
+            "D": "Tidak tepat: Dua puluh menit mengasumsikan bak kosong tanpa pembuangan. Tambahan air yang diperlukan 900 − 180 = 720 liter. Laju bersih 45 − 15 = 30 liter per menit. Waktu 720 ÷ 30 = 24 menit.",
+            "E": "Tidak tepat: Tiga puluh menit mengabaikan isi awal. Tambahan air yang diperlukan 900 − 180 = 720 liter. Laju bersih 45 − 15 = 30 liter per menit. Waktu 720 ÷ 30 = 24 menit."
           }
         },
         {
@@ -47902,23 +47922,23 @@
           "number": 13,
           "topic": "Numerik – Perbandingan",
           "difficulty": "Sedang",
-          "question": "Sebanyak 121 data dibagi ke kelompok A dan B dengan perbandingan 4:7. Berapa data di kelompok A?",
+          "question": "Data terverifikasi dan data tertunda semula berbanding 4 : 7. Setelah 11 data tertunda selesai diverifikasi, perbandingannya menjadi 5 : 6. Tidak ada data masuk atau keluar. Berapa data yang terverifikasi sebelum perubahan?",
           "options": [
             {
               "key": "A",
-              "text": "32"
+              "text": "11"
             },
             {
               "key": "B",
-              "text": "39"
+              "text": "55"
             },
             {
               "key": "C",
-              "text": "51"
+              "text": "66"
             },
             {
               "key": "D",
-              "text": "57"
+              "text": "77"
             },
             {
               "key": "E",
@@ -47926,18 +47946,18 @@
             }
           ],
           "answer": "E",
-          "explanation": "Total bagian = 4 + 7 = 11. Satu bagian = 121 : 11 = 11. Kelompok A = 4 × 11 = 44 data.",
+          "explanation": "Total tetap 11 bagian. Kenaikan dari 4 ke 5 bagian sama dengan 11 data. Jumlah awal yang terverifikasi adalah 4 × 11 = 44.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: kelompok A harus berjumlah 4×(121÷11)=44. Angka 32 tidak memenuhi pembagian total menurut rasio 4:7.",
-            "B": "Tidak tepat: kelompok A harus berjumlah 4×(121÷11)=44. Angka 39 tidak memenuhi pembagian total menurut rasio 4:7.",
-            "C": "Tidak tepat: kelompok A harus berjumlah 4×(121÷11)=44. Angka 51 tidak memenuhi pembagian total menurut rasio 4:7.",
-            "D": "Tidak tepat: kelompok A harus berjumlah 4×(121÷11)=44. Angka 57 tidak memenuhi pembagian total menurut rasio 4:7.",
-            "E": "Tepat: total bagian 4+7=11; satu bagian 121÷11=11. Kelompok A berisi 4 bagian, yaitu 44."
+            "A": "Tidak tepat: Sebelas hanya jumlah yang berpindah status. Total tetap 11 bagian. Kenaikan dari 4 ke 5 bagian sama dengan 11 data. Jumlah awal yang terverifikasi adalah 4 × 11 = 44.",
+            "B": "Tidak tepat: Lima bagian adalah jumlah terverifikasi sesudah perubahan. Total tetap 11 bagian. Kenaikan dari 4 ke 5 bagian sama dengan 11 data. Jumlah awal yang terverifikasi adalah 4 × 11 = 44.",
+            "C": "Tidak tepat: Enam bagian adalah sisa data tertunda. Total tetap 11 bagian. Kenaikan dari 4 ke 5 bagian sama dengan 11 data. Jumlah awal yang terverifikasi adalah 4 × 11 = 44.",
+            "D": "Tidak tepat: Tujuh bagian adalah jumlah awal data tertunda. Total tetap 11 bagian. Kenaikan dari 4 ke 5 bagian sama dengan 11 data. Jumlah awal yang terverifikasi adalah 4 × 11 = 44.",
+            "E": "Tepat: Total tetap 11 bagian. Kenaikan dari 4 ke 5 bagian sama dengan 11 data. Jumlah awal yang terverifikasi adalah 4 × 11 = 44."
           }
         },
         {
@@ -48132,42 +48152,42 @@
           "number": 18,
           "topic": "Numerik – Kecepatan kerja",
           "difficulty": "Sedang",
-          "question": "Tim layanan A menyelesaikan pekerjaan dalam 12 hari dan tim layanan B dalam 16 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)",
+          "question": "Tim layanan menargetkan penyelesaian 480 permohonan dalam 8 hari dengan laju tetap. Setelah 3 hari sesuai rencana, sistem berhenti selama 1 hari penuh. Berapa permohonan per hari yang harus diselesaikan dalam sisa waktu agar tenggat tetap terpenuhi?",
           "options": [
             {
               "key": "A",
-              "text": "7,36 hari"
+              "text": "60"
             },
             {
               "key": "B",
-              "text": "7,86 hari"
+              "text": "70"
             },
             {
               "key": "C",
-              "text": "6,86 hari"
+              "text": "75"
             },
             {
               "key": "D",
-              "text": "8,36 hari"
+              "text": "80"
             },
             {
               "key": "E",
-              "text": "6,46 hari"
+              "text": "120"
             }
           ],
           "answer": "C",
-          "explanation": "Laju gabungan = 1/12 + 1/16 = 28/192 pekerjaan per hari. Waktu = 192/28 hari ≈ 6,86 hari.",
+          "explanation": "Laju awal 480 ÷ 8 = 60 per hari. Sisa pekerjaan 480 − 3 × 60 = 300. Waktu tersisa 8 − 3 − 1 = 4 hari sehingga diperlukan 75 permohonan per hari.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Variasi penalaran numerik",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: bila waktu 7,36 hari dipilih, hasil laju gabungan 7,36×(1/12+1/16)=1,073 pekerjaan, bukan satu pekerjaan. Waktu yang benar 6,86 hari.",
-            "B": "Tidak tepat: bila waktu 7,86 hari dipilih, hasil laju gabungan 7,86×(1/12+1/16)=1,146 pekerjaan, bukan satu pekerjaan. Waktu yang benar 6,86 hari.",
-            "C": "Tepat: laju gabungan adalah 1/12+1/16=0,1458 pekerjaan per hari. Waktu total 1÷0,1458=6,86 hari, sesuai opsi ini.",
-            "D": "Tidak tepat: bila waktu 8,36 hari dipilih, hasil laju gabungan 8,36×(1/12+1/16)=1,219 pekerjaan, bukan satu pekerjaan. Waktu yang benar 6,86 hari.",
-            "E": "Tidak tepat: bila waktu 6,46 hari dipilih, hasil laju gabungan 6,46×(1/12+1/16)=0,942 pekerjaan, bukan satu pekerjaan. Waktu yang benar 6,86 hari."
+            "A": "Tidak tepat: Enam puluh adalah laju awal. Laju awal 480 ÷ 8 = 60 per hari. Sisa pekerjaan 480 − 3 × 60 = 300. Waktu tersisa 8 − 3 − 1 = 4 hari sehingga diperlukan 75 permohonan per hari.",
+            "B": "Tidak tepat: Empat hari dengan laju ini menyisakan 20 permohonan. Laju awal 480 ÷ 8 = 60 per hari. Sisa pekerjaan 480 − 3 × 60 = 300. Waktu tersisa 8 − 3 − 1 = 4 hari sehingga diperlukan 75 permohonan per hari.",
+            "C": "Tepat: Laju awal 480 ÷ 8 = 60 per hari. Sisa pekerjaan 480 − 3 × 60 = 300. Waktu tersisa 8 − 3 − 1 = 4 hari sehingga diperlukan 75 permohonan per hari.",
+            "D": "Tidak tepat: Empat hari dengan laju ini melebihi sisa pekerjaan sebanyak 20. Laju awal 480 ÷ 8 = 60 per hari. Sisa pekerjaan 480 − 3 × 60 = 300. Waktu tersisa 8 − 3 − 1 = 4 hari sehingga diperlukan 75 permohonan per hari.",
+            "E": "Tidak tepat: Angka ini mengabaikan permohonan yang sudah selesai. Laju awal 480 ÷ 8 = 60 per hari. Sisa pekerjaan 480 − 3 × 60 = 300. Waktu tersisa 8 − 3 − 1 = 4 hari sehingga diperlukan 75 permohonan per hari."
           }
         },
         {

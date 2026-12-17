@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "pack_id": "belajarskd-v7-sme-annotation-pack-001-r2",
+  "pack_id": "belajarskd-v7-sme-annotation-pack-001-r3",
   "provenance": "REAL_CANONICAL_BANK_UNLABELED_CANDIDATES",
   "source": {
     "repository": "zakyjundana/belajarskd",
     "branch": "codex/skd-pr-integration",
     "path": "data/bank.json",
-    "blob_sha": "2307f6e1b0b90b9f97d6abef55a1074ab0ccf03c",
+    "blob_sha": "fa5392ae9d64dd7ff914fce8025d9fcefe9c6e0f",
     "bank_status": "draft_requires_SME_review",
     "item_count": 1100
   },
@@ -16,7 +16,7 @@
     "thresholds": "stratum-specific candidate filters; no threshold recommendation",
     "random_seed": "0x12345678",
     "note": "Scores and strata are for sampling only. They are not SME labels or duplicate decisions.",
-    "refresh": "R2 retains the original sample for regression review. Prior strata are historical and must be resampled before threshold calibration. Do not carry labels across revisions."
+    "refresh": "R3 retains the original sample for regression review. Prior strata are historical and must be resampled before threshold calibration. Do not carry labels across revisions."
   },
   "instructions": {
     "review_independently": true,
@@ -121,8 +121,8 @@
     {
       "pair_id": "SME-V7-003",
       "stratum": "NUMERICAL_HARD_NEGATIVE",
-      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
-      "machine_similarity": 0.886792,
+      "candidate_rationale": "Revised numerical reasoning. Reassess the operations required in each scenario independently.",
+      "machine_similarity": 0.089109,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET03-TIU-015",
@@ -136,7 +136,7 @@
         "section": "TIU",
         "set": "SET03",
         "topic": "Numerik – Kecepatan kerja",
-        "stem": "Regu A menyelesaikan pekerjaan dalam 6 hari dan regu B dalam 8 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+        "stem": "Dua regu memeriksa 240 berkas tanpa tumpang tindih. Regu pertama memeriksa 30 berkas sehari dan regu kedua 20. Setelah bekerja bersama selama 3 hari, regu kedua pindah tugas. Berapa lama seluruh pemeriksaan sejak hari pertama?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -465,22 +465,22 @@
     {
       "pair_id": "SME-V7-011",
       "stratum": "NUMERICAL_HARD_NEGATIVE",
-      "candidate_rationale": "Same numerical topic/archetype with changed numeric conditions; reviewer must decide whether parameter changes preserve or alter the assessed construct.",
-      "machine_similarity": 0.886792,
+      "candidate_rationale": "Revised numerical reasoning. Reassess the operations required in each scenario independently.",
+      "machine_similarity": 0.091743,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET02-TIU-016",
         "section": "TIU",
         "set": "SET02",
         "topic": "Numerik – Kecepatan kerja",
-        "stem": "Unit A menyelesaikan pekerjaan dalam 5 hari dan unit B dalam 7 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+        "stem": "Tim pertama mampu mendata seluruh arsip dalam 5 hari. Setelah tim itu bekerja sendiri selama 2 hari, tim kedua ikut membantu dengan kecepatan tetap 1/10 arsip per hari. Berapa hari lagi hingga pendataan selesai?"
       },
       "source_b": {
         "question_id": "SKD26-SET02-TIU-018",
         "section": "TIU",
         "set": "SET02",
         "topic": "Numerik – Kecepatan kerja",
-        "stem": "Unit A menyelesaikan pekerjaan dalam 2 hari dan unit B dalam 5 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+        "stem": "Dua mesin bersama-sama mencetak satu pesanan dalam 6 hari. Mesin pertama dapat mencetak pesanan itu sendirian dalam 10 hari. Dengan laju konstan, berapa hari yang diperlukan mesin kedua jika digunakan sendiri?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -1712,8 +1712,8 @@
     {
       "pair_id": "SME-V7-040",
       "stratum": "LOW_SIMILARITY_CONTROL",
-      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
-      "machine_similarity": 0.12,
+      "candidate_rationale": "Revised numerical reasoning. Reassess the operations required in each scenario independently.",
+      "machine_similarity": 0.023256,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET02-TIU-031",
@@ -1727,7 +1727,7 @@
         "section": "TIU",
         "set": "SET09",
         "topic": "Numerik – Kecepatan kerja",
-        "stem": "Unit kerja A menyelesaikan pekerjaan dalam 7 hari dan unit kerja B dalam 18 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)"
+        "stem": "Sebuah pompa memasukkan 45 liter air per menit ke bak berkapasitas 900 liter. Saluran pembuangan yang terbuka mengeluarkan 15 liter per menit. Jika bak mula-mula berisi 180 liter, berapa menit sampai penuh?"
       },
       "reviewer_1": {
         "reviewer_id": "",
