@@ -245,3 +245,18 @@ A breakdown of the repeated main-summary field (`p`) shows:
 The 650 canonical website objective explanations (TWK 300 + TIU 350) and 450 canonical TKP A–E rationales are all present in source and runtime, but remain drafts pending human content review. The 645 figure above refers to the new sidecar records added at the time; five objective records already had A–E notes before that sidecar.
 
 Do not use the repeated-summary count to claim that 802 questions lack explanations. Do retain the contextualisation and numerical-diversity review as non-blocking editorial work before calling the alternative bank final.
+
+## 9. Batch 02 main explanations revisited on 17 December 2026
+
+The counts in sections 2 and 8 describe the earlier snapshot. Starting from PR #61 at `6b95d1f`, the standard audit found 389 distinct main explanations. This pass revised the `p` field of every record in the 91 repeated groups.
+
+| Section | Original groups | Revised records | Editorial focus |
+| --- | ---: | ---: | --- |
+| TWK | 30 | 300 | Apply the principle to the decision and consequence in each stem |
+| TIU | 14 | 32 | Derive the duration using rates, equal work units or a time equation |
+| TIU | 2 | 20 | Identify the premises, infer the conclusion and explain the limits of the inference |
+| TKP | 45 | 450 | Explain the preferred action with a workplace-specific example or risk |
+
+The same normalization in `npm run audit:questions` now yields 1,100 distinct summaries and zero repeated groups. The raw records and the records after loading all editorial scripts were compared by ID. The other 298 summaries, prompts, option order, keys, TKP weights and A–E notes were unchanged. Only the two repetition counters were updated in the embedded audit summary. The canonical bank and its compact browser export are unchanged.
+
+Shared principles and reasoning patterns remain intentional. The 14 work-rate groups still reuse numerical inputs. Distinct wording does not establish independent item difficulty or validate the TKP rubric. Independent review and empirical validation remain pending.
