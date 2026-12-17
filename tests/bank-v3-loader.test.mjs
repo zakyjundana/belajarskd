@@ -135,12 +135,6 @@ test("an ID missing from Batch 02 aborts the import before Q is spliced", async 
   assert.match(String(warnings[0][1]?.message), /tidak cocok dengan Batch 02: 1 item/);
 });
 
-test("bank.json stays marked as a draft pending SME review", async () => {
-  const bank = JSON.parse(await read("data/bank.json"));
-  assert.equal(bank.status, "draft_requires_SME_review");
-  assert.equal(bank.items.length, 1100);
-});
-
 test("Set 10 TIU 029 uses only the canonical statements and notes after replacing Batch 02", async () => {
   const id = "SKD26-SET10-TIU-029";
   const bank = JSON.parse(await read("data/bank.json"));
@@ -188,4 +182,10 @@ test("all 120 option orders retain each matrix answer and its original A-E notes
     }
     assert.equal(orders.size, 120, raw.id);
   }
+});
+
+test("bank.json stays marked as a draft pending SME review", async () => {
+  const bank = JSON.parse(await read("data/bank.json"));
+  assert.equal(bank.status, "draft_requires_SME_review");
+  assert.equal(bank.items.length, 1100);
 });

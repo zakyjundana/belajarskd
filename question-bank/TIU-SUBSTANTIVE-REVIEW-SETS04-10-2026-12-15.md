@@ -2,7 +2,7 @@
 
 ## Scope and result
 
-- Source reviewed: `data/BelajarSKD_QuestionBank_v3_draft.json` at PR #46 head `undefined`.
+- Source reviewed: `data/BelajarSKD_QuestionBank_v3_draft.json` at PR #46 head `afcc4943665b6271d2dd75afb2eae3965bf546ea`.
 - Sets: 04–10; 35 items per set; **245/245 items screened**.
 - Combined with Sets 01–03 (105 items), the TIU substantive screening is now **350/350 (10/10 sets)**.
 - This is an editorial/substantive desk review, not independent SME approval, psychometric validation, or empirical difficulty calibration.

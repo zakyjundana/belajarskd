@@ -54,7 +54,7 @@ def classify_twk(topic: str) -> str:
 
 def classify_tiu(topic: str) -> str | None:
     t = topic.casefold()
-    if "silogisme" in t:
+    if any(word in t for word in ("silogisme", "kondisional", "disjungtif")):
         return "sil"
     if "induktif" in t:
         return "ind"
