@@ -74,7 +74,8 @@ test("bank v3 items instantiate with correct keys and TKP weights", async () => 
     const item = sandbox.__inst(raw);
     if (raw.tkp) {
       assert.deepEqual([...item.w].sort(), [1, 2, 3, 4, 5], raw.id);
-      assert.equal(item.o[item.w.indexOf(5)], raw.o[0], `${raw.id}: best TKP option scores 5`);
+      const best = raw.scores ? raw.scores.indexOf(5) : 0;
+      assert.equal(item.o[item.w.indexOf(5)], raw.o[best], `${raw.id}: best TKP option scores 5`);
     } else {
       assert.equal(item.o[item.a], raw.o[raw.a], `${raw.id}: answer key survives shuffling`);
     }
@@ -181,6 +182,50 @@ test("all 120 option orders retain each matrix answer and its original A-E notes
       }
     }
     assert.equal(orders.size, 120, raw.id);
+  }
+});
+
+test("Set 08 invalid scores or notes reject the whole import and preserve playable fallback", async () => {
+  for (const corrupt of [
+    x => delete x.scores,
+    x => x.scores[0] = x.scores[1],
+    x => x.scores[0] = 6,
+    x => delete x.score_rationales,
+    x => x.score_rationales.A = x.score_rationales.B,
+    x => x.score_rationales.A = "Skor " + x.scores[0] + " — "
+  ]) {
+    const bank = JSON.parse(await read("data/bank.json"));
+    const raw = bank.items.find(x => x.id.startsWith("SKD26-SET08-TKP-"));
+    corrupt(raw);
+    const { sandbox, before, win } = await loadApp(okResponse(bank));
+    assert.equal(win.SKD_BANK_V3_STATUS.loaded, false);
+    assert.equal(sandbox.__BANK.length, 0);
+    assert.deepEqual(sandbox.__Q.map(x => x.id || x.q), before);
+    const fallback = sandbox.__Q.find(x => x.id === raw.id);
+    assert.deepEqual([...sandbox.__inst(fallback).w].sort(), [1, 2, 3, 4, 5]);
+  }
+});
+
+test("Set 08 shuffled weights and notes match all 225 canonical pilot options", async () => {
+  const { loadSet08Registry } = await import("../scripts/analyze-tkp-set08-pilot.mjs");
+  const registry = loadSet08Registry();
+  assert.equal(registry.size, 45);
+  const { sandbox } = await loadApp(okResponse(JSON.parse(await read("data/bank.json"))));
+  for (const [id, source] of registry) {
+    const raw = sandbox.__BANK.find(x => x.id === id);
+    const item = sandbox.__inst(raw);
+    assert.equal(new Set(item.o).size, 5);
+    item.o.forEach((text, i) => {
+      const canonical = source.options.findIndex(option => option
+        .replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;").replaceAll("'", "&#x27;").replaceAll("\n", "<br>") === text);
+      assert.ok(canonical >= 0, id);
+      assert.equal(item.w[i], source.scores[canonical], id);
+      assert.equal(raw.score_rationales["ABCDE"[item.optionIndexes[i]]],
+        source.scoreRationales["ABCDE"[canonical]], id);
+    });
+    delete raw.scores;
+    assert.throws(() => sandbox.__inst(raw), /Invalid Set 08/);
   }
 });
 

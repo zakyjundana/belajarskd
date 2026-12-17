@@ -293,6 +293,18 @@ window.SKD_LEGACY_RATIONALES_UNMATCHED=rationaleUnmatched;
 
 /* Bank v3 import: matching IDs replace Batch 02 items; source remains draft pending SME review. */
 const BANK=[];
+// Legacy Batch 02 encodes weights by position, even when the v3 fetch fails.
+const legacySet08=new WeakSet(Q.filter(x=>x.id?.startsWith("SKD26-SET08-TKP-")));
+function validSet08Scores(item){
+ if(!item.id?.startsWith('SKD26-SET08-TKP-'))return true;
+ const scores=item.scores,notes=item.score_rationales;
+ return item.tkp===1&&Array.isArray(scores)&&scores.length===5&&
+  new Set(scores).size===5&&scores.every(s=>Number.isInteger(s)&&s>=1&&s<=5)&&
+  [...L].every((letter,i)=>{
+   const note=notes?.[letter],prefix='Skor '+scores[i]+' — ';
+   return typeof note==='string'&&note.startsWith(prefix)&&note.slice(prefix.length).trim().length>0;
+  });
+}
 const pool=k=>Q.concat(BANK).filter(x=>x.k==k);
 window.SKD_BANK_V3_STATUS={loaded:false,status:'loading',count:0,replaced:0};
 function transferBankNotes(oldItem,newItem,field){
@@ -318,6 +330,7 @@ fetch('/data/bank.json',{cache:'no-cache'})
   for(const x of d.items){
    if(!x||!T[x.k]||!Array.isArray(x.o)||x.o.length!==5||typeof x.id!=='string'||ids.has(x.id))continue;
    if(x.tkp!==1&&(!Number.isInteger(x.a)||x.a<0||x.a>4))continue;
+   if(!validSet08Scores(x))continue;
    ids.add(x.id);items.push(x);
   }
   if(items.length!==d.items.length)throw new Error('Sebagian item bank tidak lolos validasi');
@@ -352,6 +365,7 @@ function inst(raw){if(!raw)return null;
  if(raw.gen){const item={...raw.gen(),k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):generatedNumericRationale(item,v)]));return item}
  const base={k:raw.k,q:raw.q,p:raw.p||'',raw,id:raw.id||null,difficulty:raw.difficulty||null,topic:raw.topic||null};
  if(raw.tkp){
+  if(raw.id?.startsWith("SKD26-SET08-TKP-")&&!legacySet08.has(raw)&&!validSet08Scores(raw))throw new Error('Invalid Set 08 scores or rationales: '+raw.id);
   const idx=shuf([0,1,2,3,4]);
   return{...base,tkp:1,o:idx.map(i=>raw.o[i]),w:idx.map(i=>Array.isArray(raw.scores)?raw.scores[i]:5-i),optionIndexes:idx};
  }
