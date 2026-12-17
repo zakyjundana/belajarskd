@@ -1,0 +1,700 @@
+{
+  "schema_version": "1.0",
+  "review_id": "belajarskd-v7-ai-substantive-review-001",
+  "provenance": "AI_ASSISTED_REVIEW_OF_REAL_CANONICAL_BANK_CANDIDATE_PAIRS",
+  "source": {
+    "repository": "zakyjundana/belajarskd",
+    "branch": "feat/question-bank-validator-v7",
+    "path": "data/calibration/sme-annotation-pack-001.json",
+    "source_pack_blob_sha": "78680b57e62eb0b5779d6ad7242a7e78952f181e",
+    "canonical_bank_blob_sha": "21aabe08ada7739bc7b1d2915a79434594aecfff",
+    "pair_count": 44
+  },
+  "review_method": {
+    "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+    "basis": "Question stems and stated task only; no independent human reviewer.",
+    "decision_labels": [
+      "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "RELATED_BUT_DISTINCT",
+      "NOT_DUPLICATE",
+      "UNCERTAIN"
+    ],
+    "policy": "DUPLICATE only when assessed construct and reasoning/solution path are materially the same; shared topic or template alone is insufficient.",
+    "limitations": [
+      "This is not SME review, not independent human annotation, and not a gold-standard dataset.",
+      "Options, answer keys, and explanations were not part of the blind pack and were not used for these judgments.",
+      "Numerical/figural candidates judged duplicate are near-identical task templates; a separate quality review should ensure values/options are valid and not repeated verbatim."
+    ]
+  },
+  "summary": {
+    "pair_count": 44,
+    "counts": {
+      "DUPLICATE_OR_MATERIALLY_REDUNDANT": 23,
+      "RELATED_BUT_DISTINCT": 10,
+      "NOT_DUPLICATE": 11,
+      "UNCERTAIN": 0
+    }
+  },
+  "results": [
+    {
+      "pair_id": "SME-V7-001",
+      "source_a_id": "SKD26-SET01-TIU-004",
+      "source_b_id": "SKD26-SET05-TIU-004",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya meminta menghitung persentase dari jumlah berkas; hanya total 260 vs 320 yang berubah. Operasi, langkah, dan kompetensi identik.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-002",
+      "source_a_id": "SKD26-SET01-TIU-006",
+      "source_b_id": "SKD26-SET09-TIU-006",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menghitung 25% dari total berkas. Perubahan 304 menjadi 440 tidak mengubah operasi maupun penalaran yang diuji.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-003",
+      "source_a_id": "SKD26-SET03-TIU-015",
+      "source_b_id": "SKD26-SET03-TIU-016",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya soal laju kerja gabungan dua regu: jumlahkan laju 1/a + 1/b lalu ambil kebalikannya. Nilai hari berbeda, konstruk dan prosedur sama.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-004",
+      "source_a_id": "SKD26-SET01-TIU-016",
+      "source_b_id": "SKD26-SET01-TIU-018",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya soal kerja bersama dua tim dengan laju tetap; hanya parameter waktu dan variasi redaksi kecil yang berubah.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-005",
+      "source_a_id": "SKD26-SET01-TIU-004",
+      "source_b_id": "SKD26-SET10-TIU-004",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Sama persis dengan pasangan persentase 15% dari total berkas; total berbeda, tuntutan kognitif tetap identik.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-006",
+      "source_a_id": "SKD26-SET01-TIU-008",
+      "source_b_id": "SKD26-SET06-TIU-008",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menghitung 35% dari jumlah berkas. Perubahan jumlah dasar tidak mengubah prosedur persentase.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-007",
+      "source_a_id": "SKD26-SET01-TIU-008",
+      "source_b_id": "SKD26-SET08-TIU-008",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menghitung 35% dari jumlah berkas; 340 dan 520 hanya mengganti operand dalam operasi yang sama.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-008",
+      "source_a_id": "SKD26-SET02-TIU-004",
+      "source_b_id": "SKD26-SET03-TIU-004",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menghitung 15% dari jumlah berkas. Perbedaan total dasar tidak menambah langkah atau kompetensi baru.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-009",
+      "source_a_id": "SKD26-SET01-TIU-006",
+      "source_b_id": "SKD26-SET07-TIU-006",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menghitung 25% dari total berkas; perubahan angka dasar saja tidak membuat tugas berbeda secara substantif.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-010",
+      "source_a_id": "SKD26-SET01-TIU-006",
+      "source_b_id": "SKD26-SET02-TIU-006",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menghitung 25% dari total berkas dengan prosedur identik; nilai 304 dan 320 hanya variasi angka.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-011",
+      "source_a_id": "SKD26-SET02-TIU-016",
+      "source_b_id": "SKD26-SET02-TIU-018",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya soal laju kerja gabungan dua unit, diselesaikan dengan menjumlahkan kebalikan waktu masing-masing lalu membalik hasilnya. Angka berubah saja.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-012",
+      "source_a_id": "SKD26-SET01-TIU-004",
+      "source_b_id": "SKD26-SET07-TIU-004",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menghitung 15% dari jumlah berkas; hanya jumlah berkas yang berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-013",
+      "source_a_id": "SKD26-SET09-TIU-032",
+      "source_b_id": "SKD26-SET10-TIU-032",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Kedua urutan memakai aturan rotasi arah tetap sebesar 45° per langkah. Titik awal urutan bergeser, tetapi aturan dan tuntutan menentukan arah berikutnya sama.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-014",
+      "source_a_id": "SKD26-SET01-TIU-035",
+      "source_b_id": "SKD26-SET03-TIU-035",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Matriks pertama adalah pergeseran siklik tiga simbol tanpa pengulangan per baris/kolom; matriks kedua menguji pertumbuhan jumlah simbol per kolom. Aturan dan strategi penyelesaian berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-015",
+      "source_a_id": "SKD26-SET01-TIU-032",
+      "source_b_id": "SKD26-SET03-TIU-032",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya deret arah dengan rotasi 45° searah jarum jam pada setiap langkah. Posisi awal berbeda, tetapi aturan yang harus dikenali sama.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-016",
+      "source_a_id": "SKD26-SET05-TIU-032",
+      "source_b_id": "SKD26-SET06-TIU-032",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya deret arah dengan rotasi 45° berlawanan arah jarum jam. Pergeseran titik awal tidak mengubah aturan maupun proses menjawab.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-017",
+      "source_a_id": "SKD26-SET02-TIU-032",
+      "source_b_id": "SKD26-SET03-TIU-032",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya deret arah dengan rotasi 45° searah jarum jam. Perbedaan hanya fase/titik awal deret.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-018",
+      "source_a_id": "SKD26-SET04-TIU-035",
+      "source_b_id": "SKD26-SET09-TIU-035",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Kedua matriks memakai pola siklik tiga simbol: setiap baris dan kolom menggeser urutan simbol yang sama. Simbol visual berubah, tetapi aturan dan tugas identik.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-019",
+      "source_a_id": "SKD26-SET01-TIU-032",
+      "source_b_id": "SKD26-SET07-TIU-032",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya deret arah dengan rotasi 45° searah jarum jam; hanya posisi awal urutan yang bergeser.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-020",
+      "source_a_id": "SKD26-SET03-TIU-032",
+      "source_b_id": "SKD26-SET04-TIU-032",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya deret arah dengan rotasi 45° searah jarum jam. Pergeseran satu posisi pada urutan tidak mengubah aturan yang diuji.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-021",
+      "source_a_id": "SKD26-SET02-TWK-010",
+      "source_b_id": "SKD26-SET07-TWK-009",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Satu soal menguji kaidah penulisan waktu, sedangkan lainnya kaidah penulisan singkatan. Sama-sama ejaan, tetapi subkompetensi dan aturan normatifnya berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-022",
+      "source_a_id": "SKD26-SET03-TWK-010",
+      "source_b_id": "SKD26-SET07-TWK-009",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Penulisan kata dan penulisan singkatan merupakan subkompetensi ejaan yang berbeda; format pertanyaan serupa tidak membuat materi atau aturan jawabannya sama.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-023",
+      "source_a_id": "SKD26-SET03-TWK-006",
+      "source_b_id": "SKD26-SET04-TWK-006",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Keduanya menguji pengetahuan lambang sila Pancasila, tetapi simbol kepala banteng dan rantai merujuk pada sila yang berbeda. Konten pengetahuan faktual berbeda; masih satu domain sempit.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-024",
+      "source_a_id": "SKD26-SET05-TIU-021",
+      "source_b_id": "SKD26-SET06-TIU-021",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya berbentuk implikasi P→Q disertai bukan-Q, lalu meminta kesimpulan modus tollens: bukan-P. Konteks peserta tersertifikasi vs produk lokal tidak mengubah operasi logika.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-025",
+      "source_a_id": "SKD26-SET09-TIU-019",
+      "source_b_id": "SKD26-SET09-TIU-023",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Pasangan pertama memakai universal afirmatif dan eksistensial afirmatif sehingga dapat menyimpulkan sebagian rencana kerja terukur. Pasangan kedua menambahkan sebagian yang bukan terukur; informasi itu tidak mengizinkan kesimpulan afirmatif yang sama. Bentuk logika berkerabat tetapi tugas inferensinya berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-026",
+      "source_a_id": "SKD26-SET04-TIU-019",
+      "source_b_id": "SKD26-SET04-TIU-023",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Sama seperti pasangan 025: soal pertama menggabungkan semua sensor aktif terpantau dengan sebagian alat ukur sebagai sensor aktif; soal kedua menyatakan sebagian alat ukur bukan perangkat terpantau. Konsekuensi logisnya berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-027",
+      "source_a_id": "SKD26-SET07-TIU-021",
+      "source_b_id": "SKD26-SET09-TIU-021",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menguji modus tollens pada implikasi pemeriksaan→publikasi hasil, dengan informasi hasil tidak terbit. Konteks audit vs program prioritas tidak mengubah struktur inferensi.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-028",
+      "source_a_id": "SKD26-SET06-TWK-009",
+      "source_b_id": "SKD26-SET10-TWK-009",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Tanda titik dua dan tanda petik mengatur fungsi tanda baca yang berbeda. Keduanya termasuk ejaan, tetapi aturan dan indikator jawaban tidak sama.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-029",
+      "source_a_id": "SKD26-SET06-TIU-021",
+      "source_b_id": "SKD26-SET10-TIU-021",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menguji modus tollens: jika objek diperiksa maka laporan terbit; laporan tidak terbit; simpulkan objek tidak diperiksa. Hanya objek/konteks yang diganti.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-030",
+      "source_a_id": "SKD26-SET10-TIU-019",
+      "source_b_id": "SKD26-SET10-TIU-023",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Struktur kuantor mirip dengan pasangan 025/026, tetapi soal ini memasangkan semua peta risiko dengan bahaya teridentifikasi dan sebagian lokasi kerja bukan bahaya teridentifikasi. Kesimpulan yang diminta dan implikasi informasi negatif perlu dibedakan; bukan salinan identik.",
+      "confidence": "Medium",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-031",
+      "source_a_id": "SKD26-SET01-TIU-021",
+      "source_b_id": "SKD26-SET03-TIU-021",
+      "label": "DUPLICATE_OR_MATERIALLY_REDUNDANT",
+      "rationale": "Keduanya menggunakan pola kondisional P→Q dan negasi konsekuen ¬Q untuk menyimpulkan ¬P. Perubahan konteks dan istilah keluaran tidak mengubah kompetensi penalaran.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-032",
+      "source_a_id": "SKD26-SET02-TWK-010",
+      "source_b_id": "SKD26-SET03-TWK-008",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Penulisan waktu dan penggunaan huruf kapital merupakan kaidah ejaan yang berbeda, meski sama-sama berbentuk memilih kalimat yang tepat.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-033",
+      "source_a_id": "SKD26-SET02-TKP-035",
+      "source_b_id": "SKD26-SET08-TKP-030",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Menjadi mentor CPNS menguji pembinaan/pengembangan orang, sedangkan mengamankan dokumen keuangan digital menguji keamanan informasi dan kepatuhan prosedur. Situasi kerja umum saja tidak cukup untuk menyatakan konstruk sama.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-034",
+      "source_a_id": "SKD26-SET01-TIU-031",
+      "source_b_id": "SKD26-SET09-TIU-017",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Penjumlahan tiga kuantitas berkas adalah aritmetika penjumlahan; kerja bersama dua unit adalah laju kerja/pecahan. Prosedur dan konstruk berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-035",
+      "source_a_id": "SKD26-SET02-TIU-029",
+      "source_b_id": "SKD26-SET09-TIU-017",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Kedua soal berbeda: penjumlahan tiga total berkas versus perhitungan laju kerja gabungan. Tidak ada kesamaan langkah penyelesaian yang material.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-036",
+      "source_a_id": "SKD26-SET02-TIU-031",
+      "source_b_id": "SKD26-SET09-TIU-016",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Penjumlahan tiga jumlah berkas dan laju kerja gabungan menguji operasi matematika yang berbeda; kemiripan konteks unit kerja tidak berarti duplikasi.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-037",
+      "source_a_id": "SKD26-SET04-TWK-007",
+      "source_b_id": "SKD26-SET06-TWK-010",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Keduanya materi ejaan/KBBI, tetapi yang satu menguji bentuk baku kosakata, sedangkan yang lain menguji penulisan gabungan kata dalam konteks kalimat. Berada dalam domain sama tetapi aturan spesifik berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-038",
+      "source_a_id": "SKD26-SET03-TWK-029",
+      "source_b_id": "SKD26-SET05-TWK-021",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Keduanya soal integritas/pengelolaan amanah publik, tetapi satu menguji prioritas alokasi dana untuk fasilitas publik dan satu menguji penolakan manipulasi kuitansi. Dilema, aturan, dan tindakan yang dinilai berbeda.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-039",
+      "source_a_id": "SKD26-SET04-TWK-009",
+      "source_b_id": "SKD26-SET04-TWK-029",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Satu soal menguji tanda koma pada kalimat majemuk setara, satu lagi menguji pengetahuan bela negara/komponen cadangan. Kata hubung 'tetapi' kebetulan muncul pada keduanya.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-040",
+      "source_a_id": "SKD26-SET02-TIU-031",
+      "source_b_id": "SKD26-SET09-TIU-018",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Penjumlahan tiga bilangan berkas berbeda dari laju kerja gabungan dua unit; tidak ada kesamaan konstruk atau prosedur inti.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-041",
+      "source_a_id": "SKD26-SET01-TWK-001",
+      "source_b_id": "SKD26-SET07-TWK-030",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Keduanya berada pada ranah kebangsaan/nilai publik, tetapi satu menguji toleransi dan kebebasan beragama dalam forum warga, sedangkan satu menguji sikap terhadap kegiatan bela negara. Indikator kompetensi dan konteks normatif berbeda.",
+      "confidence": "Medium",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-042",
+      "source_a_id": "SKD26-SET02-TKP-004",
+      "source_b_id": "SKD26-SET04-TKP-036",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Keduanya situasi etika kerja, tetapi soal pertama menguji integritas/fairness dalam pelayanan rekanan, sedangkan soal kedua menguji disiplin pribadi dan perbaikan ketepatan waktu. Konstruk terkait namun tidak identik.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-043",
+      "source_a_id": "SKD26-SET04-TKP-041",
+      "source_b_id": "SKD26-SET05-TKP-021",
+      "label": "RELATED_BUT_DISTINCT",
+      "rationale": "Keduanya menyentuh keselamatan dan kehidupan sosial, tetapi satu menilai respons orang tua terhadap ajaran kekerasan antarkelompok, satu menangani keluhan kebisingan kegiatan warga. Risiko dan kompetensi respons berbeda.",
+      "confidence": "Medium",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    },
+    {
+      "pair_id": "SME-V7-044",
+      "source_a_id": "SKD26-SET03-TIU-029",
+      "source_b_id": "SKD26-SET09-TIU-017",
+      "label": "NOT_DUPLICATE",
+      "rationale": "Penjumlahan tiga total berkas berbeda dari soal laju kerja gabungan dua unit; hanya konteks unit/pekerjaan yang beririsan secara umum.",
+      "confidence": "High",
+      "reviewer_type": "AI_ASSISTED_MODEL_REVIEW",
+      "reviewed_at": "2026-12-16",
+      "limitations": [
+        "Judgment based on canonical question stems only; answer options and explanations were intentionally omitted in blind pack.",
+        "Not an independent human SME annotation and not gold-standard ground truth.",
+        "For final item-level duplication decisions, inspect full options, keys, and explanations; this pass assesses construct and solution-path overlap from stems."
+      ]
+    }
+  ]
+}

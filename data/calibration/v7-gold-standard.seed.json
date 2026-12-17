@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "v7-synthetic-calibration-seed-01",
+  "provenance": "SYNTHETIC_FIXTURE",
+  "status": "harness-smoke-test-only",
+  "notes": [
+    "All stems are invented synthetic examples; none are copied from the canonical question bank.",
+    "Labels are fixture labels for testing calibration mechanics, not SME judgments.",
+    "Do not use this fixture to select or claim a production similarity threshold."
+  ],
+  "pairs": [
+    {
+      "id": "P01",
+      "group": "positive-near-duplicate",
+      "label": 1,
+      "left": "Petugas memeriksa kelengkapan dokumen sebelum memberikan layanan kepada warga.",
+      "right": "Sebelum melayani warga, petugas memeriksa kelengkapan dokumen yang diserahkan."
+    },
+    {
+      "id": "P02",
+      "group": "positive-near-duplicate",
+      "label": 1,
+      "left": "Setiap pegawai wajib menjaga kerahasiaan data masyarakat.",
+      "right": "Pegawai harus menjaga kerahasiaan informasi milik masyarakat."
+    },
+    {
+      "id": "P03",
+      "group": "positive-near-duplicate",
+      "label": 1,
+      "left": "Rapat koordinasi dilaksanakan setiap hari Senin untuk mengevaluasi pelayanan.",
+      "right": "Evaluasi pelayanan dilakukan melalui rapat koordinasi pada setiap hari Senin."
+    },
+    {
+      "id": "P04",
+      "group": "positive-near-duplicate",
+      "label": 1,
+      "left": "Warga dapat mengajukan keberatan melalui loket pengaduan resmi.",
+      "right": "Pengajuan keberatan dari warga disampaikan lewat loket pengaduan resmi."
+    },
+    {
+      "id": "P05",
+      "group": "positive-near-duplicate",
+      "label": 1,
+      "left": "Petugas memberikan penjelasan mengenai prosedur kepada pemohon.",
+      "right": "Pemohon memperoleh penjelasan prosedur dari petugas yang melayani."
+    },
+    {
+      "id": "P06",
+      "group": "positive-near-duplicate",
+      "label": 1,
+      "left": "Arsip disimpan secara tertib agar mudah ditemukan kembali.",
+      "right": "Penyimpanan arsip dilakukan dengan tertib supaya dapat ditemukan kembali."
+    },
+    {
+      "id": "N01",
+      "group": "hard-negative-same-archetype",
+      "label": 0,
+      "left": "Sebuah tim menyelesaikan pekerjaan dalam waktu 12 hari dengan 6 orang.",
+      "right": "Sebuah tim menyelesaikan pekerjaan dalam waktu 18 hari dengan 6 orang."
+    },
+    {
+      "id": "N02",
+      "group": "hard-negative-same-archetype",
+      "label": 0,
+      "left": "Perbandingan jumlah pegawai laki-laki dan perempuan adalah 3 banding 5.",
+      "right": "Perbandingan jumlah pegawai laki-laki dan perempuan adalah 5 banding 3."
+    },
+    {
+      "id": "N03",
+      "group": "hard-negative-same-archetype",
+      "label": 0,
+      "left": "Kendaraan menempuh jarak 120 kilometer dalam waktu 3 jam.",
+      "right": "Kendaraan menempuh jarak 180 kilometer dalam waktu 3 jam."
+    },
+    {
+      "id": "N04",
+      "group": "hard-negative-same-archetype",
+      "label": 0,
+      "left": "Harga 4 buku adalah Rp 80.000.",
+      "right": "Harga 6 buku adalah Rp 80.000."
+    },
+    {
+      "id": "N05",
+      "group": "hard-negative-same-archetype",
+      "label": 0,
+      "left": "Sebanyak 20 persen peserta memilih layanan daring.",
+      "right": "Sebanyak 40 persen peserta memilih layanan daring."
+    },
+    {
+      "id": "N06",
+      "group": "hard-negative-same-archetype",
+      "label": 0,
+      "left": "Rata-rata nilai lima peserta adalah 72.",
+      "right": "Rata-rata nilai lima peserta adalah 82."
+    },
+    {
+      "id": "U01",
+      "group": "unrelated",
+      "label": 0,
+      "left": "Pola bilangan berikutnya adalah hasil penjumlahan dua suku sebelumnya.",
+      "right": "Petugas menyusun jadwal piket berdasarkan kebutuhan unit kerja."
+    },
+    {
+      "id": "U02",
+      "group": "unrelated",
+      "label": 0,
+      "left": "Sebuah segitiga memiliki tiga sisi dan tiga sudut.",
+      "right": "Pelayanan administrasi kependudukan tersedia pada hari kerja."
+    },
+    {
+      "id": "U03",
+      "group": "unrelated",
+      "label": 0,
+      "left": "Sinonim kata akurat adalah tepat.",
+      "right": "Anggaran kegiatan disusun berdasarkan prioritas program tahunan."
+    },
+    {
+      "id": "U04",
+      "group": "unrelated",
+      "label": 0,
+      "left": "Jika hujan turun maka jalan menjadi basah.",
+      "right": "Dokumen kepegawaian disimpan dalam lemari arsip terkunci."
+    },
+    {
+      "id": "U05",
+      "group": "unrelated",
+      "label": 0,
+      "left": "Deret huruf A C E G dilanjutkan dengan huruf I.",
+      "right": "Petugas menyambut pemohon dengan sikap ramah dan sopan."
+    },
+    {
+      "id": "U06",
+      "group": "unrelated",
+      "label": 0,
+      "left": "Luas persegi dengan sisi 8 sentimeter adalah 64 sentimeter persegi.",
+      "right": "Pimpinan mengevaluasi capaian kinerja pada akhir semester."
+    }
+  ]
+}
