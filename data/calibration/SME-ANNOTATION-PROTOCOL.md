@@ -8,6 +8,9 @@ Question stems are reproduced from the canonical bank. Answer keys, options, and
 ## Refresh on #54 (2026-12-17)
 Six stems changed in pairs 018, 024, 025 and 031. Similarity uses the displayed stems with normalized line breaks. Retain the original strata only as sampling history. Re-sample before estimating performance by stratum. Earlier AI reports and 32-pair exports describe previous revisions. Use the current 44-row blind CSV for a fresh review. Do not transfer judgments across revisions.
 
+## Refresh on #61 (R4, 2026-12-17)
+Both stems in SME-V7-030 changed. Set 10 now tests an affirmative inference about locations and an exclusion inference about buildings. The JSON and both CSV files use the updated stems. Reassess this pair from scratch. The other 43 pairs are unchanged. The machine similarity score is for retrieval only. Keep AI triage separate from human annotations.
+
 ## Original strata
 - NUMERICAL_HARD_NEGATIVE: 12
 - FIGURAL_HARD_NEGATIVE: 8

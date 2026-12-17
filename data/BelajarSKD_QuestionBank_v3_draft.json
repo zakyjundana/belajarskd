@@ -48197,43 +48197,43 @@
           "section": "TIU",
           "number": 19,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua peta risiko memenuhi kriteria bahaya teridentifikasi. Sebagian lokasi kerja termasuk peta risiko. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Setiap lokasi yang dipetakan merupakan lokasi yang diaudit. Setidaknya satu lokasi proyek merupakan lokasi yang dipetakan. Pernyataan mana yang pasti benar berdasarkan kedua premis tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Semua bahaya teridentifikasi termasuk lokasi kerja"
+              "text": "Semua lokasi yang diaudit merupakan lokasi proyek."
             },
             {
               "key": "B",
-              "text": "Semua lokasi kerja memenuhi kriteria bahaya teridentifikasi"
+              "text": "Setiap lokasi proyek merupakan lokasi yang diaudit."
             },
             {
               "key": "C",
-              "text": "Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi"
+              "text": "Setidaknya satu lokasi proyek merupakan lokasi yang diaudit."
             },
             {
               "key": "D",
-              "text": "Tidak ada lokasi kerja yang memenuhi kriteria bahaya teridentifikasi"
+              "text": "Setidaknya satu lokasi proyek bukan lokasi yang diaudit."
             },
             {
               "key": "E",
-              "text": "Sebagian peta risiko bukan bahaya teridentifikasi"
+              "text": "Setiap lokasi yang diaudit merupakan lokasi yang dipetakan."
             }
           ],
           "answer": "C",
-          "explanation": "Sebagian lokasi kerja termasuk peta risiko, dan semua peta risiko memenuhi kriteria bahaya teridentifikasi; maka sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
+          "explanation": "Pilih satu lokasi proyek yang sudah dipetakan sesuai premis kedua. Premis pertama menjamin bahwa lokasi yang sama juga diaudit. Jaminan itu tidak mencakup semua lokasi proyek.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #61 — kategori sejenis, kuantor eksplisit dan pembahasan setiap opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan lokasi kerja dengan bahaya teridentifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh bahaya teridentifikasi termasuk lokasi kerja. Kesimpulan yang sah adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
-            "B": "Premis hanya menjamin hubungan itu pada sebagian anggota lokasi kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
-            "C": "Tepat: Sebagian lokasi kerja termasuk peta risiko, dan semua peta risiko memenuhi kriteria bahaya teridentifikasi; maka sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
-            "D": "Premis sudah menjamin keberadaan sebagian anggota lokasi kerja yang bahaya teridentifikasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
-            "E": "Premis universal menyatakan semua peta risiko memenuhi kriteria bahaya teridentifikasi. Karena itu, pernyataan bahwa sebagian anggota kelompok peta risiko bukan bahaya teridentifikasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”."
+            "A": "Tidak tepat: audit bisa mencakup lokasi di luar proyek. Premis hanya memastikan adanya satu lokasi proyek yang diaudit.",
+            "B": "Tidak tepat: hanya ada jaminan tentang lokasi proyek yang dipetakan. Lokasi proyek lain mungkin belum dipetakan dan belum diaudit.",
+            "C": "Tepat: lokasi proyek yang disebut dalam premis kedua termasuk dalam cakupan audit karena sudah dipetakan.",
+            "D": "Tidak tepat: semua lokasi proyek mungkin sudah diaudit. Premis tidak memastikan adanya proyek dengan lokasi yang belum diaudit.",
+            "E": "Tidak tepat: pemetaan menjamin adanya audit, tetapi audit juga bisa dilakukan di lokasi yang belum dipetakan."
           }
         },
         {
@@ -48243,43 +48243,43 @@
           "section": "TIU",
           "number": 20,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Tidak ada peta risiko yang termasuk bahaya teridentifikasi. Semua lokasi kerja termasuk peta risiko. Kesimpulan yang tepat adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Tidak satu pun area terbatas merupakan area pameran. Semua area penyimpanan merupakan area terbatas. Tanpa mengasumsikan bahwa setiap kategori memiliki anggota, pernyataan mana yang pasti benar?",
           "options": [
             {
               "key": "A",
-              "text": "Tidak dapat diketahui hubungan peta risiko dan lokasi kerja"
+              "text": "Semua area terbatas merupakan area penyimpanan."
             },
             {
               "key": "B",
-              "text": "Semua bahaya teridentifikasi termasuk lokasi kerja"
+              "text": "Tidak satu pun area terbatas merupakan area penyimpanan."
             },
             {
               "key": "C",
-              "text": "Sebagian lokasi kerja termasuk bahaya teridentifikasi"
+              "text": "Setidaknya satu area terbatas bukan area penyimpanan."
             },
             {
               "key": "D",
-              "text": "Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi"
+              "text": "Tidak satu pun area penyimpanan merupakan area pameran."
             },
             {
               "key": "E",
-              "text": "Semua lokasi kerja termasuk bahaya teridentifikasi"
+              "text": "Setidaknya satu area pameran bukan area terbatas."
             }
           ],
           "answer": "D",
-          "explanation": "Karena semua lokasi kerja termasuk peta risiko dan tidak ada peta risiko yang termasuk bahaya teridentifikasi, maka tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
+          "explanation": "Seluruh area penyimpanan berada dalam kategori area terbatas. Larangan irisan antara area terbatas dan area pameran juga berlaku untuk setiap area penyimpanan.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #61 — kategori sejenis, kuantor eksplisit dan pembahasan setiap opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini menyatakan hubungan tidak diketahui, padahal dua premis telah membentuk rantai yang cukup untuk menarik kesimpulan. Hubungan yang dapat dipastikan adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
-            "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan lokasi kerja dengan bahaya teridentifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh bahaya teridentifikasi termasuk lokasi kerja. Kesimpulan yang sah adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
-            "C": "Premis menyimpulkan bahwa tidak ada anggota lokasi kerja yang bahaya teridentifikasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
-            "D": "Tepat: Karena semua lokasi kerja termasuk peta risiko dan tidak ada peta risiko yang termasuk bahaya teridentifikasi, maka tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
-            "E": "Premis menyimpulkan bahwa tidak ada anggota lokasi kerja yang bahaya teridentifikasi. Opsi ini justru menyatakan bahwa sebagian atau seluruh anggota memenuhi hubungan itu, sehingga bertentangan langsung dengan kesimpulan “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”."
+            "A": "Tidak tepat: premis kedua hanya menggolongkan area penyimpanan sebagai area terbatas. Ruang kendali juga bisa menjadi area terbatas.",
+            "B": "Tidak tepat: area penyimpanan justru digolongkan sebagai area terbatas. Keberadaan satu gudang saja sudah menjadi contoh tandingan yang sesuai dengan kedua premis.",
+            "C": "Tidak tepat: mungkin saja semua area terbatas digunakan untuk penyimpanan. Tidak ada premis yang menjamin adanya pengecualian.",
+            "D": "Tepat: setiap area penyimpanan termasuk area terbatas dan karena itu tidak dapat menjadi area pameran.",
+            "E": "Tidak tepat: premis pertama hanya memisahkan dua kategori. Tanpa informasi bahwa area pameran ada, keberadaan satu contoh tidak dapat dipastikan."
           }
         },
         {
@@ -48381,43 +48381,43 @@
           "section": "TIU",
           "number": 23,
           "topic": "Verbal – Silogisme",
-          "difficulty": "Sulit",
-          "question": "Semua peta risiko termasuk kelompok bahaya teridentifikasi. Sebagian lokasi kerja tidak termasuk kelompok bahaya teridentifikasi. Kesimpulan yang pasti adalah ...",
+          "difficulty": "Belum dikalibrasi",
+          "question": "Semua gedung prioritas merupakan gedung yang diperiksa. Setidaknya satu gedung kantor bukan gedung yang diperiksa. Pernyataan mana yang pasti benar berdasarkan kedua premis tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi"
+              "text": "Tidak satu pun gedung kantor merupakan gedung yang diperiksa."
             },
             {
               "key": "B",
-              "text": "Sebagian lokasi kerja tidak termasuk peta risiko"
+              "text": "Setidaknya satu gedung kantor bukan gedung prioritas."
             },
             {
               "key": "C",
-              "text": "Semua lokasi kerja termasuk peta risiko"
+              "text": "Tidak satu pun gedung kantor merupakan gedung prioritas."
             },
             {
               "key": "D",
-              "text": "Sebagian peta risiko termasuk lokasi kerja"
+              "text": "Setidaknya satu gedung prioritas merupakan gedung kantor."
             },
             {
               "key": "E",
-              "text": "Semua bahaya teridentifikasi termasuk peta risiko"
+              "text": "Setiap gedung yang diperiksa merupakan gedung prioritas."
             }
           ],
           "answer": "B",
-          "explanation": "Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
+          "explanation": "Gedung kantor yang tidak diperiksa tidak mungkin berstatus prioritas. Jika berstatus prioritas, gedung tersebut pasti diperiksa menurut premis pertama.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Rekonsiliasi #61 — kategori sejenis, kuantor eksplisit dan pembahasan setiap opsi.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian lokasi kerja tidak termasuk peta risiko”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
-            "B": "Tepat: Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-            "C": "Premis hanya menjamin hubungan itu pada sebagian anggota lokasi kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian lokasi kerja tidak termasuk peta risiko”.",
-            "D": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Sebagian lokasi kerja tidak termasuk peta risiko”.",
-            "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Sebagian lokasi kerja tidak termasuk peta risiko”."
+            "A": "Tidak tepat: premis kedua hanya menjamin satu contoh gedung kantor yang tidak diperiksa. Gedung kantor lain mungkin diperiksa.",
+            "B": "Tepat: gedung kantor yang tidak diperiksa berada di luar kelompok prioritas karena pemeriksaan mencakup semua gedung prioritas.",
+            "C": "Tidak tepat: gedung kantor lain dapat berstatus prioritas jika diperiksa. Satu contoh tidak membuktikan ketiadaan irisan.",
+            "D": "Tidak tepat: semua gedung prioritas bisa saja berupa gedung nonkantor. Premis tidak memastikan adanya gedung kantor di kelompok prioritas.",
+            "E": "Tidak tepat: premis pertama tidak membatasi pemeriksaan hanya untuk gedung prioritas. Gedung lain juga bisa diperiksa."
           }
         },
         {

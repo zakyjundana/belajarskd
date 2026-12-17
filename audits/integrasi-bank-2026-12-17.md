@@ -34,3 +34,38 @@ Bank aktif tetap berstatus `draft_requires_SME_review`. Baseline perubahan konte
 ## Sebelum penggabungan
 
 Gunakan riwayat Git yang mempertahankan commit asal bila menggabungkan cabang bertumpuk. Hindari menerapkan ulang berkas bank dari PR lama. Jika cabang sumber berubah, periksa ulang per ID serta jalankan konversi, tes dan audit. Catatan delapan butir SET05–07 di README review tetap terbuka. Peninjauan SME, rubrik independen, pilot empiris, QA Preview terautentikasi dan uji sinkronisasi dua perangkat belum selesai.
+
+## Pemeriksaan lanjutan #61 pada 17 Desember 2026
+
+Pemeriksaan AI ini dilakukan setelah melihat catatan editorial. Formulir penilai manusia tetap kosong. Hasil berikut tidak menetapkan bobot baru, persetujuan SME atau ambang empiris.
+
+### TIU dan bank aktif
+
+SET10-TIU-019, 020 dan 023 sebelumnya menggolongkan lokasi sebagai peta atau bahaya. Revisi memakai kategori sejenis dan mempertahankan kunci C, D dan B. Untuk setiap soal, tes memeriksa 255 kemungkinan kombinasi daerah diagram Venn, menyaring yang memenuhi premis, lalu menguji kelima opsi. Hanya kunci yang benar dalam semua model yang memenuhi premis. Tingkat kesulitan ketiga revisi belum dikalibrasi. Paket V7 R4 memperbarui pasangan 030. Jangan gunakan keputusan atas versi sebelumnya.
+
+### Penilaian awal rubrik TKP
+
+Urutan berikut dari respons terkuat ke terlemah. Pada bank aktif Set 01, penilaian AI sesuai dengan pemetaan saat ini untuk tiga kasus prioritas.
+
+| Nomor | Urutan | Pembeda |
+| --- | --- | --- |
+| 032 | BDECA | B segera melindungi siswa dan membatasi akses pesan. D menunda bukti, E tidak memberi tahu tim, C hanya mengimbau, A membuka identitas pelapor. |
+| 035 | ADEBC | A menjaga akses dan melaporkan ajakan. D mengawasi tanpa eskalasi, E hanya mengulang daftar, B menunda intervensi, C menjalankan diskriminasi. |
+| 042 | EACDB | E mencatat dan meneruskan sesuai kewenangan. A tanpa catatan, C menunda eskalasi, D melampaui wewenang, B meloloskan ancaman. |
+
+Delapan baris berikut memakai teks usulan dalam `question-bank/review/tkp-editorial-08.json`. Huruf opsi hanya berlaku pada arsip. Dua perbedaan di bawah memerlukan adjudikasi khusus. Enam kecocokan juga belum disahkan.
+
+| Set/nomor | Usulan | AI | Penilaian |
+| --- | --- | --- | --- |
+| 05/016 | CABED | CABED | C menyebut penghormatan langsung. A juga hadir. Bedakan perilaku menghormati tamu dari lama kehadiran agar keterbatasan waktu tidak dihukum. |
+| 05/027 | ABCED | ABCED | A mengendalikan akses. C menghambat perubahan tetapi E sudah memindahkan tanpa klasifikasi. D membuat salinan di luar kendali instansi. |
+| 05/045 | DCBEA | DCBAE | D menjaga bukti dan melapor. C berisiko mengingatkan pihak terkait. E menghapus bukti, sedangkan A membuat salinan tak terkendali. Perjelas bobot hilangnya bukti dibanding penyebaran sebelum mengurutkan dua terbawah. |
+| 06/043 | ECADB | ECADB | E melibatkan peserta. C belum menjamin adaptasi dibanding A. Jelaskan apakah ceramah memakai contoh sendiri untuk membedakan dua opsi tersebut. |
+| 07/003 | ADCBE | ADCBE | A memungkinkan koreksi langsung. C buruk dalam pelayanan tetapi B menyatakan berkas belum lengkap sebagai lengkap. E menggantikan persetujuan pemohon. |
+| 07/024 | CADBE | CADBE | C memakai sarana resmi, A menahan unggahan. D dan B sama-sama melanggar pembatasan, dengan cakupan lebih kecil pada D. E memakai akun pribadi. |
+| 07/027 | CBAED | CBADE | C menangani pesan asal, B hanya mengarahkan. D membagikan ke grup internal dan E memindahkan ke perangkat pribadi. Tentukan kewenangan grup dan kendali perangkat sebelum menetapkan risiko relatif. |
+| 07/039 | EBCDA | EBCDA | E melibatkan wali, B membuka dialog privat, C menstigma keluarga, D menuduh terbuka, A memperluas penyebaran identitas dan konten. |
+
+### Batas bukti
+
+Validasi struktur, kesesuaian opsi, dan pengujian logika tidak mengukur daya pembeda soal. Pemeriksaan Preview terautentikasi pada 6b95d1f memakai dua konteks browser dan akun sintetis. Pengujian tersebut tidak mencakup revisi konten ini atau dua perangkat fisik di produksi. Penilaian independen, adjudikasi, pilot peserta nyata dan pengujian produksi tetap tertunda.

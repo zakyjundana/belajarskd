@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "pack_id": "belajarskd-v7-sme-annotation-pack-001-r3",
+  "pack_id": "belajarskd-v7-sme-annotation-pack-001-r4",
   "provenance": "REAL_CANONICAL_BANK_UNLABELED_CANDIDATES",
   "source": {
     "repository": "zakyjundana/belajarskd",
     "branch": "codex/skd-pr-integration",
     "path": "data/bank.json",
-    "blob_sha": "fa5392ae9d64dd7ff914fce8025d9fcefe9c6e0f",
+    "blob_sha": "7c6774aabcf38209ffd98c6e33489dd0a007aa9f",
     "bank_status": "draft_requires_SME_review",
     "item_count": 1100
   },
@@ -16,7 +16,7 @@
     "thresholds": "stratum-specific candidate filters; no threshold recommendation",
     "random_seed": "0x12345678",
     "note": "Scores and strata are for sampling only. They are not SME labels or duplicate decisions.",
-    "refresh": "R3 retains the original sample for regression review. Prior strata are historical and must be resampled before threshold calibration. Do not carry labels across revisions."
+    "refresh": "R4 retains the original sample for regression review. Prior strata are historical and must be resampled before threshold calibration. Do not carry labels across revisions."
   },
   "instructions": {
     "review_independently": true,
@@ -1282,22 +1282,22 @@
     {
       "pair_id": "SME-V7-030",
       "stratum": "POTENTIAL_NEAR_DUPLICATE",
-      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
-      "machine_similarity": 0.578947,
+      "candidate_rationale": "Historical sample retained after stem revision. Reassess the current task and construct independently.",
+      "machine_similarity": 0.381818,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET10-TIU-019",
         "section": "TIU",
         "set": "SET10",
         "topic": "Verbal – Silogisme",
-        "stem": "Semua peta risiko memenuhi kriteria bahaya teridentifikasi. Sebagian lokasi kerja termasuk peta risiko. Kesimpulan yang pasti adalah ..."
+        "stem": "Setiap lokasi yang dipetakan merupakan lokasi yang diaudit. Setidaknya satu lokasi proyek merupakan lokasi yang dipetakan. Pernyataan mana yang pasti benar berdasarkan kedua premis tersebut?"
       },
       "source_b": {
         "question_id": "SKD26-SET10-TIU-023",
         "section": "TIU",
         "set": "SET10",
         "topic": "Verbal – Silogisme",
-        "stem": "Semua peta risiko termasuk kelompok bahaya teridentifikasi. Sebagian lokasi kerja tidak termasuk kelompok bahaya teridentifikasi. Kesimpulan yang pasti adalah ..."
+        "stem": "Semua gedung prioritas merupakan gedung yang diperiksa. Setidaknya satu gedung kantor bukan gedung yang diperiksa. Pernyataan mana yang pasti benar berdasarkan kedua premis tersebut?"
       },
       "reviewer_1": {
         "reviewer_id": "",

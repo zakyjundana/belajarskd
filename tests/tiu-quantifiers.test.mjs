@@ -28,6 +28,9 @@ const cases = [
   ["0820", "akun unit daerah", "akun yang terverifikasi", "akun dengan akses portal", "E"],
   ["0919", "program daerah", "program dengan target terukur", "program yang didanai", "D"],
   ["0922", "program kesehatan", "program prioritas", "program yang dipantau", "B"],
+  ["1019", "lokasi proyek", "lokasi yang dipetakan", "lokasi yang diaudit", "C"],
+  ["1020", "area penyimpanan", "area terbatas", "area pameran", "D"],
+  ["1023", "gedung kantor", "gedung prioritas", "gedung yang diperiksa", "B"],
   ["1022", "lokasi kerja", "lokasi yang dipetakan", "lokasi yang diperiksa", "C"]
 ];
 
