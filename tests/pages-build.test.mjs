@@ -1,0 +1,37 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { readdirSync, readFileSync } from "node:fs";
+import { onRequest } from "../functions/_middleware.js";
+
+test("Pages ships runtime files and scheduled articles only", () => {
+  execFileSync(process.execPath, ["scripts/build-public.mjs"]);
+  const files = readdirSync("dist", { recursive: true, withFileTypes: true })
+    .filter(entry => !entry.isDirectory())
+    .map(entry => (entry.parentPath + "/" + entry.name).replaceAll("\\", "/").replace(/^dist\//, ""));
+  for (const file of files) {
+    assert.match(file, /^(?:(?:assets|question-bank)\/[\w.-]+\.js|data\/bank\.json|blog\/(?:[a-z0-9-]+\/)?index\.html|blog\/feed\.xml|(?:account|index|donate|404)\.html|favicon\.svg|sitemap\.xml|_headers|_routes\.json)$/);
+    assert.deepEqual(readFileSync("dist/" + file), readFileSync(file));
+  }
+  for (const file of ["data/bank.json","assets/app.js","assets/pilot-capture.js","assets/account.js","assets/donate.js","question-bank/batch-02.js","_headers","_routes.json"]) {
+    assert.ok(files.includes(file), file);
+  }
+  const routes = JSON.parse(readFileSync("dist/_routes.json"));
+  assert.deepEqual(routes.include, ["/*"]);
+  assert.deepEqual(routes.exclude.sort(), ["/assets/account.js","/blog","/blog/*","/favicon.svg","/sitemap.xml"]);
+});
+
+for (const [path, status] of [["/data/bank.json",302],["/question-bank/batch-01.js",302],
+  ["/api/progress",401],["/api/health",200],["/SECURITY_OPERATIONS.md",404],
+  ["/migrations/",404],["/package.json",404],["/scripts/build-public.mjs",404]]) {
+  test("Pages middleware " + path, async () => {
+    const response = await onRequest({ request: new Request("https://example.org" + path),
+      env: {}, next: async () => new Response("ok") });
+    assert.equal(response.status, status);
+    assert.equal(response.headers.get("Cache-Control"), "no-store");
+    for (const line of readFileSync("_headers","utf8").trim().split("\n").slice(1)) {
+      const [name, value] = line.trim().split(/: (.*)/);
+      assert.equal(response.headers.get(name), value);
+    }
+  });
+}
