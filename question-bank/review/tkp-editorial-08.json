@@ -1,0 +1,288 @@
+{
+  "status": "PENDING_INDEPENDENT_REVIEW",
+  "items": [
+    {
+      "id": "SKD26-SET05-TKP-016",
+      "sourceCommit": "1ab716c9b18de4f5aed89335dbb2fc31777ac34d",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/51#discussion_r4931989820",
+      "question": "Rekan kerja yang berbeda agama mengundang Anda ke acara syukuran keluarganya. Anda ...",
+      "requiresRubricChange": false,
+      "proposedOrder": "CABED",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim ucapan selamat dan hadir sebentar ke acara tersebut",
+          "rationale": "Hadir sebentar dan memberi selamat menunjukkan perhatian langsung, meski waktu untuk berinteraksi dengan keluarga terbatas."
+        },
+        {
+          "key": "B",
+          "text": "Mengirim ucapan selamat tanpa menghadiri acara syukuran itu",
+          "rationale": "Ucapan selamat tetap menghargai undangan meski Anda tidak hadir. Ketidakhadiran sendiri tidak membuktikan sikap intoleran."
+        },
+        {
+          "key": "C",
+          "text": "Hadir dan menghormati tata cara acaranya",
+          "rationale": "Hadir sambil menghormati tata cara tuan rumah menjaga hubungan lintas agama tanpa mewajibkan Anda mengikuti ibadah."
+        },
+        {
+          "key": "D",
+          "text": "Menolak undangan sambil mengkritik tata cara acara tersebut",
+          "rationale": "Mengkritik tata cara saat menolak undangan dapat melukai tuan rumah. Anda dapat menolak dengan santun."
+        },
+        {
+          "key": "E",
+          "text": "Tidak menanggapi undangan karena acaranya di luar jam kerja",
+          "rationale": "Waktu pribadi patut dihormati, tetapi tidak merespons membuat tuan rumah tidak mengetahui keputusan Anda."
+        }
+      ]
+    },
+    {
+      "id": "SKD26-SET05-TKP-027",
+      "sourceCommit": "1ab716c9b18de4f5aed89335dbb2fc31777ac34d",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/51#discussion_r4931989836",
+      "question": "Unit Anda diminta beralih ke penyimpanan dokumen berbasis awan milik instansi. Anda ...",
+      "requiresRubricChange": true,
+      "proposedOrder": "ABCED",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkan dokumen bertahap setelah memilahnya sesuai klasifikasi dan pedoman keamanan.",
+          "rationale": "Pemilahan menentukan siapa yang boleh mengakses tiap dokumen. Migrasi bertahap memungkinkan pemeriksaan akses sebelum melanjutkan."
+        },
+        {
+          "key": "B",
+          "text": "Menunggu unit lain beralih lebih dulu untuk melihat hasilnya.",
+          "rationale": "Menunggu pengalaman unit lain memberi bahan belajar dan tidak membuka akses baru, tetapi menunda persiapan unit sendiri."
+        },
+        {
+          "key": "C",
+          "text": "Menolak beralih karena khawatir dokumen akan hilang.",
+          "rationale": "Menolak migrasi menghambat arahan instansi dan tidak menguji kekhawatiran kehilangan data. Dokumen belum dipindahkan sehingga akses belum berubah."
+        },
+        {
+          "key": "D",
+          "text": "Menyimpan salinan dokumen kerja di komputer pribadi agar dianggap lebih aman.",
+          "rationale": "Salinan di komputer pribadi berada di luar pengelolaan instansi. Pengendalian akses dan penghapusan salinan sulit dipastikan."
+        },
+        {
+          "key": "E",
+          "text": "Memindahkan seluruh dokumen sekaligus tanpa memilah akses dan klasifikasinya.",
+          "rationale": "Memindahkan semua dokumen tanpa memilah hak akses dapat membuka dokumen terbatas kepada pengguna lain meski platform milik instansi."
+        }
+      ]
+    },
+    {
+      "id": "SKD26-SET05-TKP-045",
+      "sourceCommit": "1ab716c9b18de4f5aed89335dbb2fc31777ac34d",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/51#discussion_r4931989845",
+      "question": "Anda menemukan berkas digital berisi materi yang mengindikasikan rencana kekerasan di komputer kantor. Anda ...",
+      "requiresRubricChange": true,
+      "proposedOrder": "DCBEA",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyalin berkas itu ke perangkat pribadi untuk memeriksa isinya.",
+          "rationale": "Menyalin ke perangkat pribadi menambah salinan di luar kendali kantor dan memperluas paparan materi."
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya karena belum tentu akan digunakan.",
+          "rationale": "Membiarkan berkas tetap utuh mempertahankan bukti, tetapi tidak melapor membuat indikasi ancaman tidak diperiksa."
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan langsung kepada rekan yang menyimpannya sebelum melapor.",
+          "rationale": "Bertanya langsung masih membuka kemungkinan pelaporan, tetapi menunda penanganan dan dapat memperingatkan pihak yang terkait. Hindari konfrontasi."
+        },
+        {
+          "key": "D",
+          "text": "Tidak menyebarkan atau mengubah berkas, lalu melapor melalui jalur keamanan dan atasan yang berwenang.",
+          "rationale": "Melapor segera melalui jalur berwenang memungkinkan penilaian ancaman sambil menjaga keutuhan berkas dan membatasi penyebaran."
+        },
+        {
+          "key": "E",
+          "text": "Menghapus berkas itu diam-diam tanpa memberi tahu siapa pun.",
+          "rationale": "Menghapus berkas diam-diam menghilangkan bukti yang perlu diperiksa dan membiarkan indikasi ancaman tanpa laporan."
+        }
+      ]
+    },
+    {
+      "id": "SKD26-SET06-TKP-043",
+      "sourceCommit": "853278a1217e49778e9f81fdd308b814f9969d6a",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/52#discussion_r4932094054",
+      "question": "Anda diminta menyampaikan materi wawasan kebangsaan kepada pemuda. Anda ...",
+      "requiresRubricChange": false,
+      "proposedOrder": "ECADB",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membacakan materi yang sudah disiapkan panitia",
+          "rationale": "Membacakan naskah panitia menyampaikan isi yang disiapkan, tetapi tidak menyesuaikan contoh dengan pengalaman pemuda."
+        },
+        {
+          "key": "B",
+          "text": "Menolak karena merasa materi kebangsaan membosankan",
+          "rationale": "Menolak karena bosan mengabaikan tanggung jawab sebagai pemateri tanpa menawarkan cara agar sesi tetap berjalan."
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan materi dalam bentuk ceramah satu arah",
+          "rationale": "Ceramah dapat menyusun gagasan secara runtut dengan bahasa pemateri sendiri. Komunikasi satu arah membatasi kesempatan memeriksa pemahaman peserta."
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan lain menggantikan Anda sebagai pemateri",
+          "rationale": "Meminta pengganti membuka peluang sesi tetap terlaksana, tetapi mengalihkan tugas tanpa alasan yang dijelaskan."
+        },
+        {
+          "key": "E",
+          "text": "Memakai contoh kontekstual dan dialog interaktif",
+          "rationale": "Contoh dari kehidupan pemuda membuat konsep kebangsaan konkret. Dialog memberi kesempatan menguji pemahaman dan meluruskan salah tafsir."
+        }
+      ]
+    },
+    {
+      "id": "SKD26-SET07-TKP-003",
+      "sourceCommit": "ba459fb2e992bbf5b7eaf3e1ea38d82347406469",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/53#discussion_r4932186575",
+      "question": "Pemohon menyerahkan formulir yang belum ditandatangani, sementara tanda tangan wajib menjadi bagian dari persyaratan. Anda ...",
+      "requiresRubricChange": true,
+      "proposedOrder": "ADCBE",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta pemohon menandatangani di tempat setelah memastikan ia memahami isi formulir.",
+          "rationale": "Pemohon sendiri dapat menandatangani setelah memahami isi formulir. Persyaratan terpenuhi tanpa kunjungan tambahan."
+        },
+        {
+          "key": "B",
+          "text": "Menerima berkas sebagai lengkap dan meminta tanda tangan menyusul tanpa dasar prosedur.",
+          "rationale": "Mencatat formulir sebagai lengkap padahal tanda tangan belum ada membuat status berkas keliru dan mengabaikan persyaratan."
+        },
+        {
+          "key": "C",
+          "text": "Menolak berkas tanpa menjelaskan bagian yang belum lengkap.",
+          "rationale": "Menolak tanpa penjelasan membingungkan pemohon, tetapi setidaknya berkas yang kurang lengkap tidak dinyatakan sah."
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan kekurangan dan meminta pemohon kembali setelah melengkapi formulir.",
+          "rationale": "Menjelaskan kekurangan membantu pemohon memperbaikinya. Meminta datang kembali menambah beban jika bisa ditandatangani di tempat."
+        },
+        {
+          "key": "E",
+          "text": "Menandatangani formulir atas nama pemohon agar proses tidak tertunda.",
+          "rationale": "Menandatangani atas nama pemohon tanpa kuasa menggantikan persetujuan pribadi yang dipersyaratkan dan merusak keaslian formulir."
+        }
+      ]
+    },
+    {
+      "id": "SKD26-SET07-TKP-024",
+      "sourceCommit": "ba459fb2e992bbf5b7eaf3e1ea38d82347406469",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/53#discussion_r4932186591",
+      "question": "Anda diminta mengunggah data pribadi warga ke aplikasi penyimpanan awan yang belum disetujui instansi. Anda ...",
+      "requiresRubricChange": true,
+      "proposedOrder": "CADBE",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta persetujuan lisan atasan lalu mengunggah seluruh data.",
+          "rationale": "Menunda unggahan mencegah paparan sambil menunggu konfirmasi TI. Layanan belum dilanjutkan melalui platform resmi yang sudah tersedia.",
+          "proposedText": "Menunda unggahan dan meminta unit TI mengonfirmasi izin penggunaan aplikasi tersebut."
+        },
+        {
+          "key": "B",
+          "text": "Mengunggah data karena aplikasi mudah digunakan dan mempercepat pekerjaan.",
+          "rationale": "Kecepatan kerja tidak membenarkan pengunggahan data ke aplikasi yang belum disetujui tanpa pemeriksaan apa pun."
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa kebijakan TI dan memakai platform resmi yang disetujui.",
+          "rationale": "Memeriksa kebijakan dan memilih platform resmi memastikan penggunaan sarana yang disetujui untuk data warga."
+        },
+        {
+          "key": "D",
+          "text": "Mengunggah sebagian data yang menurut Anda tidak terlalu sensitif.",
+          "rationale": "Membatasi jumlah data mengurangi volume yang terpapar, tetapi penilaian sensitivitas pribadi tidak memberi izin mengunggah satu pun data ke aplikasi itu."
+        },
+        {
+          "key": "E",
+          "text": "Mengunggah data ke akun awan pribadi agar dapat diakses dari mana saja.",
+          "rationale": "Akun pribadi menempatkan data warga di luar pengelolaan akses dan retensi instansi."
+        }
+      ]
+    },
+    {
+      "id": "SKD26-SET07-TKP-027",
+      "sourceCommit": "ba459fb2e992bbf5b7eaf3e1ea38d82347406469",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/53#discussion_r4932186604",
+      "question": "Warga mengirimkan nomor identitas dan dokumen pribadi melalui pesan langsung media sosial resmi instansi. Anda ...",
+      "requiresRubricChange": true,
+      "proposedOrder": "CBAED",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memproses dokumen dari pesan itu karena warga telah mengirimkannya secara sukarela.",
+          "rationale": "Memproses dari pesan langsung tetap menggunakan kanal yang tidak sesuai. Pengiriman sukarela tidak menggantikan prosedur penanganan data."
+        },
+        {
+          "key": "B",
+          "text": "Membiarkan pesan tanpa jawaban agar warga mencari kanal lain sendiri.",
+          "rationale": "Memberi petunjuk tanpa mengunduh mencegah salinan baru. Namun, pesan yang berisi identitas dan dokumen masih perlu ditangani sesuai kebijakan.",
+          "proposedText": "Menjawab pesan dengan petunjuk kanal resmi tanpa mengunduh dokumen, lalu menunggu warga mengirim ulang."
+        },
+        {
+          "key": "C",
+          "text": "Mengarahkan ke kanal aman dan menangani pesan sesuai kebijakan instansi.",
+          "rationale": "Mengarahkan warga ke kanal aman memperbaiki jalur layanan. Penanganan pesan sesuai kebijakan juga melindungi dokumen yang telanjur masuk."
+        },
+        {
+          "key": "D",
+          "text": "Meneruskan dokumen ke grup internal supaya unit terkait dapat segera memproses.",
+          "rationale": "Meneruskan ke grup memperluas penerima dokumen tanpa pemeriksaan kebutuhan akses masing-masing anggota."
+        },
+        {
+          "key": "E",
+          "text": "Mengunduh dokumen ke ponsel pribadi agar mudah diteruskan.",
+          "rationale": "Mengunduh ke ponsel pribadi menciptakan salinan yang tidak dikelola instansi dan menambah risiko penyebaran saat diteruskan."
+        }
+      ]
+    },
+    {
+      "id": "SKD26-SET07-TKP-039",
+      "sourceCommit": "ba459fb2e992bbf5b7eaf3e1ea38d82347406469",
+      "thread": "https://github.com/zakyjundana/belajarskd/pull/53#discussion_r4932186618",
+      "question": "Seorang remaja di lingkungan tempat tinggal mengunggah konten yang memuji kelompok teroris. Belum ada ancaman spesifik yang diketahui. Anda ...",
+      "requiresRubricChange": true,
+      "proposedOrder": "EBCDA",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengunggah tangkapan layar dan identitasnya ke media sosial sebagai peringatan.",
+          "rationale": "Mengunggah identitas dan tangkapan layar memperluas stigma serta meninggalkan jejak digital yang sulit ditarik kembali."
+        },
+        {
+          "key": "B",
+          "text": "Menganggapnya sekadar tren dan tidak peduli meski konten berulang.",
+          "rationale": "Percakapan pribadi menghindari stigma dan membantu memahami konteks, tetapi belum melibatkan wali untuk pendampingan lanjutan.",
+          "proposedText": "Mengajak remaja berdiskusi secara pribadi tentang unggahan itu dan mendengarkan alasannya."
+        },
+        {
+          "key": "C",
+          "text": "Menjauhi seluruh keluarganya agar tidak ikut dikaitkan.",
+          "rationale": "Menjauhi seluruh keluarga memberi stigma kepada pihak lain dan menutup kesempatan dialog dengan wali."
+        },
+        {
+          "key": "D",
+          "text": "Menegur remaja di depan umum dan menuduhnya sebagai anggota kelompok teroris.",
+          "rationale": "Menuduh di depan umum menyamakan unggahan dengan bukti keanggotaan yang tidak tersedia. Tuduhan itu mempermalukan remaja dan dapat memicu perundungan."
+        },
+        {
+          "key": "E",
+          "text": "Mengajak wali memberi pendampingan tanpa mempermalukan remaja.",
+          "rationale": "Mengajak wali mendampingi secara pribadi membuka ruang dialog dan menjaga privasi. Pendekatan ini proporsional ketika belum ada ancaman spesifik."
+        }
+      ]
+    }
+  ]
+}

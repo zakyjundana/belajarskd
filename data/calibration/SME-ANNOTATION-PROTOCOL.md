@@ -1,11 +1,14 @@
 # SME Annotation Pack V7 — Pack 001
 
 ## Provenance and scope
-This pack contains 44 **unlabeled candidate pairs** drawn from the canonical `data/bank.json` on branch `feat/question-bank-validator-v7` (1,100 source items; source blob SHA: `21aabe08ada7739bc7b1d2915a79434594aecfff`). It does not copy the synthetic seed fixture. The pack is not a gold-standard dataset until independent human labels and adjudication are completed.
+This pack contains 44 **unlabeled candidate pairs** drawn from the canonical `data/bank.json` on branch `feat/question-bank-validator-v7` (1,100 source items; source blob SHA: `0bf3d0ac8f60b5f497a0b86f97997ab76c26ef38`). It does not copy the synthetic seed fixture. The pack is not a gold-standard dataset until independent human labels and adjudication are completed.
 
 Question stems are reproduced from the canonical bank. Answer keys, options, and explanations are intentionally omitted during first-pass annotation to reduce anchoring.
 
-## Strata
+## Refresh on #54 (2026-12-17)
+Six stems changed in pairs 018, 024, 025 and 031. Similarity uses the displayed stems with normalized line breaks. Retain the original strata only as sampling history. Re-sample before estimating performance by stratum. Earlier AI reports and 32-pair exports describe previous revisions. Use the current 44-row blind CSV for a fresh review. Do not transfer judgments across revisions.
+
+## Original strata
 - NUMERICAL_HARD_NEGATIVE: 12
 - FIGURAL_HARD_NEGATIVE: 8
 - POTENTIAL_NEAR_DUPLICATE: 12

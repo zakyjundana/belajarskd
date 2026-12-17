@@ -1,7 +1,7 @@
 # V7 AI-Assisted Substantive Review — Candidate Pack 001
 
-**Status:** preliminary AI review; not SME validation and not gold-standard labels.  
-**Source:** canonical-bank candidate pack `data/calibration/sme-annotation-pack-001.json` (44 pairs), branch `feat/question-bank-validator-v7`.  
+**Status:** preliminary AI review; not SME validation and not gold-standard labels.\
+**Source:** canonical-bank candidate pack `data/calibration/sme-annotation-pack-001.json` (44 pairs), branch `feat/question-bank-validator-v7`.\
 **Review date:** 2026-12-16.
 
 ## Method and limits

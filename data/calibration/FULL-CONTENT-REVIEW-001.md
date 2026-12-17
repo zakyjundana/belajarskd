@@ -1,7 +1,7 @@
 # Full-Content Review — 23 Redundancy Candidates (V7)
 
-**Status:** AI-assisted full-content audit; not independent human SME validation.  
-**Source bank:** `data/bank.json`, branch `feat/question-bank-validator-v7`, blob SHA `21aabe08ada7739bc7b1d2915a79434594aecfff`.  
+**Status:** AI-assisted full-content audit; not independent human SME validation.\
+**Source bank:** `data/bank.json`, branch `feat/question-bank-validator-v7`, blob SHA `21aabe08ada7739bc7b1d2915a79434594aecfff`.\
 **Scope:** 23 candidate pairs, 37 unique question IDs. All five options, key positions, option explanations, main solutions, and relevant arithmetic/figural/logical rules were inspected.
 
 ## Executive result

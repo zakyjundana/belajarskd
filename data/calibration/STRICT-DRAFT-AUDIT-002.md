@@ -1,6 +1,6 @@
 # Strict Audit of Five Draft Items — 002
 
-**Status:** AUDITED; three items ready for SME review, two remain in staging pending distractor refinement.  
+**Status:** AUDITED; three items ready for SME review, two remain in staging pending distractor refinement.\
 **Scope:** Five candidates in `PROPOSED-BANK-REVISION-001.md`. This is an AI-assisted editorial and mathematical audit, not human SME approval.
 
 ## Executive result

@@ -1,7 +1,7 @@
 # Proposed Bank Revision 001 — 37 item IDs / 23 candidate pairs
 
-**Status:** DRAFT — NOT APPLIED TO CANONICAL BANK  
-**Basis:** `full-content-review-001.json`, `ai-substantive-review-001.json`, and canonical `data/bank.json` (source SHA `21aabe08ada7739bc7b1d2915a79434594aecfff`).  
+**Status:** DRAFT — NOT APPLIED TO CANONICAL BANK\
+**Basis:** `full-content-review-001.json`, `ai-substantive-review-001.json`, and canonical `data/bank.json` (source SHA `21aabe08ada7739bc7b1d2915a79434594aecfff`).\
 **Scope:** 37 unique item IDs across five families. The 23 pair rows overlap and must not be treated as 46 independent questions.
 
 ## Guardrails
@@ -97,10 +97,10 @@ IDs:
 
 **Stem:** Sebanyak 54 berkas merupakan 18% dari seluruh berkas yang diterima sebuah unit. Berapa jumlah seluruh berkas yang diterima unit tersebut?
 
-A. 270  
-B. 280  
-C. 300  
-D. 324  
+A. 270\
+B. 280\
+C. 300\
+D. 324\
 E. 360
 
 **Key:** C (300)
@@ -118,10 +118,10 @@ E. 360
 
 **Stem:** Jumlah permohonan yang diproses sebuah unit meningkat dari 240 menjadi 276 dalam satu bulan. Berapa persentase kenaikannya dibandingkan bulan sebelumnya?
 
-A. 12%  
-B. 15%  
-C. 18%  
-D. 20%  
+A. 12%\
+B. 15%\
+C. 18%\
+D. 20%\
 E. 36%
 
 **Key:** B (15%)
@@ -139,10 +139,10 @@ E. 36%
 
 **Stem:** Sebuah perlengkapan kerja berharga Rp500.000 mendapat potongan 20%, kemudian potongan tambahan 10% dari harga setelah potongan pertama. Berapa harga akhirnya?
 
-A. Rp350.000  
-B. Rp360.000  
-C. Rp375.000  
-D. Rp400.000  
+A. Rp350.000\
+B. Rp360.000\
+C. Rp375.000\
+D. Rp400.000\
 E. Rp450.000
 
 **Key:** B (Rp360.000)
@@ -160,10 +160,10 @@ E. Rp450.000
 
 **Stem:** Tim A dapat menyelesaikan satu pekerjaan dalam 6 hari dan bekerja sendiri selama 2 hari. Setelah itu, Tim B bergabung. Tim B sendiri dapat menyelesaikan pekerjaan yang sama dalam 8 hari. Jika laju kerja keduanya tetap, berapa lama waktu sejak Tim A mulai hingga pekerjaan selesai?
 
-A. 3,50 hari  
-B. 4,00 hari  
-C. 4,29 hari  
-D. 4,50 hari  
+A. 3,50 hari\
+B. 4,00 hari\
+C. 4,29 hari\
+D. 4,50 hari\
 E. 5,00 hari
 
 **Key:** C (4,29 hari)
@@ -181,10 +181,10 @@ E. 5,00 hari
 
 **Stem:** Sebuah berkas harus diproses melalui loket A atau loket B, dan hanya salah satu dari kedua loket tersebut yang memproses berkas itu. Catatan menunjukkan bahwa berkas tersebut tidak diproses melalui loket A. Kesimpulan yang pasti benar adalah ...
 
-A. Berkas diproses melalui loket A dan B.  
-B. Berkas tidak diproses melalui loket mana pun.  
-C. Berkas diproses melalui loket B.  
-D. Loket A tidak beroperasi.  
+A. Berkas diproses melalui loket A dan B.\
+B. Berkas tidak diproses melalui loket mana pun.\
+C. Berkas diproses melalui loket B.\
+D. Loket A tidak beroperasi.\
 E. Loket B memproses semua berkas.
 
 **Key:** C
@@ -207,4 +207,3 @@ E. Loket B memproses semua berkas.
 5. Re-run duplicate retrieval and full-content comparison after candidate items are placed in a staging bank.
 6. Check canonical-to-browser rendering and key/option alignment.
 7. Only then request approval to replace any canonical IDs.
-
