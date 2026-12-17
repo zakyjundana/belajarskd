@@ -1,21 +1,22 @@
 {
   "schema_version": "1.0",
-  "pack_id": "belajarskd-v7-sme-annotation-pack-001",
+  "pack_id": "belajarskd-v7-sme-annotation-pack-001-r2",
   "provenance": "REAL_CANONICAL_BANK_UNLABELED_CANDIDATES",
   "source": {
     "repository": "zakyjundana/belajarskd",
-    "branch": "feat/question-bank-validator-v7",
+    "branch": "codex/skd-pr-integration",
     "path": "data/bank.json",
-    "blob_sha": "21aabe08ada7739bc7b1d2915a79434594aecfff",
+    "blob_sha": "2307f6e1b0b90b9f97d6abef55a1074ab0ccf03c",
     "bank_status": "draft_requires_SME_review",
     "item_count": 1100
   },
-  "generated_at_utc": "2026-12-16",
+  "generated_at_utc": "2026-12-17",
   "generation": {
     "method": "Deterministic stratified candidate sampling from within-section question pairs",
     "thresholds": "stratum-specific candidate filters; no threshold recommendation",
     "random_seed": "0x12345678",
-    "note": "Scores and strata are for sampling only. They are not SME labels or duplicate decisions."
+    "note": "Scores and strata are for sampling only. They are not SME labels or duplicate decisions.",
+    "refresh": "R2 retains the original sample for regression review. Prior strata are historical and must be resampled before threshold calibration. Do not carry labels across revisions."
   },
   "instructions": {
     "review_independently": true,
@@ -550,22 +551,22 @@
     {
       "pair_id": "SME-V7-013",
       "stratum": "FIGURAL_HARD_NEGATIVE",
-      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
-      "machine_similarity": 0.741935,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.05618,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET09-TIU-032",
         "section": "TIU",
         "set": "SET09",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada panel navigasi alternatif, urutannya ↖, ←, ↙, ↓, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Sebuah filter gambar hanya memutar objek. Dua hasil pengujian ditunjukkan berikut ini.\n← menjadi ↓\n↑ menjadi ←\nApa hasil penerapan filter yang sama pada ↙?"
       },
       "source_b": {
         "question_id": "SKD26-SET10-TIU-032",
         "section": "TIU",
         "set": "SET10",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada panel navigasi alternatif, urutannya ←, ↙, ↓, ↘, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Tanda di sisi kanan gerbang merupakan hasil rotasi tetap dari tanda di sisi kiri.\n↑ menjadi ↘\n→ menjadi ↙\nGerbang terakhir memiliki tanda ↖ di kiri. Tentukan tanda di kanan."
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -636,22 +637,22 @@
     {
       "pair_id": "SME-V7-015",
       "stratum": "FIGURAL_HARD_NEGATIVE",
-      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
-      "machine_similarity": 0.612903,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.05814,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET01-TIU-032",
         "section": "TIU",
         "set": "SET01",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya ↑, ↗, →, ↘, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Pada peta, arah awal dan hasil pemutaran ditulis berpasangan.\n↘ menjadi ↙\n↙ menjadi ↖\nTentukan hasil untuk → jika besar dan arah putarannya tetap."
       },
       "source_b": {
         "question_id": "SKD26-SET03-TIU-032",
         "section": "TIU",
         "set": "SET03",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.\n↓ menjadi ↖\n← menjadi ↗\nKartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -679,22 +680,22 @@
     {
       "pair_id": "SME-V7-016",
       "stratum": "FIGURAL_HARD_NEGATIVE",
-      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
-      "machine_similarity": 0.724138,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.047619,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET05-TIU-032",
         "section": "TIU",
         "set": "SET05",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya ↓, ↙, ←, ↖, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Dua pasang ubin memperlihatkan putaran yang identik.\n↑ menjadi ↗\n→ menjadi ↘\nUbin ketiga mula-mula berarah ↖. Pilih orientasi akhirnya."
       },
       "source_b": {
         "question_id": "SKD26-SET06-TIU-032",
         "section": "TIU",
         "set": "SET06",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya ↙, ←, ↖, ↑, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Robot berbelok dengan sudut dan arah putar yang tetap pada setiap perintah.\n↙ menjadi →\n↖ menjadi ↓\nJika robot menghadap ↓, tentukan arah setelah satu perintah."
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -722,22 +723,22 @@
     {
       "pair_id": "SME-V7-017",
       "stratum": "FIGURAL_HARD_NEGATIVE",
-      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
-      "machine_similarity": 0.724138,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.071429,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET02-TIU-032",
         "section": "TIU",
         "set": "SET02",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya ↗, →, ↘, ↓, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Sebuah kenop mengubah arah penunjuk dengan satu putaran tetap.\n↖ menjadi ←\n↗ menjadi ↑\nKe mana penunjuk menghadap setelah kenop bekerja pada ←?"
       },
       "source_b": {
         "question_id": "SKD26-SET03-TIU-032",
         "section": "TIU",
         "set": "SET03",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.\n↓ menjadi ↖\n← menjadi ↗\nKartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -765,22 +766,22 @@
     {
       "pair_id": "SME-V7-018",
       "stratum": "FIGURAL_HARD_NEGATIVE",
-      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
-      "machine_similarity": 0.6,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.217822,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET04-TIU-035",
         "section": "TIU",
         "set": "SET04",
         "topic": "Figural – Matriks simbol",
-        "stem": "Lengkapi pola matriks:\n○  △  □\n△  □  ○\n□  ○  ?\nSimbol yang tepat untuk tanda tanya adalah..."
+        "stem": "Perhatikan kedua simbol di setiap sel. Gunakan pola baris dan kolom untuk melengkapi matriks.\n○■ ○▲ ○●\n△■ △▲ △●\n□■ □▲ ?\nPasangan simbol yang tepat untuk mengisi tanda tanya adalah ..."
       },
       "source_b": {
         "question_id": "SKD26-SET09-TIU-035",
         "section": "TIU",
         "set": "SET09",
         "topic": "Figural – Matriks simbol",
-        "stem": "Lengkapi pola matriks:\n◇  ○  △\n○  △  ◇\n△  ◇  ?\nSimbol yang tepat untuk tanda tanya adalah..."
+        "stem": "Setiap sel berisi empat lingkaran. Bandingkan posisi yang sama pada dua sel pertama di setiap baris untuk menentukan sel ketiga.\n○○●● ○●○● ○●●○\n○●○○ ●○○○ ●●○○\n○●●● ●●○● ?\nKelompok lingkaran yang tepat untuk mengisi tanda tanya adalah ..."
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -808,22 +809,22 @@
     {
       "pair_id": "SME-V7-019",
       "stratum": "FIGURAL_HARD_NEGATIVE",
-      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
-      "machine_similarity": 0.612903,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.071429,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET01-TIU-032",
         "section": "TIU",
         "set": "SET01",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya ↑, ↗, →, ↘, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Pada peta, arah awal dan hasil pemutaran ditulis berpasangan.\n↘ menjadi ↙\n↙ menjadi ↖\nTentukan hasil untuk → jika besar dan arah putarannya tetap."
       },
       "source_b": {
         "question_id": "SKD26-SET07-TIU-032",
         "section": "TIU",
         "set": "SET07",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya ←, ↖, ↑, ↗, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Perhatikan dua contoh dari kolom masukan ke kolom keluaran.\n↗ menjadi ↘\n↘ menjadi ↙\nRotasi kedua baris sama. Keluaran apa yang sesuai untuk masukan ↑?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -851,22 +852,22 @@
     {
       "pair_id": "SME-V7-020",
       "stratum": "FIGURAL_HARD_NEGATIVE",
-      "candidate_rationale": "Figural/matrix stems share symbol vocabulary or instruction pattern but may encode different visual rules.",
-      "machine_similarity": 0.724138,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.053191,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET03-TIU-032",
         "section": "TIU",
         "set": "SET03",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.\n↓ menjadi ↖\n← menjadi ↗\nKartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?"
       },
       "source_b": {
         "question_id": "SKD26-SET04-TIU-032",
         "section": "TIU",
         "set": "SET04",
-        "topic": "Figural – Rotasi arah",
-        "stem": "Pada indikator arah pada layar navigasi, urutannya ↘, ↓, ↙, ←, ... Arah berikutnya adalah..."
+        "topic": "Figural – Analogi arah",
+        "stem": "Bandingkan arah jarum sebelum dan sesudah tombol ditekan sekali.\n→ menjadi ↑\n↓ menjadi →\nJika jarum menunjuk ↗, bagaimana posisinya setelah satu tekanan dengan rotasi yang sama?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -894,22 +895,22 @@
     {
       "pair_id": "SME-V7-021",
       "stratum": "POTENTIAL_NEAR_DUPLICATE",
-      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
-      "machine_similarity": 0.625,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.138462,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET02-TWK-010",
         "section": "TWK",
         "set": "SET02",
         "topic": "Bahasa Indonesia – Kaidah EYD",
-        "stem": "Penulisan waktu yang tepat terdapat pada kalimat ..."
+        "stem": "Anda menyunting pengumuman jam buka loket. Layanan dimulai pukul delapan pagi di Jakarta. Kalimat mana yang menuliskan waktu tersebut dengan tepat?"
       },
       "source_b": {
         "question_id": "SKD26-SET07-TWK-009",
         "section": "TWK",
         "set": "SET07",
         "topic": "Bahasa Indonesia – Kaidah EYD",
-        "stem": "Penulisan singkatan yang tepat terdapat pada kalimat ..."
+        "stem": "Anda memeriksa daftar pembelian dalam laporan kegiatan. Kalimat mana yang menggunakan tanda baca pada singkatan dengan tepat?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -937,8 +938,8 @@
     {
       "pair_id": "SME-V7-022",
       "stratum": "POTENTIAL_NEAR_DUPLICATE",
-      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
-      "machine_similarity": 0.625,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.095238,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET03-TWK-010",
@@ -952,7 +953,7 @@
         "section": "TWK",
         "set": "SET07",
         "topic": "Bahasa Indonesia – Kaidah EYD",
-        "stem": "Penulisan singkatan yang tepat terdapat pada kalimat ..."
+        "stem": "Anda memeriksa daftar pembelian dalam laporan kegiatan. Kalimat mana yang menggunakan tanda baca pada singkatan dengan tepat?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -1023,15 +1024,15 @@
     {
       "pair_id": "SME-V7-024",
       "stratum": "POTENTIAL_NEAR_DUPLICATE",
-      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
-      "machine_similarity": 0.568627,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.013158,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET05-TIU-021",
         "section": "TIU",
         "set": "SET05",
         "topic": "Verbal – Silogisme",
-        "stem": "Jika seorang peserta tersertifikasi telah menjalani pemeriksaan, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ..."
+        "stem": "Setidaknya satu peserta bersertifikat bukan peserta kelas lanjutan. Setiap peserta bersertifikat merupakan peserta terdaftar. Apa yang dapat dipastikan dari kedua pernyataan tersebut?"
       },
       "source_b": {
         "question_id": "SKD26-SET06-TIU-021",
@@ -1066,15 +1067,15 @@
     {
       "pair_id": "SME-V7-025",
       "stratum": "POTENTIAL_NEAR_DUPLICATE",
-      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
-      "machine_similarity": 0.578947,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.042857,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET09-TIU-019",
         "section": "TIU",
         "set": "SET09",
         "topic": "Verbal – Silogisme",
-        "stem": "Semua program prioritas memenuhi kriteria kegiatan terukur. Sebagian rencana kerja termasuk program prioritas. Kesimpulan yang pasti adalah ..."
+        "stem": "Setiap program yang didanai merupakan program dengan target terukur. Paling sedikit satu program daerah bukan program dengan target terukur. Apa yang dapat dipastikan dari kedua pernyataan tersebut?"
       },
       "source_b": {
         "question_id": "SKD26-SET09-TIU-023",
@@ -1324,22 +1325,22 @@
     {
       "pair_id": "SME-V7-031",
       "stratum": "POTENTIAL_NEAR_DUPLICATE",
-      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
-      "machine_similarity": 0.565217,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.0625,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET01-TIU-021",
         "section": "TIU",
         "set": "SET01",
         "topic": "Verbal – Silogisme",
-        "stem": "Jika suatu arsip digital telah diperiksa, maka dokumen terverifikasi diterbitkan. Pada kasus ini dokumen terverifikasi tidak diterbitkan. Kesimpulan logisnya adalah ..."
+        "stem": "Setidaknya satu dokumen permohonan bukan dokumen bertanda tangan. Semua dokumen yang disetujui adalah dokumen bertanda tangan. Simpulan manakah yang pasti benar?"
       },
       "source_b": {
         "question_id": "SKD26-SET03-TIU-021",
         "section": "TIU",
         "set": "SET03",
         "topic": "Verbal – Silogisme",
-        "stem": "Jika suatu proposal yang layak telah diperiksa, maka dokumen lengkap diterbitkan. Pada kasus ini dokumen lengkap tidak diterbitkan. Kesimpulan logisnya adalah ..."
+        "stem": "Setidaknya satu proposal daerah merupakan proposal terpilih. Setiap proposal terpilih merupakan proposal yang didanai. Apa yang dapat dipastikan dari kedua pernyataan tersebut?"
       },
       "reviewer_1": {
         "reviewer_id": "",
@@ -1367,15 +1368,15 @@
     {
       "pair_id": "SME-V7-032",
       "stratum": "POTENTIAL_NEAR_DUPLICATE",
-      "candidate_rationale": "High lexical overlap candidate from same SKD section; assess underlying task, construct, and required reasoning rather than wording alone.",
-      "machine_similarity": 0.555556,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.056604,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET02-TWK-010",
         "section": "TWK",
         "set": "SET02",
         "topic": "Bahasa Indonesia – Kaidah EYD",
-        "stem": "Penulisan waktu yang tepat terdapat pada kalimat ..."
+        "stem": "Anda menyunting pengumuman jam buka loket. Layanan dimulai pukul delapan pagi di Jakarta. Kalimat mana yang menuliskan waktu tersebut dengan tepat?"
       },
       "source_b": {
         "question_id": "SKD26-SET03-TWK-008",
@@ -1582,15 +1583,15 @@
     {
       "pair_id": "SME-V7-037",
       "stratum": "LOW_SIMILARITY_CONTROL",
-      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
-      "machine_similarity": 0.12,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.014286,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET04-TWK-007",
         "section": "TWK",
         "set": "SET04",
         "topic": "Bahasa Indonesia – Kata baku",
-        "stem": "Deretan kata yang seluruhnya sesuai KBBI adalah ..."
+        "stem": "Naskah laporan memuat daftar istilah yang akan dipakai di seluruh kantor. Sebagai penyunting, Anda harus memilih satu baris yang seluruh katanya baku menurut KBBI. Baris mana yang dapat dipakai tanpa perbaikan?"
       },
       "source_b": {
         "question_id": "SKD26-SET06-TWK-010",
@@ -1797,8 +1798,8 @@
     {
       "pair_id": "SME-V7-042",
       "stratum": "LOW_SIMILARITY_CONTROL",
-      "candidate_rationale": "Low lexical-overlap control pair; assess whether semantic redundancy exists despite weak lexical overlap.",
-      "machine_similarity": 0.12,
+      "candidate_rationale": "Source text revised after sampling. Reassess both tasks independently using the current wording.",
+      "machine_similarity": 0.039474,
       "similarity_method": "V7 lexical Jaccard: normalized word unigrams + adjacent-word bigrams; candidate-generation signal only",
       "source_a": {
         "question_id": "SKD26-SET02-TKP-004",
@@ -1812,7 +1813,7 @@
         "section": "TKP",
         "set": "SET04",
         "topic": "Profesionalisme",
-        "stem": "Anda ditegur karena sering terlambat. Anda ..."
+        "stem": "Atasan menunjukkan catatan bahwa Anda tiga kali terlambat membuka loket bulan ini. Rekan piket harus melayani dua antrean sekaligus. Anda bisa mengatur ulang jadwal keberangkatan mulai besok. Bagaimana Anda menanggapi teguran itu?"
       },
       "reviewer_1": {
         "reviewer_id": "",
