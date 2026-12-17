@@ -1,7 +1,7 @@
 {
-  "audit_date": "2026-12-11",
-  "status": "all_flagged_archetypes_calibrated",
-  "note": "All 27 flagged archetypes (19 high-priority and 8 medium-priority) are calibrated across 10 contextual variants each, with five updated A–E score explanations per question. This is an internal editorial rubric, not an official BKN per-option key; no score is labelled official.",
+  "audit_date": "2026-12-12",
+  "status": "all_45_archetypes_editorially_calibrated",
+  "note": "All 45 TKP archetypes (19 high-priority and 26 medium-priority) are internally editorially calibrated across 450 contextual variants. A–E rationales are internal; external independent review remains pending. This is not an official BKN per-option key.",
   "items": [
     {
       "question_id": "SKD26-SET01-TKP-003",
@@ -272,6 +272,195 @@
       "review_status": "calibrated",
       "calibrated_question_count": 10,
       "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_19.md"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-001",
+      "topic": "Pelayanan publik",
+      "severity": "medium",
+      "signal": "Antrean pelayanan saat sistem gangguan",
+      "review_focus": "Nilai apakah transparansi gangguan, perkiraan pemulihan, pencatatan alternatif, prioritas yang sah, dan perlakuan setara dibedakan secara konsisten.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-002",
+      "topic": "Integritas",
+      "severity": "medium",
+      "signal": "Permintaan mengubah angka capaian",
+      "review_focus": "Bedakan penghilangan bukti, keberatan tanpa tindak lanjut, upaya mencari arahan, manipulasi angka, dan penyajian data benar dengan perbaikan.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-004",
+      "topic": "Adaptasi teknologi",
+      "severity": "medium",
+      "signal": "Penerapan aplikasi layanan baru",
+      "review_focus": "Bedakan pembelajaran aktif dan uji aman dari ketergantungan, penolakan perubahan, dan menyalahkan sistem tanpa bukti.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-005",
+      "topic": "Orientasi hasil",
+      "severity": "medium",
+      "signal": "Target meningkat dengan sumber daya tetap",
+      "review_focus": "Nilai keseimbangan prioritas, kapasitas, mutu, tahapan kerja, dan pemantauan hasil.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-007",
+      "topic": "Pengembangan diri",
+      "severity": "medium",
+      "signal": "Kesenjangan kompetensi analisis",
+      "review_focus": "Bedakan pelatihan tanpa praktik, menunggu pasif, belajar terencana, menghindari tugas, dan menyalahkan beban.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-009",
+      "topic": "Manajemen konflik",
+      "severity": "medium",
+      "signal": "Perselisihan yang mengganggu pelayanan",
+      "review_focus": "Bedakan gosip, keberpihakan, pembiaran, penghentian sementara, dan fasilitasi dialog dengan kesepakatan.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-011",
+      "topic": "Inisiatif",
+      "severity": "medium",
+      "signal": "Formulir berulang dan beban administrasi",
+      "review_focus": "Nilai inisiatif yang terdokumentasi dan diuji terhadap perubahan sepihak atau penghapusan persyaratan tanpa pemeriksaan.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-012",
+      "topic": "Profesionalisme",
+      "severity": "medium",
+      "signal": "Tugas baru dengan tenggat",
+      "review_focus": "Bedakan pengalihan tugas, penolakan tanpa mencari dukungan, improvisasi tanpa standar, percobaan tanpa klarifikasi, dan kerja sesuai pedoman.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-016",
+      "topic": "Pelayanan publik",
+      "severity": "medium",
+      "signal": "Keluhan berulang tentang tahapan layanan",
+      "review_focus": "Bedakan penghapusan kanal keluhan, perbaikan akar masalah, rujukan panduan, menyalahkan pengguna, dan respons kasus per kasus.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-017",
+      "topic": "Jejaring kerja",
+      "severity": "medium",
+      "signal": "Koordinasi data lintas unit",
+      "review_focus": "Nilai dampak menyalahkan, data pengganti tanpa validasi, pembiaran, permintaan data parsial, dan kesepakatan operasional.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-019",
+      "topic": "Profesionalisme",
+      "severity": "medium",
+      "signal": "Beban kerja dan tenggat bersamaan",
+      "review_focus": "Bedakan daftar tugas awal dari prioritas berbasis dampak, pembagian kapasitas, penyembunyian keterlambatan, dan pengurangan mutu.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-021",
+      "topic": "Profesionalisme",
+      "severity": "medium",
+      "signal": "Kecepatan meningkat tetapi kesalahan bertambah",
+      "review_focus": "Nilai respons yang tetap menjaga layanan, transparansi kesalahan, kontrol mutu, dan pemantauan setelah perbaikan.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-023",
+      "topic": "Jejaring kerja",
+      "severity": "medium",
+      "signal": "Tim kehilangan arah setelah prioritas berubah",
+      "review_focus": "Bedakan kepemimpinan sepihak, tanpa arah, instruksi awal yang belum lengkap, penyelarasan tujuan, dan menyalahkan tim.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-026",
+      "topic": "Profesionalisme",
+      "severity": "medium",
+      "signal": "Beberapa tugas memiliki tenggat yang sama",
+      "review_focus": "Nilai prioritas berdasar urgensi, dampak, ketergantungan, kapasitas, dan komunikasi, bukan kemudahan atau preferensi.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-027",
+      "topic": "Profesionalisme",
+      "severity": "medium",
+      "signal": "Kesalahan serupa terus berulang",
+      "review_focus": "Bedakan perbaikan sistemik, pemindahan pegawai, pembinaan parsial, penghilangan catatan, dan menyalahkan individu saja.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-029",
+      "topic": "Jejaring kerja",
+      "severity": "medium",
+      "signal": "Penolakan pegawai terhadap perubahan alur",
+      "review_focus": "Nilai kejelasan komunikasi, keterlibatan, uji coba, dukungan transisi, dan respons terhadap kekhawatiran.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-034",
+      "topic": "Pelayanan publik",
+      "severity": "medium",
+      "signal": "Permohonan darurat dengan dokumen belum lengkap",
+      "review_focus": "Bedakan verifikasi sesuai prosedur darurat dari pelolosan tanpa kontrol, penolakan otomatis, penundaan, dan delegasi tanpa konteks.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-037",
+      "topic": "Jejaring kerja",
+      "severity": "medium",
+      "signal": "Alih pengetahuan saat pegawai berpengalaman pindah",
+      "review_focus": "Nilai dokumentasi dan praktik serah terima dibandingkan percakapan singkat, catatan pribadi, menunggu penerus belajar sendiri, dan ketergantungan.",
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/batch-02-tkp-calibration-rest.js"
     }
-  ]
+  ],
+  "independent_review": {
+    "status": "pending_external_review",
+    "reviewer_count_required": 2,
+    "reviewed_question_count": 0,
+    "reviewed_archetype_count": 0,
+    "blind_packet": "question-bank/tkp-independent-review-packet.json",
+    "response_template": "question-bank/tkp-independent-review-response-template.csv",
+    "note": "No external reviewer has submitted a scored assessment. The internal score mapping is not independent certification and is not an official BKN key."
+  }
 }

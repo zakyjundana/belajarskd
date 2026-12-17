@@ -125,7 +125,7 @@
         email: $("#loginEmail").value.trim(),
         password: $("#loginPassword").value
       }, "Login berhasil.");
-      if (result?.ok) await loadSession();
+      if (result?.ok) await loadSession({ redirectAfterLogin: true });
       else if (result?.code === "EMAIL_NOT_VERIFIED") setMessage(result.error, "error");
     });
 
@@ -165,7 +165,87 @@
       }
     });
 
-    async function loadSession() {
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, ch => ({
+        "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+      })[ch]);
+    }
+
+    function formatDate(value, fallback = "Tanggal tidak tersedia") {
+      const date = value ? new Date(value) : null;
+      return date && !Number.isNaN(date.getTime())
+        ? date.toLocaleString("id-ID", { dateStyle:"medium", timeStyle:"short" })
+        : fallback;
+    }
+
+    function renderLearningDashboard(progress, updatedAt) {
+      const practice = Array.isArray(progress?.practiceHistory) ? progress.practiceHistory : [];
+      const tryouts = Array.isArray(progress?.tryoutHistory) ? progress.tryoutHistory : [];
+      const sortedPractice = [...practice].sort((a,b) => Date.parse(b.createdAt || 0) - Date.parse(a.createdAt || 0));
+      const sortedTryouts = [...tryouts].sort((a,b) => Date.parse(b.createdAt || 0) - Date.parse(a.createdAt || 0));
+      const totals = sortedTryouts.map(h => Number(h.TWK || 0) + Number(h.TIU || 0) + Number(h.TKP || 0));
+      const average = totals.length ? Math.round(totals.reduce((sum,n)=>sum+n,0) / totals.length) : null;
+      const best = totals.length ? Math.max(...totals) : null;
+      $("#dashStats").innerHTML = [
+        ["Total latihan", sortedPractice.length, "sesi tercatat"],
+        ["Total tryout", sortedTryouts.length, "simulasi selesai"],
+        ["Rata-rata tryout", average === null ? "—" : average, average === null ? "belum ada hasil" : "dari 550 poin"],
+        ["Skor terbaik", best === null ? "—" : best, "maksimal 550 poin"]
+      ].map(([label,value,caption]) => `<article class="dash-stat"><small>${label}</small><strong>${value}</strong><small>${caption}</small></article>`).join("");
+
+      const trend = sortedTryouts.slice(0,7).reverse();
+      $("#dashTrend").innerHTML = trend.length ? trend.map(h => {
+        const score = Number(h.TWK || 0) + Number(h.TIU || 0) + Number(h.TKP || 0);
+        const height = Math.max(3, Math.round(score / 550 * 100));
+        const label = h.d || formatDate(h.createdAt);
+        return `<div class="dash-trend-item" title="${escapeHTML(label)} · ${score}/550"><span class="dash-muted">${score}</span><div class="dash-trend-bar" style="height:${height}%"></div><small>${escapeHTML(label).slice(0,10)}</small></div>`;
+      }).join("") : '<div class="dash-empty" style="width:100%;align-self:center">Grafik akan muncul setelah tryout pertama selesai.</div>';
+
+      const activities = [
+        ...sortedPractice.map(item => ({kind:"practice",item,date:item.createdAt || ""})),
+        ...sortedTryouts.map(item => ({kind:"tryout",item,date:item.createdAt || ""}))
+      ].sort((a,b) => Date.parse(b.date || 0) - Date.parse(a.date || 0)).slice(0,20);
+
+      $("#dashHistory").innerHTML = activities.length ? activities.map(({kind,item}) => {
+        if (kind === "practice") {
+          const score = Number(item.score || 0), max = Number(item.max || 0);
+          const title = [item.subtest, item.title].filter(Boolean).join(" · ") || "Latihan topik";
+          const result = item.tkp
+            ? `${Number(item.bestScores || 0)} pilihan bernilai 5`
+            : `${Number(item.correct || 0)} benar dari ${Number(item.total || 0)} soal`;
+          return `<article class="dash-item"><div><b>Latihan · ${escapeHTML(title)}</b><small>${escapeHTML(item.d || formatDate(item.createdAt))} · ${result}</small><small>${Number(item.pct || 0)}% capaian</small></div><div class="dash-score">${score}<small>/ ${max} poin</small></div></article>`;
+        }
+        const total = Number(item.TWK || 0) + Number(item.TIU || 0) + Number(item.TKP || 0);
+        const status = item.ok ? "Lolos seluruh ambang batas" : "Belum memenuhi seluruh ambang batas";
+        return `<article class="dash-item"><div><b>Tryout SKD</b><small>${escapeHTML(item.d || formatDate(item.createdAt))} · ${status}</small><small>TWK ${Number(item.TWK || 0)}/150 · TIU ${Number(item.TIU || 0)}/175 · TKP ${Number(item.TKP || 0)}/225</small></div><div class="dash-score">${total}<small>/ 550 poin</small></div></article>`;
+      }).join("") : '<div class="dash-empty">Belum ada aktivitas belajar yang tersimpan di akun. Setelah kamu menyelesaikan latihan atau tryout saat login, hasilnya akan muncul di sini.</div>';
+
+      $("#dashUpdated").textContent = updatedAt
+        ? "Diperbarui " + formatDate(updatedAt)
+        : "Belum ada sinkronisasi";
+      $("#dashStatus").textContent = "Menampilkan " + activities.length + " aktivitas terbaru dari data progres akun. Maksimal riwayat mengikuti kebijakan penyimpanan layanan.";
+      $("#learningDashboard").classList.remove("hidden");
+    }
+
+    async function loadLearningDashboard() {
+      const status = $("#dashStatus");
+      if (status) status.textContent = "Mengambil riwayat dari akun…";
+      try {
+        const response = await fetch("/api/progress", { credentials:"same-origin", cache:"no-store" });
+        const result = await response.json().catch(() => ({}));
+        if (response.status === 401) throw new Error("Sesi login berakhir. Silakan masuk kembali.");
+        if (!response.ok || !result.ok) throw new Error(result.error || "Riwayat akun belum dapat dimuat.");
+        renderLearningDashboard(result.progress || {}, result.updatedAt || null);
+      } catch (error) {
+        $("#learningDashboard").classList.remove("hidden");
+        $("#dashStats").innerHTML = "";
+        $("#dashTrend").innerHTML = '<div class="dash-empty" style="width:100%">Grafik belum tersedia.</div>';
+        $("#dashHistory").innerHTML = '<div class="dash-empty">Riwayat belum dapat dimuat. Periksa koneksi lalu muat ulang halaman.</div>';
+        $("#dashStatus").textContent = error.message;
+      }
+    }
+
+    async function loadSession({ redirectAfterLogin = false } = {}) {
       try {
         const response = await fetch("/api/auth/me", { credentials: "same-origin", cache: "no-store" });
         if (!response.ok) return;
@@ -175,9 +255,14 @@
         $("#signedIn").classList.remove("hidden");
         $("#userEmail").textContent = result.user.email;
         $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";
-        if (safeNext) {
+        await loadLearningDashboard();
+        const sectionId = location.hash === "#dashHistory" ? "dashHistory" :
+          location.hash === "#learningDashboard" ? "learningDashboard" : "";
+        if (sectionId) requestAnimationFrame(() => document.getElementById(sectionId)?.scrollIntoView({ behavior:"smooth", block:"start" }));
+        if (redirectAfterLogin) {
+          const destination = safeNext || "/#beranda";
           try { localStorage.removeItem(pendingNextKey); } catch {}
-          location.replace(safeNext);
+          location.replace(destination);
         }
       } catch {}
     }
@@ -187,6 +272,7 @@
         const response = await fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
         if (!response.ok) throw new Error("Server belum berhasil mencabut sesi.");
         $("#signedIn").classList.add("hidden");
+        $("#learningDashboard").classList.add("hidden");
         $("#authForms").classList.remove("hidden");
         showMode("loginForm");
         setMessage("Kamu sudah keluar dari akun.", "success");

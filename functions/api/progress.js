@@ -180,13 +180,18 @@ export async function onRequestPut({ request, env }) {
         await env.DB.prepare(
           "INSERT INTO user_learning_progress (user_id, revision, progress_json, updated_at) VALUES (?, 1, ?, ?)"
         ).bind(user.id, progressJson, updatedAt).run();
-      } catch {
+      } catch (insertError) {
+        // A competing first-write may have inserted the unique user row after
+        // our initial read. Only classify it as a conflict when that row exists.
+        // If no row exists, preserve the database failure so the outer handler
+        // returns 503 instead of disguising an outage as a client conflict.
         const latest = await getStoredProgress(env, user.id);
+        if (!latest) throw insertError;
         return json({
           ok: false,
           conflict: true,
-          revision: latest ? Number(latest.revision) : 0,
-          updatedAt: latest?.updated_at || null
+          revision: Number(latest.revision),
+          updatedAt: latest.updated_at || null
         }, 409);
       }
       return json({ ok: true, userId: user.id, revision: 1, updatedAt });

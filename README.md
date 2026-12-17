@@ -33,11 +33,13 @@ Push ke `main` memicu Production deployment. Push ke branch lain membuat Preview
 
 Website Production: https://belajarskd.pages.dev
 
-## Licensing
+## Licensing and open-source policy
 
-- Software code: [MIT License](LICENSE).
-- Educational question bank, answer keys, explanations, editorial content, and media assets: see [CONTENT-LICENSE.md](CONTENT-LICENSE.md) before reuse.
-- Third-party materials remain under their respective licenses and terms.
+- Software code owned by the project: [MIT License](LICENSE).
+- Educational question bank, answer keys, explanations, study materials, and editorial content are separate from the software license. Reuse is allowed only where the item's source license or written permission permits it; see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
+- Content provenance categories, required source metadata, and clearance rules are documented in [CONTENT-PROVENANCE.md](CONTENT-PROVENANCE.md).
+- Third-party dependencies and media remain under their own licenses and terms.
+- User data, credentials, secrets, and production database contents are never open-source assets.
 
 ## Redeem access
 
