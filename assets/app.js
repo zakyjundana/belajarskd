@@ -431,14 +431,14 @@ function practiceFeedback(it,sel){
   const isBest=tkp?Number(it.w[i])===5:i===it.a;
   const value=String(option).startsWith('<svg')?String(option):esc(option);
   const scoreLabel=tkp?'Skor '+it.w[i]+'/5':(isBest?'Kunci jawaban':'Bukan kunci');
-  return '<article class="pf-option"><b>'+L[i]+'. '+value+(isBest?'<span class="pf-tag">'+(tkp?'Skor tertinggi':'Kunci')+'</span>':'')+'</b><small>'+scoreLabel+'</small><p>'+esc(why)+'</p></article>';
+  return '<article class="pf-option"><b>'+L[i]+'. '+value+(isBest?'<span class="pf-tag">'+(tkp?'Skor tertinggi':'Kunci')+'</span>':'')+'</b><small>'+scoreLabel+'</small><p>'+escExplanation(why)+'</p></article>';
  }).join(''):'';
  const optionPanel=hasDetailedNotes?'<details class="pf-options" open><summary>Analisis setiap pilihan</summary><div>'+options+'</div></details>':tkp?'<details class="pf-options" open><summary>Skor tiap pilihan</summary><p class="sm mut">Skor editorial, bukan kunci resmi BKN. Alasan khusus per pilihan untuk soal ini belum tersedia; keterangan di bawah adalah gambaran umum tiap tingkat skor.</p><div>'+options+'</div></details>':'';
  const answerText=tkp?'Pilihanmu memperoleh skor '+score+' dari 5.':(passed?'Jawabanmu tepat.':'Jawabanmu belum tepat. Kunci jawaban: '+String(it.o[it.a])+'.');
  return '<section class="practice-feedback"><div class="pf-result '+(tkp?'':(passed?'ok':'no'))+'">'+(tkp?'':(passed?ico('check'):ico('x')))+(tkp?'Skor '+score+' dari 5':(passed?'Benar':'Belum tepat'))+'</div>'
   +'<p class="pf-answer">'+esc(answerText)+'</p>'
-  +'<div class="pf-selected"><b>Alasan untuk jawabanmu</b><p>'+esc(selectedNote)+'</p></div>'
-  +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+esc(main)+'</p></div>'+optionPanel+'</section>';
+  +'<div class="pf-selected"><b>Alasan untuk jawabanmu</b><p>'+escExplanation(selectedNote)+'</p></div>'
+  +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+escExplanation(main)+'</p></div>'+optionPanel+'</section>';
 }
 
 /* ---------- statistik dan sinkronisasi progres akun ---------- */

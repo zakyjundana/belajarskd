@@ -21,10 +21,10 @@ const BANK_SCRIPTS = [
 // stubbed fetch settles, so a test can snapshot Q or spy on it.
 async function loadApp(fetchImpl, beforeFetchResolves) {
   const source = await read("assets/app.js");
-  const end = source.indexOf("function generatedNumericRationale(");
+  const end = source.indexOf("const DEVICE_KEY=");
   assert.ok(end > 0, "end of question renderer should exist");
   const head = source.slice(0, end) +
-    "\nglobalThis.__Q=Q;globalThis.__BANK=BANK;globalThis.__pool=pool;globalThis.__inst=inst;globalThis.__T=T;globalThis.__GEN=GEN;globalThis.__render=qHTML;}";
+    "\nglobalThis.__Q=Q;globalThis.__BANK=BANK;globalThis.__pool=pool;globalThis.__inst=inst;globalThis.__T=T;globalThis.__GEN=GEN;globalThis.__render=qHTML;globalThis.__feedback=practiceFeedback;}";
 
   const win = {};
   const warnings = [];
@@ -171,4 +171,17 @@ test("review keeps other markup, attributed breaks and pre-escaped text literal"
   assert.ok(html.includes("A&lt;br&gt;B"));
   assert.ok(html.includes("&lt;br class=&quot;note&quot;&gt;&lt;b&gt;teks&lt;/b&gt; &amp;lt;br&amp;gt;"));
   assert.ok(html.includes("<li><b>A.</b> A &amp; B<br>&lt;i&gt;catatan&lt;/i&gt;</li>"));
+});
+
+test("practice feedback renders concept, selected and shuffled option breaks without interpreting markup", async () => {
+  const { sandbox } = await loadApp(okResponse(JSON.parse(await read("data/bank.json"))));
+  const item = {
+    tkp: 1, o: ["C", "A", "B", "E", "D"], optionIndexes: [2, 0, 1, 4, 3],
+    w: [3, 5, 4, 1, 2], p: 'Skor 5<br>Skor 4<BR />Skor 3<br class="note">',
+    raw: { score_rationales: { A: "Lima", B: "Empat", C: "Tiga<br/>Lanjut<i>", D: "Dua", E: "Satu" } }
+  };
+  const html = sandbox.__feedback(item, 0);
+  assert.ok(html.includes("Pembahasan konsep</b><p>Skor 5<br>Skor 4<br>Skor 3&lt;br class=&quot;note&quot;&gt;"));
+  assert.ok(html.includes("Alasan untuk jawabanmu</b><p>Tiga<br>Lanjut&lt;i&gt;</p>"));
+  assert.ok(html.includes("<b>A. C</b><small>Skor 3/5</small><p>Tiga<br>Lanjut&lt;i&gt;</p>"));
 });
