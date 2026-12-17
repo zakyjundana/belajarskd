@@ -66,6 +66,8 @@ def classify_tiu(topic: str) -> str | None:
         return "cer"
     if "deret angka" in t:
         return "der"
+    if "analogi arah" in t:
+        return "fan"
     if "rotasi arah" in t:
         return "fse"
     if "pertambahan jumlah" in t:

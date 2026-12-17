@@ -49,10 +49,11 @@ test("all 70 canonical TIU deret and figural items are included as fixed records
     .filter((question) => question.section === "TIU" &&
       /Deret angka|Figural/i.test(question.topic));
   const compactIds = new Set(compact.items.map((item) => item.id));
-  const counts = { der: 0, fse: 0, fma: 0 };
+  const counts = { der: 0, fse: 0, fan: 0, fma: 0 };
   const expected = (topic) => {
     if (/Deret angka/i.test(topic)) return "der";
     if (/Figural – Matriks simbol/i.test(topic)) return "fma";
+    if (/Figural – Analogi arah/i.test(topic)) return "fan";
     return "fse";
   };
   assert.equal(canonical.length, 70);
@@ -69,7 +70,7 @@ test("all 70 canonical TIU deret and figural items are included as fixed records
         .replace(/"/g, "&quot;").replace(/'/g, "&#x27;").replace(/\n/g, "<br>")
     ));
   }
-  assert.deepEqual(counts, { der: 30, fse: 30, fma: 10 });
+  assert.deepEqual(counts, { der: 30, fse: 20, fan: 10, fma: 10 });
 });
 
 test("the live app retains dynamic generation alongside the canonical fixed TIU pools", () => {
@@ -281,3 +282,24 @@ test("all 350 canonical TIU items loaded in the compact website bank have five A
   }
 });
 
+
+test("each set has a solvable fixed direction analogy alongside serial and matrix practice", () => {
+  const compass = [..."↑↗→↘↓↙←↖"];
+  for (const set of source.sets) {
+    const items = compact.items.filter(item => item.id.startsWith(set.set_id + "-TIU-"));
+    assert.equal(items.filter(item => item.k === "fse").length, 2);
+    assert.equal(items.filter(item => item.k === "fma").length, 1);
+    const analogies = items.filter(item => item.k === "fan");
+    assert.equal(analogies.length, 1);
+    const [item] = analogies;
+    const arrows = [...item.q].filter(c => compass.includes(c)).map(c => compass.indexOf(c));
+    assert.equal(arrows.length, 5, item.id);
+    const [a, b, c, d, start] = arrows;
+    const turn = (b - a + 8) % 8;
+    assert.notEqual(turn, 0);
+    assert.equal(turn, (d - c + 8) % 8, item.id);
+    const expected = compass[(start + turn) % 8];
+    assert.equal(item.o.filter(o => o === expected).length, 1);
+    assert.equal(item.o[item.a], expected, item.id);
+  }
+});

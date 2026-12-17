@@ -1,9 +1,9 @@
 {
-  "packet_id": "BELAJAR-SKD-CANONICAL-V3-TKP-BLIND-REVIEW-2026-12",
-  "created_at": "2026-12-15",
+  "packet_id": "BELAJAR-SKD-CANONICAL-V3-TKP-BLIND-REVIEW-2026-12-R2",
+  "created_at": "2026-12-17",
   "source_file": "data/BelajarSKD_QuestionBank_v3_draft.json",
   "source_version": "3.0.0-draft",
-  "source_blob_sha": "4f5e73f2628522b809cf3cf5cfcc03d9f7c3d718",
+  "source_blob_sha": "cf68beef2e8efb81ddb6dcc40d91491223792b35",
   "status": "blind_external_review_material",
   "official_score_key": false,
   "scoring_note": "Paket ini diambil langsung dari 450 soal TKP sumber kanonis v3 yang dikonversi ke website. Urutan opsi diacak secara deterministik per soal. Paket tidak memuat skor internal, pembahasan, urutan jawaban terbaik, tingkat kesulitan, maupun prioritas review. Beri skor mandiri 1–5 untuk setiap opsi dan jelaskan alasannya. Skor latihan bukan kunci resmi BKN/PANRB.",
@@ -714,7 +714,7 @@
       "question_id": "SKD26-SET01-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "prompt": "Di sekolah negeri, beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
+      "prompt": "Sebagai staf tata usaha sekolah, Anda harus menuntaskan tiga tugas hari ini. Rekap peserta diperlukan guru sebelum siang, laporan inventaris menunggu data gudang, dan arsip surat dapat dikerjakan kapan saja hari ini. Anda boleh mengatur urutan kerja, tetapi perubahan tenggat harus disepakati. Bagaimana Anda mengelola pekerjaan tersebut?",
       "options": [
         {
           "label": "A",
@@ -881,28 +881,28 @@
     {
       "question_id": "SKD26-SET01-TKP-032",
       "archetype_id": "TKP-032",
-      "topic": "Penyelesaian masalah",
-      "prompt": "Di pusat layanan kesehatan daerah, gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
+      "topic": "Anti radikalisme – Ajakan kekerasan di sekolah",
+      "prompt": "Anda menjadi pembina kegiatan sekolah. Dua siswa menunjukkan pesan yang mengajak peserta menyerang kelompok lain sepulang sekolah karena perbedaan keyakinan. Belum ada bentrokan. Sekolah memiliki tim perlindungan dan jalur pelaporan mendesak. Apa tindakan pertama Anda?",
       "options": [
         {
           "label": "A",
-          "text": "Mengganti seluruh perangkat tanpa diagnosis."
+          "text": "Dampingi siswa dan minta guru piket memperketat pengawasan tanpa menjelaskan ancaman kepada tim perlindungan."
         },
         {
           "label": "B",
-          "text": "Menyalahkan operator yang terakhir bertugas."
+          "text": "Bacakan nama pelapor di forum siswa dan minta mereka menghadapi pengirim pesan."
         },
         {
           "label": "C",
-          "text": "Mengumpulkan kronologi dan data, menguji kemungkinan penyebab, melibatkan pihak teknis, dan memantau hasil perbaikan."
+          "text": "Dampingi siswa di tempat aman, aktifkan prosedur perlindungan segera dan serahkan pesan secara terbatas kepada tim."
         },
         {
           "label": "D",
-          "text": "Mengabaikan gangguan selama layanan masih bisa berjalan."
+          "text": "Sampaikan imbauan umum tentang toleransi sebelum siswa pulang lalu tunggu kabar berikutnya."
         },
         {
           "label": "E",
-          "text": "Menerapkan solusi sementara sambil mencatat waktu, dampak, dan kondisi gangguan, tetapi belum menguji akar penyebab."
+          "text": "Amankan siswa dan hubungi tim perlindungan segera secara lisan, tetapi tunda penyerahan pesan sampai rapat rutin."
         }
       ]
     },
@@ -965,28 +965,28 @@
     {
       "question_id": "SKD26-SET01-TKP-035",
       "archetype_id": "TKP-035",
-      "topic": "Kreativitas kerja",
-      "prompt": "Di unit pengadaan pemerintah, proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
+      "topic": "Anti radikalisme – Tekanan dalam penyaluran bantuan",
+      "prompt": "Anda mengoordinasikan relawan penyaluran bantuan. Seorang relawan mengajak tim mengusir penerima dari kelompok agama tertentu melalui pesan grup. Daftar penerima sudah diverifikasi. Anda dapat mengatur tugas relawan dan melapor kepada penanggung jawab. Apa respons Anda sebelum loket dibuka?",
       "options": [
         {
           "label": "A",
-          "text": "Mengubah proses langsung tanpa persetujuan pemilik proses."
+          "text": "Kirim ulang daftar resmi dan minta setiap petugas memeriksa nama sesuai daftar."
         },
         {
           "label": "B",
-          "text": "Mengajak tim memetakan proses, memilih perubahan yang aman, menguji hasil, dan mendokumentasikan standar baru."
+          "text": "Hentikan ajakan itu, atur penjagaan akses bagi semua penerima dan laporkan pesan melalui jalur internal."
         },
         {
           "label": "C",
-          "text": "Menolak ide karena belum pernah dilakukan sebelumnya."
+          "text": "Bahas keberatan relawan setelah layanan usai dan biarkan susunan petugas tetap seperti semula."
         },
         {
           "label": "D",
-          "text": "Menerapkan seluruh ide sekaligus tanpa uji."
+          "text": "Pisahkan nama yang dipersoalkan dari daftar sampai relawan menyetujui pembagian."
         },
         {
           "label": "E",
-          "text": "Memilih ide berdasarkan manfaat awal dan mengukur dampak sederhana, tetapi belum melakukan uji terbatas atau mendokumentasikan standar baru."
+          "text": "Tegaskan hak semua penerima dan dampingi pembagian sendiri tanpa meneruskan pesan kepada koordinator program."
         }
       ]
     },
@@ -1161,28 +1161,28 @@
     {
       "question_id": "SKD26-SET01-TKP-042",
       "archetype_id": "TKP-042",
-      "topic": "Pengelolaan sumber daya",
-      "prompt": "Di pusat layanan kesehatan daerah, peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
+      "topic": "Anti radikalisme – Penggunaan fasilitas kantor",
+      "prompt": "Anda memeriksa permohonan penggunaan aula kantor. Lampiran salah satu permohonan berisi ajakan melakukan kekerasan terhadap warga yang berbeda pandangan. Anda boleh menunda verifikasi untuk pemeriksaan, sedangkan keputusan akhir ada pada kepala unit. Bagaimana Anda menangani permohonan tersebut?",
       "options": [
         {
           "label": "A",
-          "text": "Membeli alat baru tanpa mengecek pemanfaatan yang ada."
+          "text": "Tunda verifikasi dan minta klarifikasi pemohon sebelum memberi tahu kepala unit."
         },
         {
           "label": "B",
-          "text": "Membiarkan unit berebut alat saat dibutuhkan."
+          "text": "Tolak sendiri setiap pengajuan dari organisasi itu tanpa memeriksa kegiatan lainnya."
         },
         {
           "label": "C",
-          "text": "Membuat inventaris kebutuhan, menetapkan prioritas berdasarkan urgensi dan dampak, serta mengatur pemakaian bersama."
+          "text": "Tunda verifikasi, catat bagian yang mengajak kekerasan dan segera ajukan pemeriksaan terbatas kepada kepala unit."
         },
         {
           "label": "D",
-          "text": "Mencatat alat yang dipakai unit sendiri dan menginformasikan ketersediaannya, tetapi belum menyusun jadwal berbagi lintas unit."
+          "text": "Tahan permohonan dan segera beri tahu kepala unit secara lisan tanpa mencatat bagian yang dipersoalkan."
         },
         {
           "label": "E",
-          "text": "Memberikan alat kepada unit yang paling dekat dengan pimpinan."
+          "text": "Loloskan berkas karena formulir lengkap dan serahkan pengawasan kepada petugas aula saat acara."
         }
       ]
     },
@@ -2310,7 +2310,7 @@
       "question_id": "SKD26-SET02-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Profesionalisme",
-      "prompt": "Tim Anda gagal mencapai target triwulan. Anda ...",
+      "prompt": "Anda memimpin tim yang hanya menyelesaikan 80 dari 100 berkas pada triwulan ini. Catatan proses tersedia, tetapi tim belum mengetahui tahap yang menyebabkan keterlambatan. Anda punya waktu satu jam bersama tim sebelum menyusun rencana triwulan depan. Apa yang Anda lakukan?",
       "options": [
         {
           "label": "A",
@@ -3458,7 +3458,7 @@
       "question_id": "SKD26-SET03-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Profesionalisme",
-      "prompt": "Anda diberi tugas rutin yang membosankan. Anda ...",
+      "prompt": "Setiap sore Anda memeriksa ratusan nomor dokumen. Pekerjaan ini terasa monoton dan beberapa nomor harus diketik dua kali. Anda boleh mengusulkan perbaikan alur, tetapi semua pemeriksaan tetap wajib dilakukan. Bagaimana Anda menangani tugas ini?",
       "options": [
         {
           "label": "A",
@@ -4774,7 +4774,7 @@
       "question_id": "SKD26-SET04-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Profesionalisme",
-      "prompt": "Anda ditegur karena sering terlambat. Anda ...",
+      "prompt": "Atasan menunjukkan catatan bahwa Anda tiga kali terlambat membuka loket bulan ini. Rekan piket harus melayani dua antrean sekaligus. Anda bisa mengatur ulang jadwal keberangkatan mulai besok. Bagaimana Anda menanggapi teguran itu?",
       "options": [
         {
           "label": "A",
@@ -5530,7 +5530,7 @@
       "question_id": "SKD26-SET05-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Sosial Budaya",
-      "prompt": "Rekan Anda kehilangan anggota keluarga. Anda ...",
+      "prompt": "Rekan satu tim baru kehilangan anggota keluarga. Ia akan cuti mulai besok, sementara rekap bersama harus selesai pekan ini. Anda memahami bagian pekerjaannya dan masih punya waktu. Bagaimana Anda merespons tanpa membebaninya?",
       "options": [
         {
           "label": "A",
@@ -7154,7 +7154,7 @@
       "question_id": "SKD26-SET06-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Profesionalisme",
-      "prompt": "Pekerjaan Anda selesai lebih cepat dari jadwal. Anda ...",
+      "prompt": "Anda selesai menyusun rekap dua jam lebih awal. Berkas masih dapat dikoreksi sebelum dikirim. Di meja sebelah, dua rekan mengejar tenggat untuk pekerjaan yang juga Anda kuasai. Apa langkah Anda berikutnya?",
       "options": [
         {
           "label": "A",
@@ -8806,7 +8806,7 @@
       "question_id": "SKD26-SET07-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Anti Radikalisme",
-      "prompt": "Anda diundang berbicara dalam forum lintas agama. Anda ...",
+      "prompt": "Panitia dialog lintas agama meminta Anda berbicara sebagai perwakilan komunitas. Peserta ingin menjaga kerja sama setelah muncul perselisihan tentang jadwal kegiatan bersama. Anda bebas menentukan isi sambutan. Bagaimana Anda menanggapi undangan ini?",
       "options": [
         {
           "label": "A",
@@ -9786,7 +9786,7 @@
       "question_id": "SKD26-SET08-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Profesionalisme",
-      "prompt": "Ada kebijakan baru yang menurut Anda kurang tepat. Anda ...",
+      "prompt": "Anda bertugas menerapkan prosedur antrean baru mulai hari ini. Prosedur itu sah dan tetap dapat dijalankan, tetapi Anda menemukan satu langkah yang memperlama layanan. Unit membuka saluran evaluasi mingguan. Apa yang Anda lakukan?",
       "options": [
         {
           "label": "A",
@@ -10206,7 +10206,7 @@
       "question_id": "SKD26-SET09-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Pelayanan Publik",
-      "prompt": "Warga mengeluhkan ruang tunggu yang panas. Anda ...",
+      "prompt": "Beberapa warga mengeluhkan ruang tunggu yang panas. Teknisi baru bisa datang sore nanti. Ada kipas portabel yang aman digunakan dan Anda berwenang menyalakannya. Bagaimana Anda menangani keluhan selama layanan berlangsung?",
       "options": [
         {
           "label": "A",
@@ -12362,7 +12362,7 @@
       "question_id": "SKD26-SET10-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Profesionalisme",
-      "prompt": "Anda diberi kepercayaan mengelola anggaran kegiatan. Anda ...",
+      "prompt": "Anda ditunjuk mengelola anggaran pelatihan selama satu bulan. Rencana biaya telah disetujui dan beberapa pembelian kecil akan dilakukan setiap hari. Anda bertanggung jawab atas laporan akhir. Bagaimana Anda mengelola dana tersebut?",
       "options": [
         {
           "label": "A",

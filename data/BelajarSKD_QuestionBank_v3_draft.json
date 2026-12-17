@@ -648,7 +648,7 @@
           "number": 14,
           "topic": "Akuntabilitas – Pelaporan kinerja",
           "difficulty": "Sulit",
-          "question": "Capaian program unit Anda hanya 70% dari target tahunan. Cara penyusunan laporan kinerja yang paling akuntabel adalah ...",
+          "question": "Anda menyiapkan laporan akhir tahun. Dari 100 desa yang ditargetkan, 70 sudah menerima layanan. Bukti kegiatan dan catatan kendala tersedia. Pimpinan meminta laporan besok, sebelum program tahun berikutnya dimulai. Bagaimana Anda menyajikan capaian 70% tersebut secara akuntabel?",
           "options": [
             {
               "key": "A",
@@ -676,7 +676,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
             "A": "Tepat: angka sebenarnya, bukti, penyebab, dan tindak lanjut membuat capaian rendah tetap transparan dan dapat dievaluasi.",
@@ -2858,9 +2858,9 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↑, ↗, →, ↘, ... Arah berikutnya adalah...",
+          "question": "Pada peta, arah awal dan hasil pemutaran ditulis berpasangan.\n↘ menjadi ↙\n↙ menjadi ↖\nTentukan hasil untuk → jika besar dan arah putarannya tetap.",
           "options": [
             {
               "key": "A",
@@ -2884,18 +2884,18 @@
             }
           ],
           "answer": "E",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓.",
+          "explanation": "Dari ↘ ke ↙ dan dari ↙ ke ↖, panah berputar 90° searah jarum jam. Terapkan putaran itu pada → sehingga diperoleh ↓.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
-            "B": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
-            "C": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
-            "D": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓. Arah berikutnya adalah ↓.",
-            "E": "Tepat: arah ↓ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah ↓."
+            "A": "Dari → ke ↙ diperlukan 3 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 2 langkah searah jarum jam untuk mencapai ↓.",
+            "B": "Dari → ke → diperlukan 0 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 2 langkah searah jarum jam untuk mencapai ↓.",
+            "C": "Dari → ke ↘ diperlukan 1 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 2 langkah searah jarum jam untuk mencapai ↓.",
+            "D": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "E": "Tepat: Dari ↘ ke ↙ dan dari ↙ ke ↖, panah berputar 90° searah jarum jam. Terapkan putaran itu pada → sehingga diperoleh ↓."
           }
         },
         {
@@ -4175,7 +4175,7 @@
           "number": 26,
           "topic": "Pengelolaan waktu",
           "difficulty": "Sulit",
-          "question": "Di sekolah negeri, beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
+          "question": "Sebagai staf tata usaha sekolah, Anda harus menuntaskan tiga tugas hari ini. Rekap peserta diperlukan guru sebelum siang, laporan inventaris menunggu data gudang, dan arsip surat dapat dikerjakan kapan saja hari ini. Anda boleh mengatur urutan kerja, tetapi perubahan tenggat harus disepakati. Bagaimana Anda mengelola pekerjaan tersebut?",
           "options": [
             {
               "key": "A",
@@ -4199,7 +4199,7 @@
             }
           ],
           "answer": "D",
-          "explanation": "Skor 5 (D): Urgensi, dampak, ketergantungan, dan komunikasi. Skor 4 (A): Ada kemajuan, tetapi prioritas keliru. Skor 3 (E): Semua tugas berjalan, meski tanpa prioritas. Skor 2 (B): Preferensi pribadi. Skor 1 (C): Menghentikan semua pekerjaan.",
+          "explanation": "Skor 5 (D): Rekap yang dibutuhkan guru harus didahulukan. Data gudang perlu diminta sejak awal dan benturan tenggat perlu dibicarakan. Skor 4 (A): Tugas ringan bisa selesai sambil menunggu data, tetapi tugas termudah belum tentu rekap yang dibutuhkan sebelum siang. Skor 3 (E): Pembagian rata memberi waktu bagi semua tugas, tetapi mengabaikan batas waktu rekap dan ketergantungan pada gudang. Skor 2 (B): Selera pribadi tidak mencerminkan kebutuhan guru atau ketersediaan data. Skor 1 (C): Menunggu tanpa bekerja menyia-nyiakan kewenangan mengatur urutan dan mengancam tenggat terdekat.",
           "scoring": {
             "A": 4,
             "B": 2,
@@ -4209,7 +4209,7 @@
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -4445,33 +4445,33 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TKP",
           "number": 32,
-          "topic": "Penyelesaian masalah",
+          "topic": "Anti radikalisme – Ajakan kekerasan di sekolah",
           "difficulty": "Sulit",
-          "question": "Di pusat layanan kesehatan daerah, gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
+          "question": "Anda menjadi pembina kegiatan sekolah. Dua siswa menunjukkan pesan yang mengajak peserta menyerang kelompok lain sepulang sekolah karena perbedaan keyakinan. Belum ada bentrokan. Sekolah memiliki tim perlindungan dan jalur pelaporan mendesak. Apa tindakan pertama Anda?",
           "options": [
             {
               "key": "A",
-              "text": "Menyalahkan operator yang terakhir bertugas."
+              "text": "Bacakan nama pelapor di forum siswa dan minta mereka menghadapi pengirim pesan."
             },
             {
               "key": "B",
-              "text": "Mengumpulkan kronologi dan data, menguji kemungkinan penyebab, melibatkan pihak teknis, dan memantau hasil perbaikan."
+              "text": "Dampingi siswa di tempat aman, aktifkan prosedur perlindungan segera dan serahkan pesan secara terbatas kepada tim."
             },
             {
               "key": "C",
-              "text": "Mengabaikan gangguan selama layanan masih bisa berjalan."
+              "text": "Sampaikan imbauan umum tentang toleransi sebelum siswa pulang lalu tunggu kabar berikutnya."
             },
             {
               "key": "D",
-              "text": "Menerapkan solusi sementara sambil mencatat waktu, dampak, dan kondisi gangguan, tetapi belum menguji akar penyebab."
+              "text": "Amankan siswa dan hubungi tim perlindungan segera secara lisan, tetapi tunda penyerahan pesan sampai rapat rutin."
             },
             {
               "key": "E",
-              "text": "Mengganti seluruh perangkat tanpa diagnosis."
+              "text": "Dampingi siswa dan minta guru piket memperketat pengawasan tanpa menjelaskan ancaman kepada tim perlindungan."
             }
           ],
           "answer": "B",
-          "explanation": "Skor 5 (B): Mengumpulkan kronologi dan data, menguji penyebab, melibatkan pihak teknis, serta memantau perbaikan. Skor 4 (D): Menjaga layanan dengan solusi sementara dan pencatatan, tetapi belum menguji akar penyebab. Skor 3 (E): Mengganti seluruh perangkat tanpa diagnosis berisiko mahal dan tidak tepat sasaran. Skor 2 (C): Membiarkan gangguan berulang selama layanan masih berjalan. Skor 1 (A): Menyalahkan operator tanpa bukti.",
+          "explanation": "Skor 5 (B): Perlindungan, penanganan segera dan kerahasiaan pelapor berjalan bersama.\nSkor 4 (D): Respons awal cepat, tetapi rincian pesan yang diperlukan untuk menilai ancaman tertunda.\nSkor 3 (E): Pengawasan membantu sementara, tetapi tim tidak dapat menilai ancaman secara memadai.\nSkor 2 (C): Imbauan tidak melindungi pihak yang diancam secara khusus.\nSkor 1 (A): Membuka identitas dan memicu konfrontasi membahayakan pelapor.",
           "scoring": {
             "A": 1,
             "B": 5,
@@ -4481,7 +4481,7 @@
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Revisi skenario, opsi dan alasan skor untuk cakupan anti radikalisme",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -4581,33 +4581,33 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TKP",
           "number": 35,
-          "topic": "Kreativitas kerja",
+          "topic": "Anti radikalisme – Tekanan dalam penyaluran bantuan",
           "difficulty": "Sulit",
-          "question": "Di unit pengadaan pemerintah, proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
+          "question": "Anda mengoordinasikan relawan penyaluran bantuan. Seorang relawan mengajak tim mengusir penerima dari kelompok agama tertentu melalui pesan grup. Daftar penerima sudah diverifikasi. Anda dapat mengatur tugas relawan dan melapor kepada penanggung jawab. Apa respons Anda sebelum loket dibuka?",
           "options": [
             {
               "key": "A",
-              "text": "Mengajak tim memetakan proses, memilih perubahan yang aman, menguji hasil, dan mendokumentasikan standar baru."
+              "text": "Hentikan ajakan itu, atur penjagaan akses bagi semua penerima dan laporkan pesan melalui jalur internal."
             },
             {
               "key": "B",
-              "text": "Menolak ide karena belum pernah dilakukan sebelumnya."
+              "text": "Bahas keberatan relawan setelah layanan usai dan biarkan susunan petugas tetap seperti semula."
             },
             {
               "key": "C",
-              "text": "Menerapkan seluruh ide sekaligus tanpa uji."
+              "text": "Pisahkan nama yang dipersoalkan dari daftar sampai relawan menyetujui pembagian."
             },
             {
               "key": "D",
-              "text": "Memilih ide berdasarkan manfaat awal dan mengukur dampak sederhana, tetapi belum melakukan uji terbatas atau mendokumentasikan standar baru."
+              "text": "Tegaskan hak semua penerima dan dampingi pembagian sendiri tanpa meneruskan pesan kepada koordinator program."
             },
             {
               "key": "E",
-              "text": "Mengubah proses langsung tanpa persetujuan pemilik proses."
+              "text": "Kirim ulang daftar resmi dan minta setiap petugas memeriksa nama sesuai daftar."
             }
           ],
           "answer": "A",
-          "explanation": "Skor 5 (A): Memetakan proses, memilih perubahan aman, menguji hasil, dan mendokumentasikan standar baru. Skor 4 (D): Menilai manfaat awal memberi dasar pemilihan, tetapi tanpa uji terbatas atau dokumentasi perubahan. Skor 3 (E): Mengubah proses tanpa persetujuan pemilik proses melanggar tata kelola. Skor 2 (B): Menolak ide hanya karena belum pernah dicoba menutup peluang perbaikan. Skor 1 (C): Menerapkan seluruh ide sekaligus tanpa uji menimbulkan risiko.",
+          "explanation": "Skor 5 (A): Akses terlindungi sejak awal dan penanggung jawab dapat menindaklanjuti ajakan pengusiran.\nSkor 4 (D): Pembagian langsung terlindungi, tetapi ajakan yang terorganisasi belum ditangani oleh pengelola.\nSkor 3 (E): Daftar memberi pedoman, namun tidak menghentikan tekanan pada petugas.\nSkor 2 (B): Menunda respons membiarkan penerima menghadapi risiko pengusiran.\nSkor 1 (C): Hak warga dikorbankan karena identitas mereka.",
           "scoring": {
             "A": 5,
             "B": 2,
@@ -4617,7 +4617,7 @@
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Revisi skenario, opsi dan alasan skor untuk cakupan anti radikalisme",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -4897,33 +4897,33 @@
           "set_title": "Tryout SKD Original 01",
           "section": "TKP",
           "number": 42,
-          "topic": "Pengelolaan sumber daya",
+          "topic": "Anti radikalisme – Penggunaan fasilitas kantor",
           "difficulty": "Sedang",
-          "question": "Di pusat layanan kesehatan daerah, peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
+          "question": "Anda memeriksa permohonan penggunaan aula kantor. Lampiran salah satu permohonan berisi ajakan melakukan kekerasan terhadap warga yang berbeda pandangan. Anda boleh menunda verifikasi untuk pemeriksaan, sedangkan keputusan akhir ada pada kepala unit. Bagaimana Anda menangani permohonan tersebut?",
           "options": [
             {
               "key": "A",
-              "text": "Mencatat alat yang dipakai unit sendiri dan menginformasikan ketersediaannya, tetapi belum menyusun jadwal berbagi lintas unit."
+              "text": "Tahan permohonan dan segera beri tahu kepala unit secara lisan tanpa mencatat bagian yang dipersoalkan."
             },
             {
               "key": "B",
-              "text": "Memberikan alat kepada unit yang paling dekat dengan pimpinan."
+              "text": "Loloskan berkas karena formulir lengkap dan serahkan pengawasan kepada petugas aula saat acara."
             },
             {
               "key": "C",
-              "text": "Membeli alat baru tanpa mengecek pemanfaatan yang ada."
+              "text": "Tunda verifikasi dan minta klarifikasi pemohon sebelum memberi tahu kepala unit."
             },
             {
               "key": "D",
-              "text": "Membiarkan unit berebut alat saat dibutuhkan."
+              "text": "Tolak sendiri setiap pengajuan dari organisasi itu tanpa memeriksa kegiatan lainnya."
             },
             {
               "key": "E",
-              "text": "Membuat inventaris kebutuhan, menetapkan prioritas berdasarkan urgensi dan dampak, serta mengatur pemakaian bersama."
+              "text": "Tunda verifikasi, catat bagian yang mengajak kekerasan dan segera ajukan pemeriksaan terbatas kepada kepala unit."
             }
           ],
           "answer": "E",
-          "explanation": "Skor 5 (E): Membuat inventaris kebutuhan, menetapkan prioritas berdasarkan urgensi dan dampak, serta mengatur pemakaian bersama. Skor 4 (A): Mencatat penggunaan dan memberi informasi ketersediaan meningkatkan transparansi, tetapi belum mengatur jadwal lintas unit. Skor 3 (C): Membeli alat baru tanpa memeriksa pemanfaatan yang ada berisiko pemborosan. Skor 2 (D): Membiarkan unit berebut alat mengganggu layanan dan keselamatan. Skor 1 (B): Membagi berdasarkan kedekatan dengan pimpinan merupakan favoritisme.",
+          "explanation": "Skor 5 (E): Tindakan berlandaskan isi dokumen, mencegah penggunaan sementara dan menghormati kewenangan.\nSkor 4 (A): Risiko langsung dikendalikan, tetapi dasar pemeriksaan sulit ditelusuri.\nSkor 3 (C): Ada penundaan yang sah, namun penilaian oleh pengambil keputusan ikut tertunda.\nSkor 2 (D): Melampaui mandat dan menggeneralisasi temuan pada semua kegiatan.\nSkor 1 (B): Mengabaikan ajakan kekerasan yang sudah diketahui sebelum kegiatan.",
           "scoring": {
             "A": 4,
             "B": 1,
@@ -4933,7 +4933,7 @@
           },
           "provenance": "Soal orisinal Belajar SKD; skenario dan opsi disusun baru, bukan salinan sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "dikoreksi",
+          "v3_change": "Revisi skenario, opsi dan alasan skor untuk cakupan anti radikalisme",
           "review_status": "perlu_tinjauan_SME"
         },
         {
@@ -5515,7 +5515,7 @@
           "number": 10,
           "topic": "Bahasa Indonesia – Kaidah EYD",
           "difficulty": "Belum dikalibrasi",
-          "question": "Penulisan waktu yang tepat terdapat pada kalimat ...",
+          "question": "Anda menyunting pengumuman jam buka loket. Layanan dimulai pukul delapan pagi di Jakarta. Kalimat mana yang menuliskan waktu tersebut dengan tepat?",
           "options": [
             {
               "key": "A",
@@ -5531,7 +5531,7 @@
             },
             {
               "key": "D",
-              "text": "Pelayanan dimulai pukul 08:00 WIB."
+              "text": "Pelayanan dimulai pukul 08,00 WIB."
             },
             {
               "key": "E",
@@ -5543,14 +5543,14 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
             "A": "Tidak tepat: singkatan 'pk.' bukan bentuk yang digunakan dalam penulisan formal pada soal ini.",
             "B": "Tidak tepat: format waktu dalam kaidah ejaan bahasa Indonesia menggunakan tanda titik antara jam dan menit.",
             "C": "Tidak tepat: singkatan WIB harus ditulis dengan huruf kapital seluruhnya, bukan 'Wib'.",
-            "D": "Tidak tepat: penulisan waktu menggunakan tanda titik antara jam dan menit, bukan tanda titik dua.",
+            "D": "Koma pada 08,00 tidak memisahkan jam dan menit dalam format waktu yang diminta. Gunakan titik.",
             "E": "Tepat: 'pukul' menyatakan waktu tertentu, angka jam-menit dipisahkan titik, dan WIB ditulis kapital."
           }
         },
@@ -7930,9 +7930,9 @@
           "set_title": "Tryout SKD Original 02",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↗, →, ↘, ↓, ... Arah berikutnya adalah...",
+          "question": "Sebuah kenop mengubah arah penunjuk dengan satu putaran tetap.\n↖ menjadi ←\n↗ menjadi ↑\nKe mana penunjuk menghadap setelah kenop bekerja pada ←?",
           "options": [
             {
               "key": "A",
@@ -7956,18 +7956,18 @@
             }
           ],
           "answer": "C",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙.",
+          "explanation": "Dari ↖ ke ← dan dari ↗ ke ↑, panah berputar 45° berlawanan arah jarum jam. Terapkan putaran itu pada ← sehingga diperoleh ↙.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
-            "B": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
-            "C": "Tepat: arah ↙ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙.",
-            "D": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙.",
-            "E": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↙. Arah berikutnya adalah ↙."
+            "A": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "B": "Dari ← ke ↓ diperlukan 6 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 7 langkah searah jarum jam untuk mencapai ↙.",
+            "C": "Tepat: Dari ↖ ke ← dan dari ↗ ke ↑, panah berputar 45° berlawanan arah jarum jam. Terapkan putaran itu pada ← sehingga diperoleh ↙.",
+            "D": "Dari ← ke ← diperlukan 0 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 7 langkah searah jarum jam untuk mencapai ↙.",
+            "E": "Dari ← ke ↘ diperlukan 5 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 7 langkah searah jarum jam untuk mencapai ↙."
           }
         },
         {
@@ -9818,7 +9818,7 @@
           "number": 38,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Tim Anda gagal mencapai target triwulan. Anda ...",
+          "question": "Anda memimpin tim yang hanya menyelesaikan 80 dari 100 berkas pada triwulan ini. Catatan proses tersedia, tetapi tim belum mengetahui tahap yang menyebabkan keterlambatan. Anda punya waktu satu jam bersama tim sebelum menyusun rencana triwulan depan. Apa yang Anda lakukan?",
           "options": [
             {
               "key": "A",
@@ -9852,7 +9852,7 @@
           "explanation": "Skor 5 (B): Evaluasi bersama mengidentifikasi faktor yang dapat dikendalikan dan menghasilkan langkah perbaikan dengan pemilik tugas serta ukuran tindak lanjut. Skor 4 (C): Bekerja lebih keras dapat meningkatkan upaya, tetapi tanpa analisis penyebab dan perubahan cara kerja kegagalan yang sama bisa terulang. Skor 3 (A): Menunggu evaluasi atasan dapat memberi informasi resmi, tetapi menunda inisiatif tim untuk memahami dan memperbaiki kinerja. Skor 2 (D): Menyalahkan faktor eksternal tanpa memeriksa bukti menghindari tanggung jawab atas bagian yang masih dapat diperbaiki. Skor 1 (E): Menyalahkan anggota tertentu tanpa analisis proses merusak kerja tim dan belum membuktikan penyebab kegagalan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         },
@@ -10668,7 +10668,7 @@
           "number": 11,
           "topic": "Bahasa Indonesia – Kaidah EYD",
           "difficulty": "Belum dikalibrasi",
-          "question": "Kalimat berikut yang efektif adalah ...",
+          "question": "Panitia meminta Anda menyunting undangan agar peserta datang tepat waktu. Kalimat manakah yang menyampaikan permintaan itu secara efektif tanpa pemborosan kata?",
           "options": [
             {
               "key": "A",
@@ -10696,7 +10696,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -13036,9 +13036,9 @@
           "set_title": "Tryout SKD Original 03",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya →, ↘, ↓, ↙, ... Arah berikutnya adalah...",
+          "question": "Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.\n↓ menjadi ↖\n← menjadi ↗\nKartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?",
           "options": [
             {
               "key": "A",
@@ -13062,18 +13062,18 @@
             }
           ],
           "answer": "A",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←.",
+          "explanation": "Dari ↓ ke ↖ dan dari ← ke ↗, panah berputar 135° searah jarum jam. Terapkan putaran itu pada ↘ sehingga diperoleh ←.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: arah ← meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←.",
-            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
-            "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
-            "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←.",
-            "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↙, simbol berikutnya adalah ←. Arah berikutnya adalah ←."
+            "A": "Tepat: Dari ↓ ke ↖ dan dari ← ke ↗, panah berputar 135° searah jarum jam. Terapkan putaran itu pada ↘ sehingga diperoleh ←.",
+            "B": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "C": "Dari ↘ ke ↖ diperlukan 4 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 3 langkah searah jarum jam untuk mencapai ←.",
+            "D": "Dari ↘ ke ↓ diperlukan 1 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 3 langkah searah jarum jam untuk mencapai ←.",
+            "E": "Dari ↘ ke ↙ diperlukan 2 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 3 langkah searah jarum jam untuk mencapai ←."
           }
         },
         {
@@ -14740,7 +14740,7 @@
           "number": 34,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diberi tugas rutin yang membosankan. Anda ...",
+          "question": "Setiap sore Anda memeriksa ratusan nomor dokumen. Pekerjaan ini terasa monoton dan beberapa nomor harus diketik dua kali. Anda boleh mengusulkan perbaikan alur, tetapi semua pemeriksaan tetap wajib dilakukan. Bagaimana Anda menangani tugas ini?",
           "options": [
             {
               "key": "A",
@@ -14774,7 +14774,7 @@
           "explanation": "Skor 5 (B): Mengerjakan dengan teliti sambil mencari cara efisien menjaga mutu sekaligus meningkatkan proses tanpa mengabaikan tugas rutin. Skor 4 (C): Mengerjakan sesuai prosedur menjaga standar minimum, tetapi belum memanfaatkan kesempatan memperbaiki efisiensi secara aman. Skor 3 (E): Mengerjakan seadanya karena dianggap tidak penting mengabaikan dampak tugas rutin pada mutu layanan atau proses kerja. Skor 2 (A): Menunda hingga dekat tenggat menambah risiko keterlambatan dan mempersempit waktu untuk memeriksa mutu. Skor 1 (D): Meminta rekan mengerjakan hanya karena bosan mengalihkan tanggung jawab dan membebani orang lain tanpa alasan kerja.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         },
@@ -15586,7 +15586,7 @@
           "number": 7,
           "topic": "Bahasa Indonesia – Kata baku",
           "difficulty": "Belum dikalibrasi",
-          "question": "Deretan kata yang seluruhnya sesuai KBBI adalah ...",
+          "question": "Naskah laporan memuat daftar istilah yang akan dipakai di seluruh kantor. Sebagai penyunting, Anda harus memilih satu baris yang seluruh katanya baku menurut KBBI. Baris mana yang dapat dipakai tanpa perbaikan?",
           "options": [
             {
               "key": "A",
@@ -15614,7 +15614,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -18142,9 +18142,9 @@
           "set_title": "Tryout SKD Original 04",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↘, ↓, ↙, ←, ... Arah berikutnya adalah...",
+          "question": "Bandingkan arah jarum sebelum dan sesudah tombol ditekan sekali.\n→ menjadi ↑\n↓ menjadi →\nJika jarum menunjuk ↗, bagaimana posisinya setelah satu tekanan dengan rotasi yang sama?",
           "options": [
             {
               "key": "A",
@@ -18168,18 +18168,18 @@
             }
           ],
           "answer": "A",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖.",
+          "explanation": "Dari → ke ↑ dan dari ↓ ke →, panah berputar 90° berlawanan arah jarum jam. Terapkan putaran itu pada ↗ sehingga diperoleh ↖.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: arah ↖ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖.",
-            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
-            "C": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
-            "D": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖.",
-            "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ←, simbol berikutnya adalah ↖. Arah berikutnya adalah ↖."
+            "A": "Tepat: Dari → ke ↑ dan dari ↓ ke →, panah berputar 90° berlawanan arah jarum jam. Terapkan putaran itu pada ↗ sehingga diperoleh ↖.",
+            "B": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "C": "Dari ↗ ke ← diperlukan 5 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 6 langkah searah jarum jam untuk mencapai ↖.",
+            "D": "Dari ↗ ke ↑ diperlukan 7 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 6 langkah searah jarum jam untuk mencapai ↖.",
+            "E": "Dari ↗ ke ↙ diperlukan 4 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 6 langkah searah jarum jam untuk mencapai ↖."
           }
         },
         {
@@ -19938,7 +19938,7 @@
           "number": 36,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda ditegur karena sering terlambat. Anda ...",
+          "question": "Atasan menunjukkan catatan bahwa Anda tiga kali terlambat membuka loket bulan ini. Rekan piket harus melayani dua antrean sekaligus. Anda bisa mengatur ulang jadwal keberangkatan mulai besok. Bagaimana Anda menanggapi teguran itu?",
           "options": [
             {
               "key": "A",
@@ -19972,7 +19972,7 @@
           "explanation": "Skor 5 (E): Mengakui keterlambatan serta memperbaiki kebiasaan menunjukkan akuntabilitas dan langkah langsung untuk disiplin. Skor 4 (A): Menjelaskan alasan dapat memberi konteks, tetapi tanpa komitmen perubahan tidak memperbaiki pola keterlambatan. Skor 3 (B): Tepat waktu beberapa hari saja menunjukkan perbaikan sementara, tetapi tidak membangun kebiasaan disiplin yang konsisten. Skor 2 (D): Membela diri dengan menyebut rekan lain tidak menjawab perilaku sendiri dan menormalisasi pelanggaran yang sama. Skor 1 (C): Mengeluhkan aturan tidak menyelesaikan penyebab keterlambatan dan mengalihkan tanggung jawab pribadi.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         },
@@ -20974,7 +20974,7 @@
           "number": 13,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Tiga Serangkai pendiri Indische Partij adalah ...",
+          "question": "Anda memeriksa keterangan foto dalam pameran pergerakan nasional. Label foto harus memuat ketiga pendiri Indische Partij yang dikenal sebagai Tiga Serangkai. Nama siapa saja yang harus dicantumkan?",
           "options": [
             {
               "key": "A",
@@ -21002,7 +21002,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -23248,9 +23248,9 @@
           "set_title": "Tryout SKD Original 05",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↓, ↙, ←, ↖, ... Arah berikutnya adalah...",
+          "question": "Dua pasang ubin memperlihatkan putaran yang identik.\n↑ menjadi ↗\n→ menjadi ↘\nUbin ketiga mula-mula berarah ↖. Pilih orientasi akhirnya.",
           "options": [
             {
               "key": "A",
@@ -23274,18 +23274,18 @@
             }
           ],
           "answer": "E",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑.",
+          "explanation": "Dari ↑ ke ↗ dan dari → ke ↘, panah berputar 45° searah jarum jam. Terapkan putaran itu pada ↖ sehingga diperoleh ↑.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: arah ← tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
-            "B": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
-            "C": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
-            "D": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑. Arah berikutnya adalah ↑.",
-            "E": "Tepat: arah ↑ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↖, simbol berikutnya adalah ↑."
+            "A": "Dari ↖ ke ← diperlukan 7 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 1 langkah searah jarum jam untuk mencapai ↑.",
+            "B": "Dari ↖ ke ↗ diperlukan 2 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 1 langkah searah jarum jam untuk mencapai ↑.",
+            "C": "Dari ↖ ke ↖ diperlukan 0 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 1 langkah searah jarum jam untuk mencapai ↑.",
+            "D": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "E": "Tepat: Dari ↑ ke ↗ dan dari → ke ↘, panah berputar 45° searah jarum jam. Terapkan putaran itu pada ↖ sehingga diperoleh ↑."
           }
         },
         {
@@ -24216,7 +24216,7 @@
           "number": 18,
           "topic": "Sosial Budaya",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rekan Anda kehilangan anggota keluarga. Anda ...",
+          "question": "Rekan satu tim baru kehilangan anggota keluarga. Ia akan cuti mulai besok, sementara rekap bersama harus selesai pekan ini. Anda memahami bagian pekerjaannya dan masih punya waktu. Bagaimana Anda merespons tanpa membebaninya?",
           "options": [
             {
               "key": "A",
@@ -24250,7 +24250,7 @@
           "explanation": "Skor 5 (A): Berbelasungkawa dan menawarkan bantuan yang sesuai dapat meringankan beban rekan serta menjaga pekerjaan tetap berjalan dengan persetujuannya. Skor 4 (B): Menyampaikan belasungkawa secara langsung memberi dukungan personal, tetapi belum menawarkan bantuan praktis bila rekan membutuhkannya. Skor 3 (E): Mengirim ucapan belasungkawa menunjukkan perhatian, meski belum memberi ruang dukungan langsung atau bantuan kerja bila diperlukan. Skor 2 (D): Tidak menanggapi karena takut salah bicara membuat rekan merasa diabaikan, padahal dukungan sederhana dan tulus dapat diberikan. Skor 1 (C): Meminta tetap menyelesaikan tugas tanpa mempertimbangkan keadaan duka menunjukkan kurang empati dan dapat menambah tekanan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         },
@@ -25704,7 +25704,7 @@
           "number": 5,
           "topic": "Empat Konsensus Dasar Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Rumusan Pancasila yang sah dan resmi tercantum dalam ...",
+          "question": "Tim penyusun modul menemukan beberapa versi rumusan Pancasila dalam dokumen sejarah. Untuk mengutip rumusan resmi yang berlaku, bagian dokumen manakah yang harus mereka gunakan?",
           "options": [
             {
               "key": "A",
@@ -25732,7 +25732,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -28354,9 +28354,9 @@
           "set_title": "Tryout SKD Original 06",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↙, ←, ↖, ↑, ... Arah berikutnya adalah...",
+          "question": "Robot berbelok dengan sudut dan arah putar yang tetap pada setiap perintah.\n↙ menjadi →\n↖ menjadi ↓\nJika robot menghadap ↓, tentukan arah setelah satu perintah.",
           "options": [
             {
               "key": "A",
@@ -28380,18 +28380,18 @@
             }
           ],
           "answer": "C",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗.",
+          "explanation": "Dari ↙ ke → dan dari ↖ ke ↓, panah berputar 135° berlawanan arah jarum jam. Terapkan putaran itu pada ↓ sehingga diperoleh ↗.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
-            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
-            "C": "Tepat: arah ↗ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗.",
-            "D": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗.",
-            "E": "Tidak tepat: arah ↖ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↑, simbol berikutnya adalah ↗. Arah berikutnya adalah ↗."
+            "A": "Dari ↓ ke → diperlukan 6 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 5 langkah searah jarum jam untuk mencapai ↗.",
+            "B": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "C": "Tepat: Dari ↙ ke → dan dari ↖ ke ↓, panah berputar 135° berlawanan arah jarum jam. Terapkan putaran itu pada ↓ sehingga diperoleh ↗.",
+            "D": "Dari ↓ ke ↑ diperlukan 4 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 5 langkah searah jarum jam untuk mencapai ↗.",
+            "E": "Dari ↓ ke ↖ diperlukan 3 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 5 langkah searah jarum jam untuk mencapai ↗."
           }
         },
         {
@@ -29920,7 +29920,7 @@
           "number": 31,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Pekerjaan Anda selesai lebih cepat dari jadwal. Anda ...",
+          "question": "Anda selesai menyusun rekap dua jam lebih awal. Berkas masih dapat dikoreksi sebelum dikirim. Di meja sebelah, dua rekan mengejar tenggat untuk pekerjaan yang juga Anda kuasai. Apa langkah Anda berikutnya?",
           "options": [
             {
               "key": "A",
@@ -29954,7 +29954,7 @@
           "explanation": "Penilaian mempertimbangkan tanggung jawab belajar dan bekerja, integritas, perlindungan informasi, mutu layanan, serta penggunaan teknologi secara aman dan bermanfaat.\n\nSkor 1 (C): Pulang lebih awal tanpa memberi tahu atasan mengubah waktu kerja dan ketersediaan tanpa koordinasi atau persetujuan yang diperlukan.\n\nSkor 2 (A): Menggunakan waktu kerja yang tersisa untuk urusan pribadi di luar kantor sebelum memastikan kewajiban dan pengaturan izin dipenuhi dapat mengabaikan tanggung jawab kedinasan.\n\nSkor 3 (B): Menahan penyerahan pekerjaan sampai menjelang tenggat agar tidak mendapat tugas baru sengaja menunda hasil yang sebenarnya sudah siap dan dapat mengganggu alur kerja tim.\n\nSkor 4 (E): Menyerahkan pekerjaan lebih awal lalu menunggu arahan berikutnya menyelesaikan tanggung jawab utama dan memberi ruang bagi atasan menentukan prioritas tambahan, tetapi belum proaktif memeriksa mutu atau mencari kebutuhan tim.\n\nSkor 5 (D): Memeriksa ulang hasil sebelum diserahkan menjaga mutu, sementara menawarkan bantuan kepada tim menggunakan kapasitas yang tersedia untuk mendukung target bersama.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         },
@@ -30998,7 +30998,7 @@
           "number": 9,
           "topic": "Bahasa Indonesia – Kaidah EYD",
           "difficulty": "Belum dikalibrasi",
-          "question": "Penulisan singkatan yang tepat terdapat pada kalimat ...",
+          "question": "Anda memeriksa daftar pembelian dalam laporan kegiatan. Kalimat mana yang menggunakan tanda baca pada singkatan dengan tepat?",
           "options": [
             {
               "key": "A",
@@ -31026,7 +31026,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -33460,9 +33460,9 @@
           "set_title": "Tryout SKD Original 07",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ←, ↖, ↑, ↗, ... Arah berikutnya adalah...",
+          "question": "Perhatikan dua contoh dari kolom masukan ke kolom keluaran.\n↗ menjadi ↘\n↘ menjadi ↙\nRotasi kedua baris sama. Keluaran apa yang sesuai untuk masukan ↑?",
           "options": [
             {
               "key": "A",
@@ -33486,18 +33486,18 @@
             }
           ],
           "answer": "D",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →.",
+          "explanation": "Dari ↗ ke ↘ dan dari ↘ ke ↙, panah berputar 90° searah jarum jam. Terapkan putaran itu pada ↑ sehingga diperoleh →.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: arah ↑ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
-            "B": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
-            "C": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →.",
-            "D": "Tepat: arah → meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →.",
-            "E": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah ↗, simbol berikutnya adalah →. Arah berikutnya adalah →."
+            "A": "Dari ↑ ke ↑ diperlukan 0 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 2 langkah searah jarum jam untuk mencapai →.",
+            "B": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "C": "Dari ↑ ke ↘ diperlukan 3 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 2 langkah searah jarum jam untuk mencapai →.",
+            "D": "Tepat: Dari ↗ ke ↘ dan dari ↘ ke ↙, panah berputar 90° searah jarum jam. Terapkan putaran itu pada ↑ sehingga diperoleh →.",
+            "E": "Dari ↑ ke ↗ diperlukan 1 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 2 langkah searah jarum jam untuk mencapai →."
           }
         },
         {
@@ -35670,7 +35670,7 @@
           "number": 45,
           "topic": "Anti Radikalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diundang berbicara dalam forum lintas agama. Anda ...",
+          "question": "Panitia dialog lintas agama meminta Anda berbicara sebagai perwakilan komunitas. Peserta ingin menjaga kerja sama setelah muncul perselisihan tentang jadwal kegiatan bersama. Anda bebas menentukan isi sambutan. Bagaimana Anda menanggapi undangan ini?",
           "options": [
             {
               "key": "A",
@@ -35704,7 +35704,7 @@
           "explanation": "Penilaian mempertimbangkan sikap nonpartisan, penghormatan terhadap hak dan perbedaan, verifikasi informasi, serta penanganan risiko secara aman dan proporsional.\n\nSkor 1 (B): Menolak karena menganggap forum lintas agama keliru menutup ruang dialog dan menunjukkan sikap tidak menghormati kerja sama antarwarga yang berbeda keyakinan.\n\nSkor 2 (E): Menolak tanpa memberi alasan tidak membantu panitia memahami kendala dan mengurangi kesempatan berpartisipasi dalam kegiatan yang membangun saling pengertian.\n\nSkor 3 (C): Hadir sebentar lalu pergi karena urusan lain memenuhi sebagian undangan, tetapi membatasi kesempatan berpartisipasi dan menyampaikan pesan persatuan.\n\nSkor 4 (D): Hadir sebagai peserta menunjukkan kesediaan mendukung forum dan mendengarkan pihak lain, tetapi belum menggunakan kesempatan untuk memberi pesan positif atau memperkuat kerja sama.\n\nSkor 5 (A): Hadir dan menyampaikan pesan persatuan memberi kontribusi aktif pada dialog yang saling menghormati dan menunjukkan bahwa perbedaan keyakinan dapat hidup berdampingan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         }
@@ -36292,7 +36292,7 @@
           "number": 13,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Naskah Proklamasi dirumuskan di rumah ...",
+          "question": "Untuk peta sejarah Jakarta, Anda harus membedakan tempat perumusan naskah Proklamasi dari tempat pembacaannya. Rumah siapa yang perlu ditandai sebagai lokasi perumusan?",
           "options": [
             {
               "key": "A",
@@ -36320,7 +36320,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -38566,9 +38566,9 @@
           "set_title": "Tryout SKD Original 08",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada layar navigasi, urutannya ↖, ↑, ↗, →, ... Arah berikutnya adalah...",
+          "question": "Cetakan kedua selalu diputar dengan aturan yang sama terhadap cetakan pertama.\n↙ menjadi ↓\n↖ menjadi ←\nPilih pasangan untuk cetakan pertama ↓.",
           "options": [
             {
               "key": "A",
@@ -38592,18 +38592,18 @@
             }
           ],
           "answer": "B",
-          "explanation": "Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘.",
+          "explanation": "Dari ↙ ke ↓ dan dari ↖ ke ←, panah berputar 45° berlawanan arah jarum jam. Terapkan putaran itu pada ↓ sehingga diperoleh ↘.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
-            "B": "Tepat: arah ↘ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘.",
-            "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
-            "D": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
-            "E": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah searah jarum jam pada delapan arah mata angin. Setelah →, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘."
+            "A": "Dari ↓ ke ↓ diperlukan 0 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 7 langkah searah jarum jam untuk mencapai ↘.",
+            "B": "Tepat: Dari ↙ ke ↓ dan dari ↖ ke ←, panah berputar 45° berlawanan arah jarum jam. Terapkan putaran itu pada ↓ sehingga diperoleh ↘.",
+            "C": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "D": "Dari ↓ ke → diperlukan 6 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 7 langkah searah jarum jam untuk mencapai ↘.",
+            "E": "Dari ↓ ke ↗ diperlukan 5 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 7 langkah searah jarum jam untuk mencapai ↘."
           }
         },
         {
@@ -40316,7 +40316,7 @@
           "number": 35,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Ada kebijakan baru yang menurut Anda kurang tepat. Anda ...",
+          "question": "Anda bertugas menerapkan prosedur antrean baru mulai hari ini. Prosedur itu sah dan tetap dapat dijalankan, tetapi Anda menemukan satu langkah yang memperlama layanan. Unit membuka saluran evaluasi mingguan. Apa yang Anda lakukan?",
           "options": [
             {
               "key": "A",
@@ -40350,7 +40350,7 @@
           "explanation": "Penilaian membedakan kepatuhan terhadap kebijakan yang berlaku dari hak dan kewajiban menyampaikan masukan secara profesional melalui saluran yang tepat.\n\nSkor 5 (D): Menjalankan kebijakan sambil menyampaikan masukan melalui jalur resmi menjaga kesinambungan pelaksanaan sekaligus menyediakan mekanisme koreksi berbasis alasan dan bukti.\n\nSkor 4 (B): Menjalankan kebijakan tanpa memberi masukan menjaga konsistensi pelaksanaan dan menghindari tindakan sepihak. Namun, kesempatan menyampaikan kekhawatiran atau mengusulkan perbaikan tidak digunakan.\n\nSkor 3 (E): Menjalankan hanya bagian yang disukai berarti memilih sendiri ketentuan mana yang akan dipatuhi, sehingga pelaksanaan menjadi tidak konsisten dan dapat membingungkan pihak lain.\n\nSkor 2 (C): Mengkritik kebijakan di media sosial tidak otomatis salah karena kritik terhadap kebijakan dapat menjadi bagian dari kebebasan berpendapat. Namun, dalam konteks tugas, kritik publik tanpa lebih dahulu memakai kanal masukan resmi dapat kurang efektif; skor ini wajib ditinjau agar tidak menghukum kritik yang sah atau damai.\n\nSkor 1 (A): Menolak menjalankan kebijakan semata-mata karena dinilai kurang tepat berdasarkan pendapat pribadi mengabaikan kewajiban pelaksanaan. Bila kebijakan diduga melanggar hukum, jalurnya adalah klarifikasi dan keberatan resmi, bukan penolakan sepihak.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "PENGAMAN KEBEBASAN BERPENDAPAT: kritik kebijakan di media sosial tidak otomatis merupakan pelanggaran atau perilaku paling buruk. Bedakan kritik damai yang faktual dari penyebaran data rahasia, fitnah, atau pelanggaran kewajiban komunikasi dinas; skor 2 perlu ditinjau."
         },
@@ -41492,7 +41492,7 @@
           "number": 15,
           "topic": "Nasionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Isi butir ketiga Sumpah Pemuda adalah ...",
+          "question": "Panitia pameran menyiapkan tiga panel Sumpah Pemuda sesuai urutan ikrarnya. Panel pertama membahas tanah air dan panel kedua membahas bangsa. Apa isi ikrar pada panel ketiga?",
           "options": [
             {
               "key": "A",
@@ -41520,7 +41520,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -43672,9 +43672,9 @@
           "set_title": "Tryout SKD Original 09",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada panel navigasi alternatif, urutannya ↖, ←, ↙, ↓, ... Arah berikutnya adalah...",
+          "question": "Sebuah filter gambar hanya memutar objek. Dua hasil pengujian ditunjukkan berikut ini.\n← menjadi ↓\n↑ menjadi ←\nApa hasil penerapan filter yang sama pada ↙?",
           "options": [
             {
               "key": "A",
@@ -43698,18 +43698,18 @@
             }
           ],
           "answer": "D",
-          "explanation": "Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘.",
+          "explanation": "Dari ← ke ↓ dan dari ↑ ke ←, panah berputar 90° berlawanan arah jarum jam. Terapkan putaran itu pada ↙ sehingga diperoleh ↘.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: arah → tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
-            "B": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
-            "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘.",
-            "D": "Tepat: arah ↘ meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘.",
-            "E": "Tidak tepat: arah ↙ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↓, simbol berikutnya adalah ↘. Arah berikutnya adalah ↘."
+            "A": "Dari ↙ ke → diperlukan 5 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 6 langkah searah jarum jam untuk mencapai ↘.",
+            "B": "Dari ↙ ke ↓ diperlukan 7 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 6 langkah searah jarum jam untuk mencapai ↘.",
+            "C": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "D": "Tepat: Dari ← ke ↓ dan dari ↑ ke ←, panah berputar 90° berlawanan arah jarum jam. Terapkan putaran itu pada ↙ sehingga diperoleh ↘.",
+            "E": "Dari ↙ ke ↙ diperlukan 0 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 6 langkah searah jarum jam untuk mencapai ↘."
           }
         },
         {
@@ -44042,7 +44042,7 @@
           "number": 5,
           "topic": "Pelayanan Publik",
           "difficulty": "Belum dikalibrasi",
-          "question": "Warga mengeluhkan ruang tunggu yang panas. Anda ...",
+          "question": "Beberapa warga mengeluhkan ruang tunggu yang panas. Teknisi baru bisa datang sore nanti. Ada kipas portabel yang aman digunakan dan Anda berwenang menyalakannya. Bagaimana Anda menangani keluhan selama layanan berlangsung?",
           "options": [
             {
               "key": "A",
@@ -44076,7 +44076,7 @@
           "explanation": "Skor 5 (B): Melapor kepada pengelola sarana sekaligus memakai kipas yang tersedia menggabungkan tindak lanjut perbaikan dengan mitigasi langsung bagi warga yang sedang menunggu. Skor 4 (C): Melaporkan keluhan ke bagian sarana menempatkan masalah pada pihak yang berwenang, tetapi belum memberi solusi sementara bagi warga saat itu. Skor 3 (D): Meminta warga bersabar memberi respons verbal, tetapi tidak mengurangi panas atau meneruskan keluhan kepada pihak yang dapat memperbaikinya. Skor 2 (E): Menyatakan masalah di luar kewenangan melepaskan tanggung jawab untuk meneruskan keluhan atau mencari bantuan dari unit terkait. Skor 1 (A): Mengabaikan keluhan karena dialami semua orang menormalisasi kondisi yang mengganggu dan tidak melakukan tindakan perbaikan.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         },
@@ -46128,7 +46128,7 @@
           "number": 5,
           "topic": "Empat Konsensus Dasar Negara",
           "difficulty": "Belum dikalibrasi",
-          "question": "Piagam Jakarta dirumuskan oleh ...",
+          "question": "Anda menyunting linimasa persiapan kemerdekaan. Entri tentang Piagam Jakarta harus memuat nama panitia perumus dan tanggal perumusannya. Pasangan mana yang tepat?",
           "options": [
             {
               "key": "A",
@@ -46156,7 +46156,7 @@
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
           "option_explanations": {
@@ -48778,9 +48778,9 @@
           "set_title": "Tryout SKD Original 10",
           "section": "TIU",
           "number": 32,
-          "topic": "Figural – Rotasi arah",
+          "topic": "Figural – Analogi arah",
           "difficulty": "Sedang",
-          "question": "Pada indikator arah pada panel navigasi alternatif, urutannya ←, ↙, ↓, ↘, ... Arah berikutnya adalah...",
+          "question": "Tanda di sisi kanan gerbang merupakan hasil rotasi tetap dari tanda di sisi kiri.\n↑ menjadi ↘\n→ menjadi ↙\nGerbang terakhir memiliki tanda ↖ di kiri. Tentukan tanda di kanan.",
           "options": [
             {
               "key": "A",
@@ -48804,18 +48804,18 @@
             }
           ],
           "answer": "A",
-          "explanation": "Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →.",
+          "explanation": "Dari ↑ ke ↘ dan dari → ke ↙, panah berputar 135° searah jarum jam. Terapkan putaran itu pada ↖ sehingga diperoleh →.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "PASS",
-          "v3_change": "tidak diubah",
+          "v3_change": "Analogi rotasi berpasangan",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tepat: arah → meneruskan perubahan arah pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →.",
-            "B": "Tidak tepat: arah ↗ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
-            "C": "Tidak tepat: arah ↔ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
-            "D": "Tidak tepat: arah ↓ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →.",
-            "E": "Tidak tepat: arah ↘ tidak meneruskan rotasi yang tampak pada urutan. Urutan bergerak satu langkah berlawanan arah jarum jam pada delapan arah mata angin. Setelah ↘, simbol berikutnya adalah →. Arah berikutnya adalah →."
+            "A": "Tepat: Dari ↑ ke ↘ dan dari → ke ↙, panah berputar 135° searah jarum jam. Terapkan putaran itu pada ↖ sehingga diperoleh →.",
+            "B": "Dari ↖ ke ↗ diperlukan 2 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 3 langkah searah jarum jam untuk mencapai →.",
+            "C": "Panah dua arah tidak dapat dihasilkan dengan memutar satu panah berkepala tunggal.",
+            "D": "Dari ↖ ke ↓ diperlukan 5 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 3 langkah searah jarum jam untuk mencapai →.",
+            "E": "Dari ↖ ke ↘ diperlukan 4 langkah searah jarum jam, masing-masing 45°. Kedua contoh mensyaratkan 3 langkah searah jarum jam untuk mencapai →."
           }
         },
         {
@@ -50620,7 +50620,7 @@
           "number": 37,
           "topic": "Profesionalisme",
           "difficulty": "Belum dikalibrasi",
-          "question": "Anda diberi kepercayaan mengelola anggaran kegiatan. Anda ...",
+          "question": "Anda ditunjuk mengelola anggaran pelatihan selama satu bulan. Rencana biaya telah disetujui dan beberapa pembelian kecil akan dilakukan setiap hari. Anda bertanggung jawab atas laporan akhir. Bagaimana Anda mengelola dana tersebut?",
           "options": [
             {
               "key": "A",
@@ -50654,7 +50654,7 @@
           "explanation": "Skor 5 (A): Mengelola sesuai rencana dan mencatat tiap pengeluaran menjaga keterlacakan, kontrol anggaran, dan akuntabilitas penggunaan dana.\nSkor 4 (C): Menyesuaikan anggaran dengan kebutuhan yang muncul dapat diperlukan, tetapi setiap perubahan harus sesuai kewenangan, rencana, dan dokumentasi.\nSkor 3 (B): Mengelola tanpa pencatatan rinci menyulitkan pemeriksaan, rekonsiliasi, dan pembuktian bahwa dana digunakan sesuai tujuan.\nSkor 2 (D): Meminjam dana kegiatan untuk kepentingan pribadi tetap mencampur aset kedinasan dengan kebutuhan pribadi meskipun berniat mengembalikan.\nSkor 1 (E): Menggunakan dana kegiatan untuk kebutuhan pribadi merupakan penyalahgunaan anggaran dan pelanggaran integritas.",
           "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
           "v2_audit_status": "DROP",
-          "v3_change": "diganti butir baru",
+          "v3_change": "Konteks dan tugas diperjelas",
           "review_status": "perlu_tinjauan_SME",
           "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
         },
