@@ -15,16 +15,16 @@ const BANK_SCRIPTS = [
   "batch-02-tkp-calibration"
 ];
 
-// Runs app.js from the start up to the practice draw helper, with the real
+// Runs app.js from the start through the question renderer, with the real
 // question-bank scripts loaded first, and a stubbed fetch for /data/bank.json.
 // `beforeFetchResolves` runs synchronously after app.js executes, before the
 // stubbed fetch settles, so a test can snapshot Q or spy on it.
 async function loadApp(fetchImpl, beforeFetchResolves) {
   const source = await read("assets/app.js");
-  const end = source.indexOf("const draw=(k,n)=>");
-  assert.ok(end > 0, "draw helper marker should exist");
+  const end = source.indexOf("const DEVICE_KEY=");
+  assert.ok(end > 0, "end of question renderer should exist");
   const head = source.slice(0, end) +
-    "\nglobalThis.__Q=Q;globalThis.__BANK=BANK;globalThis.__pool=pool;globalThis.__inst=inst;globalThis.__T=T;globalThis.__GEN=GEN;}";
+    "\nglobalThis.__Q=Q;globalThis.__BANK=BANK;globalThis.__pool=pool;globalThis.__inst=inst;globalThis.__T=T;globalThis.__GEN=GEN;globalThis.__render=qHTML;globalThis.__feedback=practiceFeedback;}";
 
   const win = {};
   const warnings = [];
@@ -139,4 +139,49 @@ test("bank.json stays marked as a draft pending SME review", async () => {
   const bank = JSON.parse(await read("data/bank.json"));
   assert.equal(bank.status, "draft_requires_SME_review");
   assert.equal(bank.items.length, 1100);
+});
+
+test("TKP review renders plain breaks only after reveal and preserves shuffled rationale labels", async () => {
+  const { sandbox } = await loadApp(okResponse(JSON.parse(await read("data/bank.json"))));
+  const item = {
+    q: "Contoh",
+    tkp: 1,
+    p: "Satu<br>Dua<BR/>Tiga<br />Empat",
+    o: ["C", "A", "B", "E", "D"],
+    optionIndexes: [2, 0, 1, 4, 3],
+    w: [3, 5, 4, 1, 2],
+    raw: { score_rationales: { A: "Alasan A", B: "Alasan B", C: "Alasan C<Br />Lanjutan", D: "Alasan D", E: "Alasan E" } }
+  };
+  assert.doesNotMatch(sandbox.__render(item, 0, false), /Pembahasan|Satu|Alasan|<br>/);
+  const html = sandbox.__render(item, 0, true);
+  assert.ok(html.includes("<b>Pembahasan</b>Satu<br>Dua<br>Tiga<br>Empat</div>"));
+  assert.ok(html.includes("<li><b>A.</b> Alasan C<br>Lanjutan</li><li><b>B.</b> Alasan A</li>"));
+});
+
+test("review keeps other markup, attributed breaks and pre-escaped text literal", async () => {
+  const { sandbox } = await loadApp(okResponse(JSON.parse(await read("data/bank.json"))));
+  const item = {
+    q: "Contoh",
+    o: ["A<br>B", "B", "C", "D", "E"],
+    a: 0,
+    p: '<br class="note"><b>teks</b> &lt;br&gt;',
+    option_explanations: { A: "A & B<br><i>catatan</i>" }
+  };
+  const html = sandbox.__render(item, 0, true);
+  assert.ok(html.includes("A&lt;br&gt;B"));
+  assert.ok(html.includes("&lt;br class=&quot;note&quot;&gt;&lt;b&gt;teks&lt;/b&gt; &amp;lt;br&amp;gt;"));
+  assert.ok(html.includes("<li><b>A.</b> A &amp; B<br>&lt;i&gt;catatan&lt;/i&gt;</li>"));
+});
+
+test("practice feedback renders concept, selected and shuffled option breaks without interpreting markup", async () => {
+  const { sandbox } = await loadApp(okResponse(JSON.parse(await read("data/bank.json"))));
+  const item = {
+    tkp: 1, o: ["C", "A", "B", "E", "D"], optionIndexes: [2, 0, 1, 4, 3],
+    w: [3, 5, 4, 1, 2], p: 'Skor 5<br>Skor 4<BR />Skor 3<br class="note">',
+    raw: { score_rationales: { A: "Lima", B: "Empat", C: "Tiga<br/>Lanjut<i>", D: "Dua", E: "Satu" } }
+  };
+  const html = sandbox.__feedback(item, 0);
+  assert.ok(html.includes("Pembahasan konsep</b><p>Skor 5<br>Skor 4<br>Skor 3&lt;br class=&quot;note&quot;&gt;"));
+  assert.ok(html.includes("Alasan untuk jawabanmu</b><p>Tiga<br>Lanjut&lt;i&gt;</p>"));
+  assert.ok(html.includes("<b>A. C</b><small>Skor 3/5</small><p>Tiga<br>Lanjut&lt;i&gt;</p>"));
 });
