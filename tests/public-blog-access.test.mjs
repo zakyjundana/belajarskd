@@ -37,7 +37,7 @@ for (const pathname of [
   });
 }
 
-for (const pathname of ["/", "/assets/app.js", "/latihan"]) {
+for (const pathname of ["/", "/assets/app.js", "/latihan", "/qa/figural-preview", "/qa/figural-preview.html", "/assets/figural-preview.js", "/data/BelajarSKD_QuestionBank_v3_draft.json"]) {
   test(`application route remains protected without a session: ${pathname}`, async () => {
     const { response, nextCalled } = await requestPath(pathname);
     assert.equal(nextCalled, false);

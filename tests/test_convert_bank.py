@@ -11,6 +11,23 @@ SOURCE = ROOT / "data" / "BelajarSKD_QuestionBank_v3_draft.json"
 
 
 class ConvertBankTests(unittest.TestCase):
+    def test_verbal_logic_aliases_preserve_all_fixed_pools(self):
+        bank = json.loads(SOURCE.read_text(encoding="utf8"))
+        questions = bank["sets"][0]["questions"]
+        targets = [q for q in questions if q["topic"] == "Verbal – Silogisme"][:2]
+        self.assertEqual(len(targets), 2)
+        for question, label in zip(targets, ["Kondisional", "Disjungtif"]):
+            question["topic"] = "Verbal – " + label
+        with tempfile.TemporaryDirectory() as temp:
+            source, output = Path(temp) / "source.json", Path(temp) / "output.json"
+            source.write_text(json.dumps(bank), encoding="utf8")
+            result = self.run_converter(source, output)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            items = {q["id"]: q for q in json.loads(output.read_text(encoding="utf8"))["items"]}
+            self.assertEqual(len(items), 1100)
+            for target in targets:
+                self.assertEqual(items[target["id"]]["k"], "sil")
+
     def run_converter(self, source_path, output_path):
         return subprocess.run(
             [sys.executable, str(CONVERTER), str(source_path), str(output_path)],

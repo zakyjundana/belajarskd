@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_id": "REINSPECTION-12-001",
+  "review_mode": "SECOND_AI_KEY_BLIND_REINSPECTION",
+  "source_blob_sha": "9a7098699a2921b0e984be151e74283144e4d68b",
+  "summary": {
+    "items_reinspected": 12,
+    "keys_match": 12,
+    "unresolved_findings": 0,
+    "requires_human_sme": true
+  },
+  "items": [
+    {
+      "draft_id": "PCT-DECREASE-002",
+      "blind_selected_option": "A",
+      "blind_selected_text": "15%",
+      "provisional_key": "A",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "15% = 120/800; E is decimal-to-percent error."
+    },
+    {
+      "draft_id": "PCT-REVERSE-DECREASE-002",
+      "blind_selected_option": "E",
+      "blind_selected_text": "480",
+      "provisional_key": "E",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "25% reduction leaves 75%; 360/0.75=480."
+    },
+    {
+      "draft_id": "PCT-REMAINING-002",
+      "blind_selected_option": "B",
+      "blind_selected_text": "390",
+      "provisional_key": "B",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "390 remaining; rounded 30% distractor explicitly represents unrequested approximation."
+    },
+    {
+      "draft_id": "PCT-COMPARISON-002",
+      "blind_selected_option": "A",
+      "blind_selected_text": "Unit B; 5 poin persentase",
+      "provisional_key": "A",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "A 30%, B 35%, difference 5 percentage points; 16.67% is relative increase and not the requested unit."
+    },
+    {
+      "draft_id": "PCT-TARGET-002",
+      "blind_selected_option": "B",
+      "blind_selected_text": "70%",
+      "provisional_key": "B",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "84/120=70%; other values represent ratio/percent conversion or inverse/remaining errors."
+    },
+    {
+      "draft_id": "PCT-REMAINING-TARGET-002",
+      "blind_selected_option": "A",
+      "blind_selected_text": "160",
+      "provisional_key": "A",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "32% of 500=160; 68% of 160=108.8 is the specified wrong-base error."
+    },
+    {
+      "draft_id": "COMPASS-ALTERNATE-002",
+      "blind_selected_option": "D",
+      "blind_selected_text": "←",
+      "provisional_key": "D",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "N→NE→NW→N→W under +45°,−90° repeating."
+    },
+    {
+      "draft_id": "COMPASS-REFLECT-002",
+      "blind_selected_option": "B",
+      "blind_selected_text": "↖",
+      "provisional_key": "B",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "Reflection across vertical axis maps NE to NW."
+    },
+    {
+      "draft_id": "COMPASS-TWO-STEP-002",
+      "blind_selected_option": "C",
+      "blind_selected_text": "↘",
+      "provisional_key": "C",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "N→NE; reflection across east-west axis maps NE to SE."
+    },
+    {
+      "draft_id": "COMPASS-REFLECT-PAIR-002",
+      "blind_selected_option": "A",
+      "blind_selected_text": "↓",
+      "provisional_key": "A",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "Reflection of (−1,0) across y=x is (0,−1), south."
+    },
+    {
+      "draft_id": "LOGIC-MP-002",
+      "blind_selected_option": "A",
+      "blind_selected_text": "Permohonan R dapat diverifikasi.",
+      "provisional_key": "A",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "Both premises refer to application R and its complete file; modus ponens applies."
+    },
+    {
+      "draft_id": "MATRIX-COUNT-002",
+      "blind_selected_option": "C",
+      "blind_selected_text": "○△●",
+      "provisional_key": "C",
+      "key_match": true,
+      "verdict": "REINSPECTED",
+      "checks": {
+        "single_key": true,
+        "arithmetic_or_transform_verified": true,
+        "option_rationales_reproducible": true,
+        "wording_or_rule_explicit": true
+      },
+      "notes": "Rule is implicit rather than stated: rows and columns cycle the same three-symbol order. Each option is a permutation from the same symbol set; missing cell is ○△●."
+    }
+  ],
+  "limitations": [
+    "This is an AI reinspection, not a human SME review.",
+    "No empirical distractor functioning or psychometric evidence is available.",
+    "Revised staging content is not approved for canonical adoption."
+  ]
+}

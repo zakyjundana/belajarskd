@@ -1,0 +1,97 @@
+"pair_id","source_question_id_a","section_a","topic_a","stem_a","source_question_id_b","section_b","topic_b","stem_b","reviewer_id","label","rationale","confidence","reviewed_at"
+"SME-V7-001","SKD26-SET01-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET05-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 320 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-002","SKD26-SET01-TIU-006","TIU","Numerik – Persentase","Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET09-TIU-006","TIU","Numerik – Persentase","Sebuah unit menerima 440 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-003","SKD26-SET03-TIU-015","TIU","Numerik – Kecepatan kerja","Regu A menyelesaikan pekerjaan dalam 5 hari dan regu B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)","SKD26-SET03-TIU-016","TIU","Numerik – Kecepatan kerja","Dua regu memeriksa 240 berkas tanpa tumpang tindih. Regu pertama memeriksa 30 berkas sehari dan regu kedua 20. Setelah bekerja bersama selama 3 hari, regu kedua pindah tugas. Berapa lama seluruh pemeriksaan sejak hari pertama?","","","","",""
+"SME-V7-004","SKD26-SET01-TIU-016","TIU","Numerik – Kecepatan kerja","Tim A menyelesaikan pekerjaan dalam 4 hari dan tim B dalam 6 hari. Jika bekerja bersama dengan laju tetap, berapa lama pekerjaan selesai? (Bulatkan hingga dua angka desimal.)","SKD26-SET01-TIU-018","TIU","Numerik – Kecepatan kerja","Tim A menyelesaikan pekerjaan dalam 6 hari dan tim B dalam 17 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)","","","","",""
+"SME-V7-005","SKD26-SET01-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET10-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 440 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-006","SKD26-SET01-TIU-008","TIU","Numerik – Persentase","Sebuah unit menerima 340 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET06-TIU-008","TIU","Numerik – Persentase","Sebuah unit menerima 440 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-007","SKD26-SET01-TIU-008","TIU","Numerik – Persentase","Sebuah unit menerima 340 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET08-TIU-008","TIU","Numerik – Persentase","Sebuah unit menerima 520 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-008","SKD26-SET02-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 280 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET03-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 300 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-009","SKD26-SET01-TIU-006","TIU","Numerik – Persentase","Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET07-TIU-006","TIU","Numerik – Persentase","Sebuah unit menerima 404 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-010","SKD26-SET01-TIU-006","TIU","Numerik – Persentase","Sebuah unit menerima 304 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET02-TIU-006","TIU","Numerik – Persentase","Sebuah unit menerima 320 berkas. Sebanyak 25% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-011","SKD26-SET02-TIU-016","TIU","Numerik – Kecepatan kerja","Tim pertama mampu mendata seluruh arsip dalam 5 hari. Setelah tim itu bekerja sendiri selama 2 hari, tim kedua ikut membantu dengan kecepatan tetap 1/10 arsip per hari. Berapa hari lagi hingga pendataan selesai?","SKD26-SET02-TIU-018","TIU","Numerik – Kecepatan kerja","Dua mesin bersama-sama mencetak satu pesanan dalam 6 hari. Mesin pertama dapat mencetak pesanan itu sendirian dalam 10 hari. Dengan laju konstan, berapa hari yang diperlukan mesin kedua jika digunakan sendiri?","","","","",""
+"SME-V7-012","SKD26-SET01-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 260 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","SKD26-SET07-TIU-004","TIU","Numerik – Persentase","Sebuah unit menerima 360 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?","","","","",""
+"SME-V7-013","SKD26-SET09-TIU-032","TIU","Figural – Analogi arah","Sebuah filter gambar hanya memutar objek. Dua hasil pengujian ditunjukkan berikut ini.
+← menjadi ↓
+↑ menjadi ←
+Apa hasil penerapan filter yang sama pada ↙?","SKD26-SET10-TIU-032","TIU","Figural – Analogi arah","Tanda di sisi kanan gerbang merupakan hasil rotasi tetap dari tanda di sisi kiri.
+↑ menjadi ↘
+→ menjadi ↙
+Gerbang terakhir memiliki tanda ↖ di kiri. Tentukan tanda di kanan.","","","","",""
+"SME-V7-014","SKD26-SET01-TIU-035","TIU","Figural – Matriks simbol","Lengkapi pola matriks:
+●  ▲  ■
+▲  ■  ●
+■  ●  ?
+Simbol yang tepat untuk tanda tanya adalah...","SKD26-SET03-TIU-035","TIU","Figural – Matriks simbol","Lengkapi pola matriks:
+●  ●●  ●●●
+▲  ▲▲  ▲▲▲
+■  ■■  ?
+Simbol yang tepat untuk tanda tanya adalah...","","","","",""
+"SME-V7-015","SKD26-SET01-TIU-032","TIU","Figural – Analogi arah","Pada peta, arah awal dan hasil pemutaran ditulis berpasangan.
+↘ menjadi ↙
+↙ menjadi ↖
+Tentukan hasil untuk → jika besar dan arah putarannya tetap.","SKD26-SET03-TIU-032","TIU","Figural – Analogi arah","Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.
+↓ menjadi ↖
+← menjadi ↗
+Kartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?","","","","",""
+"SME-V7-016","SKD26-SET05-TIU-032","TIU","Figural – Analogi arah","Dua pasang ubin memperlihatkan putaran yang identik.
+↑ menjadi ↗
+→ menjadi ↘
+Ubin ketiga mula-mula berarah ↖. Pilih orientasi akhirnya.","SKD26-SET06-TIU-032","TIU","Figural – Analogi arah","Robot berbelok dengan sudut dan arah putar yang tetap pada setiap perintah.
+↙ menjadi →
+↖ menjadi ↓
+Jika robot menghadap ↓, tentukan arah setelah satu perintah.","","","","",""
+"SME-V7-017","SKD26-SET02-TIU-032","TIU","Figural – Analogi arah","Sebuah kenop mengubah arah penunjuk dengan satu putaran tetap.
+↖ menjadi ←
+↗ menjadi ↑
+Ke mana penunjuk menghadap setelah kenop bekerja pada ←?","SKD26-SET03-TIU-032","TIU","Figural – Analogi arah","Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.
+↓ menjadi ↖
+← menjadi ↗
+Kartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?","","","","",""
+"SME-V7-018","SKD26-SET04-TIU-035","TIU","Figural – Matriks simbol","Perhatikan kedua simbol di setiap sel. Gunakan pola baris dan kolom untuk melengkapi matriks.
+○■ ○▲ ○●
+△■ △▲ △●
+□■ □▲ ?
+Pasangan simbol yang tepat untuk mengisi tanda tanya adalah ...","SKD26-SET09-TIU-035","TIU","Figural – Matriks simbol","Setiap sel berisi empat lingkaran. Bandingkan posisi yang sama pada dua sel pertama di setiap baris untuk menentukan sel ketiga.
+○○●● ○●○● ○●●○
+○●○○ ●○○○ ●●○○
+○●●● ●●○● ?
+Kelompok lingkaran yang tepat untuk mengisi tanda tanya adalah ...","","","","",""
+"SME-V7-019","SKD26-SET01-TIU-032","TIU","Figural – Analogi arah","Pada peta, arah awal dan hasil pemutaran ditulis berpasangan.
+↘ menjadi ↙
+↙ menjadi ↖
+Tentukan hasil untuk → jika besar dan arah putarannya tetap.","SKD26-SET07-TIU-032","TIU","Figural – Analogi arah","Perhatikan dua contoh dari kolom masukan ke kolom keluaran.
+↗ menjadi ↘
+↘ menjadi ↙
+Rotasi kedua baris sama. Keluaran apa yang sesuai untuk masukan ↑?","","","","",""
+"SME-V7-020","SKD26-SET03-TIU-032","TIU","Figural – Analogi arah","Contoh pada kartu menunjukkan rotasi dari sisi depan ke sisi belakang.
+↓ menjadi ↖
+← menjadi ↗
+Kartu terakhir menampilkan ↘ di depan. Apa simbol di belakang?","SKD26-SET04-TIU-032","TIU","Figural – Analogi arah","Bandingkan arah jarum sebelum dan sesudah tombol ditekan sekali.
+→ menjadi ↑
+↓ menjadi →
+Jika jarum menunjuk ↗, bagaimana posisinya setelah satu tekanan dengan rotasi yang sama?","","","","",""
+"SME-V7-021","SKD26-SET02-TWK-010","TWK","Bahasa Indonesia – Kaidah EYD","Anda menyunting pengumuman jam buka loket. Layanan dimulai pukul delapan pagi di Jakarta. Kalimat mana yang menuliskan waktu tersebut dengan tepat?","SKD26-SET07-TWK-009","TWK","Bahasa Indonesia – Kaidah EYD","Anda memeriksa daftar pembelian dalam laporan kegiatan. Kalimat mana yang menggunakan tanda baca pada singkatan dengan tepat?","","","","",""
+"SME-V7-022","SKD26-SET03-TWK-010","TWK","Bahasa Indonesia – Kaidah EYD","Penulisan kata yang tepat terdapat pada kalimat ...","SKD26-SET07-TWK-009","TWK","Bahasa Indonesia – Kaidah EYD","Anda memeriksa daftar pembelian dalam laporan kegiatan. Kalimat mana yang menggunakan tanda baca pada singkatan dengan tepat?","","","","",""
+"SME-V7-023","SKD26-SET03-TWK-006","TWK","Empat Konsensus Dasar Negara","Lambang kepala banteng pada perisai Garuda Pancasila melambangkan sila ...","SKD26-SET04-TWK-006","TWK","Empat Konsensus Dasar Negara","Lambang rantai pada perisai Garuda Pancasila melambangkan sila ...","","","","",""
+"SME-V7-024","SKD26-SET05-TIU-021","TIU","Verbal – Silogisme","Setidaknya satu peserta bersertifikat bukan peserta kelas lanjutan. Setiap peserta bersertifikat merupakan peserta terdaftar. Apa yang dapat dipastikan dari kedua pernyataan tersebut?","SKD26-SET06-TIU-021","TIU","Verbal – Silogisme","Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...","","","","",""
+"SME-V7-025","SKD26-SET09-TIU-019","TIU","Verbal – Silogisme","Setiap program yang didanai merupakan program dengan target terukur. Paling sedikit satu program daerah bukan program dengan target terukur. Apa yang dapat dipastikan dari kedua pernyataan tersebut?","SKD26-SET09-TIU-023","TIU","Verbal – Silogisme","Semua program prioritas termasuk kelompok kegiatan terukur. Sebagian rencana kerja tidak termasuk kelompok kegiatan terukur. Kesimpulan yang pasti adalah ...","","","","",""
+"SME-V7-026","SKD26-SET04-TIU-019","TIU","Verbal – Silogisme","Semua sensor aktif memenuhi kriteria perangkat terpantau. Sebagian alat ukur termasuk sensor aktif. Kesimpulan yang pasti adalah ...","SKD26-SET04-TIU-023","TIU","Verbal – Silogisme","Semua sensor aktif termasuk perangkat terpantau. Sebagian alat ukur tidak termasuk perangkat terpantau. Kesimpulan yang pasti adalah ...","","","","",""
+"SME-V7-027","SKD26-SET07-TIU-021","TIU","Verbal – Silogisme","Jika sebuah laporan audit telah diperiksa, maka temuan hasil pemeriksaannya diterbitkan. Dalam kasus ini, temuan tersebut tidak diterbitkan. Kesimpulan yang tepat adalah ...","SKD26-SET09-TIU-021","TIU","Verbal – Silogisme","Jika sebuah program prioritas telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...","","","","",""
+"SME-V7-028","SKD26-SET06-TWK-009","TWK","Bahasa Indonesia – Kaidah EYD","Penggunaan tanda titik dua yang tepat terdapat pada kalimat ...","SKD26-SET10-TWK-009","TWK","Bahasa Indonesia – Kaidah EYD","Penggunaan tanda petik yang tepat terdapat pada kalimat ...","","","","",""
+"SME-V7-029","SKD26-SET06-TIU-021","TIU","Verbal – Silogisme","Jika sebuah produk lokal telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...","SKD26-SET10-TIU-021","TIU","Verbal – Silogisme","Jika sebuah peta risiko telah diperiksa, maka laporan hasil pemeriksaannya diterbitkan. Dalam kasus ini, laporan tidak diterbitkan. Kesimpulan yang tepat adalah ...","","","","",""
+"SME-V7-030","SKD26-SET10-TIU-019","TIU","Verbal – Silogisme","Semua peta risiko memenuhi kriteria bahaya teridentifikasi. Sebagian lokasi kerja termasuk peta risiko. Kesimpulan yang pasti adalah ...","SKD26-SET10-TIU-023","TIU","Verbal – Silogisme","Semua peta risiko termasuk kelompok bahaya teridentifikasi. Sebagian lokasi kerja tidak termasuk kelompok bahaya teridentifikasi. Kesimpulan yang pasti adalah ...","","","","",""
+"SME-V7-031","SKD26-SET01-TIU-021","TIU","Verbal – Silogisme","Setidaknya satu dokumen permohonan bukan dokumen bertanda tangan. Semua dokumen yang disetujui adalah dokumen bertanda tangan. Simpulan manakah yang pasti benar?","SKD26-SET03-TIU-021","TIU","Verbal – Silogisme","Setidaknya satu proposal daerah merupakan proposal terpilih. Setiap proposal terpilih merupakan proposal yang didanai. Apa yang dapat dipastikan dari kedua pernyataan tersebut?","","","","",""
+"SME-V7-032","SKD26-SET02-TWK-010","TWK","Bahasa Indonesia – Kaidah EYD","Anda menyunting pengumuman jam buka loket. Layanan dimulai pukul delapan pagi di Jakarta. Kalimat mana yang menuliskan waktu tersebut dengan tepat?","SKD26-SET03-TWK-008","TWK","Bahasa Indonesia – Kaidah EYD","Penulisan huruf kapital yang tepat terdapat pada kalimat ...","","","","",""
+"SME-V7-033","SKD26-SET02-TKP-035","TKP","Profesionalisme","Anda diminta menjadi mentor bagi CPNS baru. Anda ...","SKD26-SET08-TKP-030","TKP","Teknologi Informasi dan Komunikasi","Anda diminta mengamankan dokumen keuangan digital unit. Anda ...","","","","",""
+"SME-V7-034","SKD26-SET01-TIU-031","TIU","Numerik – Interpretasi data","Unit A menyelesaikan 160 berkas, unit B 122 berkas, dan unit C 102 berkas. Berapa total berkas yang selesai?","SKD26-SET09-TIU-017","TIU","Numerik – Kecepatan kerja","Unit kerja A menyelesaikan pekerjaan dalam 8 hari dan unit kerja B dalam 10 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)","","","","",""
+"SME-V7-035","SKD26-SET02-TIU-029","TIU","Numerik – Interpretasi data","Unit A menyelesaikan 145 berkas, unit B 109 berkas, dan unit C 89 berkas. Berapa total berkas yang selesai?","SKD26-SET09-TIU-017","TIU","Numerik – Kecepatan kerja","Unit kerja A menyelesaikan pekerjaan dalam 8 hari dan unit kerja B dalam 10 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)","","","","",""
+"SME-V7-036","SKD26-SET02-TIU-031","TIU","Numerik – Interpretasi data","Unit A menyelesaikan 167 berkas, unit B 127 berkas, dan unit C 105 berkas. Berapa total berkas yang selesai?","SKD26-SET09-TIU-016","TIU","Numerik – Kecepatan kerja","Unit kerja A menyelesaikan pekerjaan dalam 3 hari dan unit kerja B dalam 18 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)","","","","",""
+"SME-V7-037","SKD26-SET04-TWK-007","TWK","Bahasa Indonesia – Kata baku","Naskah laporan memuat daftar istilah yang akan dipakai di seluruh kantor. Sebagai penyunting, Anda harus memilih satu baris yang seluruh katanya baku menurut KBBI. Baris mana yang dapat dipakai tanpa perbaikan?","SKD26-SET06-TWK-010","TWK","Bahasa Indonesia – Kaidah EYD","Penulisan gabungan kata yang tepat terdapat pada kalimat ...","","","","",""
+"SME-V7-038","SKD26-SET03-TWK-029","TWK","Bela Negara","Desa Anda menerima dana untuk membangun pos siaga bencana, dan ada usulan memindahkan dana ke perbaikan balai desa. Sikap yang tepat adalah ...","SKD26-SET05-TWK-021","TWK","Integritas","Atasan meminta Anda membuat kuitansi perjalanan dinas dengan nilai lebih besar daripada biaya sebenarnya untuk menutup kebutuhan kantor. Sikap yang tepat adalah ...","","","","",""
+"SME-V7-039","SKD26-SET04-TWK-009","TWK","Bahasa Indonesia – Kaidah EYD","Pada kalimat majemuk setara dengan kata hubung “tetapi”, penempatan tanda koma yang tepat adalah ...","SKD26-SET04-TWK-029","TWK","Bela Negara","Seorang mahasiswa ingin bela negara, tetapi tidak berminat mendaftar komponen cadangan. Saran yang tepat adalah ...","","","","",""
+"SME-V7-040","SKD26-SET02-TIU-031","TIU","Numerik – Interpretasi data","Unit A menyelesaikan 167 berkas, unit B 127 berkas, dan unit C 105 berkas. Berapa total berkas yang selesai?","SKD26-SET09-TIU-018","TIU","Numerik – Kecepatan kerja","Sebuah pompa memasukkan 45 liter air per menit ke bak berkapasitas 900 liter. Saluran pembuangan yang terbuka mengeluarkan 15 liter per menit. Jika bak mula-mula berisi 180 liter, berapa menit sampai penuh?","","","","",""
+"SME-V7-041","SKD26-SET01-TWK-001","TWK","Pancasila – Ketuhanan","Forum warga lintas agama menyusun agenda peringatan hari besar keagamaan. Sikap yang paling sesuai dengan sila pertama Pancasila dan UUD 1945 adalah ...","SKD26-SET07-TWK-030","TWK","Bela Negara","Seorang pegawai diminta menjadi panitia peringatan Hari Bela Negara, tetapi ia menganggap kegiatan itu seremonial belaka. Sikap yang paling tepat adalah ...","","","","",""
+"SME-V7-042","SKD26-SET02-TKP-004","TKP","Pelayanan Publik","Atasan meminta Anda mendahulukan rekanan kantor yang datang terlambat. Anda ...","SKD26-SET04-TKP-036","TKP","Profesionalisme","Atasan menunjukkan catatan bahwa Anda tiga kali terlambat membuka loket bulan ini. Rekan piket harus melayani dua antrean sekaligus. Anda bisa mengatur ulang jadwal keberangkatan mulai besok. Bagaimana Anda menanggapi teguran itu?","","","","",""
+"SME-V7-043","SKD26-SET04-TKP-041","TKP","Anti Radikalisme","Anak Anda bercerita bahwa mentor kegiatan di luar sekolah mengajarkan anak-anak untuk melakukan kekerasan terhadap kelompok lain. Anda ...","SKD26-SET05-TKP-021","TKP","Sosial Budaya","Warga mengeluhkan suara pengeras suara kegiatan kelompok lain di sekitar kantor. Anda ...","","","","",""
+"SME-V7-044","SKD26-SET03-TIU-029","TIU","Numerik – Interpretasi data","Unit A menyelesaikan 152 berkas, unit B 114 berkas, dan unit C 92 berkas. Berapa total berkas yang selesai?","SKD26-SET09-TIU-017","TIU","Numerik – Kecepatan kerja","Unit kerja A menyelesaikan pekerjaan dalam 8 hari dan unit kerja B dalam 10 hari. Jika bekerja bersama dengan laju tetap, berapa hari pekerjaan selesai? (Bulatkan hingga dua angka desimal.)","","","","",""
