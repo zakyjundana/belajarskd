@@ -18282,42 +18282,42 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sedang",
-          "question": "Lengkapi pola matriks:\n○  △  □\n△  □  ○\n□  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Perhatikan kedua simbol di setiap sel. Gunakan pola baris dan kolom untuk melengkapi matriks.\n○■ ○▲ ○●\n△■ △▲ △●\n□■ □▲ ?\nPasangan simbol yang tepat untuk mengisi tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "○"
+              "text": "△●"
             },
             {
               "key": "B",
-              "text": "□"
+              "text": "□■"
             },
             {
               "key": "C",
-              "text": "△"
+              "text": "□●"
             },
             {
               "key": "D",
-              "text": "◇"
+              "text": "●□"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "□▲"
             }
           ],
           "answer": "C",
-          "explanation": "Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △.",
+          "explanation": "Simbol kiri tetap di setiap baris, sedangkan simbol kanan tetap di setiap kolom. Baris ketiga memakai persegi kosong (□) di kiri dan kolom ketiga memakai lingkaran penuh (●) di kanan. Gabungannya adalah □●.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
+          "v3_change": "Revisi figural #46 — Gabungan dua atribut yang ditentukan oleh baris dan kolom.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: ○ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
-            "B": "Tidak tepat: □ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
-            "C": "Tepat: △ melengkapi pola karena setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
-            "D": "Tidak tepat: ◇ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
-            "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △."
+            "A": "Tidak tepat: △● memakai segitiga kosong dari baris kedua. Baris ketiga memerlukan persegi kosong.",
+            "B": "Tidak tepat: □■ memuat persegi penuh dari kolom pertama. Simbol kanan di kolom ketiga adalah lingkaran penuh.",
+            "C": "Tepat: □● memadukan persegi kosong dari baris ketiga dengan lingkaran penuh dari kolom ketiga dalam urutan yang benar.",
+            "D": "Tidak tepat: ●□ membalik posisi kedua simbol. Simbol kosong harus berada di kiri dan simbol penuh di kanan.",
+            "E": "Tidak tepat: □▲ mengulang pasangan di kolom kedua. Segitiga penuh harus diganti dengan lingkaran penuh di kolom ketiga."
           }
         },
         {
@@ -38706,42 +38706,42 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sulit",
-          "question": "Lengkapi pola matriks:\n↖  ↑  ↗\n↑  ↗  →\n↗  →  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Baca setiap baris dari kiri ke kanan. Terapkan dua langkah perubahan yang sama pada setiap pasangan panah.\n↑↗ ↗↑ ↘↓\n↙→ →↙ →↖\n↘↑ ↑↘ ?\nPasangan simbol yang tepat untuk mengisi tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "↙"
+              "text": "↑↘"
             },
             {
               "key": "B",
-              "text": "↘"
+              "text": "↓↗"
             },
             {
               "key": "C",
-              "text": "↓"
+              "text": "↗↓"
             },
             {
               "key": "D",
-              "text": "←"
+              "text": "↑↙"
             },
             {
               "key": "E",
-              "text": "↗"
+              "text": "↓↖"
             }
           ],
           "answer": "B",
-          "explanation": "Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘.",
+          "explanation": "Dari kolom pertama ke kedua, kedua panah bertukar tempat. Dari kolom kedua ke ketiga, setiap panah dicerminkan terhadap garis mendatar tanpa bertukar tempat lagi. Komponen atas dan bawah berbalik, sedangkan kiri dan kanan tetap. Pada baris ketiga, ↘↑ menjadi ↑↘ lalu ↓↗.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
+          "v3_change": "Revisi figural #46 — Pertukaran posisi dan pencerminan panah terhadap garis mendatar.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: ↙ menunjuk arah yang salah (↙, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
-            "B": "Tepat: ↘ melengkapi pola karena arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
-            "C": "Tidak tepat: ↓ menunjuk arah yang salah (↓, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
-            "D": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
-            "E": "Tidak tepat: ↗ menunjuk arah yang salah (↗, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘."
+            "A": "Tidak tepat: ↑↘ hanya menunjukkan hasil pertukaran posisi di kolom kedua. Kedua arah masih perlu dicerminkan.",
+            "B": "Tepat: ↓↗ diperoleh dari ↑↘ karena ↑ menjadi ↓ dan ↘ menjadi ↗ saat dicerminkan terhadap garis mendatar.",
+            "C": "Tidak tepat: ↗↓ diperoleh jika pasangan awal ↘↑ langsung dicerminkan tanpa menukar posisi kedua panah terlebih dahulu.",
+            "D": "Tidak tepat: ↑↙ adalah hasil pencerminan ↑↘ terhadap garis tegak. Pola dua baris pertama membalik arah atas dan bawah.",
+            "E": "Tidak tepat: ↓↖ merupakan hasil putaran 180° dari ↑↘. Pencerminan mendatar mempertahankan komponen kanan pada panah kedua."
           }
         },
         {
@@ -43812,42 +43812,42 @@
           "number": 35,
           "topic": "Figural – Matriks simbol",
           "difficulty": "Sulit",
-          "question": "Lengkapi pola matriks:\n◇  ○  △\n○  △  ◇\n△  ◇  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+          "question": "Setiap sel berisi empat lingkaran. Bandingkan posisi yang sama pada dua sel pertama di setiap baris untuk menentukan sel ketiga.\n○○●● ○●○● ○●●○\n○●○○ ●○○○ ●●○○\n○●●● ●●○● ?\nKelompok lingkaran yang tepat untuk mengisi tanda tanya adalah ...",
           "options": [
             {
               "key": "A",
-              "text": "△"
+              "text": "●●●●"
             },
             {
               "key": "B",
-              "text": "◇"
+              "text": "○●○●"
             },
             {
               "key": "C",
-              "text": "○"
+              "text": "●○●○"
             },
             {
               "key": "D",
-              "text": "□"
+              "text": "○○●○"
             },
             {
               "key": "E",
-              "text": "●"
+              "text": "●○○○"
             }
           ],
           "answer": "C",
-          "explanation": "Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○.",
+          "explanation": "Dua lingkaran yang berbeda menghasilkan ●, sedangkan dua yang sama menghasilkan ○. Pada baris pertama, posisi kedua dan ketiga berbeda sehingga hasilnya ○●●○. Pada baris terakhir, ○●●● dan ●●○● berbeda di posisi pertama dan ketiga saja. Hasilnya ●○●○.",
           "scoring": {},
           "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
           "v2_audit_status": "REVISE",
-          "v3_change": "matriks diganti dengan pola penalaran beragam dari Batch 02 #37; kunci diverifikasi ulang",
+          "v3_change": "Revisi figural #46 — Perbandingan isian pada empat posisi bersesuaian.",
           "review_status": "perlu_tinjauan_SME",
           "option_explanations": {
-            "A": "Tidak tepat: △ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
-            "B": "Tidak tepat: ◇ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
-            "C": "Tepat: ○ melengkapi pola karena setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
-            "D": "Tidak tepat: □ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
-            "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○."
+            "A": "Tidak tepat: ●●●● mengisi semua posisi yang memiliki setidaknya satu lingkaran penuh. Posisi kedua dan keempat justru harus kosong karena kedua masukan sama-sama penuh.",
+            "B": "Tidak tepat: ○●○● menandai posisi yang sama, yaitu kedua dan keempat. Pola meminta posisi yang berbeda.",
+            "C": "Tepat: ●○●○ menandai perbedaan pada posisi pertama dan ketiga. Posisi kedua dan keempat sama sehingga keduanya kosong.",
+            "D": "Tidak tepat: ○○●○ hanya menandai perubahan dari penuh ke kosong. Posisi pertama juga berbeda, dari kosong ke penuh.",
+            "E": "Tidak tepat: ●○○○ hanya menandai perubahan dari kosong ke penuh. Posisi ketiga juga berbeda, dari penuh ke kosong."
           }
         },
         {

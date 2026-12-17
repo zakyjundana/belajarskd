@@ -77,11 +77,11 @@ test("canonical, Batch 02 and runtime figural matrices are one source with match
     .filter((q) => q.section === "TIU" && q.topic === "Figural – Matriks simbol");
   const compactById = new Map(bank.items.map((item) => [item.id, item]));
   const batchById = new Map(batch.questions.map((q) => [q.id, q]));
-  // Independently solved: cyclic rows, 90°/45° arrow rotation, growing counts, count + checkerboard fill.
+  // Independently solved: see the cell-by-cell rules in twk-tiu-deep-audit.test.mjs.
   const expected = {
     "SKD26-SET01-TIU-035": "▲", "SKD26-SET02-TIU-035": "↑", "SKD26-SET03-TIU-035": "■■■",
-    "SKD26-SET04-TIU-035": "△", "SKD26-SET05-TIU-035": "↓", "SKD26-SET06-TIU-035": "●",
-    "SKD26-SET07-TIU-035": "■■■■■■", "SKD26-SET08-TIU-035": "↘", "SKD26-SET09-TIU-035": "○",
+    "SKD26-SET04-TIU-035": "□●", "SKD26-SET05-TIU-035": "↓", "SKD26-SET06-TIU-035": "●",
+    "SKD26-SET07-TIU-035": "■■■■■■", "SKD26-SET08-TIU-035": "↓↗", "SKD26-SET09-TIU-035": "●○●○",
     "SKD26-SET10-TIU-035": "●●●●●"
   };
 
@@ -115,6 +115,8 @@ test("canonical, Batch 02 and runtime figural matrices are one source with match
     const item = compactById.get(question.id);
     assert.ok(item, question.id);
     assert.equal(item.k, "fma", question.id);
+    assert.equal(item.p, question.explanation, question.id + " runtime reasoning");
+    assert.equal(item.q, question.question.replaceAll("\n", "<br>"), question.id + " runtime grid");
     assert.deepEqual(item.o, question.options.map((option) => option.text), question.id);
     assert.equal(item.a, "ABCDE".indexOf(question.answer), question.id);
     assert.deepEqual(item.option_explanations, notes, question.id);

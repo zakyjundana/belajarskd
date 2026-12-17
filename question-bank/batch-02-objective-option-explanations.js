@@ -2291,11 +2291,11 @@
   },
   "SKD26-SET04-TIU-035": {
     "option_explanations": {
-      "A": "Tidak tepat: ○ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
-      "B": "Tidak tepat: □ sudah muncul di baris atau kolom terakhir; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
-      "C": "Tepat: △ melengkapi pola karena setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
-      "D": "Tidak tepat: ◇ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △.",
-      "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ○, △, □ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus △."
+      "A": "Tidak tepat: △● memakai segitiga kosong dari baris kedua. Baris ketiga memerlukan persegi kosong.",
+      "B": "Tidak tepat: □■ memuat persegi penuh dari kolom pertama. Simbol kanan di kolom ketiga adalah lingkaran penuh.",
+      "C": "Tepat: □● memadukan persegi kosong dari baris ketiga dengan lingkaran penuh dari kolom ketiga dalam urutan yang benar.",
+      "D": "Tidak tepat: ●□ membalik posisi kedua simbol. Simbol kosong harus berada di kiri dan simbol penuh di kanan.",
+      "E": "Tidak tepat: □▲ mengulang pasangan di kolom kedua. Segitiga penuh harus diganti dengan lingkaran penuh di kolom ketiga."
     }
   },
   "SKD26-SET05-TWK-001": {
@@ -4631,11 +4631,11 @@
   },
   "SKD26-SET08-TIU-035": {
     "option_explanations": {
-      "A": "Tidak tepat: ↙ menunjuk arah yang salah (↙, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
-      "B": "Tepat: ↘ melengkapi pola karena arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah.",
-      "C": "Tidak tepat: ↓ menunjuk arah yang salah (↓, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
-      "D": "Tidak tepat: ← menunjuk arah yang salah (←, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘.",
-      "E": "Tidak tepat: ↗ menunjuk arah yang salah (↗, bukan ↘); arah panah berputar 45° searah jarum jam pada setiap langkah ke kanan maupun ke bawah, sehingga sel kosong harus ↘."
+      "A": "Tidak tepat: ↑↘ hanya menunjukkan hasil pertukaran posisi di kolom kedua. Kedua arah masih perlu dicerminkan.",
+      "B": "Tepat: ↓↗ diperoleh dari ↑↘ karena ↑ menjadi ↓ dan ↘ menjadi ↗ saat dicerminkan terhadap garis mendatar.",
+      "C": "Tidak tepat: ↗↓ diperoleh jika pasangan awal ↘↑ langsung dicerminkan tanpa menukar posisi kedua panah terlebih dahulu.",
+      "D": "Tidak tepat: ↑↙ adalah hasil pencerminan ↑↘ terhadap garis tegak. Pola dua baris pertama membalik arah atas dan bawah.",
+      "E": "Tidak tepat: ↓↖ merupakan hasil putaran 180° dari ↑↘. Pencerminan mendatar mempertahankan komponen kanan pada panah kedua."
     }
   },
   "SKD26-SET09-TWK-001": {
@@ -5216,11 +5216,11 @@
   },
   "SKD26-SET09-TIU-035": {
     "option_explanations": {
-      "A": "Tidak tepat: △ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
-      "B": "Tidak tepat: ◇ sudah muncul di baris atau kolom terakhir; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
-      "C": "Tepat: ○ melengkapi pola karena setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya.",
-      "D": "Tidak tepat: □ bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○.",
-      "E": "Tidak tepat: ● bukan bagian dari tiga simbol yang membentuk pola; setiap baris memuat ◇, ○, △ tepat satu kali dan bergeser satu posisi ke kiri dari baris sebelumnya, sehingga sel kosong harus ○."
+      "A": "Tidak tepat: ●●●● mengisi semua posisi yang memiliki setidaknya satu lingkaran penuh. Posisi kedua dan keempat justru harus kosong karena kedua masukan sama-sama penuh.",
+      "B": "Tidak tepat: ○●○● menandai posisi yang sama, yaitu kedua dan keempat. Pola meminta posisi yang berbeda.",
+      "C": "Tepat: ●○●○ menandai perbedaan pada posisi pertama dan ketiga. Posisi kedua dan keempat sama sehingga keduanya kosong.",
+      "D": "Tidak tepat: ○○●○ hanya menandai perubahan dari penuh ke kosong. Posisi pertama juga berbeda, dari kosong ke penuh.",
+      "E": "Tidak tepat: ●○○○ hanya menandai perubahan dari kosong ke penuh. Posisi ketiga juga berbeda, dari penuh ke kosong."
     }
   },
   "SKD26-SET10-TWK-001": {

@@ -271,25 +271,55 @@ test("TWK Set 09 Pancasila naming explanation separates the 1945 speech from the
 test("every matrix fits its rule in all eight given cells and exactly one missing-cell option", () => {
   const arrows = [..."↑↗→↘↓↙←↖"];
   const rotate = (symbols, step) => (r, c) => symbols[(c + step * r + 3) % 3];
+  const reflect = { "↑": "↓", "↗": "↘", "↙": "↖", "→": "→", "↘": "↗" };
+  const arrowPair = (r, c) => {
+    const pair = ["↑↗", "↙→", "↘↑"][r];
+    if (c === 0) return pair;
+    const swapped = [...pair].reverse();
+    return c === 1 ? swapped.join("") : swapped.map(a => reflect[a]).join("");
+  };
+  const dotCell = (r, c) => {
+    // A filled circle represents one bit. Combine both axes independently.
+    const seed = [[0b0011, 0b0101], [0b0100, 0b1000]];
+    const row = i => c === 2 ? seed[i][0] ^ seed[i][1] : seed[i][c];
+    const bits = r === 2 ? row(0) ^ row(1) : row(r);
+    return [8, 4, 2, 1].map(bit => bits & bit ? "●" : "○").join("");
+  };
   const rules = [
     rotate("●▲■", 1),
     (r, c) => arrows[2 * (r + c) % 8],
     (r, c) => "●▲■"[r].repeat(c + 1),
-    rotate("○△□", 1),
+    (r, c) => "○△□"[r] + "■▲●"[c],
     (r, c) => arrows[r + c],
     rotate("●▲■", -1),
     (r, c) => "●▲■"[r].repeat(r + c + 2),
-    (r, c) => arrows[(r + c + 7) % 8],
-    rotate("◇○△", 1),
+    arrowPair,
+    dotCell,
     (r, c) => "●○"[(r + c) % 2].repeat(r + c + 1)
   ];
   rules.forEach((rule, index) => {
     const id = "SKD26-SET" + String(index + 1).padStart(2, "0") + "-TIU-035";
     const q = get(id);
+    assert.equal(new Set(q.options.map(o => o.text)).size, 5, id);
     const grid = q.question.split("\n").slice(1, 4).map(line => line.trim().split(/\s+/));
     for (let r = 0; r < 3; r++) {
       assert.deepEqual(grid[r], [0, 1, 2].map(c => r === 2 && c === 2 ? "?" : rule(r, c)), id);
     }
     assert.deepEqual(q.options.filter(o => o.text === rule(2, 2)).map(o => o.key), [q.answer], id);
   });
+});
+
+test("Set 09 matrix distractors distinguish union, equality and one-way changes", () => {
+  const q = get("SKD26-SET09-TIU-035");
+  const [left, right] = q.question.split("\n")[3].split(/\s+/);
+  const compare = predicate => [...left].map((value, i) =>
+    predicate(value === "●", right[i] === "●") ? "●" : "○"
+  ).join("");
+  assert.deepEqual(q.options.map(o => o.text), [
+    compare((a, b) => a || b),
+    compare((a, b) => a === b),
+    compare((a, b) => a !== b),
+    compare((a, b) => a && !b),
+    compare((a, b) => !a && b)
+  ]);
 });

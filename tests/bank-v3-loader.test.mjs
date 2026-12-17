@@ -156,3 +156,36 @@ test("Set 10 TIU 029 uses only the canonical statements and notes after replacin
     assert.equal(note.startsWith("Tepat:"), display === item.a);
   }
 });
+
+test("all 120 option orders retain each matrix answer and its original A-E notes", async () => {
+  const bank = JSON.parse(await read("data/bank.json"));
+  const { sandbox } = await loadApp(okResponse(bank));
+  const matrices = sandbox.__BANK.filter(item => item.k === "fma");
+  assert.equal(matrices.length, 10);
+  sandbox.Math = Object.create(Math);
+  for (const raw of matrices) {
+    const orders = new Set();
+    for (let seed = 0; seed < 120; seed++) {
+      // Enumerate the 5 × 4 × 3 × 2 possible Fisher-Yates choices in this VM only.
+      let remaining = seed;
+      let width = 5;
+      sandbox.Math.random = () => {
+        const choice = remaining % width;
+        remaining = Math.floor(remaining / width);
+        const sample = (choice + 0.5) / width;
+        width -= 1;
+        return sample;
+      };
+      const item = sandbox.__inst(raw);
+      orders.add(item.optionIndexes.join(""));
+      assert.equal(item.o[item.a], raw.o[raw.a], raw.id);
+      for (const [display, original] of item.optionIndexes.entries()) {
+        const note = item.raw.option_explanations["ABCDE"[original]];
+        assert.equal(item.o[display], raw.o[original], raw.id);
+        assert.ok(note.includes(item.o[display]), raw.id);
+        assert.equal(note.startsWith("Tepat:"), display === item.a, raw.id);
+      }
+    }
+    assert.equal(orders.size, 120, raw.id);
+  }
+});
