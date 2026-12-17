@@ -36,8 +36,15 @@ This is an AI reinspection, not an additional human SME review.
 - The 24 ACCEPT items are byte-equivalent at the item-object level to Revision 002.
 - No structural regression found.
 
+## Required final human re-review before pilot
+Because eight items were edited after the first human review, the affected items must receive a short second blind review by both human reviewers before pilot approval. Separate key-blind packets are prepared:
+- `REVIEWER-A-POST-REVISION-003-8-ITEMS.csv`
+- `REVIEWER-B-POST-REVISION-003-8-ITEMS.csv`
+
+Both reviewers should independently recheck only these eight changed items, then lock their sheets. Any disagreement or alternative defensible answer returns to adjudication. The other 24 items do not need to be re-reviewed because their item objects are unchanged.
+
 ## Pilot readiness
-The content is structurally consistent and the eight adjudication actions have been applied. The pilot candidate should be frozen using this exact source hash. Pilot administration and empirical analysis are still pending; no candidate response data exists yet. Do not use synthetic responses as evidence of item quality.
+The content is structurally consistent and the eight adjudication actions have been applied. **Pilot administration is not yet approved** until both reviewers complete this targeted second blind review and any resulting adjudication is closed. After that, freeze the pilot candidate using this exact source hash. No candidate response data exists yet. Do not use synthetic responses as evidence of item quality.
 
 Before fielding, prepare the administration copy without keys/rationales, define the target population, administration conditions, and minimum response-data requirements. Preserve the answer key separately for scoring. Analyze item difficulty, discrimination, distractor selection/functioning, omissions, and response-time anomalies where available.
 
