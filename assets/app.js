@@ -6,7 +6,7 @@ const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const escText=s=>esc(s).replace(/&lt;br\\s*\\/?&gt;/gi,'<br>');
+const escExplanation=s=>esc(s).replace(/&lt;br\s*\/?&gt;/gi,'<br>');
 const fmt=n=>Number(n).toLocaleString('id-ID');
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const L='ABCDE';
@@ -377,8 +377,8 @@ function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg')
   return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${optionContent}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
  const sourceNotes=reveal?(it.option_explanations||(it.raw?(it.tkp?it.raw.score_rationales:it.raw.option_explanations):null)):null;
  const optionNotes=sourceNotes?(it.optionIndexes?it.optionIndexes.map((original,display)=>({letter:L[display],text:sourceNotes[L[original]]})):[...L].map(letter=>({letter,text:sourceNotes[letter]})).filter(x=>x.text)):[];
- const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${escText(x.text)}</li>`).join('')}</ol></details>`:'';
- return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${escText(it.p)}</div>`:'')+notesHtml}
+ const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${escExplanation(x.text)}</li>`).join('')}</ol></details>`:'';
+ return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${escExplanation(it.p)}</div>`:'')+notesHtml}
 
 
 function generatedNumericRationale(it,value){
