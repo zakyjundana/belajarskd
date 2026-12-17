@@ -1,3 +1,4 @@
+import { pilotSourceIndex } from "./pilot-option-index.mjs";
 import { auditRuntimeBank } from "./audit-runtime-bank.mjs";
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -72,7 +73,7 @@ export function loadSet08Registry(root = process.cwd()) {
   for (const source of canonicalItems) {
     const item = runtimeById.get(source.id);
     if (!item) throw new Error("Runtime bank missing " + source.id);
-    // Pilot option_index is the canonical A-E index. The compact bank sorts by score.
+    // The report uses canonical A-E even when the CSV uses compact score order.
     const scores = LETTERS.map(key => source.scoring[key]);
     if (item.tkp !== 1 || registry.has(source.id) || source.scoring[source.answer] !== 5 ||
         !LETTERS.every((key, index) => source.options[index]?.key === key && scores.includes(index + 1))) {
@@ -94,7 +95,8 @@ export function loadSet08Registry(root = process.cwd()) {
     if (Object.keys(scoreRationales).length !== 5) throw new Error("Missing rationales for " + source.id);
     registry.set(source.id, {
       id: source.id, subtest: "TKP", topic: source.topic, difficultyLabel: source.difficulty,
-      options: source.options.map(option => option.text), scores, scoreRationales
+      options: source.options.map(option => option.text), scores, scoreRationales,
+      compactToSource: item.scores.map(score => scores.indexOf(score))
     });
   }
   return registry;
@@ -113,7 +115,7 @@ export function analyzeSet08Pilot(registry, rawRows, options = {}) {
     const sessionId = String(row.session_id || "").trim();
     const questionId = String(row.question_id || "").trim();
     const rawIndex = String(row.option_index ?? "").trim();
-    const optionIndex = rawIndex === "" ? null : Number(rawIndex);
+    let optionIndex = rawIndex === "" ? null : Number(rawIndex);
     if (!participantId || !sessionId || !questionId ||
         (optionIndex !== null && (!Number.isInteger(optionIndex) || optionIndex < 0 || optionIndex > 4))) {
       invalidRows += 1; continue;
@@ -121,6 +123,7 @@ export function analyzeSet08Pilot(registry, rawRows, options = {}) {
     if (row.bank_version && row.bank_version !== BANK_VERSION) { versionMismatches += 1; continue; }
     const question = registry.get(questionId);
     if (!question) { unknownIds += 1; continue; }
+    optionIndex = pilotSourceIndex(row, question, optionIndex);
     const key = participantId + "::" + sessionId + "::" + questionId;
     if (responses.has(key)) { duplicateRows += 1; continue; }
     responses.set(key, {
