@@ -27,6 +27,7 @@ concurrency:
 jobs:
   backup:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.D1_BACKUP_ENABLED == 'true')
+    environment: d1-ops
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -62,6 +63,16 @@ jobs:
           tar -cf snapshot.tar bookmark.json backup.sql
           printf '%s' "$KEY" | gpg --batch --pinentry-mode loopback --passphrase-fd 0 --symmetric --cipher-algo AES256 -o snapshot.tar.gpg snapshot.tar
           printf '%s' "$KEY" | gpg --batch --pinentry-mode loopback --passphrase-fd 0 --decrypt snapshot.tar.gpg | cmp - snapshot.tar
+      - name: Test recovery from the encrypted archive
+        env:
+          KEY: ${{ secrets.D1_BACKUP_PASSPHRASE }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir "$RUNNER_TEMP/recovery"
+          printf '%s' "$KEY" | gpg --batch --pinentry-mode loopback --passphrase-fd 0 --decrypt "$RUNNER_TEMP/snapshot.tar.gpg" | tar -xf - -C "$RUNNER_TEMP/recovery" bookmark.json backup.sql
+          unset KEY
+          python3 scripts/verify-d1-backup.py "$RUNNER_TEMP/recovery" "$TARGET"
       - uses: actions/upload-artifact@v4
         with:
           name: d1-${{ env.TARGET }}-${{ github.run_id }}-${{ github.run_attempt }}
@@ -76,4 +87,4 @@ jobs:
           CONFIRMATION: ${{ inputs.confirmation }}
         run: node scripts/d1-ops.mjs migrate "$TARGET" "$CONFIRMATION"
       - if: always()
-        run: rm -f "$RUNNER_TEMP"/{bookmark.json,backup.sql,snapshot.tar,snapshot.tar.gpg}
+        run: rm -f "$RUNNER_TEMP"/{bookmark.json,backup.sql,snapshot.tar,snapshot.tar.gpg,recovery/backup.sql,recovery/bookmark.json}
