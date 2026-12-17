@@ -98,3 +98,19 @@ test("benchmark reports deterministic counters",()=>{
   assert.ok(report.benchmark.elapsedMs>=0);
   assert.equal(report.benchmark.theoreticalPairs,250*249/2);
 });
+test("PPJoin includes exact Jaccard boundaries in either order",()=>{
+  const words=Array.from({length:18},(_,i)=>"word"+i);
+  const short=q("short",words.slice(0,15).join(" "));
+  const long=q("long",words.join(" "));
+  // 15 and 18 distinct words produce nested sets of 29 and 35 tokens.
+  const threshold=29/35;
+  for(const rows of [[short,long],[long,short]]) {
+    assert.equal(validateBank(rows,{threshold}).nearDuplicatePairs.length,1);
+    assert.equal(validateBank(rows,{threshold:threshold+Number.EPSILON}).nearDuplicatePairs.length,0);
+  }
+});
+
+test("empty banks and stems without usable tokens cannot pass",()=>{
+  assert.equal(validateBank([]).status,"FAIL");
+  assert.equal(validateBank([q("X","...")]).status,"FAIL");
+});

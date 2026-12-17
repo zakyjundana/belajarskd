@@ -99,8 +99,10 @@ export function validateBank(input,options={}) {
     if((index&127)===127){incompleteReason=checkBudget();if(incompleteReason)break;}
   }
   const errors=[],warnings=[],ids=new Set();
+  if(!input.length) errors.push("Bank must contain questions.");
   for(const q of questions) {
     if(!q.text.trim()) errors.push(q.id+": empty question text");
+    else if(!q.tokens.length) errors.push(q.id+": no usable question tokens");
     if(ids.has(q.id)) errors.push(q.id+": duplicate question ID");
     ids.add(q.id);
   }
@@ -119,18 +121,24 @@ export function validateBank(input,options={}) {
   const vocabulary=[...df.keys()].sort((a,b)=>(df.get(a)-df.get(b))||a.localeCompare(b));
   const tokenId=new Map(vocabulary.map((token,index)=>[token,index]));
   const ordered=questions.map((q)=>({...q,tokens:Uint32Array.from(q.tokens.map((token)=>tokenId.get(token)).sort((a,b)=>a-b))}));
-  const prefixLength=(length)=>Math.max(0,length-Math.ceil(threshold*length)+1);
+  // Multiplication can round above an integer, e.g. (29/35)*35.
+  // Use the same ratio comparison as exact verification at the boundary.
+  const prefixLength=(length)=>{
+    if(!length)return 0;
+    const floor=Math.floor(threshold*length);
+    const required=floor/length>=threshold ? floor : floor+1;
+    return length-required+1;
+  };
   const inverted=new Map(),verified=[],uf=unionFind(questions.length);
   let candidatePairsEvaluated=0,indexEntriesTotal=0;
   for(let i=0;i<ordered.length&&!incompleteReason;i++) {
-    const current=ordered[i],minLength=Math.ceil(threshold*current.tokens.length);
-    const maxLength=Math.floor(current.tokens.length/threshold),seen=new Set();
-    const prefix=prefixLength(current.tokens.length);
+    const current=ordered[i],length=current.tokens.length,seen=new Set();
+    const prefix=prefixLength(length);
     for(let p=0;p<prefix;p++) {
       const posting=inverted.get(current.tokens[p]);
       if(!posting)continue;
       for(const prior of posting) {
-        if(prior.length<minLength||prior.length>maxLength||seen.has(prior.index))continue;
+        if(Math.min(prior.length,length)/Math.max(prior.length,length)<threshold||seen.has(prior.index))continue;
         seen.add(prior.index);candidatePairsEvaluated++;
         const similarity=jaccard(questions[prior.index].tokens,questions[i].tokens);
         if(similarity>=threshold) {
