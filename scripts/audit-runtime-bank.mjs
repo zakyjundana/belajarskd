@@ -272,7 +272,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const comparison = auditCanonicalTkp(source.sets.flatMap(set => set.questions), editorialQuestions);
   console.log("TKP score differences against the alternative bank: " +
     comparison.scoreDisagreementsOnMatchedTexts + "/" + comparison.matchedOptionTextsWithAlternative);
-  console.log("Pending release checks: SME review, independent rubric review and authenticated Preview.");
+  console.log("Beta requires authenticated Preview QA outside this audit. Full validation still requires SME review, independent rubric review and empirical pilot data.");
   if (report.errors.length) process.exitCode = 1;
   
 }

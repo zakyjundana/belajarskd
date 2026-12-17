@@ -263,3 +263,21 @@ test("TWK official-language and national-emblem rationales reflect current legal
   assert.equal(runtimeEmblem.p, escapeForRuntime(emblem.explanation));
   assert.equal(runtimeEmblem.option_explanations.D, emblem.option_explanations.D);
 });
+
+test("beta disclosures accompany practice, history, tryout entry and results", () => {
+  const section = id => home.split('id="v-' + id + '">')[1].split('</section>')[0];
+  assert.match(home, /Bank soal beta[\s\S]*?belum divalidasi oleh ahli independen[\s\S]*?belum dikalibrasi/);
+  assert.match(section("latihan"), /Latihan beta[\s\S]*?rubrik editorial/);
+  assert.match(section("riwayat"), /Skor TKP beta/);
+  const start = app.slice(app.indexOf("function tryout("), app.indexOf("$('#tstart').onclick"));
+  const results = app.slice(app.indexOf("function result()"), app.indexOf('id="tnew"'));
+  for (const view of [start, results]) {
+    assert.match(view, /[Bb]eta/);
+    assert.match(view, /rubrik editorial/);
+    assert.match(view, /tidak memprediksi kelulusan/);
+  }
+  const beforePilot = start.split('id="tpilot"')[0];
+  assert.match(beforePilot, /Pilot bersifat sukarela/);
+  assert.match(beforePilot, /CSV.*perangkat/);
+  assert.match(beforePilot, /riwayat akun/);
+});
