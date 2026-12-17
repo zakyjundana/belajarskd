@@ -1,5 +1,7 @@
 # Status integrasi #46–54
 
+Untuk perubahan setelah #54, lihat [integrasi bank dan daftar ID yang berubah](../../audits/integrasi-bank-2026-12-17.md). Keterangan berikut merujuk pada snapshot #54.
+
 Baseline Git adalah 3d05b2e. Urutan review mengikuti main → #46 → #47 → #48 → #49 → #50 → #51 → #52 → #53 → #54. Laporan audit dan rekomendasi pada tiap tahap menggambarkan snapshot asal. Gunakan bank kanonis dan hasil pengujian ulang untuk melihat kondisi aktif.
 
 - #46 memuat revisi aktif SET10-TIU-029, tiga matriks dan 20 silogisme. Berkas pr-46.json menyimpan seluruh 165 usulan asli, termasuk versi lama soal yang direvisi. Periksa per ID sebelum mengadopsi usulan lain. Pertahankan alasan per opsi di main.
