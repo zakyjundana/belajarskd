@@ -1,0 +1,9 @@
+/dist/
+/.wrangler/
+/.dev.vars*
+/.env*
+/node_modules/
+__pycache__/
+*.sql.enc
+*.sql.age
+/backup*.sql
