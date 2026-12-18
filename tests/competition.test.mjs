@@ -449,6 +449,11 @@ test("SKD aggregates are traceable to unique official pages and contain only gro
     assert.equal(national.dicts[3][row[4]],h.kind);
     assert.equal(typeof related,"boolean");
   }
+  const bin=archiveRows.filter(h=>h.source==="1");
+  assert.equal(bin.length,113);
+  assert.equal(bin.reduce((sum,h)=>sum+h.n,0),230);
+  assert.equal(index.get("1-388").avg,369.33);
+  assert.equal(Object.values(skdHistory.matches).filter(([key])=>key.startsWith("1-")).length,4);
   assert.equal(index.get("6-162").n,1773);
   assert.equal(index.get("6-162").avg,395.35);
 });

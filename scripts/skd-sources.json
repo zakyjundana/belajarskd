@@ -48,5 +48,10 @@
     "name": "Mahkamah Agung",
     "url": "https://www.mahkamahagung.go.id/files/20250131202913_Lampiran_II_Rincian_Hasil_Akhir_Pasca_Sanggah_Pengadaan_SKD_dan_SKB_Pengadaan_PNS_TA_2024.pdf",
     "sha256": "84f3daf5436b365eba53ea47ee2393ec28550e121cc09790eee303ecee204b1d"
+  },
+  "1": {
+    "name": "BIN",
+    "url": "https://bin.go.id/Dokumen/DownloadFile?ID=71074718-65d1-48b7-8cd4-bd5557df76f1&Extension=.pdf&FileName=71074718-65d1-48b7-8cd4-bd5557df76f1",
+    "sha256": "2c81f4a23234226ee60f943f7a1bd17897472aeee33a44b17ce3875f155bca24"
   }
 }
