@@ -39,11 +39,67 @@ export function grade(packet, answers) {
   return score;
 }
 
-export async function board(db, user, week, target, now) {
+function periodBounds(week, now) {
   const local = new Date(now + 7 * 3600000);
   local.setUTCHours(0, 0, 0, 0);
   const today = local.getTime() - 7 * 3600000;
   const since = week ? today - ((local.getUTCDay() + 6) % 7) * 86400000 : 0;
+  return {today,since};
+}
+
+// Ordinary and pilot scores were saved privately. Only return grouped counts
+// and the signed-in participant's own score and rank, never a list of results.
+export async function community(db,user,week,now){
+  const since = periodBounds(week,now).since;
+  const query = `WITH raw AS (
+  SELECT p.user_id, json_extract(j.value,'$.r') r,
+    json_extract(j.value,'$.TWK') w,json_extract(j.value,'$.TIU') i,
+    json_extract(j.value,'$.TKP') k,json_extract(j.value,'$.createdAt') dt
+  FROM user_learning_progress p, json_each(p.progress_json,'$.tryoutHistory') j
+), best AS (
+  SELECT user_id,MAX(w+i+k) score FROM raw
+  WHERE length(r)=110 AND substr(r,1,65) NOT GLOB '*[^bs]*'
+    AND substr(r,66) NOT GLOB '*[^1-5]*'
+    AND w=(30-length(replace(substr(r,1,30),'b','')))*5
+    AND i=(35-length(replace(substr(r,31,35),'b','')))*5
+    AND k=(45-length(replace(substr(r,66),'1','')))*1
+         +(45-length(replace(substr(r,66),'2','')))*2
+         +(45-length(replace(substr(r,66),'3','')))*3
+         +(45-length(replace(substr(r,66),'4','')))*4
+         +(45-length(replace(substr(r,66),'5','')))*5
+    AND julianday(dt) BETWEEN julianday(?) AND julianday(?)
+  GROUP BY user_id
+), ranks AS (
+  SELECT user_id,score,RANK() OVER (ORDER BY score DESC) position FROM best
+)
+SELECT min(500,CAST(score/50 AS INTEGER)*50) band,COUNT(*) n,
+  MAX(CASE WHEN user_id=? THEN score END) personal,
+  MAX(CASE WHEN user_id=? THEN position END) place
+FROM ranks GROUP BY band ORDER BY band DESC`;
+  const {results} = await db.prepare(query).bind(
+    new Date(since).toISOString(),new Date(now).toISOString(),user,user
+  ).all();
+  const population=results.reduce((sum,x)=>sum+x.n,0);
+  if(population<5)return {population,groups:[],mine:null};
+  const self=results.find(x=>x.place!=null);
+  const groups=[];
+  let top=550, pending=0;
+  for(const {band,n} of results){
+    pending+=n;
+    if(pending>=5){
+      groups.push({top,bottom:band,count:pending});
+      top=band-1;
+      pending=0;
+    }
+  }
+  const last=groups.at(-1);
+  last.bottom=0;
+  last.count+=pending;
+  return {population,groups,mine:self?{position:self.place,total:self.personal}:null};
+}
+
+export async function board(db, user, week, target, now) {
+  const {today,since}=periodBounds(week,now);
   const query = `WITH attempts AS (
     SELECT a.user_id,alias,twk,tiu,tkp,twk+tiu+tkp total,finished,
       ROW_NUMBER() OVER(PARTITION BY a.user_id ORDER BY twk+tiu+tkp DESC,finished,id) choice
@@ -95,7 +151,10 @@ async function handle(context) {
     const rows = params.has("board")
       ? await board(db, user, params.get("period") === "week", target, now)
       : [];
-    return json({ targets, rows });
+    const summary=params.has("board") && !target
+      ? await community(db,user,params.get("period")==="week",now)
+      : null;
+    return json({ targets, rows, summary });
   }
   const body = await readJson(request);
   if (body?.action === "save" || body?.action === "remove") {

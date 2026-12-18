@@ -95,3 +95,13 @@
     min-height: 38px;
   }
 }
+.live-status {display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0;color:var(--sec);font-size:14px}
+.live-status::before {content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.live-status[data-live=true]::before {color:light-dark(#21805c,#6dd5a5)}
+.live-status button {margin-left:auto}
+.community-board {margin:20px 0 28px}
+.community-board h2 {margin:0 0 8px;font-size:21px}
+.community-row {display:grid;grid-template-columns:84px 1fr 78px;align-items:center;gap:10px;margin:15px 0;font-size:14px;font-variant-numeric:tabular-nums}
+.community-row span:last-child {text-align:right}
+.community-row meter {width:100%;height:16px;accent-color:var(--ink)}
+.community-row meter::-webkit-meter-optimum-value {background:var(--ink)}

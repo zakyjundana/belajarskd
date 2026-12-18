@@ -175,3 +175,65 @@ test("ranking runs independently of pending redeem tables", async () => {
   assert.deepEqual(db.prepare("pragma foreign_key_check").all(), []);
   db.close();
 });
+
+test("community counts only consistent complete attempts, handles ties and small groups privately", async () => {
+  const {community}=await import("../functions/api/competition.js");
+  const {env,db}=fixture();
+  const now=Date.parse("2026-12-18T06:00:00+07:00");
+  function score(right,days=0){
+    return {TWK:right*5,TIU:175,TKP:225,createdAt:new Date(now-days*86400000).toISOString(),r:"b".repeat(right)+"s".repeat(30-right)+"b".repeat(35)+"5".repeat(45)};
+  }
+  const add=(id,...tries)=>{
+    db.prepare("INSERT OR IGNORE INTO users(id,email) VALUES(?,?)").run(id,id+"@example.test");
+    db.prepare("INSERT INTO user_learning_progress(user_id,progress_json) VALUES(?,?)").run(id,JSON.stringify({tryoutHistory:tries}));
+  };
+  add("one",score(2),score(21),score(25,7));
+  add("two",score(21));
+  add("three",{...score(30),r:"k".repeat(110)}, {...score(30),TWK:100},score(30,-2));
+  assert.deepEqual(await community(env.DB,"one",false,now),{population:2,groups:[],mine:null});
+  for(let i=0;i<10;i++)add("other"+i,score(i<3?22:i));
+  const all=await community(env.DB,"one",false,now);
+  assert.equal(all.population,12);
+  assert.deepEqual(all.mine,{position:1,total:525});
+  assert.deepEqual(all.groups.map(g=>g.count),[5,7]);
+  const week=await community(env.DB,"one",true,now);
+  assert.deepEqual(week.mine,{position:4,total:505});
+  const stranger=await community(env.DB,"three",true,now);
+  assert.equal(stranger.mine,null);
+  assert.ok(!JSON.stringify(stranger).includes("other"));
+  db.close();
+});
+
+test("live updates pause on a hidden leaderboard and stop after navigation",async()=>{
+  const listeners={},timers=new Map();
+  const register=(k,fn)=>listeners[k]=fn;
+  const remove=k=>delete listeners[k];
+  const stamp={},refresh={},body={},status={dataset:{},querySelector:key=>key==="button"?refresh:stamp};
+  const root={querySelector:key=>key===".live-status"?status:body,
+    querySelectorAll:()=>[{value:"all"},{value:""}],append(){}};
+  const window={addEventListener:register,removeEventListener:remove};
+  const document={hidden:false,querySelector:()=>null,getElementById:()=>root,createElement:()=>({}),addEventListener:register,removeEventListener:remove};
+  let calls=0;
+  const fetch=async url=>{
+    if(url.startsWith("/data"))return Response.json(catalog);
+    if(!url.includes("?board"))return Response.json({targets:[]});
+    calls++;
+    return Response.json({rows:[],summary:{population:20+calls,mine:null,groups:[{bottom:0,top:550,count:20+calls}]}});
+  };
+  runInNewContext(readFileSync("assets/competition.js","utf8"),{window,document,fetch,URLSearchParams,location:{hash:"#leaderboard"},
+    setTimeout(fn,ms){timers.set(ms,fn);return ms},clearTimeout(ms){timers.delete(ms)}});
+  await window.SKDCompetition.page("leaderboard",[],()=>{});
+  assert.match(body.innerHTML,/21 peserta/);
+  await timers.get(60000)();
+  assert.match(body.innerHTML,/22 peserta/);
+  document.hidden=true;
+  listeners.visibilitychange();
+  assert.equal(timers.size,0);
+  document.hidden=false;
+  listeners.visibilitychange();
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(calls,3);
+  listeners.hashchange();
+  assert.equal(timers.size,0);
+  assert.equal(listeners.visibilitychange,undefined);
+});
