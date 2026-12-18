@@ -1,0 +1,52 @@
+{
+  "2": {
+    "name": "BPK",
+    "url": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2025/03/Lampiran-Rekap-Hasil-Integrasi-SKD-dan-SKB-Rincian-_0.pdf",
+    "sha256": "547d330259350bfb1cc7b4ba0294fac5de06464986ec4a445e911ca7fe5c6c71"
+  },
+  "6": {
+    "name": "Kejaksaan",
+    "url": "https://media-mysimkari.kejaksaan.go.id/app-storage/pengumuman_casn/HASIL_INTEGRASI_SKD_SKB_LAMPIRAN_II_DETAIL.pdf",
+    "sha256": "22f603dda7a277b6c73fe56a799769bc98a1535a822471cd70c48f5827936857"
+  },
+  "9": {
+    "name": "Kemenkumham Sulawesi Tengah",
+    "url": "https://sulteng.kemenkum.go.id/attachments/0.PENGUMUMAN/Hasil_Integrasi_Nilai_SKD_dan_SKB_CPNS_Kemenkumham_Sulawesi_Tengah_TA_2024.pdf",
+    "sha256": "11bf9e26d61d0ad307193ecf949ab127fb49747a46692ea080c78361452bf728"
+  },
+  "14": {
+    "name": "Kemenkes",
+    "url": "https://casn.kemkes.go.id/documents24/cpns/Lampiran_II_Rincian_hasil_Integrasi_SKD_dan_SKB.pdf",
+    "sha256": "b84a8293730e4cb955b4e54d003fe7d0d26abdcb5220814ffbb670f186e48e4d"
+  },
+  "3post": {
+    "name": "BPKP",
+    "url": "https://www.bpkp.go.id/assets/pengumuman/file/1/20250120174801%20Lampiran%20I%20Rincian%20Hasil%20Integrasi%20SKD%20dan%20SKB.pdf",
+    "sha256": "b8b139511911c8fbb7d71239c0d29c23a5f7fb21e6f4e0f2956618eaf47ccca3"
+  },
+  "4post": {
+    "name": "BPS",
+    "url": "https://casn.bps.go.id/assets/docs/cpns/Lampiran-2-Rincian-Hasil-Integrasi-Nilai-SKD-dan-SKB-CPNS-BPS-TA-2024.pdf",
+    "sha256": "5543ce862d7b6b0eaafec3e83dd8eab3109c5085ad4aaf4833516a6a1cd4748f"
+  },
+  "15c": {
+    "name": "Kemenkeu",
+    "url": "https://rekrutmen.kemenkeu.go.id/api/Pengumuman/Lampiran/Download/2d8fafe4-cc2c-4c6f-b944-41b3d4d51f72",
+    "sha256": "196852edb202b8f35813f262e75fb9a4e70cb4f753b540205b2a1ec8afd2588a"
+  },
+  "19b": {
+    "name": "Kemendikbudristek",
+    "url": "https://casn.kemendikdasmen.go.id/s3/unduh?bn=renada2024&fn=Pengumuman+Hasil+Akhir+Seleksi+%28Kelulusan%29+Pasca+UD2+CPNS+2024_Lampiran+II.pdf",
+    "sha256": "3fed609d9369fe17acbca128f9d6f6a63968e644f3939e94c50458ad0b2704a5"
+  },
+  "20b": {
+    "name": "Kementan",
+    "url": "https://jambi.brmp.pertanian.go.id/index.php/informasi-publik/download/informasi-serta-merta/hasil-akhir-cpns-kementan-2024",
+    "sha256": "043e1741653c6a2766f1efbd9d29ec0ef955fb5783fee3a9d03938bf944f06d8"
+  },
+  "22final": {
+    "name": "Mahkamah Agung",
+    "url": "https://www.mahkamahagung.go.id/files/20250131202913_Lampiran_II_Rincian_Hasil_Akhir_Pasca_Sanggah_Pengadaan_SKD_dan_SKB_Pengadaan_PNS_TA_2024.pdf",
+    "sha256": "84f3daf5436b365eba53ea47ee2393ec28550e121cc09790eee303ecee204b1d"
+  }
+}

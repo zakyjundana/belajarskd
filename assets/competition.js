@@ -41,12 +41,13 @@
   };
   const kinds={"UMUM":"Umum","PUTRA/PUTRI PAPUA":"Putra/Putri Papua",
     "PENYANDANG DISABILITAS":"Penyandang Disabilitas","LULUSAN TERBAIK":"Lulusan Terbaik"};
-  let nationalCache;
+  let nationalCache, historyCache, archiveCache;
   async function catalog(targets=null) {
     const base=await read("/data/formasi.json");
     if (targets && targets.every(id=>id.startsWith("bpk26-"))) return base;
     try {
       const data=nationalCache ??= await read("/data/cpns-2026.json");
+      const history=historyCache ??= await read("/data/skd-history.json").catch(()=>null);
       const legacy=new Map(base.rows.map(f=>[f.id,f]));
       const [agency,role,area,kind,education]=data.dicts;
       const selected=targets && new Set(targets);
@@ -56,7 +57,10 @@
         const old=legacy.get(id);
         const org=agency[a],short=agencies[org]||org;
         const teacher=!education[e] && short==="Kemendikdasmen";
-        rows.push({...old,id,agency:org,short,role:role[r],area:area[l],
+        const [key,related]=history?.matches?.[id] || [];
+        const group=history?.groups?.[key];
+        const benchmark=old?.history || (group && {...group,related,reference:history.sources[group.source]});
+        rows.push({...old,history:benchmark,id,agency:org,short,role:role[r],area:area[l],
           region:old?.area,kind:kinds[kind[k]]||kind[k],quota,minAge,maxAge,str,
           education:education[e] || (teacher
             ? "S-1 atau D-IV sesuai jabatan dan sertifikat pendidik yang sesuai"
@@ -73,7 +77,7 @@
         seen.set(row.agency,row.order+1);
       }
       rows.sort((a,b)=>a.order-b.order);
-      return {...base,rows,open:data.open,close:data.close};
+      return {...base,rows,history,open:data.open,close:data.close};
     } catch {
       nationalCache=null;
       return {...base,partial:true};
@@ -94,8 +98,8 @@
     const h = f.history;
     const lines = [];
     if (f.agency && f.short!=="BPK" && f.kind!=="Umum")
-      return "Cek ambang khusus dan syarat instansi di SSCASN.";
-    if (s) {
+      lines.push("Cek ambang khusus dan syarat instansi di SSCASN.");
+    else if (s) {
       const needs =
         f.kind === "Umum"
           ? [
@@ -115,7 +119,8 @@
           ? "Kurang " + gap.map(([k, n]) => n + " poin " + k).join(", ")
           : "Ambang SKD terpenuhi",
       );
-      if (h) {
+    }
+    if (s && h) {
         const diff = sum(s) - h.avg;
         lines.push(
           diff === 0
@@ -125,9 +130,9 @@
                 (diff > 0 ? "atas" : "bawah") +
                 " rata-rata 2024",
         );
-      }
     }
     if (!h) lines.push("Belum ada data pembanding terverifikasi.");
+    if (h?.related) lines.push("Pembanding dari kelompok serupa");
     return lines.join(" · ");
   }
   function practice(score) {
@@ -257,6 +262,51 @@
     }
   }
 
+  function benchmarkCard(h, reference) {
+    return `<div class="benchmark">
+      ${h.related ? "<p><strong>Kelompok serupa</strong> · Unit atau syarat pendidikan bisa berbeda.</p>" : ""}
+      <strong>${fmt(h.avg)} / 550</strong> · rata-rata SKD ${h.n} peserta lulus akhir 2024
+      <p class="sm">Rentang ${h.min}–${h.max} · SKD terendah dari ${h.participants} peserta SKB · ${h.lowSKB}</p>
+      ${h.n===1 ? "<p class='sm'>Hanya satu lulusan. Gunakan sebagai gambaran terbatas.</p>" : ""}
+      ${h.education ? '<p class="sm">Data 2024 hanya untuk ' + esc(h.education) + "</p>" : ""}
+      ${h.edu ? `<details><summary>Kriteria 2024</summary><p class="sm">${esc(h.role)} · ${esc(h.kind)} · ${esc(h.area)}</p><p class="sm">${esc(h.edu)}</p></details>` : ""}
+      <a class="sm" href="${esc(reference.url)}#page=${h.page}" target="_blank" rel="noopener">Hasil ${esc(reference.name)} 2024, hlm. ${h.page}</a></div>`;
+  }
+
+  function bindArchive(root, history) {
+    const archive=root.querySelector(".skd-archive");
+    const input=root.querySelector(".archive-query");
+    const results=root.querySelector(".archive-results");
+    const more=root.querySelector(".archive-more");
+    let limit=15;
+    function show(){
+      const terms=normalize(input.value).split(/\s+/).filter(Boolean);
+      const hits=archiveCache.filter(h=>{
+        const text=normalize([history.sources[h.source].name,h.role,h.area,h.kind,h.edu].join(" "));
+        return terms.every(term=>text.includes(term));
+      });
+      more.hidden=hits.length<=limit;
+      results.innerHTML=`<p>${hits.length.toLocaleString("id-ID")} kelompok hasil 2024</p>`+
+        hits.slice(0,limit).map(h=>`<article class="panel"><h3>${esc(h.role)}</h3>
+          <p>${esc(history.sources[h.source].name)} · ${esc(h.kind)} · ${esc(h.area)}</p>
+          ${benchmarkCard(h,history.sources[h.source])}</article>`).join("");
+    }
+    archive.ontoggle=async()=>{
+      if(!archive.open)return;
+      results.textContent="Memuat arsip…";
+      try {
+        archiveCache ??= await read("/data/skd-archive.json");
+        input.disabled=false;
+        show();
+      } catch {
+        archiveCache=null;
+        results.textContent="Arsip gagal dimuat. Tutup lalu buka lagi untuk mencoba ulang.";
+      }
+    };
+    input.oninput=()=>{limit=15;show();};
+    more.onclick=()=>{limit+=15;show();};
+  }
+
   function explore(root, c, targets, score, train, interest) {
     const day = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
     const status =
@@ -268,6 +318,14 @@
     const saved = new Set(targets);
     const rows = c.rows;
     const orgs=[...new Set(rows.map(f=>f.agency||"Badan Pemeriksa Keuangan"))].sort();
+    const coverage=new Map();
+    for(const f of rows){
+      const org=f.agency||"Badan Pemeriksa Keuangan";
+      const item=coverage.get(org)||{count:0,matched:0};
+      item.count++;
+      if(f.history)item.matched++;
+      coverage.set(org,item);
+    }
     const total=n=>n.toLocaleString("id-ID");
     const seats=list=>total(list.reduce((sum,f)=>sum+f.quota,0));
     root.innerHTML = `<div class="head"><div><div class="eyebrow">CPNS Nasional 2026 · ${orgs.length} instansi</div>
@@ -282,7 +340,18 @@
       <p class="sm mut">Peminat menunjukkan jumlah akun Belajar SKD yang menyimpan formasi ini. Jumlah pelamar resmi SSCASN bisa berbeda.</p>
       <div class="panel focus-score">${score ? "Tryout terakhir · <strong>" + sum(score) + "/550</strong> · TWK " + score.TWK + " · TIU " + score.TIU + " · TKP " + score.TKP + " " + practice(score) : '<a href="#tryout">Kerjakan tryout</a> untuk membandingkan skormu.'}
       <p class="sm">Umum · TWK ≥65, TIU ≥80, TKP ≥166. Khusus BPK · TIU ≥60 dan total ≥286. Rekomendasi latihan memakai acuan umum.</p>
-      <p class="sm mut">Pembanding historis tersedia untuk 20 kelompok BPK dari hasil integrasi 2024. Kuota dan jurusan bisa berubah. Sampel kecil kurang mewakili persaingan. Memenuhi ambang atau melampaui rata-rata tidak menjamin masuk SKB atau lulus akhir.</p></div>
+      <p class="sm mut">${total(rows.filter(f=>f.history).length)} kelompok di ${new Set(rows.filter(f=>f.history).map(f=>f.agency)).size} instansi punya pembanding SKD 2024. Rata-rata dihitung dari nilai SKD peserta yang dinyatakan lulus akhir dalam lampiran masing-masing. Kuota dan jurusan bisa berubah. Sampel kecil kurang mewakili persaingan. Memenuhi ambang atau melampaui rata-rata tidak menjamin masuk SKB atau lulus akhir.</p></div>
+      ${c.history?.count ? `<details class="panel"><summary>Cakupan pembanding per instansi</summary>
+      <p>Jumlah formasi 2026 dengan pembanding dari seluruh formasi instansi. Angka nol berarti belum ada padanan terverifikasi.</p>
+      <ul>${orgs.map(org=>{
+        const item=coverage.get(org);
+        return `<li>${esc(agencies[org]||org)} · ${total(item.matched)} dari ${total(item.count)}</li>`;
+      }).join("")}</ul></details>
+      <details class="panel skd-archive"><summary>Arsip hasil 2024 · ${total(c.history.count)} kelompok</summary>
+      <p>Arsip mencakup jabatan lama yang belum punya padanan di katalog 2026. Nama instansi mengikuti dokumen 2024.</p>
+      <input class="archive-query" type="search" aria-label="Cari arsip 2024" placeholder="Contoh BPS Arsiparis" disabled>
+      <div class="archive-results"></div><button type="button" class="archive-more" hidden>Tampilkan lagi</button></details>` :
+      c.partial?"":'<p role="alert">Arsip nasional belum termuat. Muat ulang untuk mencoba lagi.</p>'}
       <div class="comp-filters">
       <input type="search" aria-label="Cari formasi" placeholder="Instansi, jabatan, jurusan, lokasi">
       ${filter("instansi",orgs)}
@@ -297,7 +366,8 @@
       <p role="status"></p><div class="comp-grid"></div>
       <div class="row"><button type="button" data-page="-1">Sebelumnya</button><span class="page-label"></span><button type="button" data-page="1">Berikutnya</button></div>`;
     const [query, agency, area, kind, quota, view] =
-      root.querySelectorAll("input,select");
+      root.querySelectorAll(".comp-filters input,.comp-filters select");
+    if(c.history?.count)bindArchive(root,c.history);
     if (showSaved && saved.size) view.selectedIndex=1;
     showSaved=false;
     const grid = root.querySelector(".comp-grid"),
@@ -331,7 +401,7 @@
       prev.hidden=next.hidden=pages<=1;
       prev.disabled=current===0;
       next.disabled=current+1>=pages;
-      note.textContent=total(list.length)+" kelompok formasi · "+seats(list)+" kursi · "+saved.size+" tersimpan";
+      note.textContent=total(list.length)+" kelompok formasi · "+seats(list)+" kursi · "+saved.size+" tersimpan · "+total(list.filter(f=>f.history).length)+" dengan pembanding 2024";
       grid.innerHTML =
         list.slice(current*perPage,(current+1)*perPage)
           .map((f) => {
@@ -345,14 +415,7 @@
           ${f.extraSource?`<a href="${f.extraSource}" class="sm" target="_blank" rel="noopener">Cek syarat guru di instansi</a>`:""}
           ${f.minAge?`<p class="sm">Usia ${f.minAge}–${f.maxAge} tahun${f.str?" · STR diperlukan":""}</p>`:""}
           ${f.related ? '<details><summary>Jurusan sepadan</summary><p class="sm">'+esc(f.related)+'</p></details>' : ''}
-          ${
-            h
-              ? `<div class="benchmark"><strong>${fmt(h.avg)} / 550</strong> · rata-rata SKD ${h.n} peserta lulus akhir 2024
-          <p class="sm">Rentang ${h.min}–${h.max} · SKD terendah dari ${h.participants} peserta SKB · ${h.lowSKB}</p>
-          ${h.education ? '<p class="sm">Data 2024 hanya untuk ' + esc(h.education) + "</p>" : ""}
-          <a class="sm" href="${c.historical}#page=${h.page}" target="_blank" rel="noopener">Hasil BPK 2024, hlm. ${h.page}</a></div>`
-              : ""
-          }
+          ${h ? benchmarkCard(h,h.reference || {url:c.historical,name:"BPK"}) : ""}
           <p>${analysis(f, score)}</p>
           <p class="sm target-interest">${Number.isInteger(count)
             ? `<strong>${count.toLocaleString("id-ID")} peminat</strong> di Belajar SKD${saved.has(f.id)?" · termasuk kamu":""}`
@@ -360,7 +423,8 @@
           <button data-target="${f.id}" aria-pressed="${saved.has(f.id)}">${saved.has(f.id) ? "Hapus dari incaran" : "Simpan incaran"}</button></article>`;
           })
           .join("") ||
-        "<p>Tidak ada hasil. Ubah filter atau simpan formasi lebih dulu.</p>";
+        (view.selectedIndex===2 ? "<p>Belum ada pembanding terverifikasi untuk filter ini. Coba cari di arsip 2024.</p>" :
+        "<p>Tidak ada hasil. Ubah filter atau simpan formasi lebih dulu.</p>");
     }
     root.querySelector(".comp-filters").oninput = ()=>{ current=0;render(); };
     root.onclick = async (e) => {
@@ -443,6 +507,17 @@
         </form>
       </details>
       <div class="live-status"><span role="status">Mengambil data…</span><button type="button">Perbarui</button></div>
+      ${c.history?.count ? `<details class="panel"><summary>Cakupan pembanding per instansi</summary>
+      <p>Jumlah formasi 2026 dengan pembanding dari seluruh formasi instansi. Angka nol berarti belum ada padanan terverifikasi.</p>
+      <ul>${orgs.map(org=>{
+        const item=coverage.get(org);
+        return `<li>${esc(agencies[org]||org)} · ${total(item.matched)} dari ${total(item.count)}</li>`;
+      }).join("")}</ul></details>
+      <details class="panel skd-archive"><summary>Arsip hasil 2024 · ${total(c.history.count)} kelompok</summary>
+      <p>Arsip mencakup jabatan lama yang belum punya padanan di katalog 2026. Nama instansi mengikuti dokumen 2024.</p>
+      <input class="archive-query" type="search" aria-label="Cari arsip 2024" placeholder="Contoh BPS Arsiparis" disabled>
+      <div class="archive-results"></div><button type="button" class="archive-more" hidden>Tampilkan lagi</button></details>` :
+      c.partial?"":'<p role="alert">Arsip nasional belum termuat. Muat ulang untuk mencoba lagi.</p>'}
       <div class="comp-filters"><select aria-label="Periode"><option value="all">Sepanjang waktu</option><option value="week">Minggu ini · sejak Senin WIB</option></select>
       <select aria-label="Kelompok"><option value="">Nasional</option>${c.rows
         .filter((f) => targets.includes(f.id))

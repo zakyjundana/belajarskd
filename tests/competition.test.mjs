@@ -424,14 +424,46 @@ test("SSCASN 2026 reconciles all national seats and preserves BPK targets",()=>{
   assert.deepEqual(external,ids);
 });
 
+const skdHistory=JSON.parse(readFileSync("data/skd-history.json","utf8"));
+const archiveRows=JSON.parse(readFileSync("data/skd-archive.json","utf8"));
+
+test("SKD aggregates are traceable to unique official pages and contain only group data",()=>{
+  assert.equal(archiveRows.length,skdHistory.count);
+  const index=new Map();
+  for(const h of archiveRows){
+    assert.deepEqual(Object.keys(h).sort(),"area avg edu kind lowSKB max min n page participants role source total".split(" "));
+    const ref=skdHistory.sources[h.source];
+    assert.match(new URL(ref.url).hostname,/\.go\.id$/);
+    assert.match(ref.sha256,/^[a-f0-9]{64}$/);
+    assert.ok(h.page>0 && h.participants>=h.n && h.n>0);
+    assert.ok(h.lowSKB<=h.min && h.min<=h.avg && h.avg<=h.max && h.max<=550);
+    assert.ok(Math.abs(h.avg-h.total/h.n)<0.005001);
+    index.set(h.source+"-"+h.page,h);
+  }
+  assert.equal(index.size,archiveRows.length);
+  const ids=new Map(national.rows.map(r=>[r[0],r]));
+  for(const [id,[key,related]] of Object.entries(skdHistory.matches)){
+    const row=ids.get(id), h=index.get(key);
+    assert.deepEqual(skdHistory.groups[key],h);
+    assert.equal(row[1],parseInt(h.source,10));
+    assert.equal(national.dicts[3][row[4]],h.kind);
+    assert.equal(typeof related,"boolean");
+  }
+  assert.equal(index.get("6-162").n,1773);
+  assert.equal(index.get("6-162").avg,395.35);
+});
+
 test("national search, agency, pagination and historic filters",async()=>{
   const grid={},filters={},note={scrollIntoView(){}},label={};
+  const archive={open:true},input={value:"BPS Arsiparis"},results={};
   const fields=Array.from({length:6},()=>({value:"",selectedIndex:0}));
   const root={querySelectorAll:()=>fields,querySelector:key=>({
+    ".skd-archive":archive,".archive-query":input,".archive-results":results,
     ".comp-grid":grid,".comp-filters":filters,"[role=status]":note,".page-label":label
   }[key]||{})};
   const window={},document={querySelector:()=>null,getElementById:()=>root};
   const fetch=async url=>Response.json(url.includes("cpns-2026")?national:
+    url.includes("skd-history")?skdHistory:url.includes("skd-archive")?archiveRows:
     url.includes("formasi.json")?catalog:{targets:[],interest:{}});
   runInNewContext(readFileSync("assets/competition.js","utf8"),{window,document,fetch,location:{hash:"#formasi"}});
   await window.SKDCompetition.page("formasi",[],()=>{});
@@ -453,6 +485,13 @@ test("national search, agency, pagination and historic filters",async()=>{
   fields[0].value=fields[2].value="";
   fields[5].selectedIndex=2;
   filters.oninput();
-  assert.match(note.textContent,/^20 kelompok/);
+  assert.ok(note.textContent.startsWith((20+Object.keys(skdHistory.matches).length)+" kelompok"));
+  fields[0].value="Jaksa Ahli Pertama";
+  filters.oninput();
+  assert.match(grid.innerHTML,/Kelompok serupa/);
+  assert.match(grid.innerHTML,/Hasil Kejaksaan 2024, hlm. 162/);
+  await archive.ontoggle();
+  assert.match(results.innerHTML,/ARSIPARIS/);
+  assert.doesNotMatch(results.innerHTML,/data-target/);
   assert.match(grid.innerHTML,/rata-rata SKD/);
 });

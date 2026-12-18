@@ -43,3 +43,28 @@ Pengingat formasi di dialog menuju perbandingan incaran tersimpan atau pencarian
 ## Peminat di Belajar SKD
 
 Setiap kartu menampilkan jumlah akun unik yang saat ini menyimpan kelompok formasi tersebut, termasuk akun sendiri. Satu akun boleh menyimpan beberapa kelompok. Total per kelompok dimuat saat membuka halaman Formasi dan diperbarui dari server setelah menyimpan atau menghapus incaran tersebut. Identitas peminat lain tidak dikirim. Jika data gagal dimuat, jumlah ditandai belum tersedia. Angka ini tidak mewakili pendaftaran resmi SSCASN.
+
+## Arsip hasil integrasi SKD dan SKB tahun 2024
+
+Firecrawl digunakan untuk menelusuri pengumuman instansi dan membuka lampiran resmi. Tautan dan SHA-256 untuk setiap berkas ada di [manifest sumber](../scripts/skd-sources.json). Arsip mencakup sebagian kelompok hasil 2024. Perubahan setelah versi tiap lampiran dapat memengaruhi hasil. Angka menggambarkan status kelulusan dalam dokumen, tanpa verifikasi pengangkatan.
+
+| Sumber 2024 | Kelompok arsip | Formasi 2026 dengan pembanding |
+| --- | ---: | ---: |
+| BPK | 49 | 20 |
+| BPKP | 15 | 6 |
+| BPS | 118 | 0 |
+| Kejaksaan | 48 | 7 |
+| Kemenkumham Sulawesi Tengah | 1 | 0 |
+| Kemenkes | 1.315 | 0 |
+| Kemenkeu | 53 | 2 |
+| Kemendikbudristek | 3.512 | 77 di Kemdiktisaintek |
+| Kementan | 622 | 51 |
+| Mahkamah Agung | 29 | 4 |
+
+BPS dan Kemenkes belum memiliki padanan yang memenuhi seluruh syarat. Lampiran daerah Kemenkumham tidak dipetakan ke KemenHAM, Kemenkum atau Kemenimipas. Unit lama Kemendikbudristek belum dapat dipadankan ke Kemendikdasmen. Lampiran rinci untuk Kemenag, Kemenhut dan KKP belum berhasil diakses. Belum ada rincian hasil akhir yang bisa diverifikasi untuk BGN, BIN, BSSN, Kemendukbangga/BKKBN, Kemenkop, Kemlu dan Polri.
+
+Rata-rata memakai total SKD mentah peserta berkode P/L dan variasi kelulusan yang didukung parser, dibagi jumlah lulusan. Skor diperiksa terhadap kolom konversi pada baris yang sama. Kelompok hanya disertakan jika jumlah skor dan jumlah yang lulus cocok dengan kedua angka pada rekap dan ada sedikitnya satu lulusan. Satu lulusan berarti nilai rata-rata sama dengan nilai orang tersebut. Arsip hanya berisi agregat dan deskripsi formasi. Simpan PDF dan data per peserta di luar repositori.
+
+Untuk membangun ulang, siapkan PyMuPDF dan simpan setiap PDF sesuai kunci manifest (misalnya 3post.pdf). Jalankan `python3 scripts/compile-skd-history.py /lokasi/pdf` dari root. Skrip memeriksa hash, mengenali dua tata letak Panselnas, lalu menulis arsip dan indeks pembanding. Arsip dimuat ketika panel dibuka. Pembanding BPK tetap mengikuti pemeriksaan khusus di atas.
+
+Pencocokan otomatis mensyaratkan satu kelompok dengan jabatan, jenis, unit dan setidaknya satu kualifikasi pendidikan yang sesuai. Ada normalisasi nama lokasi Kejaksaan dan MA, singkatan prodi serta jalur unit kampus pendahulu Kemdiktisaintek. Perbedaan unit, instansi pendahulu atau daftar jurusan ditandai sebagai kelompok serupa. Satu kelompok lama dapat membandingkan beberapa formasi baru. Hindari menjumlahkan lulusan dari kartu 2026. Nilai historis tidak menentukan ambang resmi atau peluang kelulusan.
