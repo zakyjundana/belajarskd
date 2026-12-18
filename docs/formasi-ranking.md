@@ -50,6 +50,7 @@ Firecrawl digunakan untuk menelusuri pengumuman instansi dan membuka lampiran re
 
 | Sumber 2024 | Kelompok arsip | Formasi 2026 dengan pembanding |
 | --- | ---: | ---: |
+| BIN | 113 | 4 |
 | BPK | 49 | 20 |
 | BPKP | 15 | 6 |
 | BPS | 118 | 0 |
@@ -61,7 +62,9 @@ Firecrawl digunakan untuk menelusuri pengumuman instansi dan membuka lampiran re
 | Kementan | 622 | 51 |
 | Mahkamah Agung | 29 | 4 |
 
-BPS dan Kemenkes belum memiliki padanan yang memenuhi seluruh syarat. Lampiran daerah Kemenkumham tidak dipetakan ke KemenHAM, Kemenkum atau Kemenimipas. Unit lama Kemendikbudristek belum dapat dipadankan ke Kemendikdasmen. Lampiran rinci untuk Kemenag, Kemenhut dan KKP belum berhasil diakses. Belum ada rincian hasil akhir yang bisa diverifikasi untuk BGN, BIN, BSSN, Kemendukbangga/BKKBN, Kemenkop, Kemlu dan Polri.
+Untuk BIN, [Lampiran III hasil seleksi](https://www.bin.go.id/Karir/Detail_Karir?x=4DF641FA-5D19-4E37-AFDA-6B3D9FFA4CEC) memuat rincian nilai. [Pengumuman pascasanggah](https://www.bin.go.id/Karir/Detail_Karir?x=74510F4F-229E-4363-BA99-B8E933FABF4C) tanggal 22 Januari 2025 bagian 2b menyatakan hasil akhir tetap. Dari kelompok yang memenuhi validasi, 230 peserta lulus. Empat kelompok dapat dipadankan dengan katalog 2026.
+
+BPS dan Kemenkes belum memiliki padanan yang memenuhi seluruh syarat. Lampiran daerah Kemenkumham tidak dipetakan ke KemenHAM, Kemenkum atau Kemenimipas. Unit lama Kemendikbudristek belum dapat dipadankan ke Kemendikdasmen. Lampiran rinci untuk Kemenag, Kemenhut dan KKP belum berhasil diakses. Belum ada rincian hasil akhir yang bisa diverifikasi untuk BGN, BSSN, Kemendukbangga/BKKBN, Kemenkop, Kemlu dan Polri.
 
 Rata-rata memakai total SKD mentah peserta berkode P/L dan variasi kelulusan yang didukung parser, dibagi jumlah lulusan. Skor diperiksa terhadap kolom konversi pada baris yang sama. Kelompok hanya disertakan jika jumlah skor dan jumlah yang lulus cocok dengan kedua angka pada rekap dan ada sedikitnya satu lulusan. Satu lulusan berarti nilai rata-rata sama dengan nilai orang tersebut. Arsip hanya berisi agregat dan deskripsi formasi. Simpan PDF dan data per peserta di luar repositori.
 
