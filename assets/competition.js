@@ -203,20 +203,57 @@
     render();
   }
 
+  function badges(position,population) {
+    const labels=[];
+    if (position<=3) labels.push("Top 3");
+    if (position<=10) labels.push("Top 10");
+    if (position<=Math.ceil(population/10)) labels.push("Top 10%");
+    return labels.length ? '<span class="rank-awards">'+labels.map((label,i)=>
+      `<span class="rank-award${i===0 && position<=3?" podium":""}">${label}</span>`
+    ).join("")+'</span>' : "";
+  }
+
   function communityPanel(summary) {
     if (!summary) return "";
-    const {population,groups,mine}=summary;
+    const {population,groups,mine,standings=[]}=summary;
+    const rows=standings.map(({score,position,count,names=[],ownIndex})=>
+      Array.from({length:count},(_,index)=>{
+        const self=mine?.position===position && index===(ownIndex ?? names.length);
+        const label=names[index] ? esc(names[index])+(self?" (Kamu)":"")
+          : self?"Kamu":"Peserta "+String(position+index).padStart(3,"0");
+        return `<tr class="${self?"self":""}"><td>#${position}</td><td>${label}${badges(position,population)}</td><td><strong>${score}</strong></td></tr>`;
+      }).join("")
+    ).join("");
     const ranges=groups.map(g=>`<div class="community-row"><span>${g.bottom}–${g.top}</span><meter min="0" max="${population}" value="${g.count}" aria-label="${g.bottom} hingga ${g.top} poin"></meter><span>${g.count} peserta</span></div>`).join("");
     return `<section class="panel community-board"><div class="eyebrow">Nasional · ${population} peserta</div>
       <h2>Posisi di komunitas</h2>
       ${mine?`<p><strong>#${mine.position} dari ${population} peserta</strong> · Skor terbaikmu ${mine.total}/550</p>`:""}
-      ${ranges||"<p>Distribusi muncul setelah minimal 5 peserta menyelesaikan tryout.</p>"}
-      <p class="sm mut">Skor terbaik per akun dari riwayat yang tersinkron, termasuk tryout sebelumnya. Hanya hasil lengkap 110 soal. Skor riwayat belum diverifikasi ulang dari jawaban asli. Hanya kamu yang bisa melihat posisi pribadimu.</p></section>`;
+      <p class="sm mut">Skor terbaik dari tryout lengkap 110 soal yang tersinkron. Skor riwayat belum diverifikasi ulang dari jawaban asli.</p>
+      ${rows?`<div class="score-scroll community-ranks"><table>
+        <caption>Nomor anonim mengikuti urutan tabel. Skor sama berbagi peringkat dan badge. Top 10% dibulatkan ke atas.</caption>
+        <thead><tr><th scope="col">Peringkat</th><th scope="col">Peserta</th><th scope="col">Skor / 550</th></tr></thead>
+        <tbody>${rows}</tbody></table></div>`:""}
+      ${ranges?`<h3>Distribusi skor</h3>${ranges}`:"<p>Peringkat muncul setelah minimal 5 peserta menyelesaikan tryout.</p>"}
+      </section>`;
   }
 
   let stopRefresh = () => {};
-  async function leaderboard(root, c, targets) {
+  async function leaderboard(root, c, targets, username) {
     root.innerHTML = `<h1>Leaderboard</h1>
+      <details class="panel rank-profile">
+        <summary>Profil leaderboard · <span>${username?"@"+esc(username):"Anonim"}</span></summary>
+        <form>
+          <p class="sm">Jika diaktifkan, username tampil bersama skor lama dan baru di peringkat komunitas dan terverifikasi, termasuk grup formasi. Gunakan nama samaran.</p>
+          <label><input type="checkbox" name="publish" ${username?"checked":""}> Tampilkan username saya</label>
+          <label class="rank-name">Username
+            <input type="text" name="username" autocomplete="off" autocapitalize="none" maxlength="20" minlength="3" pattern="[a-zA-Z][a-zA-Z0-9_]{2,19}" required value="${esc(username)}" ${username?"":"disabled"} placeholder="pejuang_asn">
+          </label>
+          <p class="sm mut">3–20 karakter, diawali huruf. Boleh memakai angka dan garis bawah. Huruf besar disimpan sebagai huruf kecil.</p>
+          <p class="sm">Matikan pilihan ini dan simpan untuk kembali anonim. Username lama bisa dipakai peserta lain.</p>
+          <button type="submit">Simpan profil</button>
+          <span role="status"></span>
+        </form>
+      </details>
       <div class="live-status"><span role="status">Mengambil data…</span><button type="button">Perbarui</button></div>
       <div class="comp-filters"><select aria-label="Periode"><option value="all">Sepanjang waktu</option><option value="week">Minggu ini · sejak Senin WIB</option></select>
       <select aria-label="Kelompok"><option value="">Nasional</option>${c.rows
@@ -248,6 +285,36 @@
     window.addEventListener("hashchange",stopRefresh);
     document.addEventListener("visibilitychange",resume);
     refresh.onclick=()=>render();
+    const form=root.querySelector(".rank-profile form");
+    const {publish,username:field}=form.elements;
+    const notice=form.querySelector('[role="status"]');
+    const save=form.querySelector("button");
+    publish.onchange=()=>{
+      field.disabled=!publish.checked;
+      notice.textContent="";
+      if (publish.checked) field.focus();
+    };
+    form.onsubmit=async event=>{
+      event.preventDefault();
+      if (save.disabled) return;
+      const body={action:"profile",anonymous:!publish.checked,username:field.value};
+      publish.disabled=field.disabled=save.disabled=true;
+      notice.textContent="Menyimpan…";
+      try {
+        const saved=await post(body);
+        if (stopped) return;
+        field.value=saved.username;
+        publish.checked=!!saved.username;
+        root.querySelector(".rank-profile summary span").textContent=saved.username?"@"+saved.username:"Anonim";
+        notice.textContent=saved.username?"Username ditampilkan.":"Profil anonim.";
+        await render();
+      } catch(err) {
+        notice.textContent=err.message;
+      } finally {
+        publish.disabled=save.disabled=false;
+        field.disabled=!publish.checked;
+      }
+    };
     async function render(background=false) {
       if(stopped)return;
       clearTimeout(timer);
@@ -270,7 +337,7 @@
             ? `<div class="panel"><strong>#${me.position} dari ${me.population} peserta</strong> · melewati ${me.percentile}% peserta · ${me.change == null ? "baru" : me.change === 0 ? "tetap" : (me.change > 0 ? "naik " : "turun ") + Math.abs(me.change)} dibanding awal hari WIB</div>`
             : "") +
           (rows.length
-            ? `<div class="score-scroll"><table><caption>100 peringkat teratas dan posisimu</caption><thead><tr><th>#</th><th>Peserta</th><th>TWK</th><th>TIU</th><th>TKP</th><th>Total</th></tr></thead><tbody>${rows.map((x) => '<tr class="' + (x.mine ? "self" : "") + '"><td>' + x.position + "</td><td>" + esc(x.alias) + (x.mine ? " (Kamu)" : "") + "</td><td>" + x.twk + "</td><td>" + x.tiu + "</td><td>" + x.tkp + "</td><td><strong>" + x.total + "</strong></td></tr>").join("")}</tbody></table></div>`
+            ? `<div class="score-scroll"><table><caption>100 peringkat teratas dan posisimu</caption><thead><tr><th>#</th><th>Peserta</th><th>TWK</th><th>TIU</th><th>TKP</th><th>Total</th></tr></thead><tbody>${rows.map((x) => '<tr class="' + (x.mine ? "self" : "") + '"><td>' + x.position + "</td><td>" + esc(x.alias) + (x.mine ? " (Kamu)" : "") + badges(x.position,x.population) + "</td><td>" + x.twk + "</td><td>" + x.tiu + "</td><td>" + x.tkp + "</td><td><strong>" + x.total + "</strong></td></tr>").join("")}</tbody></table></div>`
             : "<p>Belum ada skor terverifikasi untuk pilihan ini. Ikut Tryout Peringkat untuk masuk tabel.</p>");
       } catch (err) {
         if (seq === version) {
@@ -316,7 +383,7 @@
     try {
       const [c, account] = await Promise.all([catalog(), read(endpoint).catch(() => null)]);
       const targets = account?.targets ?? [];
-      if (name === "leaderboard" && location.hash==="#leaderboard") {stopRefresh();return await leaderboard(root,c,targets)}
+      if (name === "leaderboard" && location.hash==="#leaderboard") {stopRefresh();return await leaderboard(root,c,targets,account?.username ?? "")}
       if(name==="leaderboard")return;
       const remote = await read("/api/progress").catch(() => null);
       const score = [...history, ...(remote?.progress?.tryoutHistory || [])]
