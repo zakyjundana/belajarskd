@@ -1,9 +1,9 @@
 import { onRequestGet as access } from "./access.js";
 import { json, readJson, errorResponse, isSameOrigin } from "../_lib/http.js";
 import { isRateLimited } from "../_lib/rate-limit.js";
-import catalog from "../../data/formasi.json" with { type: "json" };
-import bank from "../../data/bank.json" with { type: "json" };
+import inputs from "../../data/competition.cjs";
 
+const { catalog, bank } = inputs;
 const validTarget = (id) => catalog.rows.some((x) => x.id === id);
 const packets = Array.from({ length: 10 }, (_, i) =>
   bank.items
