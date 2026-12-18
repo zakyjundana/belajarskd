@@ -47,8 +47,26 @@ function periodBounds(week, now) {
   return {today,since};
 }
 
-// Group by total before leaving D1. Never return identifiers or stable aliases
-// for historical attempts, including in the case of tied scores.
+// Only @ handles are opt-in. Keep random verified aliases out of history.
+const anonymousAlias = () => "Peserta " + crypto.randomUUID().slice(0, 8);
+async function saveProfile(sql,user,body) {
+  if (typeof body.anonymous !== "boolean")
+    return errorResponse("Pilih visibilitas profil.");
+  const name = typeof body.username === "string" ? body.username.trim().replace(/^@/, "") : "";
+  if (!body.anonymous && (!/^[a-zA-Z][a-zA-Z0-9_]{2,19}$/.test(name) ||
+      /^(admin|moderator|belajarskd|support|bkn|panrb|sscasn|kamu|peserta_?\d*)$/i.test(name)))
+    return errorResponse("Gunakan 3–20 karakter, mulai dengan huruf. Nama ini tidak valid atau dicadangkan.");
+  const alias = body.anonymous ? anonymousAlias() : "@"+name.toLowerCase();
+  const result = await sql(
+    `INSERT INTO skd_alias(user_id,alias) VALUES(?,?)
+     ON CONFLICT(user_id) DO UPDATE SET alias=excluded.alias
+     WHERE NOT EXISTS (SELECT 1 FROM skd_alias WHERE alias=excluded.alias AND user_id<>excluded.user_id)
+     ON CONFLICT(alias) DO NOTHING`, user, alias
+  ).run();
+  if (!result.meta.changes) return errorResponse("Username sudah dipakai. Pilih yang lain.",409);
+  return json({username:body.anonymous ? "" : alias.slice(1)});
+}
+
 export async function community(db,user,week,now){
   const since = periodBounds(week,now).since;
   const query = `WITH raw AS (
@@ -73,16 +91,22 @@ export async function community(db,user,week,now){
   SELECT user_id,score,RANK() OVER (ORDER BY score DESC) position FROM best
 )
 SELECT score,position,COUNT(*) n,
+  json_group_array(alias) FILTER (WHERE alias GLOB '@*') handles,
+  MAX(CASE WHEN user_id=? AND alias GLOB '@*' THEN alias END) own,
   MAX(CASE WHEN user_id=? THEN score END) personal,
   MAX(CASE WHEN user_id=? THEN position END) place
-FROM ranks GROUP BY score,position ORDER BY score DESC`;
+FROM ranks LEFT JOIN skd_alias USING(user_id) GROUP BY score,position ORDER BY score DESC`;
   const {results} = await db.prepare(query).bind(
-    new Date(since).toISOString(),new Date(now).toISOString(),user,user
+    new Date(since).toISOString(),new Date(now).toISOString(),user,user,user
   ).all();
   const population=results.reduce((sum,x)=>sum+x.n,0);
   if(population<5)return {population,groups:[],mine:null};
   const self=results.find(x=>x.place!=null);
-  const standings=results.map(({score,position,n})=>({score,position,count:n}));
+  const standings=results.map(({score,position,n,handles,own})=>{
+    const names=JSON.parse(handles).sort();
+    return {score,position,count:n,...(names.length ? {names} : {}),
+      ...(own ? {ownIndex:names.indexOf(own)} : {})};
+  });
   const bands=new Map();
   for(const {score,n} of results){
     const band=Math.min(500,Math.floor(score/50)*50);
@@ -160,9 +184,13 @@ async function handle(context) {
     const summary=params.has("board") && !target
       ? await community(db,user,params.get("period")==="week",now)
       : null;
-    return json({ targets, rows, summary });
+    const profile = params.has("board") ? null : await sql(
+      "SELECT alias FROM skd_alias WHERE user_id=? AND alias GLOB '@*'",user
+    ).first();
+    return json({ targets, rows, summary, username:profile?.alias.slice(1) ?? "" });
   }
   const body = await readJson(request);
+  if (body?.action === "profile") return saveProfile(sql,user,body);
   if (body?.action === "save" || body?.action === "remove") {
     if (!validTarget(body.target))
       return errorResponse("Formasi tidak dikenal.");
@@ -220,7 +248,7 @@ async function handle(context) {
   await sql(
     "INSERT OR IGNORE INTO skd_alias(user_id,alias) VALUES(?,?)",
     user,
-    "Peserta " + crypto.randomUUID().slice(0, 8),
+    anonymousAlias(),
   ).run();
   const r = await sql(
     "UPDATE skd_attempts SET finished=?,twk=?,tiu=?,tkp=? WHERE id=? AND user_id=? AND finished IS NULL",

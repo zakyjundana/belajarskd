@@ -112,3 +112,16 @@
 @media (max-width: 480px) {
   .community-ranks :is(th, td, caption) {padding:10px 4px;font-size:13px}
 }
+
+.rank-profile {margin:16px 0}
+.rank-profile summary {cursor:pointer;font-weight:600;overflow-wrap:anywhere}
+.rank-profile summary span {color:var(--sec)}
+.rank-profile form {max-width:62ch}
+.rank-name {display:grid;gap:6px;margin-top:14px}
+.rank-name input {padding:10px;border:1px solid var(--line2);border-radius:10px;font:inherit;background:var(--card);color:var(--ink);width:min(100%,22rem)}
+.rank-name input:disabled {opacity:.5}
+.rank-profile [role=status] {display:inline-block;margin:8px;font-size:14px}
+.community-ranks td:nth-child(2) {overflow-wrap:anywhere}
+.rank-awards {display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}
+.rank-award {border-radius:6px;padding:2px 6px;font-size:11px;font-weight:600;white-space:nowrap;background:light-dark(#e1f4ed,#123f36);color:light-dark(#135847,#aff3db)}
+.rank-award.podium {background:light-dark(#fff0c7,#51390e);color:light-dark(#764a00,#ffe09a)}

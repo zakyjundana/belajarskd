@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, readdirSync } from "node:fs";
 import { runInNewContext } from "node:vm";
-import { board, grade, onRequestPost } from "../functions/api/competition.js";
+import { board, grade, onRequestGet, onRequestPost } from "../functions/api/competition.js";
 import { createSessionCookie } from "../functions/_lib/auth.js";
 import catalog from "../data/formasi.json" with { type: "json" };
 import bank from "../data/bank.json" with { type: "json" };
@@ -208,6 +208,12 @@ test("community counts only consistent complete attempts, handles ties and small
   assert.equal(stranger.mine,null);
   assert.deepEqual(stranger.standings,week.standings);
   assert.ok(!JSON.stringify(stranger).includes("other"));
+  db.exec("INSERT INTO skd_alias VALUES('one','@tina'),('two','@budi'),('other1','Peserta abc123')");
+  const named=await community(env.DB,"one",true,now);
+  assert.deepEqual(named.standings[1],{score:505,position:4,count:2,names:["@budi","@tina"],ownIndex:1});
+  const viewer=await community(env.DB,"three",true,now);
+  assert.equal(viewer.standings[1].ownIndex,undefined);
+  assert.ok(!JSON.stringify(viewer).includes("abc123"));
   db.close();
 });
 
@@ -216,16 +222,24 @@ test("live updates pause on a hidden leaderboard and stop after navigation",asyn
   const register=(k,fn)=>listeners[k]=fn;
   const remove=k=>delete listeners[k];
   const stamp={},refresh={},body={},status={dataset:{},querySelector:key=>key==="button"?refresh:stamp};
-  const root={querySelector:key=>key===".live-status"?status:body,
+  const form={elements:{publish:{},username:{focus(){}}},querySelector:()=>({})};
+  const root={querySelector:key=>key===".rank-profile form"?form:key===".live-status"?status:body,
     querySelectorAll:()=>[{value:"all"},{value:""}],append(){}};
   const window={addEventListener:register,removeEventListener:remove};
   const document={hidden:false,querySelector:()=>null,getElementById:()=>root,createElement:()=>({}),addEventListener:register,removeEventListener:remove};
   let calls=0;
-  const fetch=async url=>{
+  let username="";
+  const fetch=async (url,options)=>{
+    if(options.method==="POST"){
+      const data=JSON.parse(options.body);
+      assert.equal(data.action,"profile");
+      username=data.anonymous?"":data.username;
+      return Response.json({username});
+    }
     if(url.startsWith("/data"))return Response.json(catalog);
     if(!url.includes("?board"))return Response.json({targets:[]});
     calls++;
-    return Response.json({rows:[],summary:{population:20+calls,mine:{position:1,total:510},standings:[{score:510,position:1,count:2},{score:490,position:3,count:18+calls}],groups:[{bottom:0,top:550,count:20+calls}]}});
+    return Response.json({rows:[],summary:{population:20+calls,mine:{position:1,total:510},standings:[{score:510,position:1,count:2,names:username?["@budi","@"+username]:[],ownIndex:username?1:undefined},{score:490,position:3,count:18+calls}],groups:[{bottom:0,top:550,count:20+calls}]}});
   };
   runInNewContext(readFileSync("assets/competition.js","utf8"),{window,document,fetch,URLSearchParams,location:{hash:"#leaderboard"},
     setTimeout(fn,ms){timers.set(ms,fn);return ms},clearTimeout(ms){timers.delete(ms)}});
@@ -235,7 +249,8 @@ test("live updates pause on a hidden leaderboard and stop after navigation",asyn
   assert.match(body.innerHTML,/22 peserta/);
   assert.equal(body.innerHTML.match(/<tr class=/g).length,22);
   assert.equal(body.innerHTML.match(/<td>#1<\/td>/g).length,2);
-  assert.match(body.innerHTML,/<td>Kamu<\/td>.*Peserta 002.*#3.*Peserta 003.*Peserta 022/);
+  assert.match(body.innerHTML,/<td>Kamu.*Peserta 002.*#3.*Peserta 003.*Peserta 022/);
+  assert.match(body.innerHTML,/Top 3.*Top 10<.*Top 10%/);
   assert.doesNotMatch(body.innerHTML,/<td>#2<\/td>/);
   document.hidden=true;
   listeners.visibilitychange();
@@ -244,7 +259,49 @@ test("live updates pause on a hidden leaderboard and stop after navigation",asyn
   listeners.visibilitychange();
   await new Promise(resolve=>setImmediate(resolve));
   assert.equal(calls,3);
+  form.elements.publish.checked=true;
+  form.elements.publish.onchange();
+  form.elements.username.value="tina";
+  await form.onsubmit({preventDefault(){}});
+  assert.match(body.innerHTML,/@budi.*@tina \(Kamu\)/);
+  form.elements.publish.checked=false;
+  form.elements.publish.onchange();
+  await form.onsubmit({preventDefault(){}});
+  assert.doesNotMatch(body.innerHTML,/@tina/);
+  assert.equal(form.elements.username.disabled,true);
   listeners.hashchange();
   assert.equal(timers.size,0);
   assert.equal(listeners.visibilitychange,undefined);
+});
+
+test("leaderboard usernames require opt-in, stay unique and can be released", async()=>{
+  const {env,db}=fixture();
+  const call=async(id,body)=>{
+    const cookie=await login(env,id);
+    const request=new Request(origin+"/api/competition",{
+      headers:{origin,cookie},method:body?"POST":"GET",
+      body:body?JSON.stringify({action:"profile",...body}):undefined
+    });
+    return (body?onRequestPost:onRequestGet)({env,request});
+  };
+  const show=username=>({anonymous:false,username});
+  const get=async id=>(await (await call(id)).json()).username;
+  assert.equal(await get("one"),"");
+  assert.equal((await call("one",{username:"User"})).status,400);
+  for(const name of ["admin","x","a b","z@example.test","<test>","a".repeat(21)])
+    assert.equal((await call("one",show(name))).status,400);
+  assert.equal((await call("one",show("Nova_1"))).status,200);
+  assert.equal(await get("one"),"nova_1");
+  assert.equal(await get("two"),"");
+  assert.equal((await call("two",show("NOVA_1"))).status,409);
+  assert.equal((await call("two",show("Mira"))).status,200);
+  assert.equal((await call("two",show("nova_1"))).status,409);
+  assert.equal(await get("two"),"mira");
+  db.exec("INSERT INTO skd_attempts VALUES ('x','one',1,0,1,100,100,150)");
+  assert.equal((await board(env.DB,"two",false,"",Date.now()))[0].alias,"@nova_1");
+  assert.equal((await call("one",{anonymous:true})).status,200);
+  assert.equal(await get("one"),"");
+  assert.match((await board(env.DB,"two",false,"",Date.now()))[0].alias,/^Peserta /);
+  assert.equal((await call("two",show("nova_1"))).status,200);
+  db.close();
 });
