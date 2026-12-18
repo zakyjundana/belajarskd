@@ -5,7 +5,6 @@ import { readFileSync, readdirSync } from "node:fs";
 import { runInNewContext } from "node:vm";
 import { board, grade, onRequestPost } from "../functions/api/competition.js";
 import { createSessionCookie } from "../functions/_lib/auth.js";
-import * as google from "../functions/api/auth/google.js";
 import catalog from "../data/formasi.json" with { type: "json" };
 import bank from "../data/bank.json" with { type: "json" };
 
@@ -157,57 +156,4 @@ test("BPK regional quotas and historical cohorts reconcile", () => {
     ),
     /terpenuhi.*Belum ada/,
   );
-});
-test("Google flow is optional and requires explicit linking for a password account", async (t) => {
-  const { env, db } = fixture();
-  const url = origin + "/api/auth/google";
-  const get = (suffix, cookie = "") =>
-    google.onRequestGet({
-      env,
-      request: new Request(url + suffix, { headers: { cookie } }),
-    });
-  assert.equal((await (await get("?status")).json()).enabled, false);
-  Object.assign(env, {
-    GOOGLE_REDIRECT_URI: url,
-    GOOGLE_CLIENT_ID: "test",
-    GOOGLE_CLIENT_SECRET: "fixture",
-  });
-  let email = "one@example.test";
-  t.mock.method(globalThis, "fetch", async (endpoint) =>
-    Response.json(
-      endpoint.endsWith("/token")
-        ? { access_token: "fixture" }
-        : { sub: "test-sub", email_verified: true, email },
-    ),
-  );
-  async function flow(session = "") {
-    const start = await google.onRequestPost({
-      env,
-      request: new Request(url, {
-        method: "POST",
-        headers: { origin, cookie: session },
-      }),
-    });
-    const params = new URL((await start.json()).url).searchParams;
-    assert.equal(params.get("code_challenge_method"), "S256");
-    return get(
-      "?code=fixture&state=" + params.get("state"),
-      start.headers.get("set-cookie").split(";")[0] + "; " + session,
-    );
-  }
-  assert.equal(
-    (await flow()).headers.get("location"),
-    "/account.html?google=link",
-  );
-  assert.equal(
-    (await flow(await login(env, "one"))).headers.get("location"),
-    "/account.html?google=linked",
-  );
-  assert.equal(
-    db.prepare("SELECT google_sub FROM users WHERE id='one'").get().google_sub,
-    "test-sub",
-  );
-  const signed = await flow();
-  assert.equal(signed.headers.get("location"), "/");
-  assert.equal(signed.headers.getSetCookie().length, 2);
 });

@@ -312,35 +312,3 @@
     }
 
     start();
-
-(async function googleAccount() {
-  const notice = document.querySelector("#googleNotice");
-  if (!notice) return;
-  const message = new URLSearchParams(location.search).get("google");
-  function display(text) {
-    notice.textContent = text;
-    document.querySelector("#linkNotice").textContent = text;
-  }
-  if (message === "link") display("Masuk dengan password dulu, lalu hubungkan Google di halaman Akun.");
-  if (message === "linked") display("Akun Google berhasil dihubungkan.");
-  if (message === "failed") display("Google belum terhubung. Coba lagi dengan email yang sama.");
-  try {
-    const status = await fetch("/api/auth/google?status");
-    if (!status.ok || !(await status.json()).enabled) return;
-    for (const button of document.querySelectorAll("[data-google]")) {
-      button.hidden = false;
-      button.onclick = async () => {
-        button.disabled = true;
-        try {
-          const response = await fetch("/api/auth/google",{method:"POST",redirect:"error"});
-          const {url} = await response.json();
-          if (new URL(url).origin !== "https://accounts.google.com") throw Error();
-          location.assign(url);
-        } catch {
-          button.disabled = false;
-          display("Tidak dapat membuka Google. Silakan coba lagi.");
-        }
-      };
-    }
-  } catch { /* Password login remains available. */ }
-})();
