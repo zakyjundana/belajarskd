@@ -1,3 +1,4 @@
+import { redeemEnabled } from "./_lib/redeem.js";
 import { getCurrentUser } from "./_lib/auth.js";
 import { internalErrorResponse, observeRequest, withRequestId } from "./_lib/observability.js";
 
@@ -76,6 +77,10 @@ function unauthorizedApiResponse() {
 async function handleRequest(context) {
   const { request, env } = context;
   const url = new URL(request.url);
+
+  if (!redeemEnabled(env) && /^\/(?:admin\/)?redeem(?:\.html)?\/?$/i.test(url.pathname)) {
+    return new Response("Not Found", { status: 404 });
+  }
 
   // Return a consistent 404 even during the switch to the isolated output.
   if (/^\/(?:migrations|scripts|tests|tools|audits|docs|content|functions|dist|\.github|\.git)(?:\/|$)|^\/(?:package(?:-lock)?\.json|wrangler\.(?:toml|jsonc?))$|\.(?:md|sql)$/i.test(url.pathname)) {

@@ -132,3 +132,7 @@ npm run audit:tkp-scores
 ```
 
 The redeem-specific tests cover token format and hashing, purchase-based expiry, admin allowlisting, single-use redemption, and concurrent redemption attempts. Step 03 and Step 04 browser flows still require Preview end-to-end verification after applying the migration and configuring the admin allowlist.
+
+## Staged release
+
+Redeem remains off unless REDEEM_ENABLED is exactly true and REDEEM_ADMIN_USER_IDS contains a trusted operator. With either missing, checkout and donation access retain their previous behavior, the navigation links are hidden and the redeem routes return 404. All existing verified login and per-operator checks still apply when enabled. Before enabling production, confirm the schema and backup, test issuance, activation, persistence and revocation in authenticated Preview and confirm the intended operators. Do not enable sales as part of a code-only release.

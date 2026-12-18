@@ -1,3 +1,9 @@
+export function redeemEnabled(env) {
+  return env?.REDEEM_ENABLED === "true" &&
+    typeof env.REDEEM_ADMIN_USER_IDS === "string" &&
+    env.REDEEM_ADMIN_USER_IDS.split(",").some(id => id.trim().length > 0);
+}
+
 const TOKEN_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
 export function normalizeRedeemToken(value) {

@@ -225,7 +225,7 @@ test("admin can issue one order-bound code and buyer can redeem it only once", a
   const env = {
     DB: db,
     SESSION_SECRET,
-    REDEEM_ADMIN_USER_IDS: "admin-1"
+    REDEEM_ENABLED: "true", REDEEM_ADMIN_USER_IDS: "admin-1"
   };
   const adminCookie = await sessionCookie(db, "admin-1");
   const buyerCookie = await sessionCookie(db, "buyer-1");
@@ -266,7 +266,7 @@ test("admin can issue one order-bound code and buyer can redeem it only once", a
 
 test("admin issuance is denied when the authenticated user is not allowlisted", async () => {
   const db = new RedeemD1();
-  const env = { DB: db, SESSION_SECRET, REDEEM_ADMIN_USER_IDS: "admin-1" };
+  const env = { DB: db, SESSION_SECRET, REDEEM_ENABLED: "true", REDEEM_ADMIN_USER_IDS: "admin-1" };
   const buyerCookie = await sessionCookie(db, "buyer-1");
   const response = await generateCode({
     request: postRequest("/api/admin/redeem/generate", buyerCookie, {
@@ -282,7 +282,7 @@ test("admin issuance is denied when the authenticated user is not allowlisted", 
 
 test("one code cannot be redeemed by two different accounts", async () => {
   const db = new RedeemD1();
-  const env = { DB: db, SESSION_SECRET, REDEEM_ADMIN_USER_IDS: "admin-1" };
+  const env = { DB: db, SESSION_SECRET, REDEEM_ENABLED: "true", REDEEM_ADMIN_USER_IDS: "admin-1" };
   const adminCookie = await sessionCookie(db, "admin-1");
   const buyerOneCookie = await sessionCookie(db, "buyer-1");
   const buyerTwoCookie = await sessionCookie(db, "buyer-2");
@@ -308,7 +308,7 @@ test("one code cannot be redeemed by two different accounts", async () => {
 
 test("admin can revoke an unused code before it is delivered", async () => {
   const db = new RedeemD1();
-  const env = { DB: db, SESSION_SECRET, REDEEM_ADMIN_USER_IDS: "admin-1" };
+  const env = { DB: db, SESSION_SECRET, REDEEM_ENABLED: "true", REDEEM_ADMIN_USER_IDS: "admin-1" };
   const adminCookie = await sessionCookie(db, "admin-1");
   const buyerCookie = await sessionCookie(db, "buyer-1");
 
@@ -338,7 +338,7 @@ test("admin can revoke an unused code before it is delivered", async () => {
 
 test("admin listing is protected and returns no plaintext token", async () => {
   const db = new RedeemD1();
-  const env = { DB: db, SESSION_SECRET, REDEEM_ADMIN_USER_IDS: "admin-1" };
+  const env = { DB: db, SESSION_SECRET, REDEEM_ENABLED: "true", REDEEM_ADMIN_USER_IDS: "admin-1" };
   const adminCookie = await sessionCookie(db, "admin-1");
   const buyerCookie = await sessionCookie(db, "buyer-1");
 
@@ -360,4 +360,18 @@ test("admin listing is protected and returns no plaintext token", async () => {
   assert.equal(body.ok, true);
   assert.deepEqual(body.items, []);
   assert.equal(JSON.stringify(body).includes("token_hash"), false);
+});
+
+test("disabled release hides redeem endpoints and does not touch D1", async () => {
+  const { onRequestGet: entitlements } = await import("../functions/api/entitlements.js");
+  const { onRequest: middleware } = await import("../functions/_middleware.js");
+  for (const env of [{}, { REDEEM_ENABLED: "true" }, { REDEEM_ADMIN_USER_IDS: "qa" }]) {
+    for (const route of [generateCode, redeemCode, revokeCode, listCodes, entitlements]) {
+      assert.equal((await route({ env, request: new Request("https://example.test/") })).status, 404);
+    }
+    for (const path of ["/redeem.html", "/admin/redeem", "/admin/redeem.html"]) {
+      const response = await middleware({env, request: new Request("https://example.test" + path)});
+      assert.equal(response.status, 404);
+    }
+  }
 });

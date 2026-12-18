@@ -1,3 +1,4 @@
+import { redeemEnabled } from "../../../_lib/redeem.js";
 import { getCurrentUser } from "../../../_lib/auth.js";
 import { addUtcDays, generateRedeemToken, hashRedeemToken, isRedeemAdmin } from "../../../_lib/redeem.js";
 import { isRateLimited } from "../../../_lib/rate-limit.js";
@@ -7,6 +8,7 @@ const ORDER_REFERENCE_PATTERN = /^[A-Za-z0-9._-]{3,100}$/;
 const ISO_TIMESTAMP_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?(?:Z|[+-]\d{2}:\d{2})$/;
 
 export async function onRequestPost({ request, env }) {
+  if (!redeemEnabled(env)) return errorResponse("Redeem belum tersedia.", 404);
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
   if (!env.DB || !env.SESSION_SECRET) return errorResponse("Layanan redeem belum dikonfigurasi.", 503);
 

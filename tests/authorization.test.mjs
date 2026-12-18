@@ -257,7 +257,15 @@ test("the access endpoint scopes payment and subscription entitlement to the cur
   const entitlementQuery = database.calls.find((call) =>
     call.sql.includes("SELECT EXISTS(SELECT 1 FROM payments")
   );
-  assert.deepEqual(entitlementQuery.params, ["user-a", "user-a", "user-a", "user-a"]);
+  assert.deepEqual(entitlementQuery.params, ["user-a", "user-a"]);
+  assert.equal(body.redeemEnabled, false);
+  assert.ok(!entitlementQuery.sql.includes("user_entitlements"));
+  env.REDEEM_ENABLED = "true";
+  env.REDEEM_ADMIN_USER_IDS = "test-operator";
+  const active = await accountAccess({ request: getRequest("/api/access", cookie), env });
+  assert.equal((await active.json()).redeemEnabled, true);
+  const enabledQuery = database.calls.find(call => call.sql.includes("FROM user_entitlements"));
+  assert.deepEqual(enabledQuery.params, ["user-a", "user-a", "user-a", "user-a"]);
 });
 
 test("checkout ignores a client-supplied user_id and never reuses another user's idempotency key", async () => {

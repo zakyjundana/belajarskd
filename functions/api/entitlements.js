@@ -1,7 +1,9 @@
+import { redeemEnabled } from "../_lib/redeem.js";
 import { getCurrentUser } from "../_lib/auth.js";
 import { errorResponse, json } from "../_lib/http.js";
 
 export async function onRequestGet({ request, env }) {
+  if (!redeemEnabled(env)) return errorResponse("Redeem belum tersedia.", 404);
   if (!env.DB || !env.SESSION_SECRET) return errorResponse("Layanan entitlement belum dikonfigurasi.", 503);
   const user = await getCurrentUser(request, env);
   if (!user) return errorResponse("Silakan login terlebih dahulu.", 401);

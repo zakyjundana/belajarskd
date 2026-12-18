@@ -1,9 +1,11 @@
+import { redeemEnabled } from "../../../_lib/redeem.js";
 import { getCurrentUser } from "../../../_lib/auth.js";
 import { hashRedeemToken, isRedeemAdmin, normalizeRedeemToken } from "../../../_lib/redeem.js";
 import { isRateLimited } from "../../../_lib/rate-limit.js";
 import { errorResponse, isSameOrigin, json, readJson } from "../../../_lib/http.js";
 
 export async function onRequestPost({ request, env }) {
+  if (!redeemEnabled(env)) return errorResponse("Redeem belum tersedia.", 404);
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
   if (!env.DB || !env.SESSION_SECRET) return errorResponse("Layanan redeem belum dikonfigurasi.", 503);
 
