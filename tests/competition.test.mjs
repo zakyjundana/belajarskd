@@ -301,7 +301,34 @@ test("leaderboard usernames require opt-in, stay unique and can be released", as
   assert.equal((await board(env.DB,"two",false,"",Date.now()))[0].alias,"@nova_1");
   assert.equal((await call("one",{anonymous:true})).status,200);
   assert.equal(await get("one"),"");
-  assert.match((await board(env.DB,"two",false,"",Date.now()))[0].alias,/^Peserta /);
+  assert.match((await board(env.DB,"two",false,"",Date.now()))[0].alias,/^Anonim /);
   assert.equal((await call("two",show("nova_1"))).status,200);
+  db.close();
+});
+
+test("returning user welcome is account-specific and persists either choice",async()=>{
+  const {db,env}=fixture();
+  db.exec("UPDATE users SET created_at='2026-12-01' WHERE id!='three'; UPDATE users SET created_at='2026-12-19' WHERE id='three'");
+  const call=async(id,body)=>{
+    const cookie=await login(env,id);
+    const request=new Request(origin+"/api/competition?welcome=1",{
+      headers:{origin,cookie},method:body?"POST":"GET",
+      body:body?JSON.stringify({action:"profile",welcome:true,userId:id,...body}):undefined
+    });
+    return (body?onRequestPost:onRequestGet)({env,request});
+  };
+  const eligible=async id=>(await (await call(id)).json()).welcome;
+  assert.equal(await eligible("three"),false);
+  assert.equal(await eligible("one"),true);
+  assert.equal((await call("one",{userId:"two",anonymous:true})).status,409);
+  assert.equal(await eligible("one"),true);
+  assert.equal((await call("one",{anonymous:true})).status,200);
+  assert.equal(await eligible("one"),false);
+  db.exec("INSERT INTO skd_alias VALUES('two','Peserta 1a2b3c4d')");
+  assert.equal(await eligible("two"),true);
+  assert.equal((await call("two",{anonymous:false,username:"Saya_1"})).status,200);
+  assert.equal(await eligible("two"),false);
+  assert.equal((await call("two",{anonymous:true})).status,409);
+  assert.equal(db.prepare("SELECT alias FROM skd_alias WHERE user_id='two'").get().alias,"@saya_1");
   db.close();
 });

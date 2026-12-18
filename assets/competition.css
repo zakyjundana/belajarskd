@@ -125,3 +125,10 @@
 .rank-awards {display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}
 .rank-award {border-radius:6px;padding:2px 6px;font-size:11px;font-weight:600;white-space:nowrap;background:light-dark(#e1f4ed,#123f36);color:light-dark(#135847,#aff3db)}
 .rank-award.podium {background:light-dark(#fff0c7,#51390e);color:light-dark(#764a00,#ffe09a)}
+.rank-welcome {max-width:480px;max-height:90dvh;overflow:auto}
+.rank-welcome h2 {margin:8px 0}
+.rank-welcome .rank-name input {width:100%;box-sizing:border-box}
+.rank-welcome aside {background:var(--raised);border-radius:12px;margin:16px 0;padding:14px}
+.rank-welcome aside p {margin:4px 0 8px}
+.rank-welcome [role=status]:empty {display:none}
+.rank-welcome .row {flex-wrap:wrap;gap:8px}

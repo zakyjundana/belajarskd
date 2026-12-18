@@ -48,7 +48,9 @@ function periodBounds(week, now) {
 }
 
 // Only @ handles are opt-in. Keep random verified aliases out of history.
-const anonymousAlias = () => "Peserta " + crypto.randomUUID().slice(0, 8);
+// Accounts predating the launch of leaderboard profiles (PR 66).
+const profilesLaunched = "2026-12-18T08:50:29Z";
+const anonymousAlias = (chosen=false) => (chosen ? "Anonim " : "Peserta ") + crypto.randomUUID().slice(0, 8);
 async function saveProfile(sql,user,body) {
   if (typeof body.anonymous !== "boolean")
     return errorResponse("Pilih visibilitas profil.");
@@ -56,12 +58,13 @@ async function saveProfile(sql,user,body) {
   if (!body.anonymous && (!/^[a-zA-Z][a-zA-Z0-9_]{2,19}$/.test(name) ||
       /^(admin|moderator|belajarskd|support|bkn|panrb|sscasn|kamu|peserta_?\d*)$/i.test(name)))
     return errorResponse("Gunakan 3–20 karakter, mulai dengan huruf. Nama ini tidak valid atau dicadangkan.");
-  const alias = body.anonymous ? anonymousAlias() : "@"+name.toLowerCase();
+  const alias = body.anonymous ? anonymousAlias(true) : "@"+name.toLowerCase();
   const result = await sql(
     `INSERT INTO skd_alias(user_id,alias) VALUES(?,?)
      ON CONFLICT(user_id) DO UPDATE SET alias=excluded.alias
-     WHERE NOT EXISTS (SELECT 1 FROM skd_alias WHERE alias=excluded.alias AND user_id<>excluded.user_id)
-     ON CONFLICT(alias) DO NOTHING`, user, alias
+     WHERE (?=0 OR skd_alias.alias GLOB 'Peserta *')
+       AND NOT EXISTS (SELECT 1 FROM skd_alias WHERE alias=excluded.alias AND user_id<>excluded.user_id)
+     ON CONFLICT(alias) DO NOTHING`, user, alias, body.welcome ? 1 : 0
   ).run();
   if (!result.meta.changes) return errorResponse("Username sudah dipakai. Pilih yang lain.",409);
   return json({username:body.anonymous ? "" : alias.slice(1)});
@@ -176,6 +179,14 @@ async function handle(context) {
     const targets = (
       await sql("SELECT target FROM skd_targets WHERE user_id=?", user).all()
     ).results.map((x) => x.target);
+    if (params.has("welcome")) {
+      const eligible = await sql(
+        `SELECT 1 FROM users u LEFT JOIN skd_alias a ON a.user_id=u.id
+         WHERE u.id=? AND julianday(u.created_at)<julianday(?)
+           AND (a.alias IS NULL OR a.alias GLOB 'Peserta *')`,user,profilesLaunched
+      ).first();
+      return json({userId:user, welcome:!!eligible, targets});
+    }
     if (target && !targets.includes(target))
       return errorResponse("Simpan dulu formasi ini.", 403);
     const rows = params.has("board")
@@ -190,7 +201,11 @@ async function handle(context) {
     return json({ targets, rows, summary, username:profile?.alias.slice(1) ?? "" });
   }
   const body = await readJson(request);
-  if (body?.action === "profile") return saveProfile(sql,user,body);
+  if (body?.action === "profile") {
+    if (body.welcome && body.userId !== user)
+      return errorResponse("Akun berubah. Muat ulang halaman.",409);
+    return saveProfile(sql,user,body);
+  }
   if (body?.action === "save" || body?.action === "remove") {
     if (!validTarget(body.target))
       return errorResponse("Formasi tidak dikenal.");

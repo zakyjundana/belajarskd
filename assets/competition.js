@@ -109,6 +109,97 @@
       "</select>"
     );
   }
+  let showSaved = false;
+  async function welcome(userId) {
+    const key="skd26.welcomeLogin";
+    try {
+      const login=JSON.parse(sessionStorage.getItem(key));
+      if (!login) return;
+      sessionStorage.removeItem(key);
+      if (!userId || login.user!==userId || !(login.expires>Date.now())) return;
+      const start=location.hash;
+      const data=await read(endpoint+"?welcome=1");
+      if (!data.welcome || data.userId!==userId || location.hash!==start ||
+          document.querySelector("dialog[open]") || document.querySelector("#tfin")) return;
+      const count=data.targets.length;
+      const dialog=document.createElement("dialog");
+      dialog.className="rank-welcome";
+      dialog.setAttribute("aria-labelledby","welcome-title");
+      dialog.innerHTML=`<div class="eyebrow">Baru di Belajar SKD</div>
+        <h2 id="welcome-title">Mau tampil di leaderboard?</h2>
+        <p>Skor terbaik dari tryout lengkapmu sudah bisa masuk peringkat komunitas. Secara default, peserta lain hanya melihat nomor anonim dan skor.</p>
+        <form>
+          <label class="rank-name">Username leaderboard
+            <input name="username" type="text" placeholder="pejuang_asn" maxlength="20" autocomplete="off" autocapitalize="none" aria-describedby="welcome-hint">
+          </label>
+          <p class="sm" id="welcome-hint">3–20 karakter, diawali huruf. Boleh memakai angka dan garis bawah. Username akan tampil di samping skor lama dan baru, termasuk di grup formasi.</p>
+          <div class="row"><button type="submit" class="pri" value="show">Tampilkan username</button>
+          <button type="submit" value="hide">Tetap anonim</button></div>
+          <p class="sm">Bisa diubah kapan saja di Profil leaderboard.</p>
+        </form>
+        <p role="status" tabindex="-1"></p>
+        <aside><strong>${count ? count+" formasi incaran tersimpan" : "Sudah punya formasi incaran?"}</strong>
+          <p class="sm">Cek kuota, syarat pendidikan dan pembanding skor historis jika tersedia.</p>
+          <a href="#formasi">${count?"Bandingkan incaran":"Cari formasi"}</a></aside>
+        <div class="row"><button type="button" autofocus>Nanti saja</button></div>`;
+      const form=dialog.querySelector("form");
+      const note=dialog.querySelector("[role=status]");
+      const dismiss=dialog.querySelector("button[type=button]");
+      const link=dialog.querySelector("a");
+      const close=()=>dialog.close();
+      dismiss.onclick=close;
+      link.onclick=()=>{
+        showSaved=count>0;
+        close();
+        if(location.hash==="#formasi") window.dispatchEvent(new Event("hashchange"));
+      };
+      dialog.addEventListener("close",()=>{
+        window.removeEventListener("hashchange",close);
+        dialog.remove();
+      },{once:true});
+      window.addEventListener("hashchange",close);
+      form.onsubmit=async event=>{
+        event.preventDefault();
+        if(form.dataset.busy) return;
+        const anonymous=event.submitter?.value==="hide";
+        const field=form.elements.username;
+        if (!anonymous && !field.value.trim()){
+          note.textContent="Isi username atau pilih Tetap anonim.";
+          field.focus();
+          return;
+        }
+        form.dataset.busy="1";
+        const buttons=Array.from(form.querySelectorAll("button"));
+        buttons.forEach(b=>b.disabled=true);
+        note.textContent="Menyimpan…";
+        try {
+          const saved=await post({action:"profile",welcome:true,userId,anonymous,
+            username:anonymous?"":field.value});
+          if (!dialog.isConnected) return;
+          form.hidden=true;
+          note.textContent=saved.username?"Kamu tampil sebagai @"+saved.username+". ":"Kamu tetap anonim. ";
+          const board=document.createElement("a");
+          board.href="#leaderboard";
+          board.textContent="Lihat leaderboard";
+          board.onclick=close;
+          note.append(board);
+          dismiss.textContent="Tutup";
+          note.focus();
+          if(location.hash==="#leaderboard") await page("leaderboard",[],()=>{});
+        } catch(err) {
+          note.textContent=err.message;
+        } finally {
+          delete form.dataset.busy;
+          buttons.forEach(b=>b.disabled=false);
+        }
+      };
+      document.body.append(dialog);
+      dialog.showModal();
+    } catch {
+      // A storage or network failure must never prevent learning after login.
+    }
+  }
+
   function explore(root, c, targets, score, train) {
     const day = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
     const status =
@@ -124,6 +215,7 @@
       <p class="sm mut">Diperiksa 18 Desember 2026. Cek perubahan, syarat khusus dan batas waktu di
       <a href="${c.source}" target="_blank" rel="noopener">pengumuman BPK</a>, <a href="${c.supplement}" target="_blank" rel="noopener">tambahan jurusan 2 Desember</a> dan
       <a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener">SSCASN untuk seluruh instansi</a>.</p></div></div>
+      <p class="sm mut">Kuota adalah jumlah posisi. BPK tidak menampilkan jumlah pelamar sementara per jabatan. <a href="https://rekrutmen-asn.bpk.go.id/faq/" target="_blank" rel="noopener">FAQ BPK 1.2.2</a></p>
       <div class="panel focus-score">${score ? "Tryout terakhir · <strong>" + sum(score) + "/550</strong> · TWK " + score.TWK + " · TIU " + score.TIU + " · TKP " + score.TKP + " " + practice(score) : '<a href="#tryout">Kerjakan tryout</a> untuk membandingkan skormu.'}
       <p class="sm">Umum · TWK ≥65, TIU ≥80, TKP ≥166. Khusus BPK · TIU ≥60 dan total ≥286. Rekomendasi latihan memakai acuan umum.</p>
       <p class="sm mut">Skor historis berasal dari hasil integrasi 2024. Kuota dan jurusan bisa berubah. Sampel kecil kurang mewakili persaingan. Memenuhi ambang atau melampaui rata-rata tidak menjamin masuk SKB atau lulus akhir.</p></div>
@@ -142,6 +234,8 @@
       <p role="status"></p><div class="comp-grid"></div>`;
     const [query, area, kind, quota, view] =
       root.querySelectorAll("input,select");
+    if (showSaved && saved.size) view.selectedIndex=1;
+    showSaved=false;
     const grid = root.querySelector(".comp-grid"),
       note = root.querySelector("[role=status]");
     function render() {
@@ -416,5 +510,5 @@
       /* The local score must remain available offline. */
     }
   }
-  window.SKDCompetition = { page, result, post, analysis };
+  window.SKDCompetition = { welcome, page, result, post, analysis };
 })();
