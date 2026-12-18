@@ -205,13 +205,25 @@
 
   function communityPanel(summary) {
     if (!summary) return "";
-    const {population,groups,mine}=summary;
+    const {population,groups,mine,standings=[]}=summary;
+    const rows=standings.map(({score,position,count})=>
+      Array.from({length:count},(_,index)=>{
+        const self=mine?.position===position && index===0;
+        const label=self?"Kamu":"Peserta "+String(position+index).padStart(3,"0");
+        return `<tr class="${self?"self":""}"><td>#${position}</td><td>${label}</td><td><strong>${score}</strong></td></tr>`;
+      }).join("")
+    ).join("");
     const ranges=groups.map(g=>`<div class="community-row"><span>${g.bottom}–${g.top}</span><meter min="0" max="${population}" value="${g.count}" aria-label="${g.bottom} hingga ${g.top} poin"></meter><span>${g.count} peserta</span></div>`).join("");
     return `<section class="panel community-board"><div class="eyebrow">Nasional · ${population} peserta</div>
       <h2>Posisi di komunitas</h2>
       ${mine?`<p><strong>#${mine.position} dari ${population} peserta</strong> · Skor terbaikmu ${mine.total}/550</p>`:""}
-      ${ranges||"<p>Distribusi muncul setelah minimal 5 peserta menyelesaikan tryout.</p>"}
-      <p class="sm mut">Skor terbaik per akun dari riwayat yang tersinkron, termasuk tryout sebelumnya. Hanya hasil lengkap 110 soal. Skor riwayat belum diverifikasi ulang dari jawaban asli. Hanya kamu yang bisa melihat posisi pribadimu.</p></section>`;
+      <p class="sm mut">Skor terbaik dari tryout lengkap 110 soal yang tersinkron. Skor riwayat belum diverifikasi ulang dari jawaban asli.</p>
+      ${rows?`<div class="score-scroll community-ranks"><table>
+        <caption>Nomor peserta mengikuti urutan tabel. Skor sama berbagi peringkat. Hanya kamu yang melihat tanda “Kamu”.</caption>
+        <thead><tr><th scope="col">Peringkat</th><th scope="col">Peserta</th><th scope="col">Skor / 550</th></tr></thead>
+        <tbody>${rows}</tbody></table></div>`:""}
+      ${ranges?`<h3>Distribusi skor</h3>${ranges}`:"<p>Peringkat muncul setelah minimal 5 peserta menyelesaikan tryout.</p>"}
+      </section>`;
   }
 
   let stopRefresh = () => {};

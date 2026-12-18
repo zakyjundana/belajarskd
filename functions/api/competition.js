@@ -47,8 +47,8 @@ function periodBounds(week, now) {
   return {today,since};
 }
 
-// Ordinary and pilot scores were saved privately. Only return grouped counts
-// and the signed-in participant's own score and rank, never a list of results.
+// Group by total before leaving D1. Never return identifiers or stable aliases
+// for historical attempts, including in the case of tied scores.
 export async function community(db,user,week,now){
   const since = periodBounds(week,now).since;
   const query = `WITH raw AS (
@@ -72,19 +72,25 @@ export async function community(db,user,week,now){
 ), ranks AS (
   SELECT user_id,score,RANK() OVER (ORDER BY score DESC) position FROM best
 )
-SELECT min(500,CAST(score/50 AS INTEGER)*50) band,COUNT(*) n,
+SELECT score,position,COUNT(*) n,
   MAX(CASE WHEN user_id=? THEN score END) personal,
   MAX(CASE WHEN user_id=? THEN position END) place
-FROM ranks GROUP BY band ORDER BY band DESC`;
+FROM ranks GROUP BY score,position ORDER BY score DESC`;
   const {results} = await db.prepare(query).bind(
     new Date(since).toISOString(),new Date(now).toISOString(),user,user
   ).all();
   const population=results.reduce((sum,x)=>sum+x.n,0);
   if(population<5)return {population,groups:[],mine:null};
   const self=results.find(x=>x.place!=null);
+  const standings=results.map(({score,position,n})=>({score,position,count:n}));
+  const bands=new Map();
+  for(const {score,n} of results){
+    const band=Math.min(500,Math.floor(score/50)*50);
+    bands.set(band,(bands.get(band)||0)+n);
+  }
   const groups=[];
   let top=550, pending=0;
-  for(const {band,n} of results){
+  for(const [band,n] of bands){
     pending+=n;
     if(pending>=5){
       groups.push({top,bottom:band,count:pending});
@@ -95,7 +101,7 @@ FROM ranks GROUP BY band ORDER BY band DESC`;
   const last=groups.at(-1);
   last.bottom=0;
   last.count+=pending;
-  return {population,groups,mine:self?{position:self.place,total:self.personal}:null};
+  return {population,groups,standings,mine:self?{position:self.place,total:self.personal}:null};
 }
 
 export async function board(db, user, week, target, now) {

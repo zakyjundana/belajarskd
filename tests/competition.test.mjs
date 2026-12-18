@@ -198,8 +198,15 @@ test("community counts only consistent complete attempts, handles ties and small
   assert.deepEqual(all.groups.map(g=>g.count),[5,7]);
   const week=await community(env.DB,"one",true,now);
   assert.deepEqual(week.mine,{position:4,total:505});
+  assert.deepEqual(week.standings.slice(0,3),[
+    {score:510,position:1,count:3},
+    {score:505,position:4,count:2},
+    {score:445,position:6,count:1},
+  ]);
+  assert.equal(all.standings.reduce((n,x)=>n+x.count,0),12);
   const stranger=await community(env.DB,"three",true,now);
   assert.equal(stranger.mine,null);
+  assert.deepEqual(stranger.standings,week.standings);
   assert.ok(!JSON.stringify(stranger).includes("other"));
   db.close();
 });
@@ -218,7 +225,7 @@ test("live updates pause on a hidden leaderboard and stop after navigation",asyn
     if(url.startsWith("/data"))return Response.json(catalog);
     if(!url.includes("?board"))return Response.json({targets:[]});
     calls++;
-    return Response.json({rows:[],summary:{population:20+calls,mine:null,groups:[{bottom:0,top:550,count:20+calls}]}});
+    return Response.json({rows:[],summary:{population:20+calls,mine:{position:1,total:510},standings:[{score:510,position:1,count:2},{score:490,position:3,count:18+calls}],groups:[{bottom:0,top:550,count:20+calls}]}});
   };
   runInNewContext(readFileSync("assets/competition.js","utf8"),{window,document,fetch,URLSearchParams,location:{hash:"#leaderboard"},
     setTimeout(fn,ms){timers.set(ms,fn);return ms},clearTimeout(ms){timers.delete(ms)}});
@@ -226,6 +233,10 @@ test("live updates pause on a hidden leaderboard and stop after navigation",asyn
   assert.match(body.innerHTML,/21 peserta/);
   await timers.get(60000)();
   assert.match(body.innerHTML,/22 peserta/);
+  assert.equal(body.innerHTML.match(/<tr class=/g).length,22);
+  assert.equal(body.innerHTML.match(/<td>#1<\/td>/g).length,2);
+  assert.match(body.innerHTML,/<td>Kamu<\/td>.*Peserta 002.*#3.*Peserta 003.*Peserta 022/);
+  assert.doesNotMatch(body.innerHTML,/<td>#2<\/td>/);
   document.hidden=true;
   listeners.visibilitychange();
   assert.equal(timers.size,0);
