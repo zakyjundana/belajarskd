@@ -157,3 +157,21 @@ test("BPK regional quotas and historical cohorts reconcile", () => {
     /terpenuhi.*Belum ada/,
   );
 });
+
+test("ranking runs independently of pending redeem tables", async () => {
+  const db = new DatabaseSync(":memory:");
+  for (const file of readdirSync("migrations").sort()) {
+    if (file.endsWith(".sql") && file !== "0008_redeem_system.sql")
+      db.exec(readFileSync("migrations/" + file, "utf8"));
+  }
+  const DB = { prepare(sql) {
+    const stmt = db.prepare(sql);
+    return { bind(...args) { return { all: () => ({results: stmt.all(...args)}) }; } };
+  }};
+  assert.deepEqual(await board(DB, "one", false, "", Date.now()), []);
+  assert.equal(db.prepare("SELECT count(*) AS n FROM skd_targets").get().n, 0);
+  assert.equal(db.prepare("SELECT count(*) AS n FROM sqlite_master WHERE name='user_entitlements'").get().n, 0);
+  db.exec(readFileSync("migrations/0008_redeem_system.sql", "utf8"));
+  assert.deepEqual(db.prepare("pragma foreign_key_check").all(), []);
+  db.close();
+});
