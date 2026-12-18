@@ -14,3 +14,9 @@ Untuk 20 kelompok Pemeriksa Ahli Pertama umum, lowSKB adalah skor SKD terendah p
 - Saat 0008 tertunda, operasi backup tetap tersedia. Workflow migrasi umum menolak perubahan baru hingga operator menyelesaikan 0008 setelah persetujuan, memverifikasi skema dan mencatat migrasi tersebut. Pemeriksaan riwayat kemudian menerima kedua urutan khusus pasangan 0008 dan 0009.
 - Tryout peringkat bersifat pilihan. Hanya nilai yang dihitung ulang dari 110 jawaban lengkap pada paket yang ditetapkan server yang ikut. Timer 100 menit dengan toleransi pengiriman 30 detik. Soal dan pembahasan tersedia pada aplikasi belajar, sehingga ini bukan ujian terkendali. Skor biasa dan pilot tidak diimpor ke leaderboard.
 - Alias acak, posisi dan nilai ditampilkan ke peserta yang login. Kelompok mengikuti incaran saat ini, termasuk untuk perbandingan dengan awal hari. Peringkat seri memakai rank yang sama. Persentase menyatakan proporsi peserta berskor lebih rendah. Minggu dimulai Senin WIB. Menghapus skor peringkat tidak mengubah riwayat latihan atau tryout pribadi.
+
+## Posisi komunitas
+
+Papan nasional juga menampilkan posisi pribadi dari riwayat lengkap yang tersinkron. Setiap akun dihitung satu kali berdasarkan skor terbaik yang masih tersimpan dalam riwayat (maksimal 10 entri). Hasil kosong, bertanggal masa depan, atau tidak konsisten dengan ringkasan 110 jawaban dikeluarkan. Ini bukan validasi ulang jawaban pada server. Posisi seri sama. Riwayat privat tidak dimasukkan ke kelompok formasi atau tabel terverifikasi.
+
+API mengirim distribusi per rentang dengan minimal lima akun dan hanya posisi serta skor milik pemanggil. Tidak ada nama, email atau alias akun lama. Data diperbarui setiap 60 detik selama halaman terlihat, ketika halaman kembali aktif, atau saat tombol Perbarui ditekan.

@@ -203,9 +203,21 @@
     render();
   }
 
+  function communityPanel(summary) {
+    if (!summary) return "";
+    const {population,groups,mine}=summary;
+    const ranges=groups.map(g=>`<div class="community-row"><span>${g.bottom}–${g.top}</span><meter min="0" max="${population}" value="${g.count}" aria-label="${g.bottom} hingga ${g.top} poin"></meter><span>${g.count} peserta</span></div>`).join("");
+    return `<section class="panel community-board"><div class="eyebrow">Nasional · ${population} peserta</div>
+      <h2>Posisi di komunitas</h2>
+      ${mine?`<p><strong>#${mine.position} dari ${population} peserta</strong> · Skor terbaikmu ${mine.total}/550</p>`:""}
+      ${ranges||"<p>Distribusi muncul setelah minimal 5 peserta menyelesaikan tryout.</p>"}
+      <p class="sm mut">Skor terbaik per akun dari riwayat yang tersinkron, termasuk tryout sebelumnya. Hanya hasil lengkap 110 soal. Skor riwayat belum diverifikasi ulang dari jawaban asli. Hanya kamu yang bisa melihat posisi pribadimu.</p></section>`;
+  }
+
+  let stopRefresh = () => {};
   async function leaderboard(root, c, targets) {
     root.innerHTML = `<h1>Leaderboard</h1>
-      <p>Skor terbaik tiap peserta Belajar SKD dari tryout peringkat lengkap. Skor sama berbagi posisi.</p>
+      <div class="live-status"><span role="status">Mengambil data…</span><button type="button">Perbarui</button></div>
       <div class="comp-filters"><select aria-label="Periode"><option value="all">Sepanjang waktu</option><option value="week">Minggu ini · sejak Senin WIB</option></select>
       <select aria-label="Kelompok"><option value="">Nasional</option>${c.rows
         .filter((f) => targets.includes(f.id))
@@ -217,27 +229,60 @@
       <div class="board-body" aria-live="polite"></div>`;
     const [period, target] = root.querySelectorAll("select"),
       out = root.querySelector(".board-body");
-    let seq = 0;
-    async function render() {
+    const status=root.querySelector(".live-status");
+    const refresh=status.querySelector("button");
+    const stamp=status.querySelector("span");
+    let seq=0, timer, stopped=false;
+    const visible=()=>!stopped && !document.hidden && location.hash==="#leaderboard";
+    function resume(){
+      clearTimeout(timer);
+      if(visible())render();
+    }
+    stopRefresh=()=>{
+      stopped=true;
+      seq++;
+      clearTimeout(timer);
+      document.removeEventListener("visibilitychange",resume);
+      window.removeEventListener("hashchange",stopRefresh);
+    };
+    window.addEventListener("hashchange",stopRefresh);
+    document.addEventListener("visibilitychange",resume);
+    refresh.onclick=()=>render();
+    async function render(background=false) {
+      if(stopped)return;
+      clearTimeout(timer);
+      refresh.disabled=true;
       const version = ++seq;
-      out.textContent = "Mengambil peringkat…";
+      if(background!==true)out.textContent = "Mengambil peringkat…";
       try {
-        const { rows } = await read(
+        const { rows, summary } = await read(
           endpoint +
             "?board=1&" +
             new URLSearchParams({ period: period.value, target: target.value }),
         );
         if (seq !== version) return;
         const me = rows.find((x) => x.mine);
-        out.innerHTML =
+        status.dataset.live="true";
+        stamp.textContent="Live · "+new Date().toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta"})+" WIB · tiap 60 detik";
+        out.innerHTML = communityPanel(summary) +
+          '<h2>Peringkat terverifikasi</h2><p class="sm mut">Skor terbaik dari mode Tryout Peringkat. Skor sama berbagi posisi.</p>'+
           (me
             ? `<div class="panel"><strong>#${me.position} dari ${me.population} peserta</strong> · melewati ${me.percentile}% peserta · ${me.change == null ? "baru" : me.change === 0 ? "tetap" : (me.change > 0 ? "naik " : "turun ") + Math.abs(me.change)} dibanding awal hari WIB</div>`
             : "") +
           (rows.length
             ? `<div class="score-scroll"><table><caption>100 peringkat teratas dan posisimu</caption><thead><tr><th>#</th><th>Peserta</th><th>TWK</th><th>TIU</th><th>TKP</th><th>Total</th></tr></thead><tbody>${rows.map((x) => '<tr class="' + (x.mine ? "self" : "") + '"><td>' + x.position + "</td><td>" + esc(x.alias) + (x.mine ? " (Kamu)" : "") + "</td><td>" + x.twk + "</td><td>" + x.tiu + "</td><td>" + x.tkp + "</td><td><strong>" + x.total + "</strong></td></tr>").join("")}</tbody></table></div>`
-            : "<p>Belum ada skor terverifikasi untuk pilihan ini. Tryout biasa dan pilot tetap privat.</p>");
+            : "<p>Belum ada skor terverifikasi untuk pilihan ini. Ikut Tryout Peringkat untuk masuk tabel.</p>");
       } catch (err) {
-        if (seq === version) out.textContent = err.message;
+        if (seq === version) {
+          status.dataset.live="false";
+          stamp.textContent="Pembaruan gagal. Coba lagi.";
+          if(background!==true || /login/i.test(err.message))out.textContent=err.message;
+        }
+      } finally {
+        if(seq===version){
+          refresh.disabled=false;
+          if(visible())timer=setTimeout(()=>render(true),60000);
+        }
       }
     }
     const withdraw = document.createElement("button");
@@ -265,12 +310,14 @@
   }
 
   async function page(name, history, train) {
+    stopRefresh();
     const root = document.getElementById("v-" + name);
     root.textContent = "Memuat…";
     try {
       const [c, account] = await Promise.all([catalog(), read(endpoint).catch(() => null)]);
       const targets = account?.targets ?? [];
-      if (name === "leaderboard") return await leaderboard(root, c, targets);
+      if (name === "leaderboard" && location.hash==="#leaderboard") {stopRefresh();return await leaderboard(root,c,targets)}
+      if(name==="leaderboard")return;
       const remote = await read("/api/progress").catch(() => null);
       const score = [...history, ...(remote?.progress?.tryoutHistory || [])]
         .filter(
