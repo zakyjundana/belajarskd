@@ -200,7 +200,7 @@
     }
   }
 
-  function explore(root, c, targets, score, train) {
+  function explore(root, c, targets, score, train, interest={}) {
     const day = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
     const status =
       day < c.open
@@ -215,7 +215,7 @@
       <p class="sm mut">Diperiksa 18 Desember 2026. Cek perubahan, syarat khusus dan batas waktu di
       <a href="${c.source}" target="_blank" rel="noopener">pengumuman BPK</a>, <a href="${c.supplement}" target="_blank" rel="noopener">tambahan jurusan 2 Desember</a> dan
       <a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener">SSCASN untuk seluruh instansi</a>.</p></div></div>
-      <p class="sm mut">Kuota adalah jumlah posisi. BPK tidak menampilkan jumlah pelamar sementara per jabatan. <a href="https://rekrutmen-asn.bpk.go.id/faq/" target="_blank" rel="noopener">FAQ BPK 1.2.2</a></p>
+      <p class="sm mut">Jumlah peminat menghitung akun Belajar SKD yang menyimpan formasi, termasuk akunmu jika tersimpan. Angka ini bukan jumlah pelamar SSCASN. BPK tidak menampilkan jumlah pelamar sementara per jabatan. <a href="https://rekrutmen-asn.bpk.go.id/faq/" target="_blank" rel="noopener">FAQ BPK 1.2.2</a></p>
       <div class="panel focus-score">${score ? "Tryout terakhir · <strong>" + sum(score) + "/550</strong> · TWK " + score.TWK + " · TIU " + score.TIU + " · TKP " + score.TKP + " " + practice(score) : '<a href="#tryout">Kerjakan tryout</a> untuk membandingkan skormu.'}
       <p class="sm">Umum · TWK ≥65, TIU ≥80, TKP ≥166. Khusus BPK · TIU ≥60 dan total ≥286. Rekomendasi latihan memakai acuan umum.</p>
       <p class="sm mut">Skor historis berasal dari hasil integrasi 2024. Kuota dan jurusan bisa berubah. Sampel kecil kurang mewakili persaingan. Memenuhi ambang atau melampaui rata-rata tidak menjamin masuk SKB atau lulus akhir.</p></div>
@@ -258,6 +258,7 @@
         list
           .map((f) => {
             const h = f.history;
+            const count=interest[f.id];
             return `<article class="panel"><div class="eyebrow">${esc(f.kind)} · ${f.quota} kursi</div>
           <h2>${esc(f.role)}</h2><p>${esc(f.area)}</p><p class="sm mut">${esc(f.education)}</p>
           ${f.related ? '<details><summary>Jurusan sepadan</summary><p class="sm">'+esc(f.related)+'</p></details>' : ''}
@@ -270,6 +271,9 @@
               : ""
           }
           <p>${analysis(f, score)}</p>
+          <p class="sm target-interest">${Number.isInteger(count)
+            ? `<strong>${count.toLocaleString("id-ID")} peminat</strong> di Belajar SKD${saved.has(f.id)?" · termasuk kamu":""}`
+            : "Jumlah peminat belum tersedia"}</p>
           <button data-target="${f.id}" aria-pressed="${saved.has(f.id)}">${saved.has(f.id) ? "Hapus dari incaran" : "Simpan incaran"}</button></article>`;
           })
           .join("") ||
@@ -285,7 +289,8 @@
       const remove = saved.has(target);
       b.disabled = true;
       try {
-        await post({ action: remove ? "remove" : "save", target });
+        const result=await post({ action: remove ? "remove" : "save", target });
+        interest[target]=result.count;
         if (remove) saved.delete(target);
         else saved.add(target);
         render();
@@ -475,7 +480,7 @@
     const root = document.getElementById("v-" + name);
     root.textContent = "Memuat…";
     try {
-      const [c, account] = await Promise.all([catalog(), read(endpoint).catch(() => null)]);
+      const [c, account] = await Promise.all([catalog(), read(name==="formasi" ? endpoint+"?interest=1" : endpoint).catch(() => null)]);
       const targets = account?.targets ?? [];
       if (name === "leaderboard" && location.hash==="#leaderboard") {stopRefresh();return await leaderboard(root,c,targets,account?.username ?? "")}
       if(name==="leaderboard")return;
@@ -486,7 +491,7 @@
             s && ["TWK", "TIU", "TKP"].every((k) => Number.isInteger(s[k])),
         )
         .sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt))[0];
-      explore(root, c, targets, score, train);
+      explore(root, c, targets, score, train, account?.interest);
       if (!account) {
         const msg = document.createElement("p");
         msg.textContent = "Sinkronisasi incaran belum tersedia. Kamu masih bisa mencari dan membandingkan skor.";

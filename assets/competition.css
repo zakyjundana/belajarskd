@@ -132,3 +132,6 @@
 .rank-welcome aside p {margin:4px 0 8px}
 .rank-welcome [role=status]:empty {display:none}
 .rank-welcome .row {flex-wrap:wrap;gap:8px}
+.comp-grid article .target-interest {margin-top:auto;color:var(--sec)}
+.target-interest strong {color:var(--ink)}
+.comp-grid .target-interest + button {margin-top:0}

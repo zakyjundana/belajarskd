@@ -32,3 +32,7 @@ Badge dihitung ulang sesuai periode dan kelompok. Top 3 dan Top 10 mengikuti nom
 Akun yang dibuat sebelum rilis profil pada 18 Desember 2026 pukul 15.50.29 WIB mendapat pengenalan leaderboard setelah login berhasil. Penanda login berlaku 10 menit dalam tab yang sama dan sekali pakai. Akses belajar dan akun diperiksa ulang. Pilihan username atau anonim disimpan di skd_alias dan berlaku lintas perangkat. Alias otomatis berawalan Peserta belum berarti pengguna memilih. Alias pilihan anonim berawalan Anonim. Nanti saja menunda hingga login berikutnya.
 
 Pengingat formasi di dialog menuju perbandingan incaran tersimpan atau pencarian. FAQ BPK 2026 bagian 1.2.2 menjelaskan jumlah pelamar sementara per jabatan tidak tersedia. Kuota adalah jumlah posisi.
+
+## Peminat di Belajar SKD
+
+Setiap kartu menampilkan jumlah akun unik yang saat ini menyimpan kelompok formasi tersebut, termasuk akun sendiri. Satu akun boleh menyimpan beberapa kelompok. Total per kelompok dimuat saat membuka halaman Formasi dan diperbarui dari server setelah menyimpan atau menghapus incaran tersebut. Identitas peminat lain tidak dikirim. Jika data gagal dimuat, jumlah ditandai belum tersedia. Angka ini tidak mewakili pendaftaran resmi SSCASN.

@@ -176,6 +176,18 @@ async function handle(context) {
     const target = params.get("target") || "";
     if (target && !validTarget(target))
       return errorResponse("Formasi tidak dikenal.");
+    if (params.has("interest")) {
+      // The primary key (user_id,target) guarantees a single vote per account.
+      const {results} = await sql(
+        "SELECT target, COUNT(*) AS n, MAX(user_id=?) AS mine FROM skd_targets GROUP BY target",
+        user
+      ).all();
+      const counts = new Map(results.map(row => [row.target,row.n]));
+      return json({
+        targets: results.filter(row => row.mine && validTarget(row.target)).map(row => row.target),
+        interest: Object.fromEntries(catalog.rows.map(({id}) => [id,counts.get(id) ?? 0]))
+      });
+    }
     const targets = (
       await sql("SELECT target FROM skd_targets WHERE user_id=?", user).all()
     ).results.map((x) => x.target);
@@ -214,7 +226,8 @@ async function handle(context) {
         ? "INSERT OR IGNORE INTO skd_targets(user_id,target) VALUES (?,?)"
         : "DELETE FROM skd_targets WHERE user_id=? AND target=?";
     await sql(statement, user, body.target).run();
-    return json({ ok: true });
+    const {n} = await sql("SELECT COUNT(*) AS n FROM skd_targets WHERE target=?", body.target).first();
+    return json({ ok: true, count:n });
   }
   if (body?.action === "withdraw") {
     await sql("DELETE FROM skd_attempts WHERE user_id=?", user).run();

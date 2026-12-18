@@ -332,3 +332,65 @@ test("returning user welcome is account-specific and persists either choice",asy
   assert.equal(db.prepare("SELECT alias FROM skd_alias WHERE user_id='two'").get().alias,"@saya_1");
   db.close();
 });
+
+test("formation interest counts each saved account once and keeps identities private",async()=>{
+  const {env,db}=fixture();
+  const [a,b]=catalog.rows.map(f=>f.id);
+  const call=async(id,body)=>{
+    const cookie=await login(env,id);
+    const request=new Request(origin+"/api/competition?interest=1",{
+      headers:{origin,cookie},method:body?"POST":"GET",
+      body:body?JSON.stringify(body):undefined
+    });
+    const res=await (body?onRequestPost:onRequestGet)({env,request});
+    assert.equal(res.status,200);
+    return res.json();
+  };
+  const initial=await call("one");
+  assert.equal(Object.keys(initial.interest).length,catalog.rows.length);
+  assert.equal(initial.interest[a],0);
+  for (const id of ["one","one","two"])
+    assert.equal((await call(id,{action:"save",target:a})).count,id==="one"?1:2);
+  await call("two",{action:"save",target:b});
+  const mine=await call("one");
+  assert.deepEqual(mine.targets,[a]);
+  assert.equal(mine.interest[a],2);
+  assert.equal(mine.interest[b],1);
+  assert.deepEqual(await call("three"),{targets:[],interest:mine.interest});
+  for (const id of ["two","two","one"])
+    assert.equal((await call(id,{action:"remove",target:a})).count,id==="two"?1:0);
+  assert.equal((await call("two")).interest[b],1);
+  db.close();
+});
+
+test("formation cards reflect server counts after saving, removing and failed reads",async()=>{
+  const grid={},filters={},note={},target=catalog.rows[0].id;
+  const root={
+    querySelectorAll:()=>[{value:""},{value:""},{value:""},{value:""},{selectedIndex:0}],
+    querySelector:key=>key===".comp-grid"?grid:key===".comp-filters"?filters:note,
+    prepend(){}
+  };
+  const window={};
+  const document={querySelector:()=>null,getElementById:()=>root,createElement:()=>({})};
+  let offline=false;
+  const fetch=async(url,options)=>{
+    if(url.startsWith("/data"))return Response.json(catalog);
+    if(url.endsWith("?interest=1"))return offline?Response.error():Response.json({targets:[],interest:{[target]:0}});
+    if(options.method==="POST")return Response.json({ok:true,count:JSON.parse(options.body).action==="save"?2:1});
+    return Response.json({});
+  };
+  runInNewContext(readFileSync("assets/competition.js","utf8"),{window,document,fetch,location:{hash:"#formasi"}});
+  const open=()=>window.SKDCompetition.page("formasi",[],()=>{});
+  const toggle=()=>root.onclick({target:{closest:()=>({dataset:{target}})}});
+  await open();
+  assert.match(grid.innerHTML,/0 peminat/);
+  await toggle();
+  assert.match(grid.innerHTML,/2 peminat<\/strong> di Belajar SKD · termasuk kamu/);
+  await toggle();
+  assert.match(grid.innerHTML,/1 peminat/);
+  assert.doesNotMatch(grid.innerHTML,/termasuk kamu/);
+  offline=true;
+  await open();
+  assert.match(grid.innerHTML,/Jumlah peminat belum tersedia/);
+  assert.doesNotMatch(grid.innerHTML,/0 peminat/);
+});
