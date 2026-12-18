@@ -1,0 +1,654 @@
+{
+  "agency": "BPK",
+  "checked": "2026-12-18",
+  "open": "2026-11-27",
+  "close": "2026-12-21",
+  "source": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2026/11/1-S.Peng-Pengumuman-Tentang-Pengadaan-Calon-Pegawai-Negeri-Sipil-Pada-Pelaksana-Badan-Pemeriksa-Keuangan-TA-2026.pdf",
+  "historical": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2025/03/Lampiran-Rekap-Hasil-Integrasi-SKD-dan-SKB-Rincian-_0.pdf",
+  "historyYear": 2024,
+  "rows": [
+    {
+      "id": "bpk26-1-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+      "kind": "Umum",
+      "quota": 122,
+      "history": {
+        "page": 1,
+        "participants": 79,
+        "lowSKB": 442,
+        "n": 26,
+        "min": 442,
+        "max": 483,
+        "avg": 454
+      },
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-2-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Hukum/ S-1 Ilmu Hukum",
+      "kind": "Umum",
+      "quota": 110,
+      "history": {
+        "page": 42,
+        "participants": 39,
+        "lowSKB": 427,
+        "n": 13,
+        "min": 429,
+        "max": 476,
+        "avg": 444.8,
+        "education": "S-1 Hukum"
+      },
+      "related": "S-1 Hukum Internasional"
+    },
+    {
+      "id": "bpk26-3-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Ilmu Ekonomi/ S-1 Ekonomi Pembangunan",
+      "kind": "Umum",
+      "quota": 12,
+      "history": {
+        "page": 63,
+        "participants": 24,
+        "lowSKB": 430,
+        "n": 8,
+        "min": 437,
+        "max": 468,
+        "avg": 445,
+        "education": "S-1 Ekonomi Pembangunan"
+      },
+      "related": "S-1 Ekonomi"
+    },
+    {
+      "id": "bpk26-4-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Teknik Lingkungan",
+      "kind": "Umum",
+      "quota": 25,
+      "history": {
+        "page": 76,
+        "participants": 6,
+        "lowSKB": 450,
+        "n": 2,
+        "min": 463,
+        "max": 473,
+        "avg": 468
+      },
+      "related": "S-1 Rekayasa Lingkungan/ S-1 Rekayasa (Teknik) Infrastruktur dan Lingkungan"
+    },
+    {
+      "id": "bpk26-5-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Manajemen",
+      "kind": "Umum",
+      "quota": 13,
+      "history": {
+        "page": 80,
+        "participants": 21,
+        "lowSKB": 446,
+        "n": 7,
+        "min": 449,
+        "max": 475,
+        "avg": 466.3
+      },
+      "related": "S-1 Ilmu Manajemen/ S-1 Sains Manajemen"
+    },
+    {
+      "id": "bpk26-6-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Sistem Informasi",
+      "kind": "Umum",
+      "quota": 22,
+      "history": {
+        "page": 92,
+        "participants": 9,
+        "lowSKB": 437,
+        "n": 3,
+        "min": 437,
+        "max": 456,
+        "avg": 443.3
+      },
+      "related": "S-1 Sistem dan Teknologi Informasi/ S-1 Teknologi Informasi/ S-1 Ilmu Komputer/ S-1 Teknik Informatika/ S-1 Informatika/ S-1 Rekayasa (Teknik) Sistem Komputer/ S-1 Rekayasa (Teknik) Perangkat Lunak"
+    },
+    {
+      "id": "bpk26-7-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Teknik Komputer",
+      "kind": "Umum",
+      "quota": 13,
+      "history": {
+        "page": 98,
+        "participants": 6,
+        "lowSKB": 416,
+        "n": 2,
+        "min": 418,
+        "max": 426,
+        "avg": 422
+      },
+      "related": "S-1 Sistem dan Teknologi Informasi/ S-1 Teknologi Informasi/ S-1 Ilmu Komputer/ S-1 Teknik Informatika/ S-1 Informatika/ S-1 Rekayasa (Teknik) Sistem Komputer/ S-1 Rekayasa (Teknik) Perangkat Lunak"
+    },
+    {
+      "id": "bpk26-8-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Teknik Sipil",
+      "kind": "Umum",
+      "quota": 60,
+      "history": {
+        "page": 102,
+        "participants": 30,
+        "lowSKB": 444,
+        "n": 10,
+        "min": 444,
+        "max": 471,
+        "avg": 456.4
+      },
+      "related": "S-1 Rekayasa Sipil/ S-1 Rekayasa (Teknik) Infrastruktur dan Lingkungan"
+    },
+    {
+      "id": "bpk26-9-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Teknik Industri",
+      "kind": "Umum",
+      "quota": 26,
+      "history": {
+        "page": 118,
+        "participants": 12,
+        "lowSKB": 448,
+        "n": 4,
+        "min": 452,
+        "max": 457,
+        "avg": 454.8
+      },
+      "related": "S-1 Rekayasa Industri"
+    },
+    {
+      "id": "bpk26-10-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sumatera",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+      "kind": "Umum",
+      "quota": 15,
+      "history": {
+        "page": 190,
+        "participants": 9,
+        "lowSKB": 420,
+        "n": 3,
+        "min": 426,
+        "max": 453,
+        "avg": 441
+      },
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-11-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sumatera",
+      "education": "S-1 Hukum/ S-1 Ilmu Hukum",
+      "kind": "Umum",
+      "quota": 3,
+      "history": {
+        "page": 206,
+        "participants": 3,
+        "lowSKB": 377,
+        "n": 1,
+        "min": 421,
+        "max": 421,
+        "avg": 421,
+        "education": "S-1 Hukum"
+      },
+      "related": "S-1 Hukum Internasional"
+    },
+    {
+      "id": "bpk26-12-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Kalimantan",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+      "kind": "Umum",
+      "quota": 7,
+      "history": {
+        "page": 209,
+        "participants": 9,
+        "lowSKB": 401,
+        "n": 3,
+        "min": 416,
+        "max": 460,
+        "avg": 442
+      },
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-13-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Kalimantan",
+      "education": "S-1 Hukum/ S-1 Ilmu Hukum",
+      "kind": "Umum",
+      "quota": 5,
+      "related": "S-1 Hukum Internasional"
+    },
+    {
+      "id": "bpk26-14-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Kalimantan",
+      "education": "S-1 Ilmu Ekonomi/ S-1 Ekonomi Pembangunan",
+      "kind": "Umum",
+      "quota": 1,
+      "related": "S-1 Ekonomi"
+    },
+    {
+      "id": "bpk26-15-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Kalimantan",
+      "education": "S-1 Manajemen",
+      "kind": "Umum",
+      "quota": 2,
+      "related": "S-1 Ilmu Manajemen/ S-1 Sains Manajemen"
+    },
+    {
+      "id": "bpk26-16-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Kalimantan",
+      "education": "S-1 Teknik Sipil",
+      "kind": "Umum",
+      "quota": 5,
+      "history": {
+        "page": 218,
+        "participants": 3,
+        "lowSKB": 411,
+        "n": 1,
+        "min": 422,
+        "max": 422,
+        "avg": 422
+      },
+      "related": "S-1 Rekayasa Sipil/ S-1 Rekayasa (Teknik) Infrastruktur dan Lingkungan"
+    },
+    {
+      "id": "bpk26-17-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+      "kind": "Umum",
+      "quota": 36,
+      "history": {
+        "page": 221,
+        "participants": 21,
+        "lowSKB": 419,
+        "n": 7,
+        "min": 428,
+        "max": 463,
+        "avg": 436.7
+      },
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-17-1",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+      "kind": "Putra/Putri Papua",
+      "quota": 6,
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-18-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Hukum/ S-1 Ilmu Hukum",
+      "kind": "Umum",
+      "quota": 25,
+      "history": {
+        "page": 233,
+        "participants": 3,
+        "lowSKB": 406,
+        "n": 1,
+        "min": 440,
+        "max": 440,
+        "avg": 440,
+        "education": "S-1 Hukum"
+      },
+      "related": "S-1 Hukum Internasional"
+    },
+    {
+      "id": "bpk26-19-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Ilmu Ekonomi/ S-1 Ekonomi Pembangunan",
+      "kind": "Umum",
+      "quota": 13,
+      "history": {
+        "page": 236,
+        "participants": 3,
+        "lowSKB": 399,
+        "n": 1,
+        "min": 412,
+        "max": 412,
+        "avg": 412,
+        "education": "S-1 Ekonomi Pembangunan"
+      },
+      "related": "S-1 Ekonomi"
+    },
+    {
+      "id": "bpk26-20-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Manajemen",
+      "kind": "Umum",
+      "quota": 17,
+      "history": {
+        "page": 242,
+        "participants": 6,
+        "lowSKB": 416,
+        "n": 2,
+        "min": 429,
+        "max": 453,
+        "avg": 441
+      },
+      "related": "S-1 Ilmu Manajemen/ S-1 Sains Manajemen"
+    },
+    {
+      "id": "bpk26-21-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Sistem Informasi",
+      "kind": "Umum",
+      "quota": 9,
+      "history": {
+        "page": 246,
+        "participants": 3,
+        "lowSKB": 386,
+        "n": 1,
+        "min": 396,
+        "max": 396,
+        "avg": 396
+      },
+      "related": "S-1 Sistem dan Teknologi Informasi/ S-1 Teknologi Informasi/ S-1 Ilmu Komputer/ S-1 Teknik Informatika/ S-1 Informatika/ S-1 Rekayasa (Teknik) Sistem Komputer/ S-1 Rekayasa (Teknik) Perangkat Lunak"
+    },
+    {
+      "id": "bpk26-22-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Teknik Komputer",
+      "kind": "Umum",
+      "quota": 10,
+      "history": {
+        "page": 249,
+        "participants": 4,
+        "lowSKB": 379,
+        "n": 2,
+        "min": 386,
+        "max": 442,
+        "avg": 414
+      },
+      "related": "S-1 Sistem dan Teknologi Informasi/ S-1 Teknologi Informasi/ S-1 Ilmu Komputer/ S-1 Teknik Informatika/ S-1 Informatika/ S-1 Rekayasa (Teknik) Sistem Komputer/ S-1 Rekayasa (Teknik) Perangkat Lunak"
+    },
+    {
+      "id": "bpk26-23-0",
+      "role": "Pemeriksa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Teknik Sipil",
+      "kind": "Umum",
+      "quota": 13,
+      "history": {
+        "page": 252,
+        "participants": 15,
+        "lowSKB": 424,
+        "n": 5,
+        "min": 424,
+        "max": 455,
+        "avg": 439
+      },
+      "related": "S-1 Rekayasa Sipil/ S-1 Rekayasa (Teknik) Infrastruktur dan Lingkungan"
+    },
+    {
+      "id": "bpk26-24-0",
+      "role": "Analis Hukum Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Ilmu Hukum/ S-1 Hukum",
+      "kind": "Umum",
+      "quota": 4,
+      "related": "S-1 Hukum Internasional"
+    },
+    {
+      "id": "bpk26-25-0",
+      "role": "Analis Hukum Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Ilmu Hukum/ S-1 Hukum",
+      "kind": "Umum",
+      "quota": 5,
+      "related": "S-1 Hukum Internasional"
+    },
+    {
+      "id": "bpk26-26-0",
+      "role": "Analis Kebijakan Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Ilmu Kebijakan Publik/ S-1 Ilmu Sosial Politik/ S-1 Ilmu Pemerintah/ S-1 Pemerintahan",
+      "kind": "Umum",
+      "quota": 10,
+      "related": "S-1 Manajemen dan Kebijakan Publik/ S-1 Ilmu Politik/ S-1 Administrasi Publik/ S-1 Kebijakan Publik"
+    },
+    {
+      "id": "bpk26-27-0",
+      "role": "Analis Kerja Sama Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Hubungan Internasional/ S-1 Ilmu Politik/ S-1 Ilmu Komunikasi",
+      "kind": "Umum",
+      "quota": 5,
+      "related": "S-1 Ilmu Hubungan Internasional"
+    },
+    {
+      "id": "bpk26-28-0",
+      "role": "Analis Pengelola Keuangan APBN Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+      "kind": "Umum",
+      "quota": 4,
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-29-0",
+      "role": "Analis Pengelola Keuangan APBN Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+      "kind": "Umum",
+      "quota": 5,
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-30-0",
+      "role": "Pengelola Pengadaan Barang/ Jasa Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik/ S-1 Ilmu Hukum/ S-1 Hukum",
+      "kind": "Umum",
+      "quota": 2,
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-31-0",
+      "role": "Pengelola Pengadaan Barang/ Jasa Ahli Pertama",
+      "area": "Regional Sumatera",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik/ S-1 Ilmu Hukum/ S-1 Hukum",
+      "kind": "Umum",
+      "quota": 2,
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-32-0",
+      "role": "Pengelola Pengadaan Barang/ Jasa Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik/ S-1 Ilmu Hukum/ S-1 Hukum",
+      "kind": "Umum",
+      "quota": 3,
+      "related": "S-1 Ilmu Akuntansi/ S-1 Sains Akuntansi/ D-IV Akuntansi Perpajakan/ D-IV Akuntansi"
+    },
+    {
+      "id": "bpk26-33-0",
+      "role": "Perancang Perundang-undangan Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Ilmu Hukum/ S-1 Hukum",
+      "kind": "Umum",
+      "quota": 2
+    },
+    {
+      "id": "bpk26-34-0",
+      "role": "Pranata Hubungan Masyarakat Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Jurnalistik/ S-1 Ilmu Komunikasi/ S-1 Komunikasi",
+      "kind": "Umum",
+      "quota": 5,
+      "related": "S-1 Hubungan Masyarakat/ S-1 Sains Komunikasi/ S-1 Komunikasi Massa/ S-1 Manajemen Komunikasi/ S-1 Media dan Komunikasi"
+    },
+    {
+      "id": "bpk26-35-0",
+      "role": "Pranata Hubungan Masyarakat Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Jurnalistik/ S-1 Ilmu Komunikasi/ S-1 Komunikasi",
+      "kind": "Umum",
+      "quota": 13,
+      "related": "S-1 Hubungan Masyarakat/ S-1 Sains Komunikasi/ S-1 Komunikasi Massa/ S-1 Manajemen Komunikasi/ S-1 Media dan Komunikasi"
+    },
+    {
+      "id": "bpk26-36-0",
+      "role": "Pranata Komputer Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Sistem Informasi/ S-1 Teknik Komputer",
+      "kind": "Umum",
+      "quota": 5,
+      "related": "S-1 Sistem dan Teknologi Informasi/ S-1 Teknologi Informasi/ S-1 Ilmu Komputer/ S-1 Teknik Informatika/ S-1 Informatika/ S-1 Rekayasa (Teknik) Sistem Komputer/ S-1 Rekayasa (Teknik) Perangkat Lunak"
+    },
+    {
+      "id": "bpk26-37-0",
+      "role": "Pranata Komputer Ahli Pertama",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "S-1 Sistem Informasi/ S-1 Teknik Komputer",
+      "kind": "Umum",
+      "quota": 4,
+      "related": "S-1 Sistem dan Teknologi Informasi/ S-1 Teknologi Informasi/ S-1 Ilmu Komputer/ S-1 Teknik Informatika/ S-1 Informatika/ S-1 Rekayasa (Teknik) Sistem Komputer/ S-1 Rekayasa (Teknik) Perangkat Lunak"
+    },
+    {
+      "id": "bpk26-38-0",
+      "role": "Asesor SDM Aparatur Ahli Pertama",
+      "area": "Regional Jawa",
+      "education": "S-1 Psikologi",
+      "kind": "Umum",
+      "quota": 1
+    },
+    {
+      "id": "bpk26-39-0",
+      "role": "Pranata Keuangan APBN Terampil",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik",
+      "kind": "Umum",
+      "quota": 6,
+      "related": "D-III Akuntansi Perpajakan"
+    },
+    {
+      "id": "bpk26-40-0",
+      "role": "Pranata Komputer Terampil",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "D-III Teknik Komputer",
+      "kind": "Umum",
+      "quota": 5,
+      "related": "D-III Teknologi Komputer"
+    },
+    {
+      "id": "bpk26-41-0",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Jawa",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Umum",
+      "quota": 106,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-41-2",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Jawa",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Penyandang Disabilitas",
+      "quota": 6,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-42-0",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Sumatera",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Umum",
+      "quota": 49,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-42-2",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Sumatera",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Penyandang Disabilitas",
+      "quota": 4,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-43-0",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Kalimantan",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Umum",
+      "quota": 24,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-43-2",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Kalimantan",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Penyandang Disabilitas",
+      "quota": 3,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-44-0",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Umum",
+      "quota": 94,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-44-1",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Putra/Putri Papua",
+      "quota": 6,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-44-2",
+      "role": "Pengolah Data dan Informasi",
+      "area": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+      "education": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+      "kind": "Penyandang Disabilitas",
+      "quota": 7,
+      "related": "D-III Akuntansi Perpajakan/ D-III Administrasi Perpajakan/ D-III Manajemen Aset/ D-III Manajemen Keuangan/ D-III Manajemen Pajak/ D-III Manajemen SDM/ D-III Administrasi Perkantoran"
+    },
+    {
+      "id": "bpk26-45-0",
+      "role": "Pengelola Keprotokolan",
+      "area": "Regional Jawa",
+      "education": "D-III Ilmu Komunikasi/ D-III Komunikasi",
+      "kind": "Umum",
+      "quota": 2,
+      "related": "D-III Hubungan Masyarakat"
+    }
+  ],
+  "supplement": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2026/12/2-S.Peng-Pengumuman-Tentang-Kualifikasi-Pendidikan-pada-Pengadaan-CPNS-BPK-TA-2026-SIGNED.pdf"
+}

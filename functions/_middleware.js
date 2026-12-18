@@ -19,7 +19,7 @@ function withSecurityHeaders(response, pathname = "") {
   if (pathname.startsWith("/api/") || !isPublicRequest(pathname)) {
     headers.set("Cache-Control", "no-store");
   }
-  if (pathname === "/account" || pathname === "/account/" || pathname === "/account.html") {
+  if (pathname === "/api/auth/google" || pathname === "/account" || pathname === "/account/" || pathname === "/account.html") {
     // Account URLs may receive legacy one-time tokens in the query string.
     headers.set("Referrer-Policy", "no-referrer");
     headers.set("Cache-Control", "no-store");
@@ -38,6 +38,7 @@ const PUBLIC_API_PATHS = new Set([
   "/api/health",
   "/api/webhooks/klikqris",
   // Exact allowlist: do not make future /api/auth/* routes public by default.
+  "/api/auth/google",
   "/api/auth/login",
   "/api/auth/register",
   "/api/auth/forgot-password",
