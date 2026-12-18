@@ -6,6 +6,7 @@ const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const escExplanation=s=>esc(s).replace(/&lt;br\s*\/?&gt;/gi,'<br>');
 const fmt=n=>Number(n).toLocaleString('id-ID');
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const L='ABCDE';
@@ -293,6 +294,18 @@ window.SKD_LEGACY_RATIONALES_UNMATCHED=rationaleUnmatched;
 
 /* Bank v3 import: matching IDs replace Batch 02 items; source remains draft pending SME review. */
 const BANK=[];
+// Legacy Batch 02 encodes weights by position, even when the v3 fetch fails.
+const legacySet08=new WeakSet(Q.filter(x=>x.id?.startsWith("SKD26-SET08-TKP-")));
+function validSet08Scores(item){
+ if(!item.id?.startsWith('SKD26-SET08-TKP-'))return true;
+ const scores=item.scores,notes=item.score_rationales;
+ return item.tkp===1&&Array.isArray(scores)&&scores.length===5&&
+  new Set(scores).size===5&&scores.every(s=>Number.isInteger(s)&&s>=1&&s<=5)&&
+  [...L].every((letter,i)=>{
+   const note=notes?.[letter],prefix='Skor '+scores[i]+' — ';
+   return typeof note==='string'&&note.startsWith(prefix)&&note.slice(prefix.length).trim().length>0;
+  });
+}
 const pool=k=>Q.concat(BANK).filter(x=>x.k==k);
 window.SKD_BANK_V3_STATUS={loaded:false,status:'loading',count:0,replaced:0};
 function transferBankNotes(oldItem,newItem,field){
@@ -318,6 +331,7 @@ fetch('/data/bank.json',{cache:'no-cache'})
   for(const x of d.items){
    if(!x||!T[x.k]||!Array.isArray(x.o)||x.o.length!==5||typeof x.id!=='string'||ids.has(x.id))continue;
    if(x.tkp!==1&&(!Number.isInteger(x.a)||x.a<0||x.a>4))continue;
+   if(!validSet08Scores(x))continue;
    ids.add(x.id);items.push(x);
   }
   if(items.length!==d.items.length)throw new Error('Sebagian item bank tidak lolos validasi');
@@ -352,6 +366,7 @@ function inst(raw){if(!raw)return null;
  if(raw.gen){const item={...raw.gen(),k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):generatedNumericRationale(item,v)]));return item}
  const base={k:raw.k,q:raw.q,p:raw.p||'',raw,id:raw.id||null,difficulty:raw.difficulty||null,topic:raw.topic||null};
  if(raw.tkp){
+  if(raw.id?.startsWith("SKD26-SET08-TKP-")&&!legacySet08.has(raw)&&!validSet08Scores(raw))throw new Error('Invalid Set 08 scores or rationales: '+raw.id);
   const idx=shuf([0,1,2,3,4]);
   return{...base,tkp:1,o:idx.map(i=>raw.o[i]),w:idx.map(i=>Array.isArray(raw.scores)?raw.scores[i]:5-i),optionIndexes:idx};
  }
@@ -376,8 +391,8 @@ function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg')
   return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${optionContent}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
  const sourceNotes=reveal?(it.option_explanations||(it.raw?(it.tkp?it.raw.score_rationales:it.raw.option_explanations):null)):null;
  const optionNotes=sourceNotes?(it.optionIndexes?it.optionIndexes.map((original,display)=>({letter:L[display],text:sourceNotes[L[original]]})):[...L].map(letter=>({letter,text:sourceNotes[letter]})).filter(x=>x.text)):[];
- const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${esc(x.text)}</li>`).join('')}</ol></details>`:'';
- return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${esc(it.p)}</div>`:'')+notesHtml}
+ const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${escExplanation(x.text)}</li>`).join('')}</ol></details>`:'';
+ return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${escExplanation(it.p)}</div>`:'')+notesHtml}
 
 
 function generatedNumericRationale(it,value){
@@ -430,14 +445,14 @@ function practiceFeedback(it,sel){
   const isBest=tkp?Number(it.w[i])===5:i===it.a;
   const value=String(option).startsWith('<svg')?String(option):esc(option);
   const scoreLabel=tkp?'Skor '+it.w[i]+'/5':(isBest?'Kunci jawaban':'Bukan kunci');
-  return '<article class="pf-option"><b>'+L[i]+'. '+value+(isBest?'<span class="pf-tag">'+(tkp?'Skor tertinggi':'Kunci')+'</span>':'')+'</b><small>'+scoreLabel+'</small><p>'+esc(why)+'</p></article>';
+  return '<article class="pf-option"><b>'+L[i]+'. '+value+(isBest?'<span class="pf-tag">'+(tkp?'Skor tertinggi':'Kunci')+'</span>':'')+'</b><small>'+scoreLabel+'</small><p>'+escExplanation(why)+'</p></article>';
  }).join(''):'';
  const optionPanel=hasDetailedNotes?'<details class="pf-options" open><summary>Analisis setiap pilihan</summary><div>'+options+'</div></details>':tkp?'<details class="pf-options" open><summary>Skor tiap pilihan</summary><p class="sm mut">Skor editorial, bukan kunci resmi BKN. Alasan khusus per pilihan untuk soal ini belum tersedia; keterangan di bawah adalah gambaran umum tiap tingkat skor.</p><div>'+options+'</div></details>':'';
  const answerText=tkp?'Pilihanmu memperoleh skor '+score+' dari 5.':(passed?'Jawabanmu tepat.':'Jawabanmu belum tepat. Kunci jawaban: '+String(it.o[it.a])+'.');
  return '<section class="practice-feedback"><div class="pf-result '+(tkp?'':(passed?'ok':'no'))+'">'+(tkp?'':(passed?ico('check'):ico('x')))+(tkp?'Skor '+score+' dari 5':(passed?'Benar':'Belum tepat'))+'</div>'
   +'<p class="pf-answer">'+esc(answerText)+'</p>'
-  +'<div class="pf-selected"><b>Alasan untuk jawabanmu</b><p>'+esc(selectedNote)+'</p></div>'
-  +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+esc(main)+'</p></div>'+optionPanel+'</section>';
+  +'<div class="pf-selected"><b>Alasan untuk jawabanmu</b><p>'+escExplanation(selectedNote)+'</p></div>'
+  +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+escExplanation(main)+'</p></div>'+optionPanel+'</section>';
 }
 
 /* ---------- statistik dan sinkronisasi progres akun ---------- */
@@ -771,8 +786,10 @@ function buildPilot(){
  return items;
 }
 function tryout(anim){const B=$('#tbody');
- if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi penuh 110 soal. Setiap percobaan mengambil kombinasi acak dari bank soal yang lebih luas, sehingga soal dapat berbeda saat kamu mengulang tryout. Timer berjalan sejak tombol mulai ditekan dan tryout selesai otomatis saat waktu habis.</p></div></div>
-  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang simulasi</dt><dd>Kebutuhan umum: TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Ketiganya merupakan syarat terpisah.</dd><dt>Durasi khusus</dt><dd>130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus penyandang disabilitas. Simulasi situs memakai 100 menit sebagai pengaturan standar.</dd><dt>Bank latihan</dt><dd>Bank editorial mandiri, soal lama, dan generator. Sebagian materi masih dalam review substansi; bukan bank soal resmi pemerintah.</dd></dl><div class="row"><button class="pri" id="tstart">Mulai tryout biasa</button><button id="tpilot">Mode pilot anonim</button></div><p class="sm mut">Mode pilot memakai satu dari 10 paket tetap bank soal (110 soal ber-ID stabil, tanpa soal generator); peserta yang sama selalu mendapat paket yang sama agar respons bisa dianalisis per soal. Tidak meminta nama atau email dan tidak mengirim jawaban otomatis. Setelah selesai, peserta dapat memilih mengunduh CSV anonim secara lokal.</p></div>`;
+ if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi beta berisi 110 soal. Tryout biasa memakai soal acak. Timer dimulai saat kamu memilih mode dan sesi berakhir otomatis saat waktu habis.</p></div></div>
+  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang simulasi</dt><dd>Kebutuhan umum: TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Ketiganya merupakan syarat terpisah.</dd><dt>Durasi khusus</dt><dd>130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus penyandang disabilitas. Simulasi situs memakai 100 menit sebagai pengaturan standar.</dd><dt>Skor beta</dt><dd>Skor TKP mengikuti rubrik editorial Belajar SKD. Hasil simulasi tidak memprediksi kelulusan.</dd></dl>
+  <p class="sm mut"><strong>Pilot bersifat sukarela.</strong> Kamu mendapat satu dari 10 paket tetap berdasarkan ID acak di browser ini. Ekspor CSV dibuat di perangkatmu hanya jika kamu memilih mengunduhnya. Tidak meminta nama atau email dan tidak mengirim jawaban otomatis. Seperti tryout biasa, skor dan ringkasan hasil per soal tetap disinkronkan ke riwayat akun.</p>
+  <div class="row"><button class="pri" id="tstart">Mulai tryout biasa</button><button id="tpilot">Mode pilot anonim</button></div></div>`;
   $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:false};startTick();tryout(1)};
   $('#tpilot').onclick=()=>{const items=buildPilot();if(!items){alert('Paket pilot memerlukan bank soal v3 yang sudah termuat lengkap. Muat ulang halaman lalu coba lagi.');return}TO={items,ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:true,pilotForm:items.form,pilotSessionId:progressId('pilot')+'-'+items.form};startTick();tryout(1)};return}
  if(TO.done)return result();
@@ -845,6 +862,7 @@ function evaluationDashboard(){
 }
 function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166;
  $('#tbody').innerHTML=`<div class="head"><div><h1>Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Memenuhi indikator simulasi ambang batas kebutuhan umum':'Belum memenuhi indikator simulasi kebutuhan umum; periksa nilai tiap subtes'}</p></div></div>
+ <p class="sm mut">Hasil beta ini tidak memprediksi kelulusan. Skor TKP mengikuti rubrik editorial Belajar SKD.</p>
  <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button></div>

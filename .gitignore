@@ -1,0 +1,15 @@
+/dist/
+/.wrangler/
+/.dev.vars*
+/.env*
+/node_modules/
+__pycache__/
+*.sql.enc
+*.sql.age
+/backup*.sql
+# Private SME blind-review exports; never commit reviewer responses or option maps
+/private-review/
+/tkp-review-*/
+**/reviewer_a.csv
+**/reviewer_b.csv
+**/coordinator_option_map.json

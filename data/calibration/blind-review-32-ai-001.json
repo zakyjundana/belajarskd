@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_id": "BLIND-REVIEW-32-AI-001",
+  "review_mode": "KEY_BLIND_AI_REVIEW",
+  "reviewer_disclosure": "This is an AI key-blind content review, not a review by a human SME. The reviewer view contained stems and options only; answer_key and option rationales were excluded.",
+  "source_blob_sha": "f50c13acd22192ec5cf1bb857f2571bb1be3685f",
+  "summary": {
+    "items_reviewed": 32,
+    "independently_selected_keys": 32,
+    "pass": 20,
+    "revise": 11,
+    "reject": 1,
+    "requires_human_sme": true
+  },
+  "findings": [
+    {
+      "draft_id": "PCT-REV-002",
+      "blind_selected_option": "C",
+      "verdict": "PASS",
+      "assessment": "Jelas; basis persen dinyatakan. Distraktor A/B/D/E berasal dari operasi yang salah, meski A dan E relatif mudah dikenali.",
+      "recommendation": "Pertahankan; uji apakah 17,28 dan 54,72 terlalu mudah dieliminasi."
+    },
+    {
+      "draft_id": "PCT-INCREASE-002",
+      "blind_selected_option": "B",
+      "verdict": "PASS",
+      "assessment": "Basis awal disebut eksplisit dan hanya satu nilai sesuai kenaikan relatif.",
+      "recommendation": "Pertahankan; C dan D cukup baik sebagai selisih absolut dan indeks akhir."
+    },
+    {
+      "draft_id": "PCT-DECREASE-002",
+      "blind_selected_option": "A",
+      "verdict": "REVISE",
+      "assessment": "Kunci hitungan jelas. Opsi E=20% tidak diturunkan dari miskonsepsi spesifik yang wajar dari data 800 dan 680.",
+      "recommendation": "Ganti 20% dengan distraktor berbasis salah basis/operasi yang dapat ditelusuri; jangan mengarang alasan setelah opsi dipilih."
+    },
+    {
+      "draft_id": "PCT-POINTS-002",
+      "blind_selected_option": "D",
+      "verdict": "PASS",
+      "assessment": "Dua keluaran yang diminta dibedakan: selisih poin dan perubahan relatif. Hanya satu pasangan cocok.",
+      "recommendation": "Perjelas notasi satuan opsi A; pertahankan dua dimensi jawaban."
+    },
+    {
+      "draft_id": "PCT-SEQUENTIAL-002",
+      "blind_selected_option": "C",
+      "verdict": "PASS",
+      "assessment": "Frasa '10% dari harga setelah diskon pertama' menghilangkan ambiguitas basis. Distraktor punya jalur kesalahan yang masuk akal.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "PCT-REVERSE-DECREASE-002",
+      "blind_selected_option": "D",
+      "verdict": "REVISE",
+      "assessment": "450 benar. Distraktor 400 memakai faktor 0,9 yang tidak terkait data; 360 mengulang angka yang diketahui tanpa operasi.",
+      "recommendation": "Ganti setidaknya satu dari C/E dengan hasil salah hitung yang berasal dari langkah umum dan eksplisit."
+    },
+    {
+      "draft_id": "PCT-REMAINING-002",
+      "blind_selected_option": "B",
+      "verdict": "REVISE",
+      "assessment": "Pertanyaan jelas. E=600 adalah pengulangan total, distraktor sangat lemah; C dan D lebih diagnostik.",
+      "recommendation": "Ganti E dengan hasil miskonsepsi yang menghasilkan angka berbeda dan dapat dijelaskan."
+    },
+    {
+      "draft_id": "PCT-COMPARISON-002",
+      "blind_selected_option": "A",
+      "verdict": "REVISE",
+      "assessment": "Perhitungan proporsi jelas. D=1,61 memakai denominator gabungan 310 yang tidak punya dasar kuat; E menggabungkan beberapa kesalahan sekaligus.",
+      "recommendation": "Ganti D/E dengan miskonsepsi tunggal yang dapat direproduksi."
+    },
+    {
+      "draft_id": "PCT-MULTISTEP-002",
+      "blind_selected_option": "D",
+      "verdict": "PASS",
+      "assessment": "Basis tahap kedua disebut eksplisit 'dari yang lolos'. Distraktor 550/650/750 masing-masing punya jalan salah yang dapat diidentifikasi.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "PCT-TARGET-002",
+      "blind_selected_option": "C",
+      "verdict": "REVISE",
+      "assessment": "Kunci 70% jelas. A=10.080% adalah hasil perkalian yang sangat tidak wajar; terlalu mudah dieliminasi dan tidak diagnostik.",
+      "recommendation": "Ganti A dengan hasil kesalahan pembagian/pembacaan rasio yang realistis; hindari duplikasi dengan opsi B dan E."
+    },
+    {
+      "draft_id": "PCT-REMAINING-TARGET-002",
+      "blind_selected_option": "A",
+      "verdict": "REVISE",
+      "assessment": "Kunci 160 jelas. E=106,25 tidak mengikuti operasi salah yang tertulis ('32% dari 68'); hitungan tersebut justru 21,76.",
+      "recommendation": "Ganti E menjadi 108,8 bila ingin menguji penerapan 68% pada sisa 160, atau pilih distraktor lain dengan derivasi benar."
+    },
+    {
+      "draft_id": "PCT-MIXED-BASE-002",
+      "blind_selected_option": "E",
+      "verdict": "PASS",
+      "assessment": "Kedua kenaikan nominal sama tetapi basis berbeda; pertanyaan menilai persentase relatif secara tepat. Distraktor menangkap perbandingan nominal dan basis.",
+      "recommendation": "Pertahankan; jelaskan 'relatif terhadap anggaran awal' bila ingin menambah ketegasan."
+    },
+    {
+      "draft_id": "WORK-JOIN-002",
+      "blind_selected_option": "B",
+      "verdict": "PASS",
+      "assessment": "Timeline dan laju terdefinisi. 3 hari pertama A menyelesaikan 3/8; sisa 5/8 dikerjakan pada laju gabungan 7/24; total 36/7 hari.",
+      "recommendation": "Pertahankan; gunakan konsisten pembulatan dua desimal jika format CAT membutuhkan angka desimal."
+    },
+    {
+      "draft_id": "WORK-LEAVE-002",
+      "blind_selected_option": "D",
+      "verdict": "PASS",
+      "assessment": "Laju gabungan 1/4; 2 hari menghasilkan 1/2; A menyelesaikan sisa dalam 3 hari. Total 5 hari.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "WORK-PARTIAL-002",
+      "blind_selected_option": "A",
+      "verdict": "PASS",
+      "assessment": "Data pecahan dan sisa pekerjaan eksplisit. Laju gabungan 1/4; setengah pekerjaan memerlukan 2 jam.",
+      "recommendation": "Pertahankan; opsi 1/24 berdimensi salah sehingga cukup mudah dikenali."
+    },
+    {
+      "draft_id": "WORK-RATECHANGE-002",
+      "blind_selected_option": "C",
+      "verdict": "PASS",
+      "assessment": "Laju sebelum dan sesudah perubahan dinyatakan per hari; total 6 hari dapat ditentukan tunggal.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "WORK-THREE-002",
+      "blind_selected_option": "E",
+      "verdict": "PASS",
+      "assessment": "Tiga laju harus dijumlahkan; total 3/8 pekerjaan per hari dan waktu 8/3 hari.",
+      "recommendation": "Pertahankan; distraktor C dan D lebih lemah dibanding A/B."
+    },
+    {
+      "draft_id": "COMPASS-ALTERNATE-002",
+      "blind_selected_option": "D",
+      "verdict": "REVISE",
+      "assessment": "Aturan rotasi dan jumlah putaran dinyatakan. Namun urutan istilah 'pola dua putaran ini diulang' masih dapat dibaca kurang presisi; empat rotasi menghasilkan kiri.",
+      "recommendation": "Ubah menjadi 'lakukan empat rotasi dengan urutan ... yang berulang' dan sertakan konvensi arah/sudut."
+    },
+    {
+      "draft_id": "COMPASS-ANGLE-002",
+      "blind_selected_option": "A",
+      "verdict": "PASS",
+      "assessment": "Akumulasi sudut 270° searah jarum jam dari timur berakhir di utara. Hanya satu opsi cocok.",
+      "recommendation": "Pertahankan; sebutkan arah mata angin delapan arah sebagai acuan bila materi mengasumsikannya."
+    },
+    {
+      "draft_id": "COMPASS-REFLECT-002",
+      "blind_selected_option": "B",
+      "verdict": "REVISE",
+      "assessment": "Refleksi terhadap sumbu vertikal secara matematis jelas, tetapi opsi panah diagonal lain cukup mudah dieliminasi; E (→) tidak menggambarkan miskonsepsi spesifik.",
+      "recommendation": "Perbaiki kualitas opsi E menjadi transformasi salah yang konsisten, misalnya arah hasil rotasi 90° yang ditentukan."
+    },
+    {
+      "draft_id": "COMPASS-TWO-STEP-002",
+      "blind_selected_option": "C",
+      "verdict": "REVISE",
+      "assessment": "Jawaban kiri benar jika 'sumbu horizontal' berarti garis timur–barat pada bidang. Opsi E (↗) tidak dapat diturunkan dari satu kesalahan operasi yang wajar.",
+      "recommendation": "Tegaskan orientasi sumbu dan ganti E dengan hasil salah transformasi yang dapat dihitung."
+    },
+    {
+      "draft_id": "COMPASS-OPPOSITE-002",
+      "blind_selected_option": "E",
+      "verdict": "PASS",
+      "assessment": "Berlawanan 180° dari barat daya adalah timur laut. Tidak ada tafsir alternatif yang masuk akal.",
+      "recommendation": "Pertahankan; distraktor A/B/C berjarak sudut berbeda."
+    },
+    {
+      "draft_id": "COMPASS-QUARTER-002",
+      "blind_selected_option": "A",
+      "verdict": "PASS",
+      "assessment": "Instruksi eksplisit 90° searah jarum jam menghasilkan barat setelah selatan. Hanya satu jawaban cocok.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "COMPASS-ALTERNATING-STEP-002",
+      "blind_selected_option": "D",
+      "verdict": "PASS",
+      "assessment": "Aturan langkah 135° lalu 45° diulang dan urutan mendukung pola. Setelah utara langkah berikutnya tenggara.",
+      "recommendation": "Pertahankan; opsi A/B/C cukup generik namun tetap dapat ditautkan ke salah langkah."
+    },
+    {
+      "draft_id": "COMPASS-REFLECT-PAIR-002",
+      "blind_selected_option": "A",
+      "verdict": "REVISE",
+      "assessment": "Garis cermin ↗–↙ memetakan arah kiri menjadi bawah. Namun frasa tambahan 'membentuk sudut 45° terhadap arah timur' kurang presisi untuk garis tanpa menyebut orientasi bidang; opsi D/E lemah.",
+      "recommendation": "Gunakan gambar/diagram atau definisi koordinat sumbu; ganti D/E dengan hasil transformasi salah yang spesifik."
+    },
+    {
+      "draft_id": "MATRIX-COUNT-002",
+      "blind_selected_option": "C",
+      "verdict": "REJECT",
+      "assessment": "Aturan jumlah simbol ditulis langsung dan jawaban menjadi pengisian sel terakhir yang trivial. Tiga opsi (△, □, ◇) melanggar alfabet dua simbol yang sudah ditentukan sehingga bukan distraktor fungsional.",
+      "recommendation": "Redesign matriks dari aturan posisi/transformasi yang membutuhkan inferensi; semua lima opsi harus memakai simbol yang relevan dan merepresentasikan pola alternatif."
+    },
+    {
+      "draft_id": "LOGIC-MP-002",
+      "blind_selected_option": "A",
+      "verdict": "REVISE",
+      "assessment": "Modus ponens valid, tetapi 'Berkas R lengkap' dan 'permohonan R' mengasumsikan hubungan berkas-permohonan tanpa menyatakannya secara eksplisit.",
+      "recommendation": "Ubah menjadi 'Permohonan R diajukan dengan berkas R yang lengkap' atau samakan subjek pada kedua premis."
+    },
+    {
+      "draft_id": "LOGIC-CHAIN-002",
+      "blind_selected_option": "D",
+      "verdict": "PASS",
+      "assessment": "Dua implikasi berantai dan fakta awal menghasilkan notifikasi secara valid. Tidak ada pembalikan yang setara dengan kunci.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "LOGIC-DISJ-002",
+      "blind_selected_option": "B",
+      "verdict": "PASS",
+      "assessment": "Dengan P∨Q dan ¬P, Q mengikuti baik 'atau' inklusif maupun eksklusif. Ruang lingkup rapat tunggal cukup jelas.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "LOGIC-UNIVERSAL-002",
+      "blind_selected_option": "C",
+      "verdict": "PASS",
+      "assessment": "Instansiasi universal langsung dan tidak memerlukan asumsi tambahan.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "LOGIC-NEGATION-002",
+      "blind_selected_option": "E",
+      "verdict": "PASS",
+      "assessment": "Negasi implikasi adalah P∧¬Q. Opsi D justru ekuivalen dengan implikasi asal, sehingga menjadi distraktor konseptual yang baik.",
+      "recommendation": "Pertahankan."
+    },
+    {
+      "draft_id": "LOGIC-QUANTIFIER-002",
+      "blind_selected_option": "D",
+      "verdict": "PASS",
+      "assessment": "Kesimpulan universal untuk loket A valid; keanggotaan subset mentor tidak dapat ditentukan dari premis.",
+      "recommendation": "Pertahankan."
+    }
+  ],
+  "limits": [
+    "No human reviewer participated.",
+    "Key-blind AI selection does not establish SME agreement or psychometric validity.",
+    "No candidate-response data exists; distractor functioning remains untested.",
+    "Do not apply any revision to canonical bank without approval."
+  ]
+}

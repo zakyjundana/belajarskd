@@ -1,0 +1,2213 @@
+{
+  "status": "PENDING_INDEPENDENT_REVIEW",
+  "sourcePR": 52,
+  "sourceCommit": "853278a1217e49778e9f81fdd308b814f9969d6a",
+  "sourceBase": "1ab716c9b18de4f5aed89335dbb2fc31777ac34d",
+  "items": [
+    {
+      "id": "SKD26-SET06-TKP-001",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 1,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "SOP kantor menetapkan bahwa pemohon yang sudah mengambil nomor antrean sebelum jam layanan berakhir tetap dilayani. Lima menit sebelum loket tutup, seorang warga dari desa jauh baru mengambil nomor antrean. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap memproses permohonan sesuai SOP meski melewati jam tutup."
+        },
+        {
+          "key": "B",
+          "text": "Memintanya kembali besok karena waktu layanan hari ini hampir habis"
+        },
+        {
+          "key": "C",
+          "text": "Berkemas dan menutup loket karena jam layanan sudah hampir berakhir"
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa kelengkapan awal dan menjelaskan tahapan lanjutan bila proses tidak selesai hari ini."
+        },
+        {
+          "key": "E",
+          "text": "Memberinya nomor antrean pertama untuk layanan besok pagi"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "A": 5,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi A (Tetap memproses permohonan sesuai SOP meski melewati jam tutup.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Memeriksa kelengkapan awal dan menjelaskan tahapan lanjutan bila proses tidak selesai hari ini.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Memberinya nomor antrean pertama untuk layanan besok pagi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Memintanya kembali besok karena waktu layanan hari ini hampir habis) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi C (Berkemas dan menutup loket karena jam layanan sudah hampir berakhir) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-002",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 2,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Pemohon membawa dokumen yang Anda curigai palsu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memeriksa keaslian melalui mekanisme verifikasi resmi tanpa menuduh pemohon."
+        },
+        {
+          "key": "B",
+          "text": "Menyatakan di depan pemohon lain bahwa dokumennya kemungkinan palsu"
+        },
+        {
+          "key": "C",
+          "text": "Memproses saja karena verifikasi keaslian bukan tugas utama Anda"
+        },
+        {
+          "key": "D",
+          "text": "Menghentikan sementara proses dan meminta arahan atasan tentang jalur verifikasi yang berwenang."
+        },
+        {
+          "key": "E",
+          "text": "Memproses asalkan pemohon bersedia membayar biaya tambahan pemeriksaan"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "A": 5,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi A (Memeriksa keaslian melalui mekanisme verifikasi resmi tanpa menuduh pemohon.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Menghentikan sementara proses dan meminta arahan atasan tentang jalur verifikasi yang berwenang.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi C (Memproses saja karena verifikasi keaslian bukan tugas utama Anda) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Menyatakan di depan pemohon lain bahwa dokumennya kemungkinan palsu) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi E (Memproses asalkan pemohon bersedia membayar biaya tambahan pemeriksaan) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-003",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 3,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Warga meminta salinan data pribadi milik tetangganya dengan alasan keperluan keluarga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak akses tanpa otorisasi dan menjelaskan jalur permintaan data yang sah."
+        },
+        {
+          "key": "B",
+          "text": "Memberikan sebagian data yang dianggap tidak terlalu sensitif"
+        },
+        {
+          "key": "C",
+          "text": "Meminta surat kuasa atau dasar kewenangan yang sah sebelum memproses permintaan data."
+        },
+        {
+          "key": "D",
+          "text": "Memberikan data tersebut karena ia mengaku masih kerabat dekat"
+        },
+        {
+          "key": "E",
+          "text": "Memberikan data tersebut asalkan ia bersedia memberikan imbalan"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1,
+        "A": 5
+      },
+      "explanation": "Skor 5: Opsi A (Menolak akses tanpa otorisasi dan menjelaskan jalur permintaan data yang sah.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi C (Meminta surat kuasa atau dasar kewenangan yang sah sebelum memproses permintaan data.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi B (Memberikan sebagian data yang dianggap tidak terlalu sensitif) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi D (Memberikan data tersebut karena ia mengaku masih kerabat dekat) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi E (Memberikan data tersebut asalkan ia bersedia memberikan imbalan) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-004",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 4,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda menemukan salah ketik nama pada dokumen yang sudah diterbitkan untuk warga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghubungi warga, meminta maaf, dan menerbitkan perbaikan gratis"
+        },
+        {
+          "key": "B",
+          "text": "Membiarkan karena kesalahan hanya pada satu huruf dan tidak berarti"
+        },
+        {
+          "key": "C",
+          "text": "Meminta warga membayar biaya penerbitan ulang dokumen yang diperbaiki"
+        },
+        {
+          "key": "D",
+          "text": "Mencatat kesalahan itu sebagai bahan evaluasi unit ke depannya"
+        },
+        {
+          "key": "E",
+          "text": "Memperbaiki dokumen tersebut jika warga datang untuk mengeluh"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4,
+        "A": 5
+      },
+      "explanation": "Skor 5: Opsi A (Menghubungi warga, meminta maaf, dan menerbitkan perbaikan gratis) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi E (Memperbaiki dokumen tersebut jika warga datang untuk mengeluh) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi D (Mencatat kesalahan itu sebagai bahan evaluasi unit ke depannya) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Membiarkan karena kesalahan hanya pada satu huruf dan tidak berarti) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi C (Meminta warga membayar biaya penerbitan ulang dokumen yang diperbaiki) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-005",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 5,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Seorang warga ingin menyampaikan pengaduan tentang perilaku atasan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima laporan, menjaga kerahasiaan, dan meneruskannya ke kanal berwenang."
+        },
+        {
+          "key": "B",
+          "text": "Memberi tahu atasan identitas warga yang akan mengadukannya"
+        },
+        {
+          "key": "C",
+          "text": "Membujuknya agar tidak mengadu demi menjaga nama baik kantor"
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan kanal pengaduan resmi dan cara menggunakannya tanpa menghalangi pelapor."
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya berbicara langsung dengan atasan agar cepat selesai"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 1,
+        "C": 2,
+        "A": 5,
+        "D": 4,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi A (Menerima laporan, menjaga kerahasiaan, dan meneruskannya ke kanal berwenang.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Menjelaskan kanal pengaduan resmi dan cara menggunakannya tanpa menghalangi pelapor.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Menyarankannya berbicara langsung dengan atasan agar cepat selesai) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Membujuknya agar tidak mengadu demi menjaga nama baik kantor) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi B (Memberi tahu atasan identitas warga yang akan mengadukannya) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-006",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 6,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Seorang warga kurang memahami istilah teknis dalam bahasa Indonesia dan meminta bantuan dalam bahasa yang lebih ia kuasai. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai bahasa sederhana dan mengupayakan penerjemah resmi bila diperlukan."
+        },
+        {
+          "key": "B",
+          "text": "Menolak melayani sampai warga dapat memahami seluruh istilah dalam bahasa Indonesia."
+        },
+        {
+          "key": "C",
+          "text": "Menggunakan bahasa asing sepenuhnya meskipun Anda tidak menguasainya dengan baik."
+        },
+        {
+          "key": "D",
+          "text": "Meminta anggota keluarga menerjemahkan seluruh data pribadi tanpa memastikan persetujuan warga."
+        },
+        {
+          "key": "E",
+          "text": "Mengandalkan aplikasi penerjemah otomatis untuk semua informasi tanpa memeriksa ketepatannya."
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 1,
+        "C": 2,
+        "A": 5,
+        "D": 3,
+        "E": 4
+      },
+      "explanation": "Skor 5: Opsi A (Memakai bahasa sederhana dan mengupayakan penerjemah resmi bila diperlukan.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi E (Mengandalkan aplikasi penerjemah otomatis untuk semua informasi tanpa memeriksa ketepatannya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi D (Meminta anggota keluarga menerjemahkan seluruh data pribadi tanpa memastikan persetujuan warga.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Menggunakan bahasa asing sepenuhnya meskipun Anda tidak menguasainya dengan baik.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi B (Menolak melayani sampai warga dapat memahami seluruh istilah dalam bahasa Indonesia.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-007",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 7,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Warga mengeluh nomor pengaduan kantor tidak pernah diangkat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengecek pengelola dan mengusulkan jadwal piket pengaduan."
+        },
+        {
+          "key": "B",
+          "text": "Memberikan nomor lain yang aktif kepada warga tersebut"
+        },
+        {
+          "key": "C",
+          "text": "Mengatakan bahwa nomor pengaduan memang sering sibuk"
+        },
+        {
+          "key": "D",
+          "text": "Mencatat keluhan tersebut dan meneruskannya kepada atasan"
+        },
+        {
+          "key": "E",
+          "text": "Mengabaikan keluhan karena bukan Anda yang bertugas menjawab"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi A (Mengecek pengelola dan mengusulkan jadwal piket pengaduan.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi D (Mencatat keluhan tersebut dan meneruskannya kepada atasan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi B (Memberikan nomor lain yang aktif kepada warga tersebut) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi C (Mengatakan bahwa nomor pengaduan memang sering sibuk) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi E (Mengabaikan keluhan karena bukan Anda yang bertugas menjawab) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-008",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 8,
+      "topic": "Pelayanan Publik",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Kantor Anda memperpanjang jam layanan menjelang tenggat pelaporan pajak daerah. Anda dijadwalkan piket sore. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjalankan piket, menata antrean, dan menyiapkan layanan sore."
+        },
+        {
+          "key": "B",
+          "text": "Datang piket, tetapi pulang lebih awal jika antrean sepi"
+        },
+        {
+          "key": "C",
+          "text": "Menjalankan piket sesuai jadwal yang ditetapkan"
+        },
+        {
+          "key": "D",
+          "text": "Tidak datang piket karena jam tersebut di luar jam kerja biasa"
+        },
+        {
+          "key": "E",
+          "text": "Bertukar jadwal dengan rekan tanpa memberi tahu atasan"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "A": 5,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi A (Menjalankan piket, menata antrean, dan menyiapkan layanan sore.) paling utuh menangani kebutuhan utama dan menjaga kepastian, akses, prosedur, dan hak warga. Skor 4: Opsi C (Menjalankan piket sesuai jadwal yang ditetapkan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga kepastian, akses, prosedur, dan hak warga. Skor 3: Opsi E (Bertukar jadwal dengan rekan tanpa memberi tahu atasan) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada kepastian, akses, prosedur, dan hak warga. Skor 2: Opsi B (Datang piket, tetapi pulang lebih awal jika antrean sepi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan kepastian, akses, prosedur, dan hak warga. Skor 1: Opsi D (Tidak datang piket karena jam tersebut di luar jam kerja biasa) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap kepastian, akses, prosedur, dan hak warga.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-009",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 9,
+      "topic": "Jejaring Kerja",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Kegiatan Anda membutuhkan dukungan banyak pihak, tetapi Anda belum mengenal kontak di beberapa instansi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekomendasi kontak dari rekan, lalu menghubunginya resmi"
+        },
+        {
+          "key": "B",
+          "text": "Meminta atasan mencarikan kontak di instansi-instansi tersebut"
+        },
+        {
+          "key": "C",
+          "text": "Mencari kontak instansi tersebut melalui situs web resminya"
+        },
+        {
+          "key": "D",
+          "text": "Membatalkan kegiatan karena terlalu sulit mendapatkan dukungan"
+        },
+        {
+          "key": "E",
+          "text": "Mengurangi skala kegiatan agar tidak memerlukan dukungan pihak lain"
+        }
+      ],
+      "answer": "A",
+      "scoring": {
+        "B": 3,
+        "C": 4,
+        "A": 5,
+        "D": 1,
+        "E": 2
+      },
+      "explanation": "Skor 5: Opsi A (Meminta rekomendasi kontak dari rekan, lalu menghubunginya resmi) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi C (Mencari kontak instansi tersebut melalui situs web resminya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi B (Meminta atasan mencarikan kontak di instansi-instansi tersebut) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi E (Mengurangi skala kegiatan agar tidak memerlukan dukungan pihak lain) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi D (Membatalkan kegiatan karena terlalu sulit mendapatkan dukungan) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-010",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 10,
+      "topic": "Jejaring Kerja",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Dalam proyek bersama, unit lain sudah menyelesaikan bagiannya, sedangkan unit Anda tertinggal. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diam saja sampai tenggat waktu proyek bersama tiba"
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan kondisi secara terbuka beserta rencana percepatan"
+        },
+        {
+          "key": "C",
+          "text": "Meminta unit lain menunggu tanpa menjelaskan penyebab keterlambatan"
+        },
+        {
+          "key": "D",
+          "text": "Bekerja lembur tanpa memberi tahu siapa pun untuk mengejar ketertinggalan"
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan alasan kendala teknis yang tidak sepenuhnya benar"
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "B": 5,
+        "A": 1,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "explanation": "Skor 5: Opsi B (Menyampaikan kondisi secara terbuka beserta rencana percepatan) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi D (Bekerja lembur tanpa memberi tahu siapa pun untuk mengejar ketertinggalan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi C (Meminta unit lain menunggu tanpa menjelaskan penyebab keterlambatan) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi E (Menyampaikan alasan kendala teknis yang tidak sepenuhnya benar) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi A (Diam saja sampai tenggat waktu proyek bersama tiba) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-011",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 11,
+      "topic": "Jejaring Kerja",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda baru dipindahkan ke kantor wilayah dan belum mengenal pemangku kepentingan setempat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fokus pada pekerjaan administrasi di kantor terlebih dahulu"
+        },
+        {
+          "key": "B",
+          "text": "Memetakan pemangku kepentingan dan menjadwalkan perkenalan"
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan lama di kantor itu memperkenalkan Anda"
+        },
+        {
+          "key": "D",
+          "text": "Menunggu kesempatan bertemu mereka dalam rapat resmi"
+        },
+        {
+          "key": "E",
+          "text": "Menghindari pertemuan di luar kantor agar tidak salah langkah"
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "B": 5,
+        "A": 2,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi B (Memetakan pemangku kepentingan dan menjadwalkan perkenalan) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi C (Meminta rekan lama di kantor itu memperkenalkan Anda) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi D (Menunggu kesempatan bertemu mereka dalam rapat resmi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi A (Fokus pada pekerjaan administrasi di kantor terlebih dahulu) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi E (Menghindari pertemuan di luar kantor agar tidak salah langkah) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-012",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 12,
+      "topic": "Jejaring Kerja",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda dan rekan dari unit lain berbeda pendapat tentang metode pengumpulan data survei. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak bekerja sama dengan rekan tersebut"
+        },
+        {
+          "key": "B",
+          "text": "Membandingkan kedua metode berdasarkan tujuan survei"
+        },
+        {
+          "key": "C",
+          "text": "Meminta atasan memutuskan metode mana yang dipakai"
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti metode rekan agar tidak terjadi perselisihan"
+        },
+        {
+          "key": "E",
+          "text": "Memakai metode Anda sendiri tanpa memberi tahu rekan"
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "A": 1,
+        "C": 3,
+        "D": 4,
+        "E": 2,
+        "B": 5
+      },
+      "explanation": "Skor 5: Opsi B (Membandingkan kedua metode berdasarkan tujuan survei) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi D (Mengikuti metode rekan agar tidak terjadi perselisihan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi C (Meminta atasan memutuskan metode mana yang dipakai) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi E (Memakai metode Anda sendiri tanpa memberi tahu rekan) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi A (Menolak bekerja sama dengan rekan tersebut) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-013",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 13,
+      "topic": "Jejaring Kerja",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Instansi Anda akan bekerja sama dengan komunitas adat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memperlakukan mereka seperti mitra lain tanpa persiapan khusus"
+        },
+        {
+          "key": "B",
+          "text": "Mempelajari tata cara adat dan meminta bimbingan tokoh adat"
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan yang memahami adat untuk mewakili instansi"
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti protokol kerja sama yang biasa dipakai instansi"
+        },
+        {
+          "key": "E",
+          "text": "Menganggap adat tidak berkaitan dengan program instansi"
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "B": 5,
+        "A": 2,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi B (Mempelajari tata cara adat dan meminta bimbingan tokoh adat) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi D (Mengikuti protokol kerja sama yang biasa dipakai instansi) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi C (Meminta rekan yang memahami adat untuk mewakili instansi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi A (Memperlakukan mereka seperti mitra lain tanpa persiapan khusus) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi E (Menganggap adat tidak berkaitan dengan program instansi) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-014",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 14,
+      "topic": "Jejaring Kerja",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda diminta membuat daftar kontak pemangku kepentingan untuk program baru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengumpulkan kontak dari arsip kantor tanpa memeriksa apakah masih aktif atau relevan."
+        },
+        {
+          "key": "B",
+          "text": "Menyusun kontak kedinasan, peran, dan kebutuhan koordinasinya."
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan membagikan kontak pribadi yang mereka miliki untuk dimasukkan ke daftar."
+        },
+        {
+          "key": "D",
+          "text": "Membuat daftar kontak seadanya dan berencana memperbaruinya setelah program berjalan."
+        },
+        {
+          "key": "E",
+          "text": "Menunda penyusunan daftar sampai kegiatan program benar-benar dimulai."
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "A": 4,
+        "C": 3,
+        "D": 2,
+        "B": 5,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi B (Menyusun kontak kedinasan, peran, dan kebutuhan koordinasinya.) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi A (Mengumpulkan kontak dari arsip kantor tanpa memeriksa apakah masih aktif atau relevan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi C (Meminta rekan membagikan kontak pribadi yang mereka miliki untuk dimasukkan ke daftar.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi D (Membuat daftar kontak seadanya dan berencana memperbaruinya setelah program berjalan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi E (Menunda penyusunan daftar sampai kegiatan program benar-benar dimulai.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-015",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 15,
+      "topic": "Jejaring Kerja",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Mitra dari daerah lain belum memahami prosedur di instansi Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya mencari tahu sendiri tentang prosedur itu"
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan alurnya dan memberikan panduan tertulis"
+        },
+        {
+          "key": "C",
+          "text": "Mengirimkan tautan peraturan tentang prosedur tersebut"
+        },
+        {
+          "key": "D",
+          "text": "Menolak membantu karena itu bukan tanggung jawab Anda"
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan prosedur tersebut secara lisan"
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "A": 2,
+        "C": 3,
+        "D": 1,
+        "B": 5,
+        "E": 4
+      },
+      "explanation": "Skor 5: Opsi B (Menjelaskan alurnya dan memberikan panduan tertulis) paling utuh menangani kebutuhan utama dan menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 4: Opsi E (Menjelaskan prosedur tersebut secara lisan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga koordinasi, kepercayaan, dan tujuan bersama. Skor 3: Opsi C (Mengirimkan tautan peraturan tentang prosedur tersebut) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada koordinasi, kepercayaan, dan tujuan bersama. Skor 2: Opsi A (Memintanya mencari tahu sendiri tentang prosedur itu) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan koordinasi, kepercayaan, dan tujuan bersama. Skor 1: Opsi D (Menolak membantu karena itu bukan tanggung jawab Anda) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap koordinasi, kepercayaan, dan tujuan bersama.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-016",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 16,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Dalam rapat, seorang rekan membuat lelucon yang merendahkan kelompok etnis tertentu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengalihkan pembicaraan kembali ke agenda rapat"
+        },
+        {
+          "key": "B",
+          "text": "Menegur dengan tenang bahwa lelucon itu tidak pantas"
+        },
+        {
+          "key": "C",
+          "text": "Ikut tertawa agar suasana rapat tetap santai dan cair"
+        },
+        {
+          "key": "D",
+          "text": "Diam dan tidak ikut tertawa mendengar lelucon tersebut"
+        },
+        {
+          "key": "E",
+          "text": "Menambahkan lelucon serupa agar rapat lebih meriah"
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi B (Menegur dengan tenang bahwa lelucon itu tidak pantas) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi A (Mengalihkan pembicaraan kembali ke agenda rapat) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi D (Diam dan tidak ikut tertawa mendengar lelucon tersebut) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi C (Ikut tertawa agar suasana rapat tetap santai dan cair) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi E (Menambahkan lelucon serupa agar rapat lebih meriah) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-017",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 17,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Warga menolak penyuluhan karena pada kegiatan sebelumnya penyuluh tidak menghormati tokoh setempat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunda kegiatan tanpa menghubungi warga atau mencari tahu penyebab penolakan."
+        },
+        {
+          "key": "B",
+          "text": "Menemui tokoh, meminta maaf, dan mendengar masukan sebelum penyuluhan."
+        },
+        {
+          "key": "C",
+          "text": "Menganggap warga desa tersebut memang sulit menerima program pemerintah."
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan manfaat penyuluhan langsung kepada warga tanpa membahas pengalaman sebelumnya."
+        },
+        {
+          "key": "E",
+          "text": "Tetap mengadakan penyuluhan bagi warga yang bersedia hadir tanpa menindaklanjuti keberatan warga lain."
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "B": 5,
+        "A": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi B (Menemui tokoh, meminta maaf, dan mendengar masukan sebelum penyuluhan.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi D (Menjelaskan manfaat penyuluhan langsung kepada warga tanpa membahas pengalaman sebelumnya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi E (Tetap mengadakan penyuluhan bagi warga yang bersedia hadir tanpa menindaklanjuti keberatan warga lain.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi A (Menunda kegiatan tanpa menghubungi warga atau mencari tahu penyebab penolakan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi C (Menganggap warga desa tersebut memang sulit menerima program pemerintah.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-018",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 18,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Di grup kantor beredar foto rekan yang diedit untuk ditertawakan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut tertawa karena semua anggota grup juga tertawa"
+        },
+        {
+          "key": "B",
+          "text": "Meminta foto dihapus karena merendahkan rekan"
+        },
+        {
+          "key": "C",
+          "text": "Tidak ikut berkomentar di grup kantor tersebut"
+        },
+        {
+          "key": "D",
+          "text": "Memberi tahu rekan yang menjadi korban tentang foto itu"
+        },
+        {
+          "key": "E",
+          "text": "Meneruskan foto itu ke grup lain karena lucu"
+        }
+      ],
+      "answer": "B",
+      "scoring": {
+        "A": 2,
+        "C": 4,
+        "B": 5,
+        "D": 3,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi B (Meminta foto dihapus karena merendahkan rekan) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi C (Tidak ikut berkomentar di grup kantor tersebut) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi D (Memberi tahu rekan yang menjadi korban tentang foto itu) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi A (Ikut tertawa karena semua anggota grup juga tertawa) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi E (Meneruskan foto itu ke grup lain karena lucu) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-019",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 19,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Rekan baru belum memahami kebiasaan kerja di kantor Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menertawakan kesalahan yang ia lakukan di kantor"
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya belajar dari kesalahan yang ia buat"
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan kebiasaan kerja dan mengenalkannya"
+        },
+        {
+          "key": "D",
+          "text": "Menjawab pertanyaannya setiap kali ia bertanya"
+        },
+        {
+          "key": "E",
+          "text": "Memberinya buku panduan kerja untuk dibaca sendiri"
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "A": 1,
+        "C": 5,
+        "B": 2,
+        "D": 4,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi C (Menjelaskan kebiasaan kerja dan mengenalkannya) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi D (Menjawab pertanyaannya setiap kali ia bertanya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi E (Memberinya buku panduan kerja untuk dibaca sendiri) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi B (Membiarkannya belajar dari kesalahan yang ia buat) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi A (Menertawakan kesalahan yang ia lakukan di kantor) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-020",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 20,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Panitia lomba kantor mengusulkan larangan pakaian keagamaan tertentu dengan alasan keseragaman, tanpa menunjukkan kebutuhan keselamatan atau aturan yang mendasarinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikuti keputusan panitia karena sudah ditetapkan."
+        },
+        {
+          "key": "B",
+          "text": "Meminta dasar aturan dan alasan larangan tersebut sebelum keputusan diberlakukan."
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan aturan netral dan akomodasi wajar tanpa larangan yang tak berdasar."
+        },
+        {
+          "key": "D",
+          "text": "Menolak ikut lomba tanpa menyampaikan masukan."
+        },
+        {
+          "key": "E",
+          "text": "Mendukung larangan agar seluruh peserta tampak seragam."
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "A": 3,
+        "B": 4,
+        "D": 2,
+        "C": 5,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi C (Mengusulkan aturan netral dan akomodasi wajar tanpa larangan yang tak berdasar.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi B (Meminta dasar aturan dan alasan larangan tersebut sebelum keputusan diberlakukan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi A (Mengikuti keputusan panitia karena sudah ditetapkan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi D (Menolak ikut lomba tanpa menyampaikan masukan.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi E (Mendukung larangan agar seluruh peserta tampak seragam.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-021",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 21,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda menjadi panitia peringatan hari besar nasional dan diminta menampilkan kesenian daerah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menampilkan kesenian daerah setempat saja"
+        },
+        {
+          "key": "B",
+          "text": "Menampilkan kesenian asing agar lebih menarik"
+        },
+        {
+          "key": "C",
+          "text": "Menampilkan kesenian dari berbagai daerah"
+        },
+        {
+          "key": "D",
+          "text": "Menampilkan kesenian dari daerah asal Anda"
+        },
+        {
+          "key": "E",
+          "text": "Menghapus penampilan kesenian dari acara"
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "A": 4,
+        "B": 1,
+        "D": 3,
+        "E": 2,
+        "C": 5
+      },
+      "explanation": "Skor 5: Opsi C (Menampilkan kesenian dari berbagai daerah) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi A (Menampilkan kesenian daerah setempat saja) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi D (Menampilkan kesenian dari daerah asal Anda) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi E (Menghapus penampilan kesenian dari acara) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi B (Menampilkan kesenian asing agar lebih menarik) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-022",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 22,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Rekan kerja sering terlambat karena harus mengantar anaknya yang berkebutuhan khusus. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantu tugas rekan setiap kali terlambat tanpa membahas pengaturan kerja ke depan."
+        },
+        {
+          "key": "B",
+          "text": "Menyindir keterlambatannya di depan rekan lain agar ia segera mengubah kebiasaan."
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan jam fleksibel sesuai aturan dan target layanan."
+        },
+        {
+          "key": "D",
+          "text": "Memaklumi keterlambatannya tanpa membicarakan dampaknya pada pembagian pekerjaan."
+        },
+        {
+          "key": "E",
+          "text": "Mengeluhkan keterlambatannya kepada atasan tanpa membahas pilihan penyesuaian kerja."
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "A": 3,
+        "B": 1,
+        "D": 4,
+        "C": 5,
+        "E": 2
+      },
+      "explanation": "Skor 5: Opsi C (Mengusulkan jam fleksibel sesuai aturan dan target layanan.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi D (Memaklumi keterlambatannya tanpa membicarakan dampaknya pada pembagian pekerjaan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi A (Membantu tugas rekan setiap kali terlambat tanpa membahas pengaturan kerja ke depan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi E (Mengeluhkan keterlambatannya kepada atasan tanpa membahas pilihan penyesuaian kerja.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi B (Menyindir keterlambatannya di depan rekan lain agar ia segera mengubah kebiasaan.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-023",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 23,
+      "topic": "Sosial Budaya",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Dalam lomba antarunit, Anda melihat hasil penilaian yang tampak tidak konsisten dan unit pimpinan selalu menang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memboikot seluruh lomba berikutnya tanpa meminta klarifikasi."
+        },
+        {
+          "key": "B",
+          "text": "Mengeluhkan dugaan keberpihakan di belakang panitia."
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekap dan kriteria, lalu mengajukan keberatan jika ada bukti."
+        },
+        {
+          "key": "D",
+          "text": "Diam karena hasil lomba tidak memengaruhi tugas utama."
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan kriteria penilaian kepada panitia tanpa meminta peninjauan hasil."
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "A": 1,
+        "C": 5,
+        "B": 2,
+        "D": 3,
+        "E": 4
+      },
+      "explanation": "Skor 5: Opsi C (Meminta rekap dan kriteria, lalu mengajukan keberatan jika ada bukti.) paling utuh menangani kebutuhan utama dan menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 4: Opsi E (Menanyakan kriteria penilaian kepada panitia tanpa meminta peninjauan hasil.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga martabat, kesetaraan, empati, dan keberagaman. Skor 3: Opsi D (Diam karena hasil lomba tidak memengaruhi tugas utama.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada martabat, kesetaraan, empati, dan keberagaman. Skor 2: Opsi B (Mengeluhkan dugaan keberpihakan di belakang panitia.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan martabat, kesetaraan, empati, dan keberagaman. Skor 1: Opsi A (Memboikot seluruh lomba berikutnya tanpa meminta klarifikasi.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap martabat, kesetaraan, empati, dan keberagaman.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-024",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 24,
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Sebagian warga lansia kesulitan memakai aplikasi layanan baru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan cara memakai aplikasi setiap kali ada lansia yang bertanya"
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan lansia meminta bantuan keluarga untuk memakai aplikasi"
+        },
+        {
+          "key": "C",
+          "text": "Membuat panduan bergambar, mendampingi warga, dan menyediakan alternatif layanan."
+        },
+        {
+          "key": "D",
+          "text": "Menerima permohonan lansia secara manual tanpa mengenalkan aplikasi"
+        },
+        {
+          "key": "E",
+          "text": "Menganggap lansia memang tidak perlu menggunakan aplikasi tersebut"
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "C": 5,
+        "A": 4,
+        "B": 3,
+        "D": 2,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi C (Membuat panduan bergambar, mendampingi warga, dan menyediakan alternatif layanan.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi A (Menjelaskan cara memakai aplikasi setiap kali ada lansia yang bertanya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi B (Menyarankan lansia meminta bantuan keluarga untuk memakai aplikasi) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi D (Menerima permohonan lansia secara manual tanpa mengenalkan aplikasi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Menganggap lansia memang tidak perlu menggunakan aplikasi tersebut) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-025",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 25,
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Kantor mengadakan pelatihan analisis data, tetapi Anda merasa tidak membutuhkannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari alasan agar tidak perlu mengikuti pelatihan itu"
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti pelatihan sambil mengerjakan tugas yang lain"
+        },
+        {
+          "key": "C",
+          "text": "Mengikutinya dan mencari cara menerapkannya di unit"
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti pelatihan karena diwajibkan oleh kantor"
+        },
+        {
+          "key": "E",
+          "text": "Menolak mengikuti pelatihan karena tidak sesuai tugas Anda"
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "A": 2,
+        "B": 3,
+        "D": 4,
+        "E": 1,
+        "C": 5
+      },
+      "explanation": "Skor 5: Opsi C (Mengikutinya dan mencari cara menerapkannya di unit) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi D (Mengikuti pelatihan karena diwajibkan oleh kantor) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi B (Mengikuti pelatihan sambil mengerjakan tugas yang lain) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi A (Mencari alasan agar tidak perlu mengikuti pelatihan itu) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Menolak mengikuti pelatihan karena tidak sesuai tugas Anda) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-026",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 26,
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Atasan meminta Anda memakai kecerdasan buatan untuk menyusun draf laporan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai AI untuk membuat draf lalu langsung menyerahkannya tanpa memeriksa isinya."
+        },
+        {
+          "key": "B",
+          "text": "Memasukkan data rahasia ke layanan AI umum agar draf laporan lebih lengkap."
+        },
+        {
+          "key": "C",
+          "text": "Memakai AI resmi tanpa data rahasia, lalu memeriksa hasilnya."
+        },
+        {
+          "key": "D",
+          "text": "Menolak seluruh penggunaan AI tanpa memeriksa kebijakan atau alat yang disetujui instansi."
+        },
+        {
+          "key": "E",
+          "text": "Meminta rekan memakai kecerdasan buatan dan mengakui hasilnya sebagai karya Anda"
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "A": 4,
+        "B": 2,
+        "D": 3,
+        "E": 1,
+        "C": 5
+      },
+      "explanation": "Skor 5: Opsi C (Memakai AI resmi tanpa data rahasia, lalu memeriksa hasilnya.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi A (Memakai AI untuk membuat draf lalu langsung menyerahkannya tanpa memeriksa isinya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi D (Menolak seluruh penggunaan AI tanpa memeriksa kebijakan atau alat yang disetujui instansi.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi B (Memasukkan data rahasia ke layanan AI umum agar draf laporan lebih lengkap.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Meminta rekan memakai kecerdasan buatan dan mengakui hasilnya sebagai karya Anda) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-027",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 27,
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda ditugaskan mengolah data survei dengan perangkat lunak statistik yang baru dibeli. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bertanya kepada rekan yang pernah memakai perangkat lunak itu"
+        },
+        {
+          "key": "B",
+          "text": "Meminta tenggat diundur tanpa berusaha mempelajari perangkat lunak"
+        },
+        {
+          "key": "C",
+          "text": "Mempelajari tutorialnya dan menguji dengan data contoh"
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkan tugas pengolahan data itu kepada rekan lain"
+        },
+        {
+          "key": "E",
+          "text": "Mengolah data secara manual dengan kalkulator seperti biasa"
+        }
+      ],
+      "answer": "C",
+      "scoring": {
+        "C": 5,
+        "A": 4,
+        "B": 2,
+        "D": 1,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi C (Mempelajari tutorialnya dan menguji dengan data contoh) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi A (Bertanya kepada rekan yang pernah memakai perangkat lunak itu) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi E (Mengolah data secara manual dengan kalkulator seperti biasa) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi B (Meminta tenggat diundur tanpa berusaha mempelajari perangkat lunak) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi D (Menyerahkan tugas pengolahan data itu kepada rekan lain) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-028",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 28,
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Seorang warga mengeluh tidak menerima notifikasi status layanan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan warga mengecek folder spam sebelum petugas memeriksa sistem notifikasi."
+        },
+        {
+          "key": "B",
+          "text": "Memberi tahu status layanan tanpa memeriksa mengapa notifikasi tidak diterima warga."
+        },
+        {
+          "key": "C",
+          "text": "Mengabaikan keluhan karena status layanan sebenarnya dapat dilihat melalui situs kantor."
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa status dan kontak, mengirim ulang notifikasi, lalu melapor bila terganggu."
+        },
+        {
+          "key": "E",
+          "text": "Mengatakan notifikasi bukan tanggung jawab Anda dan meminta warga menghubungi unit lain."
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "explanation": "Skor 5: Opsi D (Memeriksa status dan kontak, mengirim ulang notifikasi, lalu melapor bila terganggu.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi B (Memberi tahu status layanan tanpa memeriksa mengapa notifikasi tidak diterima warga.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi A (Menyarankan warga mengecek folder spam sebelum petugas memeriksa sistem notifikasi.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi E (Mengatakan notifikasi bukan tanggung jawab Anda dan meminta warga menghubungi unit lain.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi C (Mengabaikan keluhan karena status layanan sebenarnya dapat dilihat melalui situs kantor.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-029",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 29,
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Rekaman rapat yang berisi pembahasan rahasia tersimpan di folder bersama yang terbuka untuk semua pegawai. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengunduh rekaman ke perangkat sendiri agar tersedia salinan jika berkas dihapus."
+        },
+        {
+          "key": "B",
+          "text": "Memberi tahu pengelola folder bersama tentang rekaman tersebut"
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan rekaman tetap terbuka karena folder tersebut hanya dapat diakses pegawai."
+        },
+        {
+          "key": "D",
+          "text": "Membatasi akses, menjaga log, dan melapor ke pengelola keamanan."
+        },
+        {
+          "key": "E",
+          "text": "Membagikan rekaman kepada rekan yang tidak menghadiri rapat agar mereka mengetahui isinya."
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 2,
+        "D": 5,
+        "B": 4,
+        "C": 3,
+        "E": 1
+      },
+      "explanation": "Skor 5: Opsi D (Membatasi akses, menjaga log, dan melapor ke pengelola keamanan.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi B (Memberi tahu pengelola folder bersama tentang rekaman tersebut) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi C (Membiarkan rekaman tetap terbuka karena folder tersebut hanya dapat diakses pegawai.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi A (Mengunduh rekaman ke perangkat sendiri agar tersedia salinan jika berkas dihapus.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi E (Membagikan rekaman kepada rekan yang tidak menghadiri rapat agar mereka mengetahui isinya.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-030",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 30,
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Sistem baru membuat sebagian tugas Anda otomatis. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai waktu yang tersedia untuk urusan pribadi karena sebagian tugas sudah otomatis."
+        },
+        {
+          "key": "B",
+          "text": "Menunggu instruksi baru dari atasan sebelum mengambil inisiatif mengerjakan hal lain."
+        },
+        {
+          "key": "C",
+          "text": "Menolak penggunaan sistem karena merasa otomasi akan mengurangi peran pekerjaan Anda."
+        },
+        {
+          "key": "D",
+          "text": "Menyepakati prioritas baru dan beralih ke tugas analisis bernilai tambah."
+        },
+        {
+          "key": "E",
+          "text": "Melanjutkan pola kerja lama tanpa mengevaluasi tugas yang kini dapat diotomatisasi."
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "explanation": "Skor 5: Opsi D (Menyepakati prioritas baru dan beralih ke tugas analisis bernilai tambah.) paling utuh menangani kebutuhan utama dan menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 4: Opsi E (Melanjutkan pola kerja lama tanpa mengevaluasi tugas yang kini dapat diotomatisasi.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 3: Opsi B (Menunggu instruksi baru dari atasan sebelum mengambil inisiatif mengerjakan hal lain.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 2: Opsi A (Memakai waktu yang tersedia untuk urusan pribadi karena sebagian tugas sudah otomatis.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan keamanan informasi, aksesibilitas, dan adaptasi teknologi. Skor 1: Opsi C (Menolak penggunaan sistem karena merasa otomasi akan mengurangi peran pekerjaan Anda.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap keamanan informasi, aksesibilitas, dan adaptasi teknologi.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-031",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 31,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Pekerjaan Anda selesai lebih cepat dari jadwal. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai sisa waktu untuk urusan pribadi di luar kantor"
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan pekerjaan menjelang tenggat agar tidak diberi tugas baru"
+        },
+        {
+          "key": "C",
+          "text": "Pulang lebih awal tanpa memberi tahu atasan"
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa ulang hasilnya, lalu menawarkan bantuan kepada tim"
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan pekerjaan dan menunggu tugas berikutnya dari atasan"
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "explanation": "Skor 5: Opsi D (Memeriksa ulang hasilnya, lalu menawarkan bantuan kepada tim) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi E (Menyerahkan pekerjaan dan menunggu tugas berikutnya dari atasan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi B (Menyerahkan pekerjaan menjelang tenggat agar tidak diberi tugas baru) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi A (Memakai sisa waktu untuk urusan pribadi di luar kantor) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi C (Pulang lebih awal tanpa memberi tahu atasan) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-032",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 32,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda ditegur atasan di depan rekan-rekan atas kesalahan yang sebenarnya dilakukan rekan lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantah keras di depan rekan-rekan agar nama baik Anda pulih"
+        },
+        {
+          "key": "B",
+          "text": "Menerima teguran tanpa menjelaskan apa pun kepada atasan"
+        },
+        {
+          "key": "C",
+          "text": "Menyalahkan rekan yang sebenarnya bersalah di depan semua orang"
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan fakta kepada atasan secara pribadi"
+        },
+        {
+          "key": "E",
+          "text": "Diam saat itu dan menunggu waktu yang tepat untuk menjelaskan"
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 2,
+        "D": 5,
+        "B": 3,
+        "C": 1,
+        "E": 4
+      },
+      "explanation": "Skor 5: Opsi D (Menjelaskan fakta kepada atasan secara pribadi) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi E (Diam saat itu dan menunggu waktu yang tepat untuk menjelaskan) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi B (Menerima teguran tanpa menjelaskan apa pun kepada atasan) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi A (Membantah keras di depan rekan-rekan agar nama baik Anda pulih) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi C (Menyalahkan rekan yang sebenarnya bersalah di depan semua orang) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-033",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 33,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda diminta menyampaikan presentasi di depan pimpinan, tetapi merasa gugup. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyiapkan materi presentasi dengan baik tanpa berlatih"
+        },
+        {
+          "key": "B",
+          "text": "Menolak menyampaikan presentasi karena merasa tidak siap"
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan menggantikan Anda menyampaikan presentasi"
+        },
+        {
+          "key": "D",
+          "text": "Berlatih dan meminta masukan rekan sebelum presentasi"
+        },
+        {
+          "key": "E",
+          "text": "Membacakan materi apa adanya agar tidak ada yang terlewat"
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi D (Berlatih dan meminta masukan rekan sebelum presentasi) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi A (Menyiapkan materi presentasi dengan baik tanpa berlatih) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi E (Membacakan materi apa adanya agar tidak ada yang terlewat) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi C (Meminta rekan menggantikan Anda menyampaikan presentasi) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi B (Menolak menyampaikan presentasi karena merasa tidak siap) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-034",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 34,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda menemukan bukti awal bahwa rekan memalsukan bukti perjalanan dinas. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena pemeriksaan perjalanan dinas bukan tugas Anda."
+        },
+        {
+          "key": "B",
+          "text": "Ikut membuat bukti serupa karena praktik itu dianggap biasa."
+        },
+        {
+          "key": "C",
+          "text": "Meminta bagian dari kelebihan biaya perjalanan dinas tersebut."
+        },
+        {
+          "key": "D",
+          "text": "Mencatat fakta dan melapor melalui kanal pengawasan internal."
+        },
+        {
+          "key": "E",
+          "text": "Menegur secara pribadi lalu menganggap masalah selesai tanpa tindak lanjut."
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 3,
+        "B": 2,
+        "D": 5,
+        "C": 1,
+        "E": 4
+      },
+      "explanation": "Skor 5: Opsi D (Mencatat fakta dan melapor melalui kanal pengawasan internal.) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi E (Menegur secara pribadi lalu menganggap masalah selesai tanpa tindak lanjut.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi A (Membiarkannya karena pemeriksaan perjalanan dinas bukan tugas Anda.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi B (Ikut membuat bukti serupa karena praktik itu dianggap biasa.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi C (Meminta bagian dari kelebihan biaya perjalanan dinas tersebut.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-035",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 35,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda mendapat kritik dari warga tentang pekerjaan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendengarkan kritik warga dengan baik tanpa tindak lanjut"
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan alasan cara kerja Anda kepada warga tersebut"
+        },
+        {
+          "key": "C",
+          "text": "Membalas kritik warga dengan nada marah"
+        },
+        {
+          "key": "D",
+          "text": "Menerima kritik dan memperbaiki hal yang relevan"
+        },
+        {
+          "key": "E",
+          "text": "Mengabaikan kritik itu karena warga tidak memahami prosedur"
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "A": 4,
+        "D": 5,
+        "B": 3,
+        "C": 1,
+        "E": 2
+      },
+      "explanation": "Skor 5: Opsi D (Menerima kritik dan memperbaiki hal yang relevan) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi A (Mendengarkan kritik warga dengan baik tanpa tindak lanjut) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi B (Menjelaskan alasan cara kerja Anda kepada warga tersebut) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi E (Mengabaikan kritik itu karena warga tidak memahami prosedur) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi C (Membalas kritik warga dengan nada marah) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-036",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 36,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda menerima tugas penting tetapi tidak memahami instruksinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunda tugas sampai ada penjelasan dari pemberi tugas"
+        },
+        {
+          "key": "B",
+          "text": "Bertanya kepada rekan yang mungkin memahami maksud instruksi"
+        },
+        {
+          "key": "C",
+          "text": "Mengabaikan tugas itu karena instruksinya tidak jelas"
+        },
+        {
+          "key": "D",
+          "text": "Mengonfirmasi instruksi kepada pemberi tugas"
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan tugas berdasarkan tebakan Anda sendiri"
+        }
+      ],
+      "answer": "D",
+      "scoring": {
+        "D": 5,
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "E": 3
+      },
+      "explanation": "Skor 5: Opsi D (Mengonfirmasi instruksi kepada pemberi tugas) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi B (Bertanya kepada rekan yang mungkin memahami maksud instruksi) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi E (Mengerjakan tugas berdasarkan tebakan Anda sendiri) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi A (Menunda tugas sampai ada penjelasan dari pemberi tugas) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi C (Mengabaikan tugas itu karena instruksinya tidak jelas) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-037",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 37,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda mendapat tugas lapangan ke daerah terpencil. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta agar durasi tugas dipersingkat tanpa mengajukan alasan keselamatan atau kebutuhan lapangan."
+        },
+        {
+          "key": "B",
+          "text": "Menjalankan tugas sesuai surat tugas tanpa menyiapkan kebutuhan khusus lokasi terpencil."
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan menggantikan tugas lapangan agar Anda tidak perlu pergi ke lokasi tersebut."
+        },
+        {
+          "key": "D",
+          "text": "Menolak penugasan karena perjalanan ke lokasi terpencil dianggap terlalu merepotkan."
+        },
+        {
+          "key": "E",
+          "text": "Menyiapkan keselamatan dan logistik, lalu menjalankan tugas lapangan."
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "E": 5,
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 1
+      },
+      "explanation": "Skor 5: Opsi E (Menyiapkan keselamatan dan logistik, lalu menjalankan tugas lapangan.) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi B (Menjalankan tugas sesuai surat tugas tanpa menyiapkan kebutuhan khusus lokasi terpencil.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi A (Meminta agar durasi tugas dipersingkat tanpa mengajukan alasan keselamatan atau kebutuhan lapangan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi C (Meminta rekan menggantikan tugas lapangan agar Anda tidak perlu pergi ke lokasi tersebut.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi D (Menolak penugasan karena perjalanan ke lokasi terpencil dianggap terlalu merepotkan.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-038",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 38,
+      "topic": "Profesionalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda diminta menilai proposal hibah, dan salah satu pengusul adalah organisasi tempat pasangan Anda bekerja. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menilai proposal itu dengan nilai rata-rata agar tetap netral"
+        },
+        {
+          "key": "B",
+          "text": "Memberi nilai tinggi karena organisasi itu dikenal baik"
+        },
+        {
+          "key": "C",
+          "text": "Menilai secara objektif lalu melapor kepada atasan setelahnya"
+        },
+        {
+          "key": "D",
+          "text": "Menilai proposal tanpa memberi tahu siapa pun karena yakin objektif"
+        },
+        {
+          "key": "E",
+          "text": "Menyatakan konflik kepentingan dan tidak ikut menilai proposal itu"
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "explanation": "Skor 5: Opsi E (Menyatakan konflik kepentingan dan tidak ikut menilai proposal itu) paling utuh menangani kebutuhan utama dan menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 4: Opsi C (Menilai secara objektif lalu melapor kepada atasan setelahnya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 3: Opsi A (Menilai proposal itu dengan nilai rata-rata agar tetap netral) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 2: Opsi D (Menilai proposal tanpa memberi tahu siapa pun karena yakin objektif) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan integritas, akuntabilitas, kompetensi, dan tanggung jawab. Skor 1: Opsi B (Memberi nilai tinggi karena organisasi itu dikenal baik) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap integritas, akuntabilitas, kompetensi, dan tanggung jawab.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-039",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 39,
+      "topic": "Anti Radikalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Akun anonim mengajak Anda bergabung dengan grup daring yang secara terbuka menghasut kekerasan terhadap kelompok tertentu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengabaikan pesan tanpa melaporkan meski ajakan kekerasan terus disebarkan."
+        },
+        {
+          "key": "B",
+          "text": "Bergabung dan aktif berdiskusi untuk mengetahui sudut pandang anggota grup."
+        },
+        {
+          "key": "C",
+          "text": "Bergabung sebentar untuk mengumpulkan sendiri informasi dari dalam grup."
+        },
+        {
+          "key": "D",
+          "text": "Menolak ajakan bergabung tanpa ikut menyebarkan materi tersebut."
+        },
+        {
+          "key": "E",
+          "text": "Menolak, tidak menyebarkan konten, dan melaporkan ajakan kekerasan."
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "explanation": "Skor 5: Opsi E (Menolak, tidak menyebarkan konten, dan melaporkan ajakan kekerasan.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi D (Menolak ajakan bergabung tanpa ikut menyebarkan materi tersebut.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Mengabaikan pesan tanpa melaporkan meski ajakan kekerasan terus disebarkan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi C (Bergabung sebentar untuk mengumpulkan sendiri informasi dari dalam grup.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi B (Bergabung dan aktif berdiskusi untuk mengetahui sudut pandang anggota grup.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-040",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 40,
+      "topic": "Anti Radikalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Grup warga mengajak menyegel rumah ibadah kelompok lain secara sepihak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diam saja karena tidak ingin berselisih dengan sebagian besar warga"
+        },
+        {
+          "key": "B",
+          "text": "Menolak ikut tanpa mengingatkan warga lain tentang risikonya"
+        },
+        {
+          "key": "C",
+          "text": "Ikut menyegel rumah ibadah itu karena sudah menjadi keputusan bersama"
+        },
+        {
+          "key": "D",
+          "text": "Ikut hadir di lokasi tanpa melakukan tindakan apa pun"
+        },
+        {
+          "key": "E",
+          "text": "Menolak dan mengingatkan bahwa tindakan itu melanggar hukum"
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "A": 3,
+        "B": 4,
+        "E": 5,
+        "C": 1,
+        "D": 2
+      },
+      "explanation": "Skor 5: Opsi E (Menolak dan mengingatkan bahwa tindakan itu melanggar hukum) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Menolak ikut tanpa mengingatkan warga lain tentang risikonya) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Diam saja karena tidak ingin berselisih dengan sebagian besar warga) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Ikut hadir di lokasi tanpa melakukan tindakan apa pun) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi C (Ikut menyegel rumah ibadah itu karena sudah menjadi keputusan bersama) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-041",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 41,
+      "topic": "Anti Radikalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Seorang rekan membagikan propaganda yang memuji serangan teror dan mengajak orang lain menirunya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendukung pandangannya karena ia mengaku memahami situasi di luar negeri."
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan bahwa ajakan kekerasan membahayakan orang lain dan melanggar hukum."
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena ia hanya membagikan pendapat pribadi."
+        },
+        {
+          "key": "D",
+          "text": "Mendengarkan dan menyebarkan ulang materi itu agar rekan lain dapat menilainya."
+        },
+        {
+          "key": "E",
+          "text": "Menolak ajakan kekerasan, berbicara dengan rekan, dan melapor bila ada ancaman."
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "E": 5,
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2
+      },
+      "explanation": "Skor 5: Opsi E (Menolak ajakan kekerasan, berbicara dengan rekan, dan melapor bila ada ancaman.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Mengingatkan bahwa ajakan kekerasan membahayakan orang lain dan melanggar hukum.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi C (Membiarkannya karena ia hanya membagikan pendapat pribadi.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Mendengarkan dan menyebarkan ulang materi itu agar rekan lain dapat menilainya.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi A (Mendukung pandangannya karena ia mengaku memahami situasi di luar negeri.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-042",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 42,
+      "topic": "Anti Radikalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda melihat rekan memajang atribut organisasi yang telah dinyatakan terlarang berdasarkan ketentuan resmi di area kerja. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena atribut itu tidak mengganggu pekerjaan."
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan maksud pemasangan secara pribadi sebelum menentukan langkah selanjutnya."
+        },
+        {
+          "key": "C",
+          "text": "Memasang atribut serupa di meja kerja Anda."
+        },
+        {
+          "key": "D",
+          "text": "Memuji atribut itu karena desainnya terlihat menarik."
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkannya secara profesional dan melaporkan sesuai prosedur internal."
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "A": 3,
+        "E": 5,
+        "B": 4,
+        "C": 1,
+        "D": 2
+      },
+      "explanation": "Skor 5: Opsi E (Mengingatkannya secara profesional dan melaporkan sesuai prosedur internal.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Menanyakan maksud pemasangan secara pribadi sebelum menentukan langkah selanjutnya.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Membiarkannya karena atribut itu tidak mengganggu pekerjaan.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Memuji atribut itu karena desainnya terlihat menarik.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi C (Memasang atribut serupa di meja kerja Anda.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-043",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 43,
+      "topic": "Anti Radikalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Anda diminta menyampaikan materi wawasan kebangsaan kepada pemuda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membacakan materi yang sudah disiapkan panitia"
+        },
+        {
+          "key": "B",
+          "text": "Menolak karena merasa materi kebangsaan membosankan"
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan materi dalam bentuk ceramah satu arah"
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan lain menggantikan Anda sebagai pemateri"
+        },
+        {
+          "key": "E",
+          "text": "Memakai contoh kontekstual dan dialog interaktif"
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "E": 5,
+        "D": 2
+      },
+      "explanation": "Skor 5: Opsi E (Memakai contoh kontekstual dan dialog interaktif) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi C (Menyampaikan materi dalam bentuk ceramah satu arah) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Membacakan materi yang sudah disiapkan panitia) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Meminta rekan lain menggantikan Anda sebagai pemateri) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi B (Menolak karena merasa materi kebangsaan membosankan) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-044",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 44,
+      "topic": "Anti Radikalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Rekan memasang bendera organisasi yang telah dinyatakan terlarang berdasarkan ketentuan resmi pada kendaraan dinas. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena kendaraan tersebut biasa dipakai rekan itu."
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkannya bahwa penggunaan atribut tersebut tidak sesuai ketentuan."
+        },
+        {
+          "key": "C",
+          "text": "Mendukungnya karena dianggap sebagai bentuk ekspresi pribadi."
+        },
+        {
+          "key": "D",
+          "text": "Memotret dan menyebarkannya di media sosial agar mendapat perhatian."
+        },
+        {
+          "key": "E",
+          "text": "Meminta atribut dilepas dan melapor melalui atasan."
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "E": 5,
+        "D": 2
+      },
+      "explanation": "Skor 5: Opsi E (Meminta atribut dilepas dan melapor melalui atasan.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi B (Mengingatkannya bahwa penggunaan atribut tersebut tidak sesuai ketentuan.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Membiarkannya karena kendaraan tersebut biasa dipakai rekan itu.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Memotret dan menyebarkannya di media sosial agar mendapat perhatian.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi C (Mendukungnya karena dianggap sebagai bentuk ekspresi pribadi.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    },
+    {
+      "id": "SKD26-SET06-TKP-045",
+      "set": 6,
+      "set_title": "Tryout SKD Original 06",
+      "section": "TKP",
+      "number": 45,
+      "topic": "Anti Radikalisme",
+      "difficulty": "Belum dikalibrasi",
+      "question": "Dalam seleksi tenaga kontrak pendukung program, ada usulan mengutamakan pelamar dari kelompok keyakinan tertentu tanpa kaitan dengan persyaratan jabatan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diam karena proses seleksi bukan tugas utama Anda meski melihat kriteria diskriminatif."
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan pelamar dari kelompok keyakinan Anda sendiri untuk mengimbangi usulan."
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan keberatan kepada panitia dan meminta kriteria seleksi diperiksa."
+        },
+        {
+          "key": "D",
+          "text": "Mendukung usulan agar lingkungan kerja memiliki latar keyakinan yang seragam."
+        },
+        {
+          "key": "E",
+          "text": "Menolak diskriminasi dan mendorong seleksi berbasis kompetensi."
+        }
+      ],
+      "answer": "E",
+      "scoring": {
+        "E": 5,
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2
+      },
+      "explanation": "Skor 5: Opsi E (Menolak diskriminasi dan mendorong seleksi berbasis kompetensi.) paling utuh menangani kebutuhan utama dan menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 4: Opsi C (Menyampaikan keberatan kepada panitia dan meminta kriteria seleksi diperiksa.) merupakan langkah konstruktif, tetapi belum selengkap tindakan terbaik untuk menjaga pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 3: Opsi A (Diam karena proses seleksi bukan tugas utama Anda meski melihat kriteria diskriminatif.) memberi bantuan atau respons terbatas, namun masih menyisakan persoalan pada pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 2: Opsi D (Mendukung usulan agar lingkungan kerja memiliki latar keyakinan yang seragam.) kurang tepat karena cenderung pasif, memindahkan beban, atau mengabaikan pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak. Skor 1: Opsi B (Mengusulkan pelamar dari kelompok keyakinan Anda sendiri untuk mengimbangi usulan.) paling tidak tepat karena menimbulkan kerugian, melanggar prosedur, atau memperbesar risiko terhadap pencegahan kekerasan, kepatuhan hukum, keselamatan, dan penghormatan hak.",
+      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
+      "v2_audit_status": "DROP",
+      "v3_change": "diganti butir baru",
+      "review_status": "perlu_tinjauan_SME",
+      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN.",
+      "editorial_audit_status": "PASS_INTERNAL",
+      "editorial_audit_date": "2026-12-15",
+      "editorial_audit_note": "Audit editorial internal Set 06; bukan validasi SME atau kalibrasi psikometrik."
+    }
+  ]
+}

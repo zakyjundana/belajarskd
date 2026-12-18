@@ -16,6 +16,9 @@ function withSecurityHeaders(response, pathname = "") {
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     headers.set(name, value);
   }
+  if (pathname.startsWith("/api/") || !isPublicRequest(pathname)) {
+    headers.set("Cache-Control", "no-store");
+  }
   if (pathname === "/account" || pathname === "/account/" || pathname === "/account.html") {
     // Account URLs may receive legacy one-time tokens in the query string.
     headers.set("Referrer-Policy", "no-referrer");
@@ -73,6 +76,11 @@ function unauthorizedApiResponse() {
 async function handleRequest(context) {
   const { request, env } = context;
   const url = new URL(request.url);
+
+  // Return a consistent 404 even during the switch to the isolated output.
+  if (/^\/(?:migrations|scripts|tests|tools|audits|docs|content|functions|dist|\.github|\.git)(?:\/|$)|^\/(?:package(?:-lock)?\.json|wrangler\.(?:toml|jsonc?))$|\.(?:md|sql)$/i.test(url.pathname)) {
+    return new Response("Not Found", { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
 
   // Registration, verification, login, password recovery, logout,
   // health checks, and the payment-provider webhook must remain reachable

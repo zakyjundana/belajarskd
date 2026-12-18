@@ -1,3 +1,5 @@
+import { pilotSourceIndex } from "./pilot-option-index.mjs";
+import { auditRuntimeBank } from "./audit-runtime-bank.mjs";
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import vm from "node:vm";
@@ -92,6 +94,24 @@ export function loadQuestionBanks(root = process.cwd()) {
       difficultyLabel: q.difficulty || null
     });
   }
+  // Keep supplemental IDs, but never let Batch 02 shadow the deployed v3 bank.
+  const source = JSON.parse(readFileSync(resolve(root, "data/BelajarSKD_QuestionBank_v3_draft.json"), "utf8"));
+  const compact = JSON.parse(readFileSync(resolve(root, "data/bank.json"), "utf8"));
+  const { errors } = auditRuntimeBank(source, compact);
+  if (errors.length) throw new Error(errors.join("\n"));
+  const byId = new Map(compact.items.map(item => [item.id, item]));
+  for (const q of source.sets.flatMap(set => set.questions)) {
+    const raw = byId.get(q.id);
+    const scores = raw.tkp ? LETTERS.map(key => q.scoring[key]) : null;
+    const compactToSource = raw.tkp ? raw.scores.map(score => scores.indexOf(score)) : [0, 1, 2, 3, 4];
+    const scoreRationales = raw.tkp ? Object.fromEntries(compactToSource.map((sourceIndex, i) =>
+      [LETTERS[sourceIndex], raw.score_rationales[LETTERS[i]]])) : null;
+    registry.set(q.id, {
+      id: q.id, subtest: q.section, topic: q.topic, difficultyLabel: q.difficulty,
+      options: q.options.map(option => option.text), keyIndex: raw.tkp ? null : raw.a,
+      scores, scoreRationales, compactToSource
+    });
+  }
   return registry;
 }
 
@@ -107,13 +127,14 @@ export function analyzePilot(questions, rawRows, options = {}) {
     const sessionId = String(row.session_id || "pilot-1").trim();
     const questionId = String(row.question_id || "").trim();
     const rawOptionIndex = String(row.option_index ?? "").trim();
-    const optionIndex = rawOptionIndex === "" ? null : Number(rawOptionIndex);
+    let optionIndex = rawOptionIndex === "" ? null : Number(rawOptionIndex);
     if (!participantId || !questionId ||
         (optionIndex !== null && (!Number.isInteger(optionIndex) || optionIndex < 0 || optionIndex > 4))) {
       invalidRows += 1; continue;
     }
     const q = questions.get(questionId);
     if (!q) { unknownIds += 1; continue; }
+    optionIndex = pilotSourceIndex(row, q, optionIndex);
     const key = participantId + "::" + sessionId + "::" + questionId;
     if (responsesByKey.has(key)) duplicateRows += 1;
     const earned = optionIndex === null ? 0 : q.subtest === "TKP"
@@ -260,7 +281,7 @@ export function analyzePilot(questions, rawRows, options = {}) {
       objectiveDiscrimination: "upper 27% minus lower 27% correct rate, grouped by subtest total excluding the item",
       itemRestCorrelation: "Pearson correlation between item score and same-subtest rest score",
       tkp: "descriptive distribution of editorial 1–5 scores; this does not validate the score rubric as an official key",
-      optionMapping: "option_index is the canonical, pre-shuffle bank index (0–4), not the displayed A–E letter; blank option_index means omitted and contributes 0 to the subtest score",
+      optionMapping: "Compact browser indexes are converted to source A–E (0–4) before scoring; blank option_index means omitted and contributes 0 to the subtest score",
       omissionHandling: "each exported question row represents an administered item; a blank option_index is an omission, retained in the denominator and scored as 0"
     },
     sample: {

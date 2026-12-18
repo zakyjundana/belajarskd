@@ -3,11 +3,18 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node scripts/build-public.mjs",
+    "postbuild": "node scripts/build-figural-preview.mjs",
     "test": "node --test",
     "audit:questions": "node scripts/audit-question-bank.mjs",
     "audit:tkp-scores": "node scripts/audit-tkp-scores.mjs",
     "audit:psychometrics": "node scripts/analyze-pilot-responses.mjs",
+    "analyze:tkp-set08-pilot": "node scripts/analyze-tkp-set08-pilot.mjs",
     "audit:runtime-bank": "node scripts/audit-runtime-bank.mjs",
-    "audit:canonical-tkp": "node scripts/audit-canonical-tkp.mjs"
+    "audit:canonical-tkp": "node scripts/audit-canonical-tkp.mjs",
+    "validate:bank": "node scripts/validate-bank.mjs",
+    "benchmark:bank": "node scripts/validate-bank.mjs --benchmark 10000",
+    "calibrate:bank": "node scripts/calibrate-bank.mjs",
+    "validate:sme-pack": "node scripts/validate-sme-pack.mjs"
   }
 }

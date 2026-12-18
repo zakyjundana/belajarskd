@@ -1,10 +1,11 @@
+import { auditCanonicalTkp } from "./audit-canonical-tkp.mjs";
 import { readFileSync } from "node:fs";
-import vm from "node:vm";
+import { loadEditorialBatch02 } from "./load-editorial-batch.mjs";
+export { loadEditorialBatch02 };
 import { pathToFileURL } from "node:url";
 
 const root = new URL("../", import.meta.url);
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, root), "utf8"));
-const readText = (path) => readFileSync(new URL(path, root), "utf8");
 const LETTERS = "ABCDE".split("");
 
 function escapeHtml(value) {
@@ -15,21 +16,6 @@ function escapeHtml(value) {
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#x27;")
     .replace(/\n/g, "<br>");
-}
-
-export function loadEditorialBatch02() {
-  const context = { window: {} };
-  const paths = [
-    "question-bank/batch-02.js",
-    "question-bank/batch-02-editorial-explanations.js",
-    "question-bank/batch-02-objective-option-explanations.js",
-    "question-bank/batch-02-tkp-calibration.js",
-    "question-bank/batch-02-tkp-calibration-rest.js"
-  ];
-  for (const path of paths) {
-    vm.runInNewContext(readText(path), context, { filename: path });
-  }
-  return context.window.SKD_BATCH_02?.questions ?? [];
 }
 
 // Mirrors the application's defensive explanation-transfer rule. Notes from
@@ -283,7 +269,10 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   console.log("Canonical source items omitted from compact bank: " + report.missingFromCompactCount);
   console.log("Structural errors: " + report.errors.length);
   for (const error of report.errors) console.error("ERROR: " + error);
-  console.log("Release blockers: " + report.tkpItemsWithoutCanonicalRationales + " canonical TKP items still lack five explicit score rationales; 59 same-text score conflicts, SME review, independent rubric review, and authenticated Preview gates remain open. The 70 fixed deret/figural items are included in generator pools while dynamic generation remains available.");
+  const comparison = auditCanonicalTkp(source.sets.flatMap(set => set.questions), editorialQuestions);
+  console.log("TKP score differences against the alternative bank: " +
+    comparison.scoreDisagreementsOnMatchedTexts + "/" + comparison.matchedOptionTextsWithAlternative);
+  console.log("Beta requires authenticated Preview QA outside this audit. Full validation still requires SME review, independent rubric review and empirical pilot data.");
   if (report.errors.length) process.exitCode = 1;
   
 }

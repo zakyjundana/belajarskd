@@ -1,0 +1,90 @@
+name: D1 backup and migration
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        options: [preview, production]
+        default: preview
+        required: true
+      mode:
+        type: choice
+        options: [backup-only, migrate]
+        default: backup-only
+        required: true
+      confirmation:
+        description: Exact database name for migration only
+        type: string
+  schedule:
+    - cron: '23 19 * * *'
+
+permissions:
+  contents: read
+concurrency:
+  group: belajarskd-d1
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.D1_BACKUP_ENABLED == 'true')
+    environment: d1-ops
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TARGET: ${{ inputs.target || 'production' }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test && npm run audit:questions
+      - run: npm install --global wrangler@4.175.0
+      - name: Record bookmark and export SQL
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          KEY_READY: ${{ secrets.D1_BACKUP_PASSPHRASE != '' }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$CLOUDFLARE_API_TOKEN" && test "$KEY_READY" = true || exit 1
+          node scripts/d1-ops.mjs backup "$TARGET"
+          test -s "$RUNNER_TEMP/backup.sql"
+      - name: Encrypt and verify round trip
+        env:
+          KEY: ${{ secrets.D1_BACKUP_PASSPHRASE }}
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          tar -cf snapshot.tar bookmark.json backup.sql
+          printf '%s' "$KEY" | gpg --batch --pinentry-mode loopback --passphrase-fd 0 --symmetric --cipher-algo AES256 -o snapshot.tar.gpg snapshot.tar
+          printf '%s' "$KEY" | gpg --batch --pinentry-mode loopback --passphrase-fd 0 --decrypt snapshot.tar.gpg | cmp - snapshot.tar
+      - name: Test recovery from the encrypted archive
+        env:
+          KEY: ${{ secrets.D1_BACKUP_PASSPHRASE }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir "$RUNNER_TEMP/recovery"
+          printf '%s' "$KEY" | gpg --batch --pinentry-mode loopback --passphrase-fd 0 --decrypt "$RUNNER_TEMP/snapshot.tar.gpg" | tar -xf - -C "$RUNNER_TEMP/recovery" bookmark.json backup.sql
+          unset KEY
+          python3 scripts/verify-d1-backup.py "$RUNNER_TEMP/recovery" "$TARGET"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: d1-${{ env.TARGET }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/snapshot.tar.gpg
+          if-no-files-found: error
+          retention-days: 7
+      - name: Apply only after verified backup
+        if: inputs.mode == 'migrate'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CONFIRMATION: ${{ inputs.confirmation }}
+        run: node scripts/d1-ops.mjs migrate "$TARGET" "$CONFIRMATION"
+      - if: always()
+        run: rm -f "$RUNNER_TEMP"/{bookmark.json,backup.sql,snapshot.tar,snapshot.tar.gpg,recovery/backup.sql,recovery/bookmark.json}

@@ -1,0 +1,131 @@
+id,topic,answer,option_count,explanation_chars,review_status,pass17_disposition
+SKD26-SET01-TIU-019,"Verbal – Silogisme",A,5,305,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-020,"Verbal – Silogisme",B,5,219,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-021,"Verbal – Silogisme",C,5,289,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-022,"Verbal – Silogisme",D,5,264,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-023,"Verbal – Silogisme",E,5,157,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-024,"Penalaran induktif",A,5,272,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-025,"Kecukupan data",B,5,58,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-026,"Silogisme tiga premis",A,5,164,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-027,"Penalaran analitis",C,5,154,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-032,"Figural – Rotasi arah",A,5,104,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-033,"Figural – Pertambahan jumlah",A,5,181,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-034,"Figural – Pola posisi",A,5,171,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET01-TIU-035,"Figural – Matriks simbol",A,5,86,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-019,"Verbal – Silogisme",A,5,273,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-020,"Verbal – Silogisme",B,5,173,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-021,"Verbal – Silogisme",C,5,216,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-022,"Verbal – Silogisme",D,5,232,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-023,"Verbal – Silogisme",E,5,192,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-024,"Penalaran induktif",E,5,262,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-025,"Kecukupan data",C,5,93,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-026,"Silogisme tiga premis",B,5,178,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-027,"Penalaran analitis",C,5,131,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-032,"Figural – Rotasi arah",B,5,78,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-033,"Figural – Pertambahan jumlah",B,5,194,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-034,"Figural – Pola posisi",B,5,171,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET02-TIU-035,"Figural – Matriks simbol",B,5,87,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-019,"Verbal – Silogisme",A,5,239,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-020,"Verbal – Silogisme",B,5,152,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-021,"Verbal – Silogisme",C,5,274,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-022,"Verbal – Silogisme",D,5,221,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-023,"Verbal – Silogisme",E,5,269,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-024,"Penalaran induktif",A,5,217,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-025,"Kecukupan data",C,5,81,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-026,"Silogisme tiga premis",A,5,137,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-027,"Penalaran analitis",C,5,139,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-032,"Figural – Rotasi arah",C,5,87,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-033,"Figural – Pertambahan jumlah",C,5,197,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-034,"Figural – Pola posisi",C,5,172,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET03-TIU-035,"Figural – Matriks simbol",C,5,86,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-019,"Verbal – Silogisme",A,5,231,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-020,"Verbal – Silogisme",B,5,194,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-021,"Verbal – Silogisme",C,5,273,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-022,"Verbal – Silogisme",D,5,175,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-023,"Verbal – Silogisme",E,5,220,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-024,"Penalaran induktif",A,5,230,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-025,"Kecukupan data",E,5,84,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-026,"Silogisme tiga premis",E,5,137,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-027,"Penalaran analitis",D,5,147,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-032,"Figural – Rotasi arah",D,5,87,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-033,"Figural – Pertambahan jumlah",D,5,247,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-034,"Figural – Pola posisi",D,5,171,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET04-TIU-035,"Figural – Matriks simbol",D,5,109,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-019,"Verbal – Silogisme",A,5,237,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-020,"Verbal – Silogisme",B,5,300,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-021,"Verbal – Silogisme",C,5,255,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-022,"Verbal – Silogisme",D,5,163,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-023,"Verbal – Silogisme",E,5,293,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-024,"Penalaran induktif",A,5,226,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-025,"Kecukupan data",D,5,85,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-026,"Silogisme tiga premis",A,5,155,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-027,"Penalaran analitis",B,5,179,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-032,"Figural – Rotasi arah",E,5,79,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-033,"Figural – Pertambahan jumlah",E,5,183,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-034,"Figural – Pola posisi",E,5,172,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET05-TIU-035,"Figural – Matriks simbol",E,5,132,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-019,"Verbal – Silogisme",A,5,171,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-020,"Verbal – Silogisme",B,5,218,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-021,"Verbal – Silogisme",C,5,229,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-022,"Verbal – Silogisme",D,5,190,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-023,"Verbal – Silogisme",E,5,269,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-024,"Penalaran induktif",A,5,181,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-025,"Kecukupan data",C,5,83,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-026,"Silogisme tiga premis",A,5,199,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-027,"Penalaran analitis",B,5,110,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-032,"Figural – Rotasi arah",A,5,88,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-033,"Figural – Pertambahan jumlah",A,5,181,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-034,"Figural – Pola posisi",A,5,172,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET06-TIU-035,"Figural – Matriks simbol",A,5,133,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-019,"Verbal – Silogisme",A,5,157,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-020,"Verbal – Silogisme",B,5,314,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-021,"Verbal – Silogisme",C,5,219,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-022,"Verbal – Silogisme",D,5,292,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-023,"Verbal – Silogisme",E,5,273,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-024,"Penalaran induktif",C,5,213,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-025,"Kecukupan data",C,5,135,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-026,"Silogisme tiga premis",C,5,172,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-027,"Penalaran analitis",A,5,182,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-032,"Figural – Rotasi arah",B,5,98,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-033,"Figural – Pertambahan jumlah",B,5,191,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-034,"Figural – Pola posisi",B,5,172,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET07-TIU-035,"Figural – Matriks simbol",B,5,104,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-019,"Verbal – Silogisme",A,5,186,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-020,"Verbal – Silogisme",B,5,262,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-021,"Verbal – Silogisme",C,5,167,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-022,"Verbal – Silogisme",D,5,217,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-023,"Verbal – Silogisme",E,5,224,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-024,"Penalaran induktif",C,5,229,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-025,"Kecukupan data",A,5,81,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-026,"Silogisme tiga premis",B,5,122,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-027,"Penalaran analitis",C,5,81,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-032,"Figural – Rotasi arah",C,5,98,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-033,"Figural – Pertambahan jumlah",C,5,210,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-034,"Figural – Pola posisi",C,5,171,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET08-TIU-035,"Figural – Matriks simbol",C,5,133,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-019,"Verbal – Silogisme",A,5,285,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-020,"Verbal – Silogisme",B,5,259,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-021,"Verbal – Silogisme",C,5,156,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-022,"Verbal – Silogisme",D,5,295,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-023,"Verbal – Silogisme",E,5,227,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-024,"Penalaran induktif",C,5,239,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-025,"Kecukupan data",C,5,80,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-026,"Silogisme tiga premis",B,5,72,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-027,"Penalaran analitis",D,5,92,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-032,"Figural – Rotasi arah",D,5,84,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-033,"Figural – Pertambahan jumlah",D,5,232,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-034,"Figural – Pola posisi",D,5,171,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET09-TIU-035,"Figural – Matriks simbol",D,5,138,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-019,"Verbal – Silogisme",A,5,222,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-020,"Verbal – Silogisme",B,5,238,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-021,"Verbal – Silogisme",C,5,204,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-022,"Verbal – Silogisme",D,5,285,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-023,"Verbal – Silogisme",E,5,185,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-024,"Penalaran induktif",D,5,196,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-025,"Kecukupan data",B,5,90,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-026,"Silogisme tiga premis",C,5,128,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-027,"Penalaran analitis",C,5,99,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-032,"Figural – Rotasi arah",E,5,119,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-033,"Figural – Pertambahan jumlah",E,5,188,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-034,"Figural – Pola posisi",E,5,173,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
+SKD26-SET10-TIU-035,"Figural – Matriks simbol",E,5,128,perlu_tinjauan_SME,PENDING_SME_CONTENT_SIGNOFF
