@@ -43,6 +43,10 @@ Website Production: https://belajarskd.pages.dev
 - Third-party dependencies and media remain under their own licenses and terms.
 - User data, credentials, secrets, and production database contents are never open-source assets.
 
+## Redeem access
+
+The purchase-based manual redeem foundation is documented in [docs/REDEEM_SYSTEM.md](docs/REDEEM_SYSTEM.md). It is separate from voluntary donations and requires the server-side `REDEEM_ADMIN_USER_IDS` allowlist before an admin can issue codes. Do not enable sales until the migration and Preview verification are complete.
+
 ## Menjalankan pemeriksaan lokal
 
 Gunakan Node.js 22 atau lebih baru. Repository tidak membutuhkan paket npm tambahan untuk test runner bawaan.
