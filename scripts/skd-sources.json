@@ -53,5 +53,11 @@
     "name": "BIN",
     "url": "https://bin.go.id/Dokumen/DownloadFile?ID=71074718-65d1-48b7-8cd4-bd5557df76f1&Extension=.pdf&FileName=71074718-65d1-48b7-8cd4-bd5557df76f1",
     "sha256": "2c81f4a23234226ee60f943f7a1bd17897472aeee33a44b17ce3875f155bca24"
+  },
+  "12": {
+    "name": "KKP",
+    "url": "https://drive.google.com/file/d/1-ui6wPD3kyb92zThVqilBKG2TOB4W87W/view",
+    "announcement": "https://sdmao.kkp.go.id/article/pengumuman/pengumuman-hasil-pengolahan-nilai-kembali-pengadaan-cpns-kkp-ta-2024/detail/",
+    "sha256": "cce8122828e136fc407bfbcba133e1b83b776b7ab226495a92a6063a317c3afd"
   }
 }

@@ -59,7 +59,12 @@
         const teacher=!education[e] && short==="Kemendikdasmen";
         const [key,related]=history?.matches?.[id] || [];
         const group=history?.groups?.[key];
-        const benchmark=old?.history || (group && {...group,related,reference:history.sources[group.source]});
+        const comparisonNote=group?.source==="14" && related
+          ? "Rumah sakit dan direktorat sama. Subunit 2024 berbeda."
+          : group?.source==="19b" && short==="Kemendikdasmen"
+            ? "Data Kemendikbudristek 2024 untuk unit yang sama. Struktur organisasi atau jurusan bisa berbeda."
+            : null;
+        const benchmark=old?.history || (group && {...group,related,comparisonNote,reference:history.sources[group.source]});
         rows.push({...old,history:benchmark,id,agency:org,short,role:role[r],area:area[l],
           region:old?.area,kind:kinds[kind[k]]||kind[k],quota,minAge,maxAge,str,
           education:education[e] || (teacher
@@ -264,13 +269,14 @@
 
   function benchmarkCard(h, reference) {
     return `<div class="benchmark">
-      ${h.related ? "<p><strong>Kelompok serupa</strong> · Unit atau syarat pendidikan bisa berbeda.</p>" : ""}
+      ${h.related ? `<p><strong>Kelompok serupa</strong> · ${esc(h.comparisonNote || "Unit atau syarat pendidikan bisa berbeda.")}</p>` : ""}
       <strong>${fmt(h.avg)} / 550</strong> · rata-rata SKD ${h.n} peserta lulus akhir 2024
       <p class="sm">Rentang ${h.min}–${h.max} · SKD terendah dari ${h.participants} peserta SKB · ${h.lowSKB}</p>
       ${h.n===1 ? "<p class='sm'>Hanya satu lulusan. Gunakan sebagai gambaran terbatas.</p>" : ""}
       ${h.education ? '<p class="sm">Data 2024 hanya untuk ' + esc(h.education) + "</p>" : ""}
       ${h.edu ? `<details><summary>Kriteria 2024</summary><p class="sm">${esc(h.role)} · ${esc(h.kind)} · ${esc(h.area)}</p><p class="sm">${esc(h.edu)}</p></details>` : ""}
-      <a class="sm" href="${esc(reference.url)}#page=${h.page}" target="_blank" rel="noopener">Hasil ${esc(reference.name)} 2024, hlm. ${h.page}</a></div>`;
+      <a class="sm" href="${esc(reference.url)}#page=${h.page}" target="_blank" rel="noopener">Hasil ${esc(reference.name)} 2024, hlm. ${h.page}</a>
+      ${reference.announcement ? ` · <a class="sm" href="${esc(reference.announcement)}" target="_blank" rel="noopener">Pengumuman resmi ${esc(reference.name)}</a>` : ""}</div>`;
   }
 
   function bindArchive(root, history) {
