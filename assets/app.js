@@ -970,6 +970,8 @@ async function refreshDonationAccess(){
   setProgressSyncStatus('Masuk ke akun untuk menyinkronkan progres. Data lokal tetap tersimpan.',false);
  }
  route();
+ if(accessState.authenticated && accessState.fullAccess && !accessState.error)
+   window.SKDCompetition?.welcome?.(accessState.userId);
 }
 addEventListener('hashchange',route);route();refreshDonationAccess();
 }

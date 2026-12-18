@@ -264,6 +264,11 @@
         if (redirectAfterLogin) {
           const destination = safeNext || "/#beranda";
           try { localStorage.removeItem(pendingNextKey); } catch {}
+          try {
+            sessionStorage.setItem("skd26.welcomeLogin", JSON.stringify({
+              user: result.user.id, expires: Date.now() + 10 * 60 * 1000
+            }));
+          } catch {}
           location.replace(destination);
         }
       } catch {}
