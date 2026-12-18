@@ -952,6 +952,7 @@ async function refreshDonationAccess(){
   accessState.checking=false;
   accessState.error=!response.ok&&response.status!==401;
   accessState.authenticated=Boolean(data.authenticated);
+  const redeemLink=$('#redeemLink');if(redeemLink)redeemLink.style.display=data.redeemEnabled===true?'':'none';
   accessState.userId=typeof data.userId==='string'?data.userId:null;
   accessState.requiresDonation=Boolean(data.requiresDonation);
   accessState.fullAccess=Boolean(data.fullAccess);

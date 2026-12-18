@@ -15,3 +15,4 @@ Current sequence:
 5. `0005_revocable_sessions.sql`
 6. `0006_incident_events.sql`
 7. `0007_user_learning_progress.sql`
+8. `0008_redeem_system.sql`

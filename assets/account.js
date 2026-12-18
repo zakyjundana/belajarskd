@@ -253,6 +253,8 @@
         if (!result.ok || !result.user) return;
         $("#authForms").classList.add("hidden");
         $("#signedIn").classList.remove("hidden");
+        const redeemLink = $("#redeemLink");
+        if (redeemLink) redeemLink.style.display = result.redeemEnabled === true ? "" : "none";
         $("#userEmail").textContent = result.user.email;
         $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";
         await loadLearningDashboard();
