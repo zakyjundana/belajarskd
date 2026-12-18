@@ -24,7 +24,62 @@
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
     });
-  const catalog = () => read("/data/formasi.json");
+  const agencies = {
+    "Badan Gizi Nasional":"BGN", "Badan Intelijen Negara":"BIN",
+    "Badan Pemeriksa Keuangan":"BPK", "Badan Pengawasan Keuangan dan Pembangunan":"BPKP",
+    "Badan Pusat Statistik":"BPS", "Badan Siber dan Sandi Negara":"BSSN",
+    "Kejaksaan Republik Indonesia":"Kejaksaan RI", "Kementerian Agama":"Kemenag",
+    "Kementerian Hak Asasi Manusia":"KemenHAM", "Kementerian Hukum":"Kemenkum",
+    "Kementerian Imigrasi dan Pemasyarakatan":"Kemenimipas", "Kementerian Kehutanan":"Kemenhut",
+    "Kementerian Kelautan dan Perikanan":"KKP",
+    "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional":"Kemendukbangga BKKBN",
+    "Kementerian Kesehatan":"Kemenkes", "Kementerian Keuangan":"Kemenkeu",
+    "Kementerian Koperasi":"Kemenkop", "Kementerian Luar Negeri":"Kemlu",
+    "Kementerian Pendidikan Dasar dan Menengah":"Kemendikdasmen",
+    "Kementerian Pendidikan Tinggi, Sains, dan Teknologi":"Kemdiktisaintek",
+    "Kementerian Pertanian":"Kementan", "Kepolisian Negara":"Polri", "Mahkamah Agung RI":"MA"
+  };
+  const kinds={"UMUM":"Umum","PUTRA/PUTRI PAPUA":"Putra/Putri Papua",
+    "PENYANDANG DISABILITAS":"Penyandang Disabilitas","LULUSAN TERBAIK":"Lulusan Terbaik"};
+  let nationalCache;
+  async function catalog(targets=null) {
+    const base=await read("/data/formasi.json");
+    if (targets && targets.every(id=>id.startsWith("bpk26-"))) return base;
+    try {
+      const data=nationalCache ??= await read("/data/cpns-2026.json");
+      const legacy=new Map(base.rows.map(f=>[f.id,f]));
+      const [agency,role,area,kind,education]=data.dicts;
+      const selected=targets && new Set(targets);
+      const rows=[];
+      for(const [id,a,r,l,k,e,quota,minAge,maxAge,str] of data.rows){
+        if(selected && !selected.has(id))continue;
+        const old=legacy.get(id);
+        const org=agency[a],short=agencies[org]||org;
+        const teacher=!education[e] && short==="Kemendikdasmen";
+        rows.push({...old,id,agency:org,short,role:role[r],area:area[l],
+          region:old?.area,kind:kinds[kind[k]]||kind[k],quota,minAge,maxAge,str,
+          education:education[e] || (teacher
+            ? "S-1 atau D-IV sesuai jabatan dan sertifikat pendidik yang sesuai"
+            : "Cek kualifikasi guru di pengumuman instansi"),
+          extraSource:education[e]?null:teacher
+            ? "https://casn.kemendikdasmen.go.id/cpns/cpns2026"
+            : "https://osdm.kemdiktisaintek.go.id/pengadaan/pengumuman-detail.php?id=23"
+        });
+      }
+      // Rotate agencies so all of them can be discovered on the first page.
+      const seen=new Map();
+      for (const row of rows) {
+        row.order=seen.get(row.agency) || 0;
+        seen.set(row.agency,row.order+1);
+      }
+      rows.sort((a,b)=>a.order-b.order);
+      return {...base,rows,open:data.open,close:data.close};
+    } catch {
+      nationalCache=null;
+      return {...base,partial:true};
+    }
+  }
+
   const normalize = (x) =>
     x
       .toLowerCase()
@@ -33,11 +88,13 @@
       .replace(/\bd[ -]?(iv|4)\b/g, "d4");
   const sum = (s) => s.TWK + s.TIU + s.TKP;
   const label = (f) =>
-    f.role + " · " + f.area + " · " + f.education + " · " + f.kind;
+    (f.short || "BPK") + " · " + f.role + " · " + f.area + " · " + f.education + " · " + f.kind;
   const fmt = (n) => n.toLocaleString("id-ID", { maximumFractionDigits: 1 });
   function analysis(f, s) {
     const h = f.history;
     const lines = [];
+    if (f.agency && f.short!=="BPK" && f.kind!=="Umum")
+      return "Cek ambang khusus dan syarat instansi di SSCASN.";
     if (s) {
       const needs =
         f.kind === "Umum"
@@ -200,7 +257,7 @@
     }
   }
 
-  function explore(root, c, targets, score, train, interest={}) {
+  function explore(root, c, targets, score, train, interest) {
     const day = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
     const status =
       day < c.open
@@ -210,57 +267,83 @@
           : "Dibuka sesuai jadwal";
     const saved = new Set(targets);
     const rows = c.rows;
-    root.innerHTML = `<div class="head"><div><div class="eyebrow">CPNS 2026 · ${esc(c.agency)}</div>
-      <h1>Formasi incaran</h1><p>952 kebutuhan BPK · 27 November – 21 Desember 2026 · ${status}</p>
-      <p class="sm mut">Diperiksa 18 Desember 2026. Cek perubahan, syarat khusus dan batas waktu di
-      <a href="${c.source}" target="_blank" rel="noopener">pengumuman BPK</a>, <a href="${c.supplement}" target="_blank" rel="noopener">tambahan jurusan 2 Desember</a> dan
-      <a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener">SSCASN untuk seluruh instansi</a>.</p></div></div>
-      <p class="sm mut">Jumlah peminat menghitung akun Belajar SKD yang menyimpan formasi, termasuk akunmu jika tersimpan. Angka ini bukan jumlah pelamar SSCASN. BPK tidak menampilkan jumlah pelamar sementara per jabatan. <a href="https://rekrutmen-asn.bpk.go.id/faq/" target="_blank" rel="noopener">FAQ BPK 1.2.2</a></p>
+    const orgs=[...new Set(rows.map(f=>f.agency||"Badan Pemeriksa Keuangan"))].sort();
+    const total=n=>n.toLocaleString("id-ID");
+    const seats=list=>total(list.reduce((sum,f)=>sum+f.quota,0));
+    root.innerHTML = `<div class="head"><div><div class="eyebrow">CPNS Nasional 2026 · ${orgs.length} instansi</div>
+      <h1>Formasi incaran</h1>
+      ${c.partial?'<p role="alert">Katalog nasional gagal dimuat. Hanya data BPK tersedia. Muat ulang untuk mencoba lagi.</p>':""}
+      <p><strong>${seats(rows)} kebutuhan</strong> · ${total(rows.length)} kelompok formasi</p>
+      <p>27 November – 21 Desember 2026 · ${status}</p>
+      <p class="sm mut">Data 18 Desember 2026. Konfirmasi jadwal, syarat dan penempatan terbaru di
+      <a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener">SSCASN BKN</a>.
+      Rujukan BPK · <a href="${c.source}" target="_blank" rel="noopener">Pengumuman</a> dan
+      <a href="${c.supplement}" target="_blank" rel="noopener">tambahan jurusan</a>.</p></div></div>
+      <p class="sm mut">Peminat menunjukkan jumlah akun Belajar SKD yang menyimpan formasi ini. Jumlah pelamar resmi SSCASN bisa berbeda.</p>
       <div class="panel focus-score">${score ? "Tryout terakhir · <strong>" + sum(score) + "/550</strong> · TWK " + score.TWK + " · TIU " + score.TIU + " · TKP " + score.TKP + " " + practice(score) : '<a href="#tryout">Kerjakan tryout</a> untuk membandingkan skormu.'}
       <p class="sm">Umum · TWK ≥65, TIU ≥80, TKP ≥166. Khusus BPK · TIU ≥60 dan total ≥286. Rekomendasi latihan memakai acuan umum.</p>
-      <p class="sm mut">Skor historis berasal dari hasil integrasi 2024. Kuota dan jurusan bisa berubah. Sampel kecil kurang mewakili persaingan. Memenuhi ambang atau melampaui rata-rata tidak menjamin masuk SKB atau lulus akhir.</p></div>
+      <p class="sm mut">Pembanding historis tersedia untuk 20 kelompok BPK dari hasil integrasi 2024. Kuota dan jurusan bisa berubah. Sampel kecil kurang mewakili persaingan. Memenuhi ambang atau melampaui rata-rata tidak menjamin masuk SKB atau lulus akhir.</p></div>
       <div class="comp-filters">
       <input type="search" aria-label="Cari formasi" placeholder="Instansi, jabatan, jurusan, lokasi">
+      ${filter("instansi",orgs)}
+      <input type="search" aria-label="Lokasi penempatan" placeholder="Wilayah atau unit kerja">
       ${filter(
-        "wilayah",
-        rows.map((f) => f.area),
-      )}${filter(
         "jenis",
         rows.map((f) => f.kind),
       )}
       <input type="number" min="1" aria-label="Kuota minimum" placeholder="Min. kuota">
       <select aria-label="Tampilan"><option>Semua formasi</option><option>Bandingkan incaran</option><option>Ada data historis</option><option>Masih dibuka</option></select></div>
       <p class="sm mut">Simpan untuk membandingkan. Jika ikut tryout peringkat, alias dan nilai juga tampil di grup incaran.</p>
-      <p role="status"></p><div class="comp-grid"></div>`;
-    const [query, area, kind, quota, view] =
+      <p role="status"></p><div class="comp-grid"></div>
+      <div class="row"><button type="button" data-page="-1">Sebelumnya</button><span class="page-label"></span><button type="button" data-page="1">Berikutnya</button></div>`;
+    const [query, agency, area, kind, quota, view] =
       root.querySelectorAll("input,select");
     if (showSaved && saved.size) view.selectedIndex=1;
     showSaved=false;
     const grid = root.querySelector(".comp-grid"),
       note = root.querySelector("[role=status]");
+    const perPage=30;
+    const hasTotals=!!interest;
+    interest ??= {};
+    let current=0;
+    const pageLabel=root.querySelector(".page-label");
+    const prev=root.querySelector('[data-page="-1"]'),next=root.querySelector('[data-page="1"]');
+    const cached=new Map();
+    const searchText=value=>{
+      if(!cached.has(value))cached.set(value,normalize(value));
+      return cached.get(value);
+    };
     function render() {
-      const words = normalize(query.value).trim().split(/\s+/);
-      const list = rows.filter(
-        (f) =>
-          words.every((w) =>
-            normalize(c.agency + " Badan Pemeriksa Keuangan " + label(f) + " " + (f.related || "")).includes(w),
-          ) &&
-          (!area.value || area.value === f.area) &&
-          (!kind.value || kind.value === f.kind) &&
-          f.quota >= Number(quota.value) &&
-          [true, saved.has(f.id), !!f.history, status.startsWith("Dibuka")][
-            view.selectedIndex
-          ],
-      );
-      note.textContent =
-        list.length + " kelompok formasi · " + saved.size + " tersimpan";
+      const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+      const place=normalize(area.value).trim();
+      const list=rows.filter(f=>{
+        const org=f.agency||"Badan Pemeriksa Keuangan";
+        if (agency.value && agency.value!==org || kind.value && kind.value!==f.kind ||
+            f.quota<Number(quota.value) || view.selectedIndex===1 && !saved.has(f.id) ||
+            view.selectedIndex===2 && !f.history || view.selectedIndex===3 && (day<c.open || day>c.close)) return false;
+        if(place && !searchText(f.area).includes(place) && !searchText(f.region||"").includes(place))return false;
+        return words.every(w=>[org,f.short||"BPK",f.role,f.area,f.region,f.education,f.related,f.kind]
+          .some(value=>value && searchText(value).includes(w)));
+      });
+      const pages=Math.ceil(list.length/perPage);
+      current=Math.min(current,Math.max(0,pages-1));
+      pageLabel.textContent=pages>1?`Halaman ${current+1} dari ${pages}`:"";
+      prev.hidden=next.hidden=pages<=1;
+      prev.disabled=current===0;
+      next.disabled=current+1>=pages;
+      note.textContent=total(list.length)+" kelompok formasi · "+seats(list)+" kursi · "+saved.size+" tersimpan";
       grid.innerHTML =
-        list
+        list.slice(current*perPage,(current+1)*perPage)
           .map((f) => {
             const h = f.history;
-            const count=interest[f.id];
+            const count=interest[f.id] ?? (hasTotals ? 0 : null);
+            const degrees=esc(f.education).replaceAll(" | ", " · ");
             return `<article class="panel"><div class="eyebrow">${esc(f.kind)} · ${f.quota} kursi</div>
-          <h2>${esc(f.role)}</h2><p>${esc(f.area)}</p><p class="sm mut">${esc(f.education)}</p>
+          <p class="sm mut">${esc(f.agency||"Badan Pemeriksa Keuangan")}</p>
+          <h2>${esc(f.role)}</h2><p>${esc(f.area)}</p>
+          ${degrees.length>200?`<details><summary>Kualifikasi pendidikan (${f.education.split(" | ").length})</summary><p class="sm">${degrees}</p></details>`:`<p class="sm mut">${degrees}</p>`}
+          ${f.extraSource?`<a href="${f.extraSource}" class="sm" target="_blank" rel="noopener">Cek syarat guru di instansi</a>`:""}
+          ${f.minAge?`<p class="sm">Usia ${f.minAge}–${f.maxAge} tahun${f.str?" · STR diperlukan":""}</p>`:""}
           ${f.related ? '<details><summary>Jurusan sepadan</summary><p class="sm">'+esc(f.related)+'</p></details>' : ''}
           ${
             h
@@ -279,10 +362,16 @@
           .join("") ||
         "<p>Tidak ada hasil. Ubah filter atau simpan formasi lebih dulu.</p>";
     }
-    root.querySelector(".comp-filters").oninput = render;
+    root.querySelector(".comp-filters").oninput = ()=>{ current=0;render(); };
     root.onclick = async (e) => {
       const b = e.target.closest("button");
       if (!b) return;
+      if (b.dataset.page){
+        current+=Number(b.dataset.page);
+        render();
+        note.scrollIntoView({block:"center"});
+        return;
+      }
       if (b.dataset.practice) return train(b.dataset.practice);
       const target = b.dataset.target;
       if (!target) return;
@@ -480,8 +569,9 @@
     const root = document.getElementById("v-" + name);
     root.textContent = "Memuat…";
     try {
-      const [c, account] = await Promise.all([catalog(), read(name==="formasi" ? endpoint+"?interest=1" : endpoint).catch(() => null)]);
+      const account=await read(name==="formasi" ? endpoint+"?interest=1" : endpoint).catch(()=>null);
       const targets = account?.targets ?? [];
+      const c=await catalog(name==="formasi"?null:targets);
       if (name === "leaderboard" && location.hash==="#leaderboard") {stopRefresh();return await leaderboard(root,c,targets,account?.username ?? "")}
       if(name==="leaderboard")return;
       const remote = await read("/api/progress").catch(() => null);
@@ -505,7 +595,8 @@
     root.innerHTML =
       '<p><a href="#leaderboard">Cek peringkat</a> · <a href="#formasi">Bandingkan dengan formasi</a></p>';
     try {
-      const [c, { targets }] = await Promise.all([catalog(), read(endpoint)]);
+      const {targets}=await read(endpoint);
+      const c=await catalog(targets);
       for (const f of c.rows.filter((f) => targets.includes(f.id))) {
         const p = document.createElement("p");
         p.textContent = label(f) + " — " + analysis(f, score);

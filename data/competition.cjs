@@ -2,4 +2,5 @@
 // import attributes while keeping the same canonical inputs in Node tests.
 const catalog = require("./formasi.json");
 const bank = require("./bank.json");
-module.exports = { catalog, bank };
+const nationalIds = require("./cpns-ids.json");
+module.exports = { catalog, bank, nationalIds };

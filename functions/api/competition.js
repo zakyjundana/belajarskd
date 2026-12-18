@@ -4,7 +4,8 @@ import { isRateLimited } from "../_lib/rate-limit.js";
 import inputs from "../../data/competition.cjs";
 
 const { catalog, bank } = inputs;
-const validTarget = (id) => catalog.rows.some((x) => x.id === id);
+const targetIds = new Set([...inputs.nationalIds, ...catalog.rows.map(f=>f.id)]);
+const validTarget = (id) => targetIds.has(id);
 const packets = Array.from({ length: 10 }, (_, i) =>
   bank.items
     .filter((q) =>
@@ -185,7 +186,11 @@ async function handle(context) {
       const counts = new Map(results.map(row => [row.target,row.n]));
       return json({
         targets: results.filter(row => row.mine && validTarget(row.target)).map(row => row.target),
-        interest: Object.fromEntries(catalog.rows.map(({id}) => [id,counts.get(id) ?? 0]))
+        // Keep zeroes for legacy clients, send other totals sparsely.
+        interest: Object.fromEntries([
+          ...catalog.rows.map(({id}) => [id,counts.get(id) ?? 0]),
+          ...results.filter(row=>validTarget(row.target)).map(row=>[row.target,row.n])
+        ])
       });
     }
     const targets = (
