@@ -10,3 +10,13 @@ test("D1 refuses missing, reordered, incomplete historical or unknown migrations
   checkHistory(files.slice(0, 7), files);
   checkHistory(files, files);
 });
+
+test("only the verified competition and redeem pair can be staged in reverse", () => {
+  const foundation = Array.from({length:7}, (_,i) => String(i+1));
+  const redeem = "0008_redeem_system.sql", competition = "0009_competition.sql";
+  const expected = [...foundation,redeem,competition];
+  checkHistory([...foundation,competition,redeem],expected);
+  assert.throws(()=>checkHistory([...foundation,competition],expected),/Unverified/);
+  assert.throws(()=>checkHistory([...foundation,competition,"unrelated.sql"],expected),/Unverified/);
+  assert.throws(()=>checkHistory([...foundation.toReversed(),competition,redeem],expected),/Unverified/);
+});

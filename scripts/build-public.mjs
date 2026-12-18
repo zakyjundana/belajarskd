@@ -1,4 +1,4 @@
-import { copyFileSync, lstatSync, mkdirSync, readFileSync, readdirSync, rmSync } from "node:fs";
+import { existsSync, copyFileSync, lstatSync, mkdirSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -7,11 +7,18 @@ const output = join(root, "dist");
 const files = new Set([
   "index.html", "account.html", "donate.html", "404.html", "favicon.svg",
   "_headers", "_routes.json", "sitemap.xml", "data/bank.json",
+  "assets/competition.css", "data/formasi.json",
   "blog/index.html", "blog/feed.xml"
 ]);
 
 // Only ship runtime scripts referenced by the pages, never editorial files.
-for (const page of ["index.html", "account.html", "donate.html", "404.html"]) {
+const pages = ["index.html", "account.html", "donate.html", "404.html"];
+// #39 predates the Pages allowlist. Ship both pages only with that feature.
+if (existsSync(join(root, "redeem.html")) && existsSync(join(root, "functions/api/redeem.js"))) {
+  pages.push("redeem.html", "admin/redeem.html");
+}
+for (const page of pages) {
+  files.add(page);
   const html = readFileSync(join(root, page), "utf8");
   for (const [, src] of html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["']/gi)) {
     if (!/^\/(assets|question-bank)\/[\w.-]+\.js$/.test(src)) {

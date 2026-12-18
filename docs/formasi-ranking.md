@@ -1,0 +1,16 @@
+# Formasi dan peringkat Belajar SKD
+
+## Cakupan data
+
+Katalog 18 Desember 2026 mencakup BPK. Firecrawl membaca PDF pengadaan 2026 dan lampiran jurusan 2 Desember. Tautan di data/formasi.json merujuk ke naskah asli. Sebanyak 45 baris regional dipecah menurut jenis kebutuhan menjadi 51 kelompok. Jumlahnya 920 umum, 12 Putra/Putri Papua, dan 20 penyandang disabilitas. Jurusan sepadan tidak menambah kuota. Status dibuka mengikuti jadwal WIB 27 November sampai 21 Desember. Perubahan, penutupan lebih awal dan kelayakan administratif wajib dicek di SSCASN.
+
+Firecrawl membaca awal PDF BPK 2024. Untuk mengecek seluruh kelompok terkait, gunakan Python dengan PyMuPDF dan jalankan `python3 scripts/check-bpk-history.py /path/to/bpk.pdf` dari root dengan dokumen dari kolom historical. Skrip memeriksa hash PDF, lokasi, jabatan, jenis, pendidikan dan dua total setiap kelompok. Jangan memasukkan lampiran mentah atau identitas peserta ke Git. Untuk pembaruan data, pertahankan ID kelompok lama dan cocokkan kembali data per wilayah. Perbarui teks cakupan di assets/competition.js serta pengujian saat mengubah periode.
+
+Untuk 20 kelompok Pemeriksa Ahli Pertama umum, lowSKB adalah skor SKD terendah peserta tahap SKB. Rentang dan rata-rata adalah SKD peserta berstatus P/L pada hasil integrasi tersebut. Sebagian hanya memiliki satu lulusan. Jika cakupan pendidikan berbeda, kartu menyebutkan jurusan pembanding. Indikator ini tidak memprediksi kelulusan. Tidak ada imputasi untuk 31 kelompok lainnya.
+
+## Operasi
+
+- Migrasi 0009 hanya memakai users dari skema dasar. Preview sudah memiliki 0008 dan 0009. Untuk rilis tanpa redeem, gunakan hanya 0009 setelah backup dan uji pemulihan, periksa tabel serta indeks, lalu catat nama file di d1_migrations. Jangan terapkan 0008 ke produksi sebelum verifikasi operator dan pembeli pada Preview.
+- Saat 0008 tertunda, operasi backup tetap tersedia. Workflow migrasi umum menolak perubahan baru hingga operator menyelesaikan 0008 setelah persetujuan, memverifikasi skema dan mencatat migrasi tersebut. Pemeriksaan riwayat kemudian menerima kedua urutan khusus pasangan 0008 dan 0009.
+- Tryout peringkat bersifat pilihan. Hanya nilai yang dihitung ulang dari 110 jawaban lengkap pada paket yang ditetapkan server yang ikut. Timer 100 menit dengan toleransi pengiriman 30 detik. Soal dan pembahasan tersedia pada aplikasi belajar, sehingga ini bukan ujian terkendali. Skor biasa dan pilot tidak diimpor ke leaderboard.
+- Alias acak, posisi dan nilai ditampilkan ke peserta yang login. Kelompok mengikuti incaran saat ini, termasuk untuk perbandingan dengan awal hari. Peringkat seri memakai rank yang sama. Persentase menyatakan proporsi peserta berskor lebih rendah. Minggu dimulai Senin WIB. Menghapus skor peringkat tidak mengubah riwayat latihan atau tryout pribadi.

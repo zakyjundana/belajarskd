@@ -789,7 +789,21 @@ function tryout(anim){const B=$('#tbody');
  if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi beta berisi 110 soal. Tryout biasa memakai soal acak. Timer dimulai saat kamu memilih mode dan sesi berakhir otomatis saat waktu habis.</p></div></div>
   <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang simulasi</dt><dd>Kebutuhan umum: TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Ketiganya merupakan syarat terpisah.</dd><dt>Durasi khusus</dt><dd>130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus penyandang disabilitas. Simulasi situs memakai 100 menit sebagai pengaturan standar.</dd><dt>Skor beta</dt><dd>Skor TKP mengikuti rubrik editorial Belajar SKD. Hasil simulasi tidak memprediksi kelulusan.</dd></dl>
   <p class="sm mut"><strong>Pilot bersifat sukarela.</strong> Kamu mendapat satu dari 10 paket tetap berdasarkan ID acak di browser ini. Ekspor CSV dibuat di perangkatmu hanya jika kamu memilih mengunduhnya. Tidak meminta nama atau email dan tidak mengirim jawaban otomatis. Seperti tryout biasa, skor dan ringkasan hasil per soal tetap disinkronkan ke riwayat akun.</p>
-  <div class="row"><button class="pri" id="tstart">Mulai tryout biasa</button><button id="tpilot">Mode pilot anonim</button></div></div>`;
+  <div class="row"><button class="pri" id="tstart">Mulai tryout biasa</button><button id="tpilot">Mode pilot anonim</button></div>
+  <div class="rank-start"><h2>Tryout peringkat</h2><p>Jawab 110 soal dalam 100 menit. Server menghitung ulang jawabanmu. Nama samaran dan skor terbaik tampil di leaderboard nasional dan kelompok formasi yang kamu simpan. Mode biasa tetap privat.</p>
+  <button id="trank">Mulai tryout peringkat</button> <a href="#leaderboard">Lihat leaderboard</a> · <a href="#formasi">Cari formasi</a><p role="status" id="rankNote"></p></div></div>`;
+  if(window.SKDCompetition) $('#trank').onclick=async e=>{
+   if(BANK.length!==1100){$('#rankNote').textContent='Tunggu bank soal selesai dimuat, lalu coba lagi.';return}
+   const b=e.currentTarget;b.disabled=true;
+   try{
+    const ticket=await window.SKDCompetition.post({action:'start'});
+    if(TO||!b.isConnected)return;
+    const byId=new Map(BANK.map(q=>[q.id,q]));
+    const items=ticket.ids.map((id,i)=>({...inst(byId.get(id)),s:i<30?'TWK':i<65?'TIU':'TKP'}));
+    TO={items,ans:{},flag:{},i:0,end:ticket.end,done:false,pilot:false,rankId:ticket.id};
+    startTick();tryout(1);
+   }catch(err){b.disabled=false;$('#rankNote').textContent=err.message}
+  };
   $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:false};startTick();tryout(1)};
   $('#tpilot').onclick=()=>{const items=buildPilot();if(!items){alert('Paket pilot memerlukan bank soal v3 yang sudah termuat lengkap. Muat ulang halaman lalu coba lagi.');return}TO={items,ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:true,pilotForm:items.form,pilotSessionId:progressId('pilot')+'-'+items.form};startTick();tryout(1)};return}
  if(TO.done)return result();
@@ -808,6 +822,12 @@ function clock(){const el=$('#timer');if(!el||!TO)return;const ms=Math.max(0,TO.
 function startTick(){clearInterval(tick);tick=setInterval(()=>{if(!TO||TO.done)return clearInterval(tick);if(Date.now()>=TO.end)return finish();clock()},1000)}
 function finish(){if(!TO||TO.done)return;TO.done=true;clearInterval(tick);const sc={TWK:0,TIU:0,TKP:0},r=[];
  TO.items.forEach((it,i)=>{const a=TO.ans[i];if(a==null){r.push('k');return}const v=it.tkp?it.w[a]:(a===it.a?5:0);sc[it.s]+=v;r.push(it.tkp?String(it.w[a]):v?'b':'s')});
+ if(TO.rankId){
+  const answers=TO.items.map((q,i)=>q.optionIndexes[TO.ans[i]]??null);
+  TO.ranking=answers.includes(null)?Promise.resolve('Peringkat hanya untuk 110 jawaban lengkap.'):
+    window.SKDCompetition.post({action:'submit',id:TO.rankId,answers})
+    .then(data=>'Skor peringkat terverifikasi server · '+data.scores.reduce((a,b)=>a+b,0)+'/550',err=>'Peringkat belum tercatat. '+err.message);
+ }
  TO.sc=sc;const ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166,now=new Date();
  const h=LS.get('skd26.hist',[]);h.unshift({id:progressId('t'),createdAt:now.toISOString(),d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),...sc,ok,r:r.join('')});LS.set('skd26.hist',h.slice(0,10));scheduleProgressSync();
  if(location.hash!='#tryout')location.hash='tryout';else tryout()}
@@ -867,7 +887,13 @@ function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button></div>
  ${TO.pilot?'<section class="qcard" style="margin-top:18px"><h3>Ekspor respons untuk uji kualitas soal</h3><p class="sm mut">Opsional. File CSV berisi ID peserta acak, ID sesi, ID soal, dan indeks opsi asli (0–4); tidak berisi nama, email, atau teks jawaban. File dibuat di perangkat ini dan tidak dikirim ke server. Respons kosong tetap dicatat sebagai kolom kosong.</p><div class="row"><button class="pri" id="tpilot-export">Unduh CSV respons</button><button id="tpilot-reset">Ganti ID peserta anonim</button></div><p id="tpilot-export-status" class="sm mut" aria-live="polite"></p><p class="sm mut">ID peserta berupa kode acak yang disimpan lokal agar beberapa sesi dari browser yang sama dapat dihubungkan. Pada perangkat bersama, buat ID baru sebelum peserta berikutnya. Tidak ada nama/email dan tidak ada unggahan otomatis. Skor TKP memakai rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.</p></section>':''}
+ <div id="rankResult" role="status"></div><div id="targetResult"></div>
  ${evaluationDashboard()}<h2 style="margin:48px 0 8px">Pembahasan</h2>${TO.items.map((it,i)=>{const a=TO.ans[i],st=a==null?'kosong':it.tkp?'skor '+it.w[a]:a===it.a?'benar':'salah',c=a==null?'mut':it.tkp?(it.w[a]>=4?'pass':'fail'):a===it.a?'pass':'fail';return `<details><summary><span class="num mut" style="width:32px">${i+1}</span><span>${it.s} · ${T[it.k]?T[it.k].n:''}</span><span class="st ${c}">${st}</span></summary><div class="qcard">${qHTML(it,a??null,true)}</div></details>`}).join('')}`;
+ if(window.SKDCompetition){
+  const note=$('#rankResult');
+  if(TO.ranking){note.textContent='Memeriksa skor…';TO.ranking.then(text=>note.textContent=text)}
+  window.SKDCompetition.result($('#targetResult'),sc);
+ }
  $('#tryout-evaluation').onclick=e=>{const b=e.target.closest('[data-eval-materi]');if(b){const key=b.dataset.evalMateri;mSel=T[key]?.s||'TWK';location.hash='materi'}};
  if(TO.pilot){const exportButton=$('#tpilot-export'),resetButton=$('#tpilot-reset');if(exportButton)exportButton.onclick=()=>{const status=$('#tpilot-export-status');try{const result=window.SKD_PILOT_CAPTURE.download({items:TO.items,answers:TO.ans,session:TO.pilotSessionId});if(status)status.textContent='Berhasil membuat '+result.filename+' dengan '+result.rowCount+' baris respons. File tidak dikirim otomatis; serahkan secara sukarela kepada pengelola pilot.'}catch(error){if(status)status.textContent='Ekspor belum berhasil: '+error.message}};if(resetButton)resetButton.onclick=()=>{const status=$('#tpilot-export-status');const id=window.SKD_PILOT_CAPTURE.resetParticipantId();if(status)status.textContent='ID peserta baru siap digunakan: '+id}}
  $('#tnew').onclick=()=>{TO=null;tryout(1)};$('#thome').onclick=()=>location.hash='beranda'}
@@ -887,8 +913,8 @@ $('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<
 /* Jadwal SKD/SKB ditampilkan sebagai rentang rencana resmi BKN; tidak ada countdown tanggal pasti. */
 
 /* ---------- router + permanent donation access ---------- */
-const V=['beranda','materi','latihan','tryout','riwayat','sumber'];
-const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','riwayat','sumber']);
+const V=['beranda','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber'];
+const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','formasi','leaderboard','riwayat','sumber']);
 const accessState={checking:true,error:false,authenticated:false,userId:null,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
@@ -904,6 +930,11 @@ function renderAccessGate(){
  }
  login.classList.toggle('hidden',accessState.authenticated||accessState.checking||accessState.error);
 }
+function competitionPage(page){
+ window.SKDCompetition.page(page, LS.get('skd26.hist',[]), key=>{
+   lk=key;LSess=null;location.hash='latihan';
+ });
+}
 function route(){
  const requested=location.hash.slice(1),target=V.includes(requested)?requested:'beranda';
  const blocked=ACCESS_PROTECTED.has(target)&&(accessState.checking||accessState.error||(accessState.requiresDonation&&!accessState.fullAccess));
@@ -911,7 +942,7 @@ function route(){
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
  if(blocked)renderAccessGate();
- else ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),riwayat:historyDashboard,sumber:()=>{}})[v]();
+ else ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),formasi:()=>competitionPage('formasi'),leaderboard:()=>competitionPage('leaderboard'),riwayat:historyDashboard,sumber:()=>{}})[v]();
  window.scrollTo(0,0);
 }
 async function refreshDonationAccess(){

@@ -6,6 +6,13 @@ const targets = { preview: "belajar-skd-payments", production: "belajar-skd-prod
 const migrations = readdirSync("migrations").filter(file => file.endsWith(".sql")).sort();
 
 export function checkHistory(applied, expected = migrations) {
+  // A staged production release may install independent competition tables
+  // before redeem. Keep migration runs blocked while 0008 is still pending.
+  if (expected[7] === "0008_redeem_system.sql" && expected[8] === "0009_competition.sql" &&
+      applied[7] === expected[8] && applied[8] === expected[7]) {
+    applied = [...applied];
+    [applied[7], applied[8]] = [applied[8], applied[7]];
+  }
   if (applied.length < 7 || applied.some((name, i) => name !== expected[i])) {
     throw new Error("Unverified D1 history. Reconcile the existing schema before applying migrations.");
   }

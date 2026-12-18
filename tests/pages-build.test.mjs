@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { onRequest } from "../functions/_middleware.js";
 
 test("Pages ships runtime files and scheduled articles only", () => {
@@ -10,12 +10,17 @@ test("Pages ships runtime files and scheduled articles only", () => {
     .filter(entry => !entry.isDirectory())
     .map(entry => (entry.parentPath + "/" + entry.name).replaceAll("\\", "/").replace(/^dist\//, ""));
   for (const file of files) {
-    assert.match(file, /^(?:(?:assets|question-bank)\/[\w.-]+\.js|data\/bank\.json|blog\/(?:[a-z0-9-]+\/)?index\.html|blog\/feed\.xml|(?:account|index|donate|404)\.html|favicon\.svg|sitemap\.xml|_headers|_routes\.json)$/);
+    assert.match(file, /^(?:(?:assets|question-bank)\/[\w.-]+\.js|data\/(?:bank|formasi)\.json|assets\/competition\.css|(?:admin\/)?redeem\.html|blog\/(?:[a-z0-9-]+\/)?index\.html|blog\/feed\.xml|(?:account|index|donate|404)\.html|favicon\.svg|sitemap\.xml|_headers|_routes\.json)$/);
     assert.deepEqual(readFileSync("dist/" + file), readFileSync(file));
   }
-  for (const file of ["data/bank.json","assets/app.js","assets/pilot-capture.js","assets/account.js","assets/donate.js","question-bank/batch-02.js","_headers","_routes.json"]) {
+  for (const file of ["data/formasi.json","assets/competition.css","assets/competition.js","data/bank.json","assets/app.js","assets/pilot-capture.js","assets/account.js","assets/donate.js","question-bank/batch-02.js","_headers","_routes.json"]) {
     assert.ok(files.includes(file), file);
   }
+  const redeem = existsSync("redeem.html") && existsSync("functions/api/redeem.js");
+  for (const file of ["redeem.html","admin/redeem.html","assets/redeem.js","assets/admin-redeem.js"]) {
+    assert.equal(files.includes(file), redeem, file);
+  }
+  assert.ok(!files.includes("data/competition.cjs"));
   const routes = JSON.parse(readFileSync("dist/_routes.json"));
   assert.deepEqual(routes.include, ["/*"]);
   assert.deepEqual(routes.exclude.sort(), ["/assets/account.js","/blog","/blog/*","/favicon.svg","/sitemap.xml"]);

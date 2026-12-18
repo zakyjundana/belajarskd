@@ -1,0 +1,172 @@
+import { onRequestGet as access } from "./access.js";
+import { json, readJson, errorResponse, isSameOrigin } from "../_lib/http.js";
+import { isRateLimited } from "../_lib/rate-limit.js";
+import inputs from "../../data/competition.cjs";
+
+const { catalog, bank } = inputs;
+const validTarget = (id) => catalog.rows.some((x) => x.id === id);
+const packets = Array.from({ length: 10 }, (_, i) =>
+  bank.items
+    .filter((q) =>
+      q.id.startsWith("SKD26-SET" + String(i + 1).padStart(2, "0") + "-"),
+    )
+    .sort(
+      (a, b) =>
+        ["TWK", "TIU", "TKP"].indexOf(a.id.split("-")[2]) -
+        ["TWK", "TIU", "TKP"].indexOf(b.id.split("-")[2]),
+    ),
+);
+
+export function grade(packet, answers) {
+  const items = packets[packet - 1];
+  if (
+    !items ||
+    items.length !== 110 ||
+    !Array.isArray(answers) ||
+    answers.length !== 110
+  )
+    return null;
+  const score = [0, 0, 0];
+  for (const [i, q] of items.entries()) {
+    const a = answers[i];
+    if (!Number.isInteger(a) || a < 0 || a > 4) return null;
+    score[i < 30 ? 0 : i < 65 ? 1 : 2] += q.tkp
+      ? (q.scores?.[a] ?? 5 - a)
+      : q.a === a
+        ? 5
+        : 0;
+  }
+  return score;
+}
+
+export async function board(db, user, week, target, now) {
+  const local = new Date(now + 7 * 3600000);
+  local.setUTCHours(0, 0, 0, 0);
+  const today = local.getTime() - 7 * 3600000;
+  const since = week ? today - ((local.getUTCDay() + 6) % 7) * 86400000 : 0;
+  const query = `WITH attempts AS (
+    SELECT a.user_id,alias,twk,tiu,tkp,twk+tiu+tkp total,finished,
+      ROW_NUMBER() OVER(PARTITION BY a.user_id ORDER BY twk+tiu+tkp DESC,finished,id) choice
+    FROM skd_attempts a JOIN skd_alias USING(user_id)
+    WHERE finished>=? AND finished<? AND (?='' OR EXISTS(
+      SELECT 1 FROM skd_targets t WHERE t.target=? AND t.user_id=a.user_id))
+  ), ranked AS (
+    SELECT alias,twk,tiu,tkp,total,user_id=? mine,
+      RANK() OVER(ORDER BY total DESC) position,
+      COUNT(*) OVER() population,
+      ROUND(100.0*(RANK() OVER(ORDER BY total)-1)/COUNT(*) OVER()) percentile
+    FROM attempts WHERE choice=1
+  ) SELECT * FROM ranked WHERE position<=100 OR mine ORDER BY position,alias`;
+  const read = async (end) =>
+    (await db.prepare(query).bind(since, end, target, target, user).all())
+      .results;
+  const rows = await read(now + 1);
+  const me = rows.find((x) => x.mine);
+  if (me) {
+    const previous = (await read(today)).find((x) => x.mine);
+    me.change = previous ? previous.position - me.position : null;
+  }
+  return rows;
+}
+
+async function handle(context) {
+  const { request, env } = context;
+  const write = request.method === "POST";
+  if (write && !isSameOrigin(request))
+    return errorResponse("Origin tidak valid.", 403);
+  const check = await access(context);
+  if (!check.ok) return check;
+  const { userId: user, fullAccess } = await check.json();
+  if (!user || !fullAccess)
+    return errorResponse("Akses belajar diperlukan.", 403);
+  const db = env.DB,
+    now = Date.now();
+  const sql = (s, ...args) => db.prepare(s).bind(...args);
+  if (!write) {
+    const params = new URL(request.url).searchParams;
+    const target = params.get("target") || "";
+    if (target && !validTarget(target))
+      return errorResponse("Formasi tidak dikenal.");
+    const targets = (
+      await sql("SELECT target FROM skd_targets WHERE user_id=?", user).all()
+    ).results.map((x) => x.target);
+    if (target && !targets.includes(target))
+      return errorResponse("Simpan dulu formasi ini.", 403);
+    const rows = params.has("board")
+      ? await board(db, user, params.get("period") === "week", target, now)
+      : [];
+    return json({ targets, rows });
+  }
+  const body = await readJson(request);
+  if (body?.action === "save" || body?.action === "remove") {
+    if (!validTarget(body.target))
+      return errorResponse("Formasi tidak dikenal.");
+    const statement =
+      body.action === "save"
+        ? "INSERT OR IGNORE INTO skd_targets(user_id,target) VALUES (?,?)"
+        : "DELETE FROM skd_targets WHERE user_id=? AND target=?";
+    await sql(statement, user, body.target).run();
+    return json({ ok: true });
+  }
+  if (body?.action === "withdraw") {
+    await sql("DELETE FROM skd_attempts WHERE user_id=?", user).run();
+    return json({ ok: true });
+  }
+  if (body?.action === "start") {
+    if (
+      await isRateLimited(env, request, "ranked", user, 10, 3600, {
+        identityMaximum: 10,
+      })
+    )
+      return errorResponse("Coba lagi dalam satu jam.", 429);
+    const id = crypto.randomUUID(),
+      packet = 1 + (crypto.getRandomValues(new Uint32Array(1))[0] % 10);
+    await sql(
+      "DELETE FROM skd_attempts WHERE user_id=? AND finished IS NULL AND started<?",
+      user,
+      now - 6100000,
+    ).run();
+    await sql(
+      "INSERT INTO skd_attempts(id,user_id,packet,started) VALUES(?,?,?,?)",
+      id,
+      user,
+      packet,
+      now,
+    ).run();
+    return json({
+      id,
+      ids: packets[packet - 1].map((q) => q.id),
+      end: now + 6000000,
+    });
+  }
+  if (body?.action !== "submit" || typeof body.id !== "string")
+    return errorResponse("Permintaan tidak valid.");
+  const attempt = await sql(
+    "SELECT packet,started FROM skd_attempts WHERE user_id=? AND id=? AND finished IS NULL",
+    user,
+    body.id,
+  ).first();
+  // Allow network transit at automatic submission.
+  if (!attempt || now > attempt.started + 6030000)
+    return errorResponse("Sesi berakhir atau sudah dikirim.", 409);
+  const scores = grade(attempt.packet, body.answers);
+  if (!scores)
+    return errorResponse("Jawab seluruh 110 soal untuk masuk peringkat.");
+  await sql(
+    "INSERT OR IGNORE INTO skd_alias(user_id,alias) VALUES(?,?)",
+    user,
+    "Peserta " + crypto.randomUUID().slice(0, 8),
+  ).run();
+  const r = await sql(
+    "UPDATE skd_attempts SET finished=?,twk=?,tiu=?,tkp=? WHERE id=? AND user_id=? AND finished IS NULL",
+    now,
+    ...scores,
+    body.id,
+    user,
+  ).run();
+  return r.meta.changes
+    ? json({ scores })
+    : errorResponse("Sudah dikirim.", 409);
+}
+export const onRequestGet = handle;
+export const onRequestPost = handle;

@@ -1,0 +1,97 @@
+.comp-filters,
+.comp-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  margin: 24px 0;
+}
+.comp-filters {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 174px), 1fr));
+}
+.comp-filters input,
+.comp-filters select {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid var(--line2);
+  background: var(--card);
+  color: var(--ink);
+  padding: 12px;
+  border-radius: 10px;
+  font: inherit;
+}
+.comp-grid article {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+.comp-grid article h2 {
+  font-size: 20px;
+  line-height: 1.35;
+  margin: 0;
+}
+.comp-grid article p {
+  margin: 0;
+}
+.comp-grid button {
+  margin-top: auto;
+}
+.comp-grid button[aria-pressed="true"],
+.score-scroll .self {
+  background: var(--raised);
+  font-weight: 600;
+}
+.benchmark {
+  padding: 12px;
+  border-left: 3px solid var(--sec);
+  background: var(--raised);
+  border-radius: 4px 10px 10px 4px;
+  width: 100%;
+}
+.rank-start,
+#targetResult,
+.focus-score {
+  margin: 20px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line2);
+}
+.focus-score button,
+.rank-start button {
+  margin: 8px 0;
+}
+.score-scroll {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+.score-scroll table {
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+}
+.score-scroll td,
+.score-scroll th,
+.score-scroll caption {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.score-scroll caption {
+  font-size: 14px;
+  color: var(--sec);
+}
+@media (max-width: 960px) {
+  header .wrap {
+    flex-wrap: wrap;
+  }
+  #nav {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  #nav a,
+  #nav button {
+    font-size: 14px;
+    padding: 6px 9px;
+    min-height: 38px;
+  }
+}
