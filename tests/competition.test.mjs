@@ -335,7 +335,7 @@ test("returning user welcome is account-specific and persists either choice",asy
 
 test("formation interest counts each saved account once and keeps identities private",async()=>{
   const {env,db}=fixture();
-  const [a,b]=catalog.rows.map(f=>f.id);
+  const [a,b]=[national.rows[0][0],catalog.rows[0].id];
   const call=async(id,body)=>{
     const cookie=await login(env,id);
     const request=new Request(origin+"/api/competition?interest=1",{
@@ -348,7 +348,7 @@ test("formation interest counts each saved account once and keeps identities pri
   };
   const initial=await call("one");
   assert.equal(Object.keys(initial.interest).length,catalog.rows.length);
-  assert.equal(initial.interest[a],0);
+  assert.equal(initial.interest[a] ?? 0,0);
   for (const id of ["one","one","two"])
     assert.equal((await call(id,{action:"save",target:a})).count,id==="one"?1:2);
   await call("two",{action:"save",target:b});
@@ -366,7 +366,7 @@ test("formation interest counts each saved account once and keeps identities pri
 test("formation cards reflect server counts after saving, removing and failed reads",async()=>{
   const grid={},filters={},note={},target=catalog.rows[0].id;
   const root={
-    querySelectorAll:()=>[{value:""},{value:""},{value:""},{value:""},{selectedIndex:0}],
+    querySelectorAll:()=>[{value:""},{value:""},{value:""},{value:""},{value:""},{selectedIndex:0}],
     querySelector:key=>key===".comp-grid"?grid:key===".comp-filters"?filters:note,
     prepend(){}
   };
@@ -393,4 +393,66 @@ test("formation cards reflect server counts after saving, removing and failed re
   await open();
   assert.match(grid.innerHTML,/Jumlah peminat belum tersedia/);
   assert.doesNotMatch(grid.innerHTML,/0 peminat/);
+});
+
+const national=JSON.parse(readFileSync("data/cpns-2026.json","utf8"));
+test("SSCASN 2026 reconciles all national seats and preserves BPK targets",()=>{
+  const {rows,dicts}=national;
+  const legacy=new Map(catalog.rows.map(f=>[f.id,f]));
+  const ids=JSON.parse(readFileSync("data/cpns-ids.json","utf8"));
+  assert.equal(rows.length,28683);
+  assert.equal(new Set(rows.map(r=>r[0])).size,rows.length);
+  assert.equal(new Set(rows.map(r=>r[1])).size,23);
+  assert.equal(rows.reduce((n,r)=>n+r[6],0),142954);
+  assert.equal(rows.filter(r=>!dicts[4][r[5]]).length,263);
+  const external=[];
+  for(const row of rows){
+    const [id,org,role,area,kind,education,seats,min,max,str]=row;
+    dicts.forEach((d,i)=>assert.ok(row[i+1]>=0&&row[i+1]<d.length));
+    assert.ok(seats>0 && min<=max && [0,1].includes(str));
+    if(dicts[0][org]==="Badan Pemeriksa Keuangan"){
+      const f=legacy.get(id);
+      assert.equal(f.quota,seats);
+      assert.equal(f.kind.toUpperCase(),dicts[3][kind]);
+      legacy.delete(id);
+    }else{
+      assert.match(id,/^[a-f0-9]{12}$/);
+      external.push(id);
+    }
+  }
+  assert.equal(legacy.size,0);
+  assert.deepEqual(external,ids);
+});
+
+test("national search, agency, pagination and historic filters",async()=>{
+  const grid={},filters={},note={scrollIntoView(){}},label={};
+  const fields=Array.from({length:6},()=>({value:"",selectedIndex:0}));
+  const root={querySelectorAll:()=>fields,querySelector:key=>({
+    ".comp-grid":grid,".comp-filters":filters,"[role=status]":note,".page-label":label
+  }[key]||{})};
+  const window={},document={querySelector:()=>null,getElementById:()=>root};
+  const fetch=async url=>Response.json(url.includes("cpns-2026")?national:
+    url.includes("formasi.json")?catalog:{targets:[],interest:{}});
+  runInNewContext(readFileSync("assets/competition.js","utf8"),{window,document,fetch,location:{hash:"#formasi"}});
+  await window.SKDCompetition.page("formasi",[],()=>{});
+  assert.match(root.innerHTML,/23 instansi/);
+  assert.match(note.textContent,/28.683 kelompok formasi · 142.954 kursi/);
+  assert.equal(grid.innerHTML.match(/<article/g).length,30);
+  for(const agency of national.dicts[0])assert.ok(grid.innerHTML.includes(agency));
+  await root.onclick({target:{closest:()=>({dataset:{page:"1"}})}});
+  assert.match(label.textContent,/Halaman 2 dari 957/);
+  fields[1].value="Kementerian Kehutanan";
+  filters.oninput();
+  assert.match(note.textContent,/70.000 kursi/);
+  assert.match(label.textContent,/Halaman 1 dari/);
+  fields[1].value="";
+  fields[0].value="BGN akuntansi";
+  fields[2].value="Penajam Paser Utara";
+  filters.oninput();
+  assert.match(grid.innerHTML,/Badan Gizi Nasional/);
+  fields[0].value=fields[2].value="";
+  fields[5].selectedIndex=2;
+  filters.oninput();
+  assert.match(note.textContent,/^20 kelompok/);
+  assert.match(grid.innerHTML,/rata-rata SKD/);
 });

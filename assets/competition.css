@@ -135,3 +135,7 @@
 .comp-grid article .target-interest {margin-top:auto;color:var(--sec)}
 .target-interest strong {color:var(--ink)}
 .comp-grid .target-interest + button {margin-top:0}
+.comp-grid article {min-width:0;overflow-wrap:anywhere}
+.comp-grid article details {max-width:100%}
+.comp-grid article summary {cursor:pointer}
+.comp-grid article details[open] p {max-height:15rem;overflow:auto;margin-top:8px}
