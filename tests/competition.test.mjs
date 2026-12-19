@@ -433,7 +433,10 @@ test("SKD aggregates are traceable to unique official pages and contain only gro
   for(const h of archiveRows){
     assert.deepEqual(Object.keys(h).sort(),"area avg edu kind lowSKB max min n page participants role source total".split(" "));
     const ref=skdHistory.sources[h.source];
-    assert.match(new URL(ref.url).hostname,/\.go\.id$/);
+    if(h.source==="12"){
+      assert.equal(new URL(ref.announcement).hostname,"sdmao.kkp.go.id");
+      assert.equal(ref.url,"https://drive.google.com/file/d/1-ui6wPD3kyb92zThVqilBKG2TOB4W87W/view");
+    }else assert.match(new URL(ref.url).hostname,/\.go\.id$/);
     assert.match(ref.sha256,/^[a-f0-9]{64}$/);
     assert.ok(h.page>0 && h.participants>=h.n && h.n>0);
     assert.ok(h.lowSKB<=h.min && h.min<=h.avg && h.avg<=h.max && h.max<=550);
@@ -445,10 +448,16 @@ test("SKD aggregates are traceable to unique official pages and contain only gro
   for(const [id,[key,related]] of Object.entries(skdHistory.matches)){
     const row=ids.get(id), h=index.get(key);
     assert.deepEqual(skdHistory.groups[key],h);
-    assert.equal(row[1],parseInt(h.source,10));
+    if(row[1]===18)assert.equal(h.source,"19b");
+    else assert.equal(row[1],parseInt(h.source,10));
     assert.equal(national.dicts[3][row[4]],h.kind);
     assert.equal(typeof related,"boolean");
   }
+  const kkp=archiveRows.filter(h=>h.source==="12");
+  assert.equal(kkp.length,65);
+  assert.equal(kkp.reduce((sum,h)=>sum+h.n,0),184);
+  assert.equal(index.get("12-198").avg,419.5);
+  assert.equal(Object.values(skdHistory.matches).filter(([key])=>key.startsWith("12-")).length,4);
   const bin=archiveRows.filter(h=>h.source==="1");
   assert.equal(bin.length,113);
   assert.equal(bin.reduce((sum,h)=>sum+h.n,0),230);
@@ -456,6 +465,36 @@ test("SKD aggregates are traceable to unique official pages and contain only gro
   assert.equal(Object.values(skdHistory.matches).filter(([key])=>key.startsWith("1-")).length,4);
   assert.equal(index.get("6-162").n,1773);
   assert.equal(index.get("6-162").avg,395.35);
+});
+
+test("reviewed comparisons preserve the hospital or education unit",()=>{
+  const reviewed=JSON.parse(readFileSync("scripts/skd-reviewed-units.json","utf8"));
+  const count={14:0,18:0};
+  const normalize=value=>value.toUpperCase().replace(/\s+/g,"");
+  const units=value=>value.split("|").map(normalize);
+  for(const [id,a,r,l,k,e] of national.rows){
+    if(a!==14 && a!==18 || !skdHistory.matches[id])continue;
+    const [key,related]=skdHistory.matches[id];
+    assert.equal(key,reviewed[id]);
+    assert.equal(related,true);
+    const h=skdHistory.groups[key];
+    const current=units(national.dicts[2][l]), past=units(h.area);
+    assert.equal(normalize(national.dicts[1][r]),normalize(h.role));
+    const degrees=units(national.dicts[4][e]);
+    const historic=h.edu.split(/\/\s+/).map(normalize);
+    assert.ok(degrees.some(d=>historic.includes(d)));
+    if(a===14){
+      assert.deepEqual(degrees,historic);
+      assert.deepEqual(current.slice(2,4),past.slice(2,4));
+      assert.match(current.at(-1),/^DEPARTEMEN/);
+      assert.match(past.at(-1),/^KSM/);
+    }else{
+      assert.equal(current.at(-1),past.at(-1));
+    }
+    count[a]++;
+  }
+  assert.deepEqual(count,{14:17,18:9});
+  assert.equal(Object.keys(reviewed).length,26);
 });
 
 test("national search, agency, pagination and historic filters",async()=>{
@@ -495,6 +534,20 @@ test("national search, agency, pagination and historic filters",async()=>{
   filters.oninput();
   assert.match(grid.innerHTML,/Kelompok serupa/);
   assert.match(grid.innerHTML,/Hasil Kejaksaan 2024, hlm. 162/);
+  fields[0].value="";
+  fields[1].value=national.dicts[0][12];
+  filters.oninput();
+  assert.match(note.textContent,/^4 kelompok/);
+  assert.match(grid.innerHTML,/Hasil KKP 2024, hlm. 198/);
+  assert.match(grid.innerHTML,/Pengumuman resmi KKP/);
+  fields[1].value=national.dicts[0][14];
+  filters.oninput();
+  assert.match(note.textContent,/^17 kelompok/);
+  assert.match(grid.innerHTML,/Subunit 2024 berbeda/);
+  fields[1].value=national.dicts[0][18];
+  filters.oninput();
+  assert.match(note.textContent,/^9 kelompok/);
+  assert.match(grid.innerHTML,/Data Kemendikbudristek 2024 untuk unit yang sama/);
   await archive.ontoggle();
   assert.match(results.innerHTML,/ARSIPARIS/);
   assert.doesNotMatch(results.innerHTML,/data-target/);

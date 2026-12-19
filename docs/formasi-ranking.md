@@ -56,18 +56,29 @@ Firecrawl digunakan untuk menelusuri pengumuman instansi dan membuka lampiran re
 | BPS | 118 | 0 |
 | Kejaksaan | 48 | 7 |
 | Kemenkumham Sulawesi Tengah | 1 | 0 |
-| Kemenkes | 1.315 | 0 |
+| KKP | 65 | 4 |
+| Kemenkes | 1.315 | 17 |
 | Kemenkeu | 53 | 2 |
-| Kemendikbudristek | 3.512 | 77 di Kemdiktisaintek |
+| Kemendikbudristek | 3.512 | 77 di Kemdiktisaintek dan 9 di Kemendikdasmen |
 | Kementan | 622 | 51 |
 | Mahkamah Agung | 29 | 4 |
 
 Untuk BIN, [Lampiran III hasil seleksi](https://www.bin.go.id/Karir/Detail_Karir?x=4DF641FA-5D19-4E37-AFDA-6B3D9FFA4CEC) memuat rincian nilai. [Pengumuman pascasanggah](https://www.bin.go.id/Karir/Detail_Karir?x=74510F4F-229E-4363-BA99-B8E933FABF4C) tanggal 22 Januari 2025 bagian 2b menyatakan hasil akhir tetap. Dari kelompok yang memenuhi validasi, 230 peserta lulus. Empat kelompok dapat dipadankan dengan katalog 2026.
 
-BPS dan Kemenkes belum memiliki padanan yang memenuhi seluruh syarat. Lampiran daerah Kemenkumham tidak dipetakan ke KemenHAM, Kemenkum atau Kemenimipas. Unit lama Kemendikbudristek belum dapat dipadankan ke Kemendikdasmen. Lampiran rinci untuk Kemenag, Kemenhut dan KKP belum berhasil diakses. Belum ada rincian hasil akhir yang bisa diverifikasi untuk BGN, BSSN, Kemendukbangga/BKKBN, Kemenkop, Kemlu dan Polri.
+[Pengumuman KKP B.157/SJ.3/KP.320/II/2025](https://sdmao.kkp.go.id/article/pengumuman/pengumuman-hasil-pengolahan-nilai-kembali-pengadaan-cpns-kkp-ta-2024/detail/) menautkan Lampiran I di Google Drive. Gunakan dokumen pengolahan ulang nilai ini sebagai 12.pdf. Sebanyak 184 lulusan masuk dalam 65 kelompok yang lolos pemeriksaan. Empat kelompok di halaman 45, 48, 198 dan 265 memiliki jabatan, lokasi dan jenis yang sama dengan katalog 2026. Daftar pendidikan berubah sehingga semuanya ditandai serupa.
+
+BPS belum memiliki padanan yang memenuhi seluruh syarat. Lampiran daerah Kemenkumham tidak dipetakan ke KemenHAM, Kemenkum atau Kemenimipas. Lampiran rinci untuk Kemenag dan Kemenhut belum berhasil diakses. Belum ada rincian hasil akhir yang bisa diverifikasi untuk BGN, BSSN, Kemendukbangga/BKKBN, Kemenkop, Kemlu dan Polri.
 
 Rata-rata memakai total SKD mentah peserta berkode P/L dan variasi kelulusan yang didukung parser, dibagi jumlah lulusan. Skor diperiksa terhadap kolom konversi pada baris yang sama. Kelompok hanya disertakan jika jumlah skor dan jumlah yang lulus cocok dengan kedua angka pada rekap dan ada sedikitnya satu lulusan. Satu lulusan berarti nilai rata-rata sama dengan nilai orang tersebut. Arsip hanya berisi agregat dan deskripsi formasi. Simpan PDF dan data per peserta di luar repositori.
 
 Untuk membangun ulang, siapkan PyMuPDF dan simpan setiap PDF sesuai kunci manifest (misalnya 3post.pdf). Jalankan `python3 scripts/compile-skd-history.py /lokasi/pdf` dari root. Skrip memeriksa hash, mengenali dua tata letak Panselnas, lalu menulis arsip dan indeks pembanding. Arsip dimuat ketika panel dibuka. Pembanding BPK tetap mengikuti pemeriksaan khusus di atas.
 
 Pencocokan otomatis mensyaratkan satu kelompok dengan jabatan, jenis, unit dan setidaknya satu kualifikasi pendidikan yang sesuai. Ada normalisasi nama lokasi Kejaksaan dan MA, singkatan prodi serta jalur unit kampus pendahulu Kemdiktisaintek. Perbedaan unit, instansi pendahulu atau daftar jurusan ditandai sebagai kelompok serupa. Satu kelompok lama dapat membandingkan beberapa formasi baru. Hindari menjumlahkan lulusan dari kartu 2026. Nilai historis tidak menentukan ambang resmi atau peluang kelulusan.
+
+### Peninjauan unit Kemenkes dan Kemendikdasmen
+
+Daftar [padanan yang ditinjau](../scripts/skd-reviewed-units.json) menghubungkan ID formasi dengan kunci dokumen dan halaman rekap. Seluruhnya berlabel kelompok serupa. Pemeriksaan memakai arsip 2024 yang sudah ada dan tidak menambah jumlah lulusan.
+
+- Dari 203 kandidat Kemenkes, 17 memiliki rumah sakit, direktorat medik dan keperawatan, jabatan, jenis dan pendidikan yang sama. Nama kelompok staf medis (KSM) 2024 berbeda dari departemen 2026. Nilai ini hanya untuk pembanding di tingkat rumah sakit. Penempatan pada RSUD lain dan unit yang belum jelas tidak disertakan.
+- Dari 19 kandidat Kemendikdasmen, 9 memiliki nama unit akhir, jabatan dan jenis yang sama serta irisan pendidikan dengan data Kemendikbudristek. Sepuluh kandidat lain berbeda subunit. Dua formasi merujuk kelompok yang sama pada halaman 18099 sehingga 9 formasi menggunakan 8 kelompok historis.
+- Pencarian Firecrawl lanjutan untuk 13 instansi lain menghasilkan empat pembanding KKP. Dua belas instansi masih belum punya padanan terverifikasi. Pengumuman formasi, hasil administrasi dan hasil SKD sebelum SKB tidak dapat digunakan untuk menghitung rata-rata lulusan akhir.
