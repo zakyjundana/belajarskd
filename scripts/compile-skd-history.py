@@ -56,6 +56,39 @@ def degrees(value):
             for x in re.split(r"\s*\|\s*|/\s+", value) if x.strip()}
 
 
+def reviewed_matches(groups):
+    # Only include manually reviewed placements. Never infer a posting from
+    # the parent hospital alone (many posts are at a different regional RS).
+    pending = json.loads(Path("scripts/skd-reviewed-units.json").read_text())
+    for target, a, r, l, k, e, *_ in catalog["rows"]:
+        if target not in pending:
+            continue
+        key = pending.pop(target)
+        g = groups[key]
+        _, role, area, kind, edu = [d[i] for d, i in zip(catalog["dicts"], (a,r,l,k,e))]
+        current = tuple(norm(unit) for unit in area.split("|"))
+        past = tuple(norm(unit) for unit in g["area"].split("|"))
+        valid = (norm(role) == norm(g["role"]) and kind == g["kind"]
+                 and bool(degrees(edu) & degrees(g["edu"])))
+        if (a, g["source"]) == (14, "14"):
+            valid = (valid and degrees(edu) == degrees(g["edu"])
+                     and len(current) == len(past) == 5
+                     and current[2:4] == past[2:4]
+                     and current[2].startswith("RUMAHSAKIT")
+                     and current[3] == "DIREKTORATMEDIKDANKEPERAWATAN"
+                     and current[4].startswith("DEPARTEMEN") and past[4].startswith("KSM"))
+        elif (a, g["source"]) == (18, "19b"):
+            valid = (valid and current[-1] == past[-1]
+                     and current[-1].startswith(("BALAI", "PUSAT", "BIRO")))
+        else:
+            valid = False
+        if not valid:
+            raise ValueError(f"Recheck placement {target} against {key}")
+        yield target, [key, True]
+    if pending:
+        raise ValueError(f"Missing placements: {list(pending)}")
+
+
 def compile_history(groups):
     index = defaultdict(list)
     by_agency = {}
@@ -82,6 +115,10 @@ def compile_history(groups):
             related = (source == "19b" or norm(area) != norm(g["area"])
                        or current != degrees(g["edu"]))
             matches[target] = [key, related]
+    for target, match in reviewed_matches(groups):
+        if target in matches:
+            raise ValueError(f"Duplicate mapping: {target}")
+        matches[target] = match
     return matches
 
 
