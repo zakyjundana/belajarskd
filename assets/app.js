@@ -831,6 +831,80 @@ function finish(){if(!TO||TO.done)return;TO.done=true;clearInterval(tick);const 
  TO.sc=sc;const ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166,now=new Date();
  const h=LS.get('skd26.hist',[]);h.unshift({id:progressId('t'),createdAt:now.toISOString(),d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),...sc,ok,r:r.join('')});LS.set('skd26.hist',h.slice(0,10));scheduleProgressSync();
  if(location.hash!='#tryout')location.hash='tryout';else tryout()}
+function scorePlan(scores,topics,goal){
+ const total=scores.TWK+scores.TIU+scores.TKP;
+ const gap=Math.max(0,goal-total);
+ const rows=PG.map(([s,min,max])=>({
+  s,room:max-scores[s],need:Math.max(0,min-scores[s]),gain:0,
+  topic:topics.filter(x=>x.s===s&&x.score<x.max)
+   .sort((a,b)=>(b.max-b.score)-(a.max-a.score)||a.pct-b.pct)[0]
+ })).filter(r=>r.room>0).sort((a,b)=>b.need-a.need||b.room-a.room);
+ // Cover all unmet thresholds first. Keep objective gains in whole questions.
+ for(const r of rows)r.gain=r.need;
+ let remaining=gap-rows.reduce((n,r)=>n+r.gain,0);
+ for(const [i,r] of rows.entries()){
+  if(remaining<=0)break;
+  const other=rows.slice(i+1).reduce((n,x)=>n+x.room-x.gain,0);
+  const step=r.s==='TKP'?1:5;
+  const share=i===0&&other?Math.ceil(remaining*2/3):remaining;
+  const add=Math.min(r.room-r.gain,Math.ceil(Math.max(share,remaining-other)/step)*step);
+  r.gain+=add;
+  remaining-=add;
+ }
+ const gains=rows.filter(r=>r.gain);
+ return {total,gap,gains,below:rows.filter(r=>r.need),focus:gains.length?gains:rows.slice(0,1),
+  projected:total+gains.reduce((n,r)=>n+r.gain,0)};
+}
+function scoreCoach(topics){
+ const key='skd26.goal.'+accessState.userId;
+ const valid=n=>Number.isInteger(n)&&n>=1&&n<=550;
+ const saved=LS.get(key,null);
+ const initial=valid(saved)?saved:425;
+ const root=$('#score-coach');
+ root.innerHTML=`<div class="coach-head"><img src="/assets/daon.png" width="102" height="68" alt="">
+  <div><h2>Rekomendasi Daon</h2><p class="sm mut">Target pribadi untuk latihan, bukan prediksi kelulusan.</p></div></div>
+  <form class="goal-form">
+   <label for="goal-value">Target skor</label>
+   <input id="goal-value" type="number" inputmode="numeric" min="1" max="550" step="1" required value="${initial}">
+   <button type="submit">Terapkan</button>
+   <div class="goal-options">${[400,425,450,475].map(n=>`<button type="button" data-goal="${n}">${n}</button>`).join('')}</div>
+  </form>
+  <div id="goal-summary" role="status"></div><div id="goal-practice" class="row"></div>`;
+ const input=$('#goal-value');
+ function update(goal){
+  const {total,gap,gains,below,focus,projected}=scorePlan(TO.sc,topics,goal);
+  input.value=goal;
+  for(const b of root.querySelectorAll('[data-goal]'))b.setAttribute('aria-pressed',Number(b.dataset.goal)===goal);
+  const heading=gap?`Kurang ${gap} poin ke target ${goal}`:`Target ${goal} tercapai!`;
+  const first=below.length?`Prioritaskan ${below.map(r=>r.s+' (kurang '+r.need+' poin)').join(', ')} agar memenuhi ambang simulasi umum.`:
+   total===550?'Skor maksimal! Pertahankan konsistensi dengan paket soal lain.':
+   gap?'Semua subtes sudah memenuhi ambang simulasi umum.':'Semua ambang simulasi umum terpenuhi. Coba naikkan target atau perkuat topik berikut.';
+  const changes=gains.map(r=>r.s==='TKP'?`${r.gain} poin TKP`:`${r.gain/5} jawaban benar di ${r.s}`);
+  const example=changes.length?`<p>Dengan tambahan ${changes.join(' dan ')}, skormu bisa jadi <b>${projected}</b> jika nilai lain tetap.</p>`:'';
+  const practice=focus.filter(r=>r.topic&&T[r.topic.k]&&M[r.topic.k]&&(GEN[r.topic.k]||pool(r.topic.k).length));
+  const notes=practice.map(({s,topic:x})=>`<li><b>${s} · ${esc(x.n)}</b><span class="sm mut" style="display:block">${x.tkp?x.score+' dari '+x.max+' poin':x.correct+' dari '+x.count+' benar'}${x.count>x.answered?' · '+(x.count-x.answered)+' kosong':''}</span></li>`).join('');
+  $('#goal-summary').innerHTML=`<h3>${heading}</h3><p>${first}</p>${example}${notes?'<ul>'+notes+'</ul>':''}`;
+  $('#goal-practice').innerHTML=practice.map(({topic:x},i)=>`<button class="${i?'':'pri'}" data-practice="${esc(x.k)}">Latih ${esc(x.n)}</button>`).join('');
+ }
+ function save(goal){
+  if(!valid(goal))return;
+  LS.set(key,goal);
+  update(goal);
+ }
+ root.querySelector('form').onsubmit=e=>{e.preventDefault();save(input.valueAsNumber)};
+ root.onclick=e=>{
+  const b=e.target.closest('button');
+  if(!b)return;
+  if(b.dataset.goal)save(Number(b.dataset.goal));
+  if(b.dataset.practice){
+   const go=()=>{lk=b.dataset.practice;LSess=null;focusPractice=true;location.hash='latihan'};
+   if(LSess&&LSess.i<LSess.items.length)ask('Ganti latihan?','Latihan yang belum selesai akan diganti dengan topik pilihanmu.',go);
+   else go();
+  }
+ };
+ update(initial);
+}
+let focusPractice=false;
 function evaluationDashboard(){
  const by={};
  TO.items.forEach((it,i)=>{
@@ -846,7 +920,10 @@ function evaluationDashboard(){
  });
  const topics=Object.values(by).map(x=>({...x,pct:x.max?Math.round(x.score/x.max*100):0}))
   .sort((a,b)=>a.pct-b.pct||a.n.localeCompare(b.n,'id'));
- const weak=topics.slice(0,3);
+ return topics;
+}
+function evaluationMarkup(topics){
+ const weak=topics.filter(x=>x.score<x.max).slice(0,3);
  const fmtDelta=n=>n>0?`<span class="eval-delta up">+${n} poin</span>`:n<0?`<span class="eval-delta down">${n} poin</span>`:`<span class="eval-delta flat">0 poin</span>`;
  const current={TWK:TO.sc.TWK,TIU:TO.sc.TIU,TKP:TO.sc.TKP};
  const total=current.TWK+current.TIU+current.TKP;
@@ -873,7 +950,7 @@ function evaluationDashboard(){
  return `<section class="eval-section" id="tryout-evaluation">
   <div class="eval-head"><div><div class="eyebrow">Evaluasi performa</div><h2>Langkah belajar berikutnya</h2></div><span class="eval-muted">Berdasarkan ${TO.items.length} soal tryout ini</span></div>
   <div class="eval-grid">
-   <div class="eval-card"><h3>Topik yang perlu diprioritaskan</h3><p class="eval-muted">Tiga subtopik dengan pencapaian terendah dalam tryout ini.</p>${weakHtml||'<p class="eval-muted">Data topik belum tersedia.</p>'}</div>
+   <div class="eval-card"><h3>Topik yang perlu diprioritaskan</h3><p class="eval-muted">Hingga tiga subtopik dengan persentase terendah.</p>${weakHtml||'<p class="eval-muted">Semua topik sudah mencapai skor maksimal.</p>'}</div>
    <div class="eval-card"><h3>Ringkasan pengerjaan</h3>${['TWK','TIU','TKP'].map(k=>{const items=TO.items.filter(x=>x.s===k),answered=items.filter(x=>TO.ans[TO.items.indexOf(x)]!=null).length;return `<div class="eval-topic"><div><b>${k}</b><small>${answered} dari ${items.length} dijawab</small></div><span class="pct">${current[k]} poin</span><div class="bar"><i style="width:${Math.round(current[k]/({TWK:150,TIU:175,TKP:225}[k])*100)}%"></i></div></div>`}).join('')}<p class="eval-muted" style="margin-top:8px">Soal kosong bernilai 0. TKP memakai bobot 1–5.</p></div>
   </div>
   <div class="eval-card"><h3>Akurasi dan pencapaian skor per subtopik</h3><p class="eval-muted">TWK/TIU dihitung dari jawaban benar. TKP dihitung dari poin dibandingkan skor maksimal.</p>${groups}</div>
@@ -881,14 +958,18 @@ function evaluationDashboard(){
  </section>`;
 }
 function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166;
+ const topics=evaluationDashboard();
  $('#tbody').innerHTML=`<div class="head"><div><h1>Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Memenuhi indikator simulasi ambang batas kebutuhan umum':'Belum memenuhi indikator simulasi kebutuhan umum; periksa nilai tiap subtes'}</p></div></div>
  <p class="sm mut">Hasil beta ini tidak memprediksi kelulusan. Skor TKP mengikuti rubrik editorial Belajar SKD.</p>
  <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
+ <section id="score-coach" class="panel"></section>
  <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button></div>
  ${TO.pilot?'<section class="qcard" style="margin-top:18px"><h3>Ekspor respons untuk uji kualitas soal</h3><p class="sm mut">Opsional. File CSV berisi ID peserta acak, ID sesi, ID soal, dan indeks opsi asli (0–4); tidak berisi nama, email, atau teks jawaban. File dibuat di perangkat ini dan tidak dikirim ke server. Respons kosong tetap dicatat sebagai kolom kosong.</p><div class="row"><button class="pri" id="tpilot-export">Unduh CSV respons</button><button id="tpilot-reset">Ganti ID peserta anonim</button></div><p id="tpilot-export-status" class="sm mut" aria-live="polite"></p><p class="sm mut">ID peserta berupa kode acak yang disimpan lokal agar beberapa sesi dari browser yang sama dapat dihubungkan. Pada perangkat bersama, buat ID baru sebelum peserta berikutnya. Tidak ada nama/email dan tidak ada unggahan otomatis. Skor TKP memakai rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.</p></section>':''}
  <div id="rankResult" role="status"></div><div id="targetResult"></div>
- ${evaluationDashboard()}<h2 style="margin:48px 0 8px">Pembahasan</h2>${TO.items.map((it,i)=>{const a=TO.ans[i],st=a==null?'kosong':it.tkp?'skor '+it.w[a]:a===it.a?'benar':'salah',c=a==null?'mut':it.tkp?(it.w[a]>=4?'pass':'fail'):a===it.a?'pass':'fail';return `<details><summary><span class="num mut" style="width:32px">${i+1}</span><span>${it.s} · ${T[it.k]?T[it.k].n:''}</span><span class="st ${c}">${st}</span></summary><div class="qcard">${qHTML(it,a??null,true)}</div></details>`}).join('')}`;
+ ${evaluationMarkup(topics)}<h2 style="margin:48px 0 8px">Pembahasan</h2>${TO.items.map((it,i)=>{const a=TO.ans[i],st=a==null?'kosong':it.tkp?'skor '+it.w[a]:a===it.a?'benar':'salah',c=a==null?'mut':it.tkp?(it.w[a]>=4?'pass':'fail'):a===it.a?'pass':'fail';return `<details><summary><span class="num mut" style="width:32px">${i+1}</span><span>${it.s} · ${T[it.k]?T[it.k].n:''}</span><span class="st ${c}">${st}</span></summary><div class="qcard">${qHTML(it,a??null,true)}</div></details>`}).join('')}`;
+
+ scoreCoach(topics);
  if(window.SKDCompetition){
   const note=$('#rankResult');
   if(TO.ranking){note.textContent='Memeriksa skor…';TO.ranking.then(text=>note.textContent=text)}
@@ -944,6 +1025,11 @@ function route(){
  if(blocked)renderAccessGate();
  else ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),formasi:()=>competitionPage('formasi'),leaderboard:()=>competitionPage('leaderboard'),riwayat:historyDashboard,sumber:()=>{}})[v]();
  window.scrollTo(0,0);
+ if(focusPractice&&v==='latihan'){
+  $('#lstart')?.focus({preventScroll:true});
+  $('#lbody').scrollIntoView({block:'start'});
+ }
+ focusPractice=false;
 }
 async function refreshDonationAccess(){
  try{

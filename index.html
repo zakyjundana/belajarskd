@@ -299,6 +299,28 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .nums button.c{outline:2px solid var(--red);outline-offset:1px}
 .sub{font-size:13px;color:var(--mut);margin:16px 0 4px}.sub:first-of-type{margin-top:0}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:24px 0}
+#score-coach{margin:0 0 24px;display:grid;gap:16px}
+.coach-head,.goal-form,.goal-options{display:flex;align-items:center;gap:10px}
+.coach-head img{object-fit:contain;flex:none}
+.goal-form{flex-wrap:wrap;padding-block:14px;border-block:1px solid var(--line)}
+.goal-options{flex-wrap:wrap;gap:6px}
+.goal-form input{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line2);border-radius:10px;min-height:44px;width:78px;padding:6px 9px}
+.goal-form button{padding-inline:12px}
+.goal-options button[aria-pressed=true]{background:var(--raised);border-color:var(--ink);font-weight:600}
+#goal-summary{display:grid;gap:6px}
+#goal-summary h3{font-size:21px}
+#goal-summary ul{padding-left:20px;margin:4px 0 0}
+#goal-practice{margin:0}
+#goal-practice:empty{display:none}
+#lbody{scroll-margin-top:98px}
+@media(max-width:560px){
+ #score-coach{padding:16px}
+ .coach-head img{width:68px;height:auto}
+ .coach-head h2{font-size:19px}
+ .goal-options{width:100%}
+ .goal-options button{flex:1;padding-inline:6px}
+ #goal-practice button{width:100%;white-space:normal}
+}
 .eval-section{margin:34px 0}
 .eval-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:14px}
 .eval-head h2{margin:0;font-size:21px}
