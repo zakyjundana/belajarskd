@@ -33,5 +33,5 @@ Jangan mengubah tanggal artikel yang sudah terbit tanpa memeriksa efek URL dan s
 - Workflow harus berada di default branch `main` sebelum jadwal berjalan.
 - Jadwal 08.17 WIB menghindari menit tepat jam, tetapi GitHub dapat menunda eksekusi saat beban tinggi.
 - Jika workflow gagal, periksa log pada tab Actions. Menjalankan ulang dengan `dry_run` tercentang aman untuk diagnosis.
-- `SITE_URL` saat ini `https://belajar-skd-2026.pages.dev`. Perbarui di workflow bila domain Production berubah.
+- `SITE_URL` saat ini `https://belajarskd.pages.dev`, domain Production aktif. Alamat lama `belajar-skd-2026.pages.dev` hanya dipertahankan sebagai redirect 308, jadi jangan dipakai untuk canonical, sitemap, atau feed. Perbarui di workflow bila domain Production berubah.
 - Belum ada CMS/editor admin. Artikel dikelola melalui Markdown di GitHub.
