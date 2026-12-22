@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 const ROOT=process.cwd(), SOURCE=path.join(ROOT,'content','articles'), OUT=path.join(ROOT,'blog');
-const SITE=(process.env.SITE_URL||'https://belajar-skd-2026.pages.dev').replace(/\/$/,''), TZ='Asia/Jakarta';
+const SITE=(process.env.SITE_URL||'https://belajarskd.pages.dev').replace(/\/$/,''), TZ='Asia/Jakarta';
 const MONTH={januari:'01',februari:'02',maret:'03',april:'04',mei:'05',juni:'06',juli:'07',agustus:'08',september:'09',oktober:'10',november:'11',desember:'12'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function meta(s,k){const m=s.match(new RegExp('^\\*\\*'+k+':\\*\\*\\s*(.+)$','m'));if(!m)throw Error('Metadata hilang: '+k);return m[1].trim().replace(/^\x60|\x60$/g,'');}

@@ -46,7 +46,7 @@ jobs:
         env:
           PUBLISH_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.preview_date || '' }}
           ALLOW_FUTURE: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
-          SITE_URL: https://belajar-skd-2026.pages.dev
+          SITE_URL: https://belajarskd.pages.dev
 
       - name: Detect generated changes
         id: changes
