@@ -1,8 +1,8 @@
 name: Test
 
 on:
+  # Every pull request, including stacked ones whose base is not main yet.
   pull_request:
-    branches: [main, 'qa/**']
   push:
     branches: [main, 'qa/**']
 

@@ -34,6 +34,12 @@ Question-bank contributions require particular care. Do not submit copied or unl
 5. Review your own diff. Remove debug code, generated files that are not intended to be committed, secrets, and unrelated changes.
 6. Open a pull request against `main`.
 
+## Continuous integration
+
+`.github/workflows/test.yml` is the single test pipeline. It runs on every pull request, including stacked pull requests whose base branch is not `main`, and on pushes to `main` and `qa/**`. It runs the Node test suite, the Python converter reproduction check, the bank audits, and the bank validators listed in the README.
+
+Keep the pipeline in that one workflow. Add a job there rather than a second workflow file, otherwise every push runs the same tests twice.
+
 ## Pull request checklist
 
 Please include:
