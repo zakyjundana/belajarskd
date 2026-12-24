@@ -85,6 +85,28 @@ test("0010 does not create, drop or modify any non-newsletter object", () => {
   assert.deepEqual(after, before, "no existing table, index, trigger or view definition changed");
 });
 
+test("0011 adds only the transactional quota counter and is idempotent", () => {
+  const db = createLocalD1({ migrations: PRODUCTION_LIKE });
+  seedProductionData(db.db);
+  const dataTables = ["users", "auth_sessions", "auth_tokens", "user_learning_progress", "skd_attempts", "skd_targets", "skd_alias"];
+  const before = snapshot(db.db, dataTables);
+  const nonNewsletterBefore = db.db.prepare("SELECT type, name, sql FROM sqlite_master WHERE name NOT LIKE '%newsletter%' ORDER BY type, name").all();
+
+  applyMigrations(db.db, ["0011_newsletter_quota_usage.sql"]);
+  assert.deepEqual(snapshot(db.db, dataTables), before, "existing rows are unchanged");
+  const nonNewsletterAfter = db.db.prepare("SELECT type, name, sql FROM sqlite_master WHERE name NOT LIKE '%newsletter%' ORDER BY type, name").all();
+  assert.deepEqual(nonNewsletterAfter, nonNewsletterBefore, "no non-newsletter object created or changed");
+  assert.equal(db.db.prepare("SELECT COUNT(*) AS total FROM newsletter_quota_usage").get().total, 0, "counter starts empty");
+
+  db.db.prepare("INSERT INTO newsletter_quota_usage (day, transactional_sent) VALUES ('2026-12-24', 1)").run();
+  db.db.prepare("INSERT INTO newsletter_quota_usage (day, transactional_sent) VALUES ('2026-12-24', 1) ON CONFLICT(day) DO UPDATE SET transactional_sent = transactional_sent + 1").run();
+  assert.equal(db.db.prepare("SELECT transactional_sent FROM newsletter_quota_usage WHERE day = '2026-12-24'").get().transactional_sent, 2);
+
+  applyMigrations(db.db, ["0011_newsletter_quota_usage.sql"]);
+  assert.equal(db.db.prepare("SELECT transactional_sent FROM newsletter_quota_usage WHERE day = '2026-12-24'").get().transactional_sent, 2, "re-running the file keeps counters");
+  assert.deepEqual(snapshot(db.db, dataTables), before);
+});
+
 test("a synthetic pending consent from before the migration is impossible and verification is required after", () => {
   const db = createLocalD1({ migrations: PRODUCTION_LIKE });
   seedProductionData(db.db);

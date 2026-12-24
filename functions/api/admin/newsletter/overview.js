@@ -1,6 +1,7 @@
 import { json, errorResponse } from "../../../_lib/http.js";
 import { requireNewsletterAdmin } from "../../../_lib/newsletter-admin.js";
 import { acquisitionStats } from "../../../_lib/newsletter-attribution.js";
+import { resolveNewsletterSendBudget } from "../../../_lib/newsletter-config.js";
 import {
   CAMPAIGN_TEMPLATES,
   SEGMENTS,
@@ -9,6 +10,7 @@ import {
   newsletterEnabled,
   newsletterSchedulerEnabled,
   newsletterSendEnabled,
+  readTransactionalUsage,
   segmentCounts
 } from "../../../_lib/newsletter.js";
 
@@ -17,7 +19,8 @@ export async function onRequestGet({ request, env }) {
   if (guard.response) return guard.response;
 
   try {
-    const [audience, counts, acquisition] = await Promise.all([audienceStats(env), segmentCounts(env), acquisitionStats(env)]);
+    const [audience, counts, acquisition, usage] = await Promise.all([audienceStats(env), segmentCounts(env), acquisitionStats(env), readTransactionalUsage(env)]);
+    const budget = resolveNewsletterSendBudget(env, { transactionalUsedToday: usage.count });
     return json({
       ok: true,
       config: {
@@ -26,7 +29,12 @@ export async function onRequestGet({ request, env }) {
         dryRun: newsletterDryRun(env),
         schedulerEnabled: newsletterSchedulerEnabled(env),
         providerConfigured: Boolean(env.RESEND_API_KEY && env.EMAIL_FROM),
-        dailyQuota: Number(env.NEWSLETTER_DAILY_QUOTA || 100)
+        quotaValid: budget.ok,
+        quotaError: budget.ok ? null : budget.error,
+        dailyQuota: budget.dailyQuota,
+        transactionalReserve: budget.transactionalReserve,
+        newsletterAllowance: budget.newsletterAllowance,
+        transactionalUsageAvailable: usage.available
       },
       audience,
       acquisition,

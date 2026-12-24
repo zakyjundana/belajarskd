@@ -1,6 +1,100 @@
 // Configuration preflight for the newsletter. Pure function of `env` so it can
 // be unit tested and reused by an operator check script. It never returns or
 // logs secret values, only booleans and the lock flags.
+export const DEFAULT_DAILY_QUOTA = 100;
+export const DEFAULT_TRANSACTIONAL_RESERVE = 20;
+export const MAX_DAILY_QUOTA = 100000;
+
+function isBlank(value) {
+  return value === undefined || value === null || (typeof value === "string" && value.trim() === "");
+}
+
+// Only plain non-negative integers are accepted: Number() would otherwise turn
+// "abc", "1e2" or "12abc" into NaN/Infinity/12 and silently disable the cap.
+function strictInteger(value) {
+  if (typeof value === "number") return Number.isSafeInteger(value) ? value : null;
+  if (typeof value !== "string") return null;
+  const trimmed = value.trim();
+  if (!/^[0-9]+$/.test(trimmed)) return null;
+  const parsed = Number(trimmed);
+  return Number.isSafeInteger(parsed) ? parsed : null;
+}
+
+export function parseDailyQuota(value) {
+  if (isBlank(value)) return { ok: true, value: DEFAULT_DAILY_QUOTA };
+  const parsed = strictInteger(value);
+  if (parsed === null || parsed < 1 || parsed > MAX_DAILY_QUOTA) {
+    return { ok: false, value: null, error: "NEWSLETTER_DAILY_QUOTA harus bilangan bulat 1.." + MAX_DAILY_QUOTA + "." };
+  }
+  return { ok: true, value: parsed };
+}
+
+export function parseTransactionalReserve(value) {
+  if (isBlank(value)) return { ok: true, value: DEFAULT_TRANSACTIONAL_RESERVE };
+  const parsed = strictInteger(value);
+  if (parsed === null || parsed < 0 || parsed > MAX_DAILY_QUOTA) {
+    return { ok: false, value: null, error: "NEWSLETTER_TRANSACTIONAL_RESERVE harus bilangan bulat 0.." + MAX_DAILY_QUOTA + "." };
+  }
+  return { ok: true, value: parsed };
+}
+
+// Single source of truth for the daily shared Resend budget:
+//   newsletter allowance = min(env quota, override) - transactional reserve
+//                          - transactional email already sent today (if known)
+// The override used by callers can only lower the shared cap, never raise it,
+// so it cannot be used to bypass the reserve. Any invalid number fails closed:
+// ok=false and the caller must stop before claiming or calling the provider.
+export function resolveNewsletterSendBudget(env = {}, options = {}) {
+  const quota = parseDailyQuota(env.NEWSLETTER_DAILY_QUOTA);
+  if (!quota.ok) {
+    return { ok: false, error: quota.error, dailyQuota: null, sharedCap: null, transactionalReserve: null, transactionalUsedToday: 0, newsletterAllowance: 0 };
+  }
+  const reserve = parseTransactionalReserve(env.NEWSLETTER_TRANSACTIONAL_RESERVE);
+  if (!reserve.ok) {
+    return { ok: false, error: reserve.error, dailyQuota: quota.value, sharedCap: null, transactionalReserve: null, transactionalUsedToday: 0, newsletterAllowance: 0 };
+  }
+  if (reserve.value >= quota.value) {
+    return {
+      ok: false,
+      error: "NEWSLETTER_TRANSACTIONAL_RESERVE harus lebih kecil dari NEWSLETTER_DAILY_QUOTA agar newsletter masih punya kuota.",
+      dailyQuota: quota.value,
+      sharedCap: quota.value,
+      transactionalReserve: reserve.value,
+      transactionalUsedToday: 0,
+      newsletterAllowance: 0
+    };
+  }
+
+  let sharedCap = quota.value;
+  if (!isBlank(options.dailyQuotaOverride)) {
+    const override = strictInteger(options.dailyQuotaOverride);
+    if (override === null || override < 1 || override > MAX_DAILY_QUOTA) {
+      return {
+        ok: false,
+        error: "Override kuota harian harus bilangan bulat 1.." + MAX_DAILY_QUOTA + ".",
+        dailyQuota: quota.value,
+        sharedCap: null,
+        transactionalReserve: reserve.value,
+        transactionalUsedToday: 0,
+        newsletterAllowance: 0
+      };
+    }
+    sharedCap = Math.min(sharedCap, override);
+  }
+
+  const observed = strictInteger(options.transactionalUsedToday);
+  const transactionalUsedToday = observed !== null && observed >= 0 ? observed : 0;
+  return {
+    ok: true,
+    error: null,
+    dailyQuota: quota.value,
+    sharedCap,
+    transactionalReserve: reserve.value,
+    transactionalUsedToday,
+    newsletterAllowance: Math.max(0, sharedCap - reserve.value - transactionalUsedToday)
+  };
+}
+
 export function evaluateNewsletterConfig(env = {}) {
   const flag = (name) => env[name] === "true";
   const nonEmpty = (name) => typeof env[name] === "string" && env[name].trim().length > 0;
@@ -18,11 +112,9 @@ export function evaluateNewsletterConfig(env = {}) {
     env.RESEND_WEBHOOK_SECRET.startsWith("whsec_") &&
     !/placeholder/i.test(env.RESEND_WEBHOOK_SECRET);
   const schedulerSecretReady = typeof env.NEWSLETTER_SCHEDULER_SECRET === "string" && env.NEWSLETTER_SCHEDULER_SECRET.length >= 16;
-  const quota = Number(env.NEWSLETTER_DAILY_QUOTA || 100);
+  const budget = resolveNewsletterSendBudget(env);
 
-  if (!Number.isFinite(quota) || quota < 1 || quota > 100000) {
-    warnings.push("NEWSLETTER_DAILY_QUOTA tidak valid; nilai default 100 dipakai.");
-  }
+  if (!budget.ok) errors.push(budget.error);
 
   if (sendEnabled && !enabled) errors.push("NEWSLETTER_SEND_ENABLED=true tanpa NEWSLETTER_ENABLED=true tidak berefek; aktifkan keduanya.");
   if (sendEnabled && !dryRun && !providerConfigured) errors.push("Pengiriman nyata butuh RESEND_API_KEY dan EMAIL_FROM.");
@@ -47,8 +139,11 @@ export function evaluateNewsletterConfig(env = {}) {
       adminAllowlistConfigured: adminAllowlist,
       tokenSecretConfigured: tokenSecret,
       schedulerSecretReady,
-      dailyQuota: Number.isFinite(quota) ? quota : 100,
-      realSendingEffective: enabled && sendEnabled && !dryRun && providerConfigured
+      quotaValid: budget.ok,
+      dailyQuota: budget.dailyQuota,
+      transactionalReserve: budget.transactionalReserve,
+      newsletterAllowance: budget.newsletterAllowance,
+      realSendingEffective: enabled && sendEnabled && !dryRun && providerConfigured && budget.ok
     }
   };
 }

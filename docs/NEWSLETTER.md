@@ -48,6 +48,7 @@ flowchart LR
 | `newsletter_consent_logs` | Jejak audit: `pending`, `subscribed`, `unsubscribed`, `resubscribed`, `suppressed`. |
 | `newsletter_acquisition` | Atribusi first-touch: `utm_*`, `referrer_host` — tanpa email/IP. |
 | `newsletter_audience` (view) | Hanya subscriber `subscribed` yang akunnya terverifikasi dan emailnya masih cocok, plus `last_seen` (timestamp `skd_attempts.finished` yang berupa epoch ms dinormalkan ke ISO) dan `has_tryout`. |
+| `newsletter_quota_usage` (migrasi `0011_newsletter_quota_usage.sql`) | Penghitung harian email transaksional (verifikasi/reset) per tanggal UTC; hanya tanggal + angka, tanpa email atau user id. Best-effort, dipakai untuk mengurangi anggaran newsletter. |
 
 Migrasi ini aditif, tanpa mengubah tabel lama, dan tidak menyentuh objek redeem. Ia hanya membutuhkan `users`, `auth_sessions`, `user_learning_progress`, `skd_attempts`.
 
@@ -62,7 +63,8 @@ Migrasi ini aditif, tanpa mengubah tabel lama, dan tidak menyentuh objek redeem.
 | `NEWSLETTER_ADMIN_USER_IDS` | fallback `REDEEM_ADMIN_USER_IDS` | Allowlist `users.id` admin newsletter. |
 | `NEWSLETTER_TOKEN_SECRET` | fallback `SESSION_SECRET` | Kunci HMAC untuk token unsubscribe & klik. |
 | `NEWSLETTER_SCHEDULER_SECRET` | – | Bearer token scheduler; minimal 16 karakter, selain itu ditolak. |
-| `NEWSLETTER_DAILY_QUOTA` | `100` | Batas pengiriman per hari UTC. |
+| `NEWSLETTER_DAILY_QUOTA` | `100` | Batas bersama (newsletter + email transaksional) per hari UTC. Harus bilangan bulat 1..100000; nilai lain memblokir pengiriman. |
+| `NEWSLETTER_TRANSACTIONAL_RESERVE` | `20` | Slot harian yang disisihkan untuk email verifikasi/reset. Harus bilangan bulat 0..100000 dan lebih kecil dari `NEWSLETTER_DAILY_QUOTA`; tidak bisa dilewati override. |
 | `RESEND_WEBHOOK_SECRET` | – | Secret webhook Resend (`whsec_...`). |
 | `PUBLIC_APP_URL` | `https://belajarskd.pages.dev` | Basis URL tautan di dalam email. |
 | `RESEND_API_KEY`, `EMAIL_FROM`, `EMAIL_REPLY_TO` | sudah ada | Dipakai ulang dari email transaksional. |
@@ -104,7 +106,7 @@ Preview lokal: `node scripts/preview-newsletter-templates.mjs` → `artifacts/ne
 - **Lease kedaluwarsa** dipulihkan otomatis ke `queued`; `Idempotency-Key: bskd-newsletter-<deliveryId>` menjaga agar pengiriman ulang setelah crash tidak menggandakan email.
 - **Klasifikasi error**: 429 (menghormati `Retry-After`), 5xx, timeout, dan error jaringan → retryable; 4xx lain → `permanent_failure=1` dan tidak diulang.
 - **Backoff**: 60 detik × 2^(attempt−1) + jitter 0–25%, maksimal 6 jam; berhenti setelah `MAX_SEND_ATTEMPTS = 4`.
-- **Kuota harian**: `NEWSLETTER_DAILY_QUOTA` menghitung baris `sent` hari ini **dan** baris `processing` yang sudah diklaim, sehingga dua worker tidak bisa memakai slot terakhir yang sama.
+- **Kuota harian**: `NEWSLETTER_DAILY_QUOTA` dipakai bersama email transaksional. Anggaran newsletter = `min(kuota, override) − NEWSLETTER_TRANSACTIONAL_RESERVE − email transaksional hari ini (newsletter_quota_usage)`. Yang dihitung: baris dengan `sent_at` hari ini (status `sent`, `bounced`, maupun `complained`) **dan** baris `processing` yang diklaim hari ini, masing-masing sekali per baris, sehingga dua worker tidak bisa memakai slot terakhir yang sama. Validasi kuota/reserve ketat dan tunggal (`functions/_lib/newsletter-config.js`); nilai tidak valid menghentikan pengiriman sebelum klaim/provider di jalur manual, scheduler, dan override. Email transaksional tidak pernah ditahan atau ditolak oleh logika newsletter ini.
 - **Pause/cancel**: status campaign dibaca ulang sebelum setiap pengiriman, dan klaim `claimDelivery` sendiri memuat `EXISTS (SELECT 1 FROM newsletter_campaigns WHERE id = ? AND status = 'sending')` sehingga jeda/pembatalan yang tiba tepat saat klaim tetap menang dan batch berhenti tanpa mengirim.
 - **Status campaign**: `sent` hanya ketika tidak ada `queued`, `processing`, atau `failed` retryable yang tersisa.
 - **Dry-run** (default terkunci): baris ditandai `dry_run`, tidak dihitung sebagai delivery, dan saat pengiriman nyata dimulai (`prepareRealSend`) baris `dry_run` dihapus lalu di-enqueue ulang sesuai segmen saat itu.
@@ -123,7 +125,7 @@ Definisi metrik: `accepted` = provider menerima permintaan kirim; `delivered` = 
 
 ## 10. Migrasi & deployment
 
-Prosedur operasional langkah demi langkah (preflight konfigurasi, backup terverifikasi, pemeriksaan target, penerapan selektif 0010, validasi, pemulihan, konfigurasi Resend, scheduler nonaktif) ada di [NEWSLETTER-OPERATIONS.md](NEWSLETTER-OPERATIONS.md). Placeholder env tersedia di `docs/newsletter-env.example`, dan `node scripts/newsletter-ops-check.mjs` memeriksa konfigurasi tanpa menampilkan secret.
+Prosedur operasional langkah demi langkah (preflight konfigurasi, backup terverifikasi, pemeriksaan target, penerapan selektif 0010 + 0011, validasi, pemulihan, konfigurasi Resend, scheduler nonaktif) ada di [NEWSLETTER-OPERATIONS.md](NEWSLETTER-OPERATIONS.md). Placeholder env tersedia di `docs/newsletter-env.example`, dan `node scripts/newsletter-ops-check.mjs` memeriksa konfigurasi tanpa menampilkan secret. Prosedur D1 (backup, restore drill, Time Travel) mengikuti [pages-d1-operations.md](pages-d1-operations.md); runbook newsletter tidak pernah menyarankan impor ke database aktif maupun `DROP`.
 
 ### Matriks kompatibilitas 0010
 
@@ -139,25 +141,27 @@ Urutan saat siap mengaktifkan:
 
 1. Deploy kode ke Preview. Tidak ada migrasi otomatis.
 2. Backup D1 dengan workflow `D1 backup and migration` (mode `backup-only`) — itu tetap satu-satunya jalur backup dan guardrail-nya tidak diubah.
-3. **Penerapan selektif 0010** bila redeem masih ditunda: jangan jalankan mode `migrate` pada `scripts/d1-ops.mjs`, karena guardrail sengaja menolak riwayat yang melewati 0008 dan akan ikut menerapkan 0008. Terapkan manual setelah backup:
+3. **Penerapan selektif 0010 dan 0011** bila redeem masih ditunda: jangan jalankan mode `migrate` pada `scripts/d1-ops.mjs`, karena guardrail sengaja menolak riwayat yang melewati 0008 dan akan ikut menerapkan 0008. Terapkan manual setelah backup terverifikasi (lihat `NEWSLETTER-OPERATIONS.md` §1.2):
    ```bash
    wrangler d1 execute <nama-db-preview-atau-produksi> --remote --file migrations/0010_newsletter.sql
+   wrangler d1 execute <nama-db-preview-atau-produksi> --remote --file migrations/0011_newsletter_quota_usage.sql
    wrangler d1 execute <nama-db> --remote --command "SELECT name FROM sqlite_master WHERE name LIKE 'newsletter_%' ORDER BY name" --json
    ```
-   Catat nama file di `d1_migrations` hanya sebagai bagian dari prosedur pemulihan yang sudah disetujui pemilik; guardrail `checkHistory` tidak diubah di PR ini.
-4. Pemulihan: bila hasil migrasi tidak sesuai, hentikan, deploy tetap terkunci (flag false), lalu pulihkan dari backup terenkripsi sesuai `docs/pages-d1-operations.md`. Tabel newsletter boleh di-`DROP` (view lalu tabel) bila memang harus dibersihkan, atau dibiarkan karena aditif.
+   Jangan menulis ke `d1_migrations` tanpa persetujuan pemilik; guardrail `checkHistory` tidak diubah dan ledger direkonsiliasi terpisah saat 0008 diaktifkan.
+4. Pemulihan: bila hasil migrasi tidak sesuai, hentikan, semua flag tetap aman (`NEWSLETTER_DRY_RUN=true`), lalu ikuti `docs/pages-d1-operations.md` (backup terverifikasi, simulasi di database terisolasi, konfirmasi target dan recovery point dengan pemilik, persetujuan pemilik, verifikasi data dan pencabutan sesi). Jangan mengimpor ke database aktif dan jangan `DROP` objek; karena 0010/0011 aditif, fix-forward lebih disarankan.
 5. Isi env: `NEWSLETTER_ADMIN_USER_IDS`, `NEWSLETTER_TOKEN_SECRET`, `RESEND_WEBHOOK_SECRET`; biarkan switch aman.
 6. `NEWSLETTER_ENABLED=true` → uji dry-run di Preview.
-7. Setelah review: `NEWSLETTER_SEND_ENABLED=true`, `NEWSLETTER_DRY_RUN=false`. Rollback: balik salah satu switch (langsung), `NEWSLETTER_ENABLED=false` untuk menyembunyikan fitur, atau revert commit. Consent/suppression tidak boleh dihapus saat rollback.
+7. Setelah review: `NEWSLETTER_SEND_ENABLED=true`, `NEWSLETTER_DRY_RUN=false`. Rollback: balik flag ke nilai aman (`NEWSLETTER_SEND_ENABLED=false`, `NEWSLETTER_SCHEDULER_ENABLED=false`, `NEWSLETTER_DRY_RUN=true`, lalu `NEWSLETTER_ENABLED=false`) — langsung berlaku tanpa deploy — atau revert commit. Consent/suppression tidak boleh dihapus saat rollback.
 
 ## 11. Estimasi biaya
 
-Cloudflare Pages/Functions/D1 masih dalam kuota gratis. Resend Free: 3.000 email/bulan, maks 100/hari (UTC); Pro $20/bulan untuk 50.000 email tanpa batas harian (overage $0,90/1.000). Pakai `NEWSLETTER_DAILY_QUOTA=100` di paket Free karena kuota dipakai bersama email transaksional.
+Cloudflare Pages/Functions/D1 masih dalam kuota gratis. Resend Free: 3.000 email/bulan, maks 100/hari (UTC); Pro $20/bulan untuk 50.000 email tanpa batas harian (overage $0,90/1.000). Pakai `NEWSLETTER_DAILY_QUOTA=100` di paket Free karena kuota dipakai bersama email transaksional; dengan `NEWSLETTER_TRANSACTIONAL_RESERVE=20` anggaran newsletter maksimal 80/hari sebelum dikurangi pemakaian transaksional yang tercatat. Batas jaminan reserve dijelaskan di `NEWSLETTER-OPERATIONS.md` §2.
 
 ## 12. Pengujian
 
 - `tests/newsletter.test.mjs` — consent, token, preferences/one-click, suppression, otorisasi admin, duplikasi, webhook, klik, rate limit, dry-run, lock, segmen, template, campaign 1.
 - `tests/newsletter-delivery.test.mjs` — dua worker paralel, lease kedaluwarsa, retry 503/429/400, batas percobaan, kuota bersama, pause/cancel, status campaign, scheduler multi-batch + auth, integrasi middleware, GET unsubscribe, verifikasi email, verifikasi/email mismatch, dry-run vs perubahan segmen, matriks migrasi, atribusi, header email.
+- `tests/newsletter-quota.test.mjs` — validasi ketat kuota/reserve di runtime, endpoint manual, scheduler, override, dan preflight; batas valid (kuota 1), paralel; cadangan transaksional yang tak bisa dilewati override; penghitung transaksional best-effort; bounce/complaint tetap memakai kuota hari ini; klaim aktif tanpa hitung ganda.
 - `tests/d1-shim.mjs` menjalankan migrasi SQL asli pada `node:sqlite`; provider selalu di-stub dan `fetch` diblokir.
 
 ## 13. Batasan yang diketahui

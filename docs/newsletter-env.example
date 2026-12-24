@@ -18,8 +18,15 @@ NEWSLETTER_TOKEN_SECRET=
 # Scheduler secret: at least 16 characters, required only when the scheduler is enabled.
 NEWSLETTER_SCHEDULER_SECRET=
 
-# Daily send cap shared with transactional email on Resend Free (100/day UTC).
+# Daily Resend cap shared with verification/reset email (100/day UTC on Free).
+# Must be a plain integer 1..100000; anything else blocks sending.
 NEWSLETTER_DAILY_QUOTA=100
+
+# Slots per day kept for verification and password reset email. Must be a plain
+# integer 0..100000 and smaller than NEWSLETTER_DAILY_QUOTA. Overrides can only
+# lower the cap, never bypass this reserve. The effective newsletter allowance
+# is min(quota, override) - reserve - transactional emails recorded today.
+NEWSLETTER_TRANSACTIONAL_RESERVE=20
 
 # Placeholder for the Resend (Svix) webhook signing secret.
 RESEND_WEBHOOK_SECRET=whsec_PLACEHOLDER
