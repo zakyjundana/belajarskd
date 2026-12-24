@@ -37,7 +37,19 @@ export async function onRequestPost({ request, env }) {
   const previousStatus = campaign.status;
   const rehearsal = newsletterDryRun(env) || !newsletterSendEnabled(env);
   const now = new Date().toISOString();
-  await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ?").bind(now, campaign.id).run();
+
+  // Conditional claim: if the campaign was paused, cancelled or completed
+  // between the read above and this update, nothing happens here and the
+  // request stops before anything is queued or sent.
+  const claimed = await env.DB.prepare(
+    "UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status = ?"
+  ).bind(now, campaign.id, campaign.status).run();
+  if (Number(claimed?.meta?.changes || 0) !== 1) {
+    const current = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first();
+    const currentStatus = current?.status || "unknown";
+    if (currentStatus === "paused") return errorResponse("Campaign sedang dijeda. Lanjutkan dulu sebelum mengirim.", 409);
+    return errorResponse("Campaign tidak dapat dikirim karena statusnya sudah berubah menjadi " + currentStatus + ".", 409);
+  }
 
   try {
     const enqueued = await prepareRealSend(env, { ...campaign, status: "sending" }, new Date());
@@ -45,9 +57,14 @@ export async function onRequestPost({ request, env }) {
 
     if (result.dryRun) {
       // Rehearsal only: put the campaign back where it was so the operator can
-      // enable sending deliberately and run the real pass afterwards.
+      // enable sending deliberately and run the real pass afterwards. A pause
+      // or cancel that raced the rehearsal is preserved.
       const restore = previousStatus === "scheduled" ? "scheduled" : "draft";
-      await env.DB.prepare("UPDATE newsletter_campaigns SET status = ?, updated_at = ? WHERE id = ?").bind(restore, new Date().toISOString(), campaign.id).run();
+      await env.DB.prepare(
+        "UPDATE newsletter_campaigns SET status = ?, updated_at = ? WHERE id = ? AND status = 'sending'"
+      ).bind(restore, new Date().toISOString(), campaign.id).run();
+      const current = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first();
+      const status = current?.status || restore;
       return json({
         ok: true,
         dryRun: true,
@@ -55,7 +72,7 @@ export async function onRequestPost({ request, env }) {
         enqueued,
         simulated: result.processed,
         remaining: result.remaining,
-        status: restore,
+        status,
         stats: await campaignStats(env, campaign.id)
       });
     }

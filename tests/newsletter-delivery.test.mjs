@@ -1149,3 +1149,135 @@ test("a campaign cancelled while a batch is running stays cancelled, not paused"
   assert.equal(retry.status, 409);
   assert.equal(providerCalls, 1);
 });
+
+// --- Round 5 review fix: cancel/pause right before a send starts ---------
+
+function racedDb(db, predicate, effect) {
+  const wrap = (sql) => {
+    const statement = db.prepare(sql);
+    const state = { args: [], fired: false };
+    const bound = {
+      bind(...args) { state.args = args; return bound; },
+      async first() { return statement.bind(...state.args).first(); },
+      async all() { return statement.bind(...state.args).all(); },
+      async run() {
+        if (!state.fired && predicate(sql, state.args)) {
+          state.fired = true;
+          effect(sql, state.args);
+        }
+        return statement.bind(...state.args).run();
+      }
+    };
+    return bound;
+  };
+  return { prepare: wrap, batch: db.batch.bind(db), exec: db.exec.bind(db) };
+}
+
+test("a cancel arriving between the read and the claim blocks a real send", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const cookie = await createSessionCookie("admin-1", env);
+  await subscriber(db, env, "precancel@example.invalid");
+  createCampaign(db, "c-precancel", { status: "draft" });
+
+  // Another request cancels the campaign at the exact moment the send claims it.
+  const raced = racedDb(db, (sql) => sql.includes("UPDATE newsletter_campaigns SET status = 'sending'"), () => {
+    db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-precancel'").run();
+  });
+
+  const response = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-precancel", limit: 10 })
+    }),
+    env: { ...env, DB: raced }
+  });
+  assert.equal(response.status, 409, "claim fails and the request stops");
+  assert.equal(calls.length, 0, "nothing was sent");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-precancel'").get().status, "cancelled");
+  assert.equal(db.db.prepare("SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = 'c-precancel'").get().total, 0, "nothing was even queued");
+});
+
+test("a cancel arriving before a dry-run keeps the campaign cancelled, not draft", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = lockEnv(db);
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const cookie = await createSessionCookie("admin-1", env);
+  await subscriber(db, env, "predry@example.invalid");
+  createCampaign(db, "c-predry", { status: "scheduled" });
+  db.db.prepare("UPDATE newsletter_campaigns SET scheduled_at = ? WHERE id = 'c-predry'").run(new Date(Date.now() + 3600_000).toISOString());
+
+  const raced = racedDb(db, (sql) => sql.includes("UPDATE newsletter_campaigns SET status = 'sending'"), () => {
+    db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-predry'").run();
+  });
+
+  const response = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-predry", limit: 10 })
+    }),
+    env: { ...env, DB: raced }
+  });
+  assert.equal(response.status, 409);
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-predry'").get().status, "cancelled", "stays cancelled, never reset to draft or scheduled");
+  assert.equal(calls.length, 0);
+});
+
+test("a cancel during a running dry-run rehearsal is not overwritten by the restore step", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = lockEnv(db);
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const cookie = await createSessionCookie("admin-1", env);
+  await subscriber(db, env, "middry@example.invalid");
+  createCampaign(db, "c-middry", { status: "draft" });
+
+  const raced = racedDb(db, (sql) => sql.includes("UPDATE newsletter_deliveries SET status = 'dry_run'"), () => {
+    db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-middry'").run();
+  });
+
+  const response = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-middry", limit: 10 })
+    }),
+    env: { ...env, DB: raced }
+  });
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.equal(body.dryRun, true);
+  assert.equal(body.status, "cancelled", "reported status reflects the cancel, not the draft restore");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-middry'").get().status, "cancelled");
+  assert.equal(calls.length, 0);
+});
+
+test("scheduler skips a scheduled campaign cancelled between its query and its claim", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const secret = "scheduler-secret-0123456789";
+  const env = realSendEnv(db, { NEWSLETTER_SCHEDULER_ENABLED: "true", NEWSLETTER_SCHEDULER_SECRET: secret });
+  await subscriber(db, env, "schedcancel@example.invalid");
+  createCampaign(db, "c-schedcancel", { status: "scheduled" });
+  db.db.prepare("UPDATE newsletter_campaigns SET scheduled_at = ? WHERE id = 'c-schedcancel'").run(new Date(Date.now() - 60_000).toISOString());
+
+  const raced = racedDb(db, (sql) => sql.includes("UPDATE newsletter_campaigns SET status = 'sending'"), () => {
+    db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-schedcancel'").run();
+  });
+
+  const response = await schedulerTick({
+    request: new Request(ORIGIN + "/api/newsletter/scheduler/tick", { method: "POST", headers: { Authorization: "Bearer " + secret } }),
+    env: { ...env, DB: raced }
+  });
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.equal(body.results[0].stopped, "status_changed");
+  assert.equal(body.results[0].sent, 0);
+  assert.equal(calls.length, 0, "no email sent for the cancelled campaign");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-schedcancel'").get().status, "cancelled");
+});

@@ -45,7 +45,12 @@ export async function onRequestPost({ request, env }) {
   for (const campaign of due.results || []) {
     const startedScheduled = campaign.status === "scheduled";
     if (startedScheduled && !rehearsal) {
-      await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status = 'scheduled'").bind(now.toISOString(), campaign.id).run();
+      const claimed = await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status = 'scheduled'").bind(now.toISOString(), campaign.id).run();
+      if (Number(claimed?.meta?.changes || 0) !== 1) {
+        // Cancelled, paused or already picked up between the query and the claim.
+        results.push({ id: campaign.id, enqueued: 0, batches: 0, sent: 0, failed: 0, skipped: 0, stopped: "status_changed", status: "unchanged" });
+        continue;
+      }
     }
     const enqueued = await prepareRealSend(env, campaign, now);
 
