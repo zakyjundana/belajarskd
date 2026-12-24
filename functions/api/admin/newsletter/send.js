@@ -2,6 +2,7 @@ import { errorResponse, json, readJson } from "../../../_lib/http.js";
 import { requireNewsletterAdmin } from "../../../_lib/newsletter-admin.js";
 import {
   campaignStats,
+  isTerminalCampaignStatus,
   newsletterDryRun,
   newsletterEnabled,
   newsletterSendEnabled,
@@ -26,8 +27,8 @@ export async function onRequestPost({ request, env }) {
 
   const campaign = await env.DB.prepare(SELECT).bind(campaignId).first();
   if (!campaign) return errorResponse("Campaign tidak ditemukan.", 404);
-  if (campaign.status === "sent" || campaign.status === "cancelled") {
-    return errorResponse("Campaign ini sudah selesai atau dibatalkan.", 409);
+  if (isTerminalCampaignStatus(campaign.status)) {
+    return errorResponse("Campaign ini sudah selesai, gagal, kosong, atau dibatalkan dan tidak dapat dikirim ulang.", 409);
   }
   if (campaign.status === "paused") {
     return errorResponse("Campaign sedang dijeda. Lanjutkan dulu sebelum mengirim.", 409);
@@ -61,8 +62,9 @@ export async function onRequestPost({ request, env }) {
 
     let status;
     if (result.paused) {
-      status = "paused";
-      await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'paused', updated_at = ? WHERE id = ?").bind(new Date().toISOString(), campaign.id).run();
+      // pause/cancel won the race while the batch was running: keep whatever
+      // status the campaign now has instead of rewriting it to paused.
+      status = (await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first())?.status || "paused";
     } else if (result.quotaReached) {
       status = "sending";
     } else {
@@ -85,7 +87,7 @@ export async function onRequestPost({ request, env }) {
     });
   } catch (error) {
     console.error("Newsletter send failed", error instanceof Error ? error.name : "unknown");
-    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'paused', updated_at = ? WHERE id = ?").bind(new Date().toISOString(), campaign.id).run().catch(() => {});
+    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'paused', updated_at = ? WHERE id = ? AND status = 'sending'").bind(new Date().toISOString(), campaign.id).run().catch(() => {});
     return errorResponse("Pengiriman terhenti karena kendala teknis. Campaign dijeda dan dapat dilanjutkan.", 503);
   }
 }

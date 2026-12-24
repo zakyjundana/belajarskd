@@ -1060,3 +1060,92 @@ test("pending retry keeps the campaign sending, and pause/cancel are never overw
   assert.equal(body.stats.accepted, 1);
   assert.equal(body.stats.delivered, 0);
 });
+
+// --- Round 4 review fixes -------------------------------------------------
+
+test("terminal campaigns (partial, failed, empty, skipped, sent, cancelled) cannot be sent again", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const cookie = await createSessionCookie("admin-1", env);
+  await subscriber(db, env, "terminal@example.invalid");
+
+  for (const status of ["partial", "failed", "empty", "skipped", "sent", "cancelled"]) {
+    createCampaign(db, "c-" + status, { status });
+    const deliveryStatus = ["partial", "sent"].includes(status) ? "sent" : "skipped";
+    db.db.prepare("INSERT INTO newsletter_deliveries (id, campaign_id, subscriber_id, email, status, sent_at) VALUES (?, ?, (SELECT id FROM newsletter_subscribers LIMIT 1), 'terminal@example.invalid', ?, ?)")
+      .run("d-" + status, "c-" + status, deliveryStatus, new Date().toISOString());
+    const response = await campaignSend({
+      request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+        body: JSON.stringify({ campaign_id: "c-" + status, limit: 10 })
+      }),
+      env
+    });
+    assert.equal(response.status, 409, status + " must be rejected");
+    const row = db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = ?").get("c-" + status);
+    assert.equal(row.status, status, status + " status must stay unchanged");
+  }
+  assert.equal(calls.length, 0, "no provider call for terminal campaigns");
+
+  // Duplicate remains the supported way to retry a finished campaign.
+  const duplicated = await campaignPatch({
+    request: new Request(ORIGIN + "/api/admin/newsletter/campaigns/c-failed", {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ action: "duplicate" })
+    }),
+    env,
+    params: { id: "c-failed" }
+  });
+  assert.equal(duplicated.status, 201);
+  const copy = db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = ?").get((await duplicated.json()).id);
+  assert.equal(copy.status, "draft");
+});
+
+test("a campaign cancelled while a batch is running stays cancelled, not paused", async (t) => {
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const cookie = await createSessionCookie("admin-1", env);
+  for (let i = 0; i < 3; i += 1) await subscriber(db, env, "cancel" + i + "@example.invalid");
+  createCampaign(db, "c-cancel-live", { status: "draft" });
+
+  let providerCalls = 0;
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => {
+    providerCalls += 1;
+    // Operator cancels from another tab right after the first send completes.
+    db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-cancel-live'").run();
+    return new Response(JSON.stringify({ id: "msg-cancel-" + providerCalls }), { status: 200, headers: { "content-type": "application/json" } });
+  };
+  t.after(() => { globalThis.fetch = original; });
+
+  const response = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-cancel-live", limit: 10 })
+    }),
+    env
+  });
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.equal(providerCalls, 1, "the in-flight delivery finished, the rest stopped");
+  assert.equal(body.status, "cancelled");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-cancel-live'").get().status, "cancelled");
+
+  // A subsequent send attempt on the cancelled campaign is rejected as terminal.
+  const retry = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-cancel-live", limit: 10 })
+    }),
+    env
+  });
+  assert.equal(retry.status, 409);
+  assert.equal(providerCalls, 1);
+});

@@ -17,6 +17,13 @@ export const CAMPAIGN_TEMPLATES = [
 
 export const CAMPAIGN_STATUSES = ["draft", "scheduled", "sending", "paused", "sent", "partial", "failed", "empty", "skipped", "cancelled"];
 
+// Once a campaign reaches one of these states it can never be sent again.
+export const TERMINAL_CAMPAIGN_STATUSES = ["sent", "partial", "failed", "empty", "skipped", "cancelled"];
+
+export function isTerminalCampaignStatus(status) {
+  return TERMINAL_CAMPAIGN_STATUSES.includes(status);
+}
+
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 // Segments are evaluated against the newsletter_audience view, which already
