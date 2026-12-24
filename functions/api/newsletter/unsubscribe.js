@@ -22,7 +22,7 @@ export async function onRequestPost({ request, env }) {
   if (!subscriber) return errorResponse("Tautan tidak valid atau sudah kedaluwarsa.", 404);
 
   if (subscriber.status === "subscribed") {
-    await unsubscribe(env, subscriber, { source: "one_click", request });
+    await unsubscribe(env, subscriber, { source: "one_click", request, deliveryId: subscriber.delivery_id });
   }
   return json({ ok: true, subscribed: false });
 }

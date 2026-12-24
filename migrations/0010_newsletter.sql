@@ -29,7 +29,7 @@ CREATE TABLE IF NOT EXISTS newsletter_campaigns (
   content_json TEXT NOT NULL DEFAULT '{}',
   segment TEXT NOT NULL DEFAULT 'all_subscribed',
   status TEXT NOT NULL DEFAULT 'draft'
-    CHECK (status IN ('draft', 'scheduled', 'sending', 'paused', 'sent', 'cancelled')),
+    CHECK (status IN ('draft', 'scheduled', 'sending', 'paused', 'sent', 'partial', 'failed', 'empty', 'skipped', 'cancelled')),
   scheduled_at TEXT,
   created_by TEXT,
   created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')),

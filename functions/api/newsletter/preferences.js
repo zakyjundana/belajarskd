@@ -50,7 +50,7 @@ export async function onRequestPost({ request, env }) {
 
   const body = await readJson(request);
   if (body?.subscribed === false) {
-    await unsubscribe(env, subscriber, { source: "email_link", request });
+    await unsubscribe(env, subscriber, { source: "email_link", request, deliveryId: subscriber.delivery_id });
     return json({ ok: true, subscribed: false });
   }
   if (body?.subscribed === true) {

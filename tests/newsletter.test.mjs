@@ -224,10 +224,17 @@ test("unsubscribe token is signed, unguessable and survives round trips", async 
   const db = createLocalD1();
   const env = baseEnv(db);
   const token = await createUnsubscribeToken("subscriber-1", env);
-  assert.equal(await verifyUnsubscribeToken(token, env), "subscriber-1");
+  assert.deepEqual(await verifyUnsubscribeToken(token, env), { subscriberId: "subscriber-1", deliveryId: null });
   assert.equal(await verifyUnsubscribeToken(token.slice(0, -2) + "aa", env), null);
   assert.equal(await verifyUnsubscribeToken("not-a-token", env), null);
   assert.ok(!token.includes("@"));
+
+  // New tokens carry the delivery id and are tamper evident.
+  const scoped = await createUnsubscribeToken("subscriber-1", env, "delivery-9");
+  assert.deepEqual(await verifyUnsubscribeToken(scoped, env), { subscriberId: "subscriber-1", deliveryId: "delivery-9" });
+  const swapped = scoped.split(".");
+  swapped[1] = (await createUnsubscribeToken("subscriber-1", env, "delivery-10")).split(".")[1];
+  assert.equal(await verifyUnsubscribeToken(swapped.join("."), env), null, "signature binds delivery id");
 
   // A token signed with a different secret must be rejected.
   const other = baseEnv(db, { NEWSLETTER_TOKEN_SECRET: "another-secret" });

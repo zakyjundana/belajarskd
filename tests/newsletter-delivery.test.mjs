@@ -783,3 +783,280 @@ test("delivered comes from the provider webhook, and unsubscribe is reported per
   assert.equal(event.campaign_id, "c-campaign-stats");
   assert.ok(event.delivery_id);
 });
+
+// --- Round 3 review fixes -------------------------------------------------
+
+test("attribution.js is the only new public asset; the rest of assets/ stays gated", async () => {
+  const next = async () => new Response("ok", { status: 200 });
+  for (const path of ["/assets/attribution.js", "/assets/daon.png", "/assets/newsletter.js"]) {
+    const response = await middleware({ request: new Request(ORIGIN + path), env: {}, next });
+    assert.equal(response.status, 200, path + " must load for anonymous visitors");
+  }
+  for (const path of ["/assets/app.js", "/assets/account.js".replace("account.js", "competition.js"), "/assets/admin-newsletter.js"]) {
+    const response = await middleware({ request: new Request(ORIGIN + path), env: {}, next });
+    assert.equal(response.status, 302, path + " must still require authentication");
+  }
+
+  // The login redirect keeps the UTM query so the public script can recover it.
+  const redirect = await middleware({
+    request: new Request(ORIGIN + "/?utm_source=newsletter&utm_campaign=campaign_one&utm_content=cta_primary"),
+    env: {},
+    next
+  });
+  assert.equal(redirect.status, 302);
+  const location = new URL(redirect.headers.get("location"));
+  assert.equal(location.searchParams.get("next"), "/?utm_source=newsletter&utm_campaign=campaign_one&utm_content=cta_primary");
+
+  const { runInNewContext } = await import("node:vm");
+  const source = readFileSync(new URL("../assets/attribution.js", import.meta.url), "utf8");
+  const storage = new Map();
+  runInNewContext(source, {
+    URL, URLSearchParams,
+    location: { origin: ORIGIN, search: location.search },
+    document: { referrer: "" },
+    localStorage: { getItem: (key) => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) }
+  });
+  assert.equal(JSON.parse(storage.get("bskd.attribution")).utm_campaign, "campaign_one");
+  assert.equal(JSON.parse(storage.get("bskd.attribution")).utm_content, "cta_primary");
+});
+
+test("a bounce from a later campaign never steals the unsubscribe from the email that was clicked", async (t) => {
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  const { subscriberId, userId } = await subscriber(db, env, "two-campaigns@example.invalid", { displayName: "Dua" });
+
+  // Campaign A: accepted by the provider and delivered.
+  createCampaign(db, "c-a", { subject: "Campaign A" });
+  const campaignA = { id: "c-a", segment: "all_subscribed", template: "campaign_one", subject: "Campaign A", content_json: "{}" };
+  await prepareRealSend(env, campaignA, new Date());
+  globalThis.fetch = async () => new Response(JSON.stringify({ id: "msg-a" }), { status: 200, headers: { "content-type": "application/json" } });
+  const firstBatch = await processCampaignBatch(env, campaignA, { limit: 5 });
+  assert.equal(firstBatch.sent, 1);
+  const deliveryA = db.db.prepare("SELECT id, provider_message_id FROM newsletter_deliveries WHERE campaign_id = 'c-a'").get();
+  assert.equal(deliveryA.provider_message_id, "msg-a");
+
+  // Capture the links from the delivered HTML: both must carry the delivery id.
+  const { preferencesUrl, oneClickUnsubscribeUrl } = await import("../functions/_lib/newsletter.js");
+  const prefsA = await preferencesUrl(env, subscriberId, deliveryA.id);
+  const oneClickA = await oneClickUnsubscribeUrl(env, subscriberId, deliveryA.id);
+  assert.match(prefsA, /newsletter\.html\?token=/);
+  assert.match(oneClickA, /\/api\/newsletter\/unsubscribe\?token=/);
+
+  // Campaign B: the provider accepts, then the webhook marks it bounced.
+  createCampaign(db, "c-b", { subject: "Campaign B" });
+  const campaignB = { id: "c-b", segment: "all_subscribed", template: "welcome", subject: "Campaign B", content_json: "{}" };
+  await prepareRealSend(env, campaignB, new Date());
+  globalThis.fetch = async () => new Response(JSON.stringify({ id: "msg-b" }), { status: 200, headers: { "content-type": "application/json" } });
+  const secondBatch = await processCampaignBatch(env, campaignB, { limit: 5 });
+  assert.equal(secondBatch.sent, 1);
+  db.db.prepare("UPDATE newsletter_deliveries SET status = 'bounced', sent_at = ? WHERE campaign_id = 'c-b'").run(new Date(Date.now() + 1000).toISOString());
+
+  // One-click from campaign A's email.
+  const token = new URL(oneClickA).searchParams.get("token");
+  const response = await oneClickUnsubscribe({
+    request: new Request(ORIGIN + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(token), { method: "POST" }),
+    env
+  });
+  assert.equal(response.status, 200);
+
+  const events = db.db.prepare("SELECT campaign_id, delivery_id FROM newsletter_events WHERE event_type = 'unsubscribe'").all();
+  assert.equal(events.length, 1);
+  assert.equal(events[0].campaign_id, "c-a", "attributed to the clicked campaign, not the bounced one");
+  assert.equal(events[0].delivery_id, deliveryA.id);
+  assert.equal((await campaignStats(env, "c-a")).unsubscribes, 1);
+  assert.equal((await campaignStats(env, "c-b")).unsubscribes, 0);
+
+  // The opt-out is global: other campaigns cannot reach the address either.
+  const { subscriberDeliverable } = await import("../functions/_lib/newsletter.js");
+  assert.equal((await subscriberDeliverable(env, subscriberId)).ok, false);
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_subscribers WHERE id = ?").get(subscriberId).status, "unsubscribed");
+  assert.equal(db.db.prepare("SELECT user_id FROM newsletter_subscribers WHERE id = ?").get(subscriberId).user_id, userId);
+});
+
+test("footer link attributes too, legacy tokens stay valid, and account settings never pins a campaign", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  const { subscriberId } = await subscriber(db, env, "footer@example.invalid");
+
+  createCampaign(db, "c-footer");
+  await prepareRealSend(env, { id: "c-footer", segment: "all_subscribed" }, new Date());
+  const { preferencesUrl } = await import("../functions/_lib/newsletter.js");
+  // Capture the actual footer link produced while rendering the message.
+  db.db.prepare("UPDATE newsletter_campaigns SET template = 'welcome', subject = 'S', content_json = '{}' WHERE id = 'c-footer'").run();
+  const { processCampaignBatch: sendBatch } = await import("../functions/_lib/newsletter.js");
+  await sendBatch(env, { id: "c-footer", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" }, { limit: 5 });
+  assert.equal(calls.length, 1);
+  const unsubHref = calls[0].body.html.match(/href="(https:\/\/belajarskd\.pages\.dev\/newsletter\.html\?token=[^"]+)"/)[1].replaceAll("&amp;", "&");
+  const footerToken = new URL(unsubHref).searchParams.get("token");
+  const { verifyUnsubscribeToken } = await import("../functions/_lib/newsletter.js");
+  const verified = await verifyUnsubscribeToken(footerToken, env);
+  assert.equal(verified.subscriberId, subscriberId);
+  assert.ok(verified.deliveryId, "footer token carries the delivery id");
+
+  const legacy = await (await import("../functions/_lib/newsletter.js")).createUnsubscribeToken(subscriberId, env);
+  assert.equal((await verifyUnsubscribeToken(legacy, env)).deliveryId, null);
+
+  // Legacy one-click still works and falls back to the accepted delivery.
+  const legacyResponse = await oneClickUnsubscribe({
+    request: new Request(ORIGIN + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(legacy), { method: "POST" }),
+    env
+  });
+  assert.equal(legacyResponse.status, 200);
+  const legacyEvents = db.db.prepare("SELECT campaign_id FROM newsletter_events WHERE event_type = 'unsubscribe'").all();
+  assert.equal(legacyEvents.length, 1);
+  assert.equal(legacyEvents[0].campaign_id, "c-footer");
+
+  // Account settings opt-out (fresh subscriber) records no campaign attribution.
+  const other = await subscriber(db, env, "settings@example.invalid");
+  createCampaign(db, "c-settings");
+  await prepareRealSend(env, { id: "c-settings", segment: "all_subscribed" }, new Date());
+  await sendBatch(env, { id: "c-settings", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" }, { limit: 5 });
+  const cookie = await createSessionCookie(other.userId, env);
+  const { onRequestPost: consentPost } = await import("../functions/api/newsletter/consent.js");
+  const settingsResponse = await consentPost({
+    request: new Request(ORIGIN + "/api/newsletter/consent", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ subscribed: false })
+    }),
+    env
+  });
+  assert.equal(settingsResponse.status, 200);
+  const settingsEvents = db.db.prepare(
+    "SELECT COUNT(*) AS total FROM newsletter_events e JOIN newsletter_subscribers s ON s.id = e.subscriber_id WHERE e.event_type = 'unsubscribe' AND s.email = 'settings@example.invalid'"
+  ).get();
+  assert.equal(Number(settingsEvents.total), 0, "account settings opt-out is global and not pinned to a campaign");
+  assert.ok(preferencesUrl);
+
+  // Idempotent: clicking the same campaign link again adds no second event.
+  const repeat = await oneClickUnsubscribe({
+    request: new Request(ORIGIN + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(footerToken), { method: "POST" }),
+    env
+  });
+  assert.equal(repeat.status, 200);
+  assert.equal(db.db.prepare("SELECT COUNT(*) AS total FROM newsletter_events WHERE event_type = 'unsubscribe'").get().total, 1);
+});
+
+test("campaign outcome classification covers success, partial, failed, skipped and empty", async (t) => {
+  const { classifyCampaignOutcome } = await import("../functions/_lib/newsletter.js");
+  assert.equal(classifyCampaignOutcome({ accepted: 3, failed: 0, skipped: 0, pending: 0, dry: 0, real: 3 }), "sent");
+  assert.equal(classifyCampaignOutcome({ accepted: 2, failed: 1, skipped: 0, pending: 0, dry: 0, real: 3 }), "partial");
+  assert.equal(classifyCampaignOutcome({ accepted: 0, failed: 3, skipped: 0, pending: 0, dry: 0, real: 3 }), "failed");
+  assert.equal(classifyCampaignOutcome({ accepted: 0, failed: 0, skipped: 3, pending: 0, dry: 0, real: 3 }), "skipped");
+  assert.equal(classifyCampaignOutcome({ accepted: 0, failed: 0, skipped: 0, pending: 0, dry: 0, real: 0 }), "empty");
+  assert.equal(classifyCampaignOutcome({ accepted: 1, failed: 0, skipped: 0, pending: 1, dry: 0, real: 1 }), "sending");
+  assert.equal(classifyCampaignOutcome({ accepted: 0, failed: 0, skipped: 0, pending: 0, dry: 2, real: 0 }), "draft");
+
+  // 100% permanent failure: never marked sent, no sent_at.
+  stubProvider(t, [() => new Response("invalid recipient", { status: 400 })]);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  for (let i = 0; i < 2; i += 1) await subscriber(db, env, "failall" + i + "@example.invalid");
+  createCampaign(db, "c-failall");
+  const failedCampaign = { id: "c-failall", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await prepareRealSend(env, failedCampaign, new Date());
+  const failedBatch = await processCampaignBatch(env, failedCampaign, { limit: 10 });
+  assert.equal(failedBatch.sent, 0);
+  assert.equal(failedBatch.failed, 2);
+  const failedStatus = await settleCampaignStatus(env, "c-failall");
+  assert.equal(failedStatus, "failed");
+  const failedRow = db.db.prepare("SELECT status, sent_at FROM newsletter_campaigns WHERE id = 'c-failall'").get();
+  assert.equal(failedRow.status, "failed");
+  assert.equal(failedRow.sent_at, null);
+  const failedStats = await campaignStats(env, "c-failall");
+  assert.equal(failedStats.accepted, 0);
+  assert.equal(failedStats.delivered, 0);
+
+  // Partial: one recipient succeeds, one gets a hard 400.
+  const partialDb = createLocalD1();
+  const partialEnv = realSendEnv(partialDb);
+  await subscriber(partialDb, partialEnv, "good@example.invalid");
+  await subscriber(partialDb, partialEnv, "bad@example.invalid");
+  createCampaign(partialDb, "c-partial");
+  const partialCampaign = { id: "c-partial", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await prepareRealSend(partialEnv, partialCampaign, new Date());
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (url, options = {}) => {
+    const payload = JSON.parse(options.body);
+    if (payload.to[0] === "bad@example.invalid") return new Response("invalid", { status: 400 });
+    return new Response(JSON.stringify({ id: "msg-partial" }), { status: 200, headers: { "content-type": "application/json" } });
+  };
+  t.after(() => { globalThis.fetch = originalFetch; });
+  const partialBatch = await processCampaignBatch(partialEnv, partialCampaign, { limit: 10 });
+  assert.equal(partialBatch.sent, 1);
+  assert.equal(partialBatch.failed, 1);
+  assert.equal(await settleCampaignStatus(partialEnv, "c-partial"), "partial");
+
+  // All skipped (unsubscribed before sending): status skipped, nothing sent.
+  const skipDb = createLocalD1();
+  const skipEnv = realSendEnv(skipDb);
+  const skipSub = await subscriber(skipDb, skipEnv, "skipme@example.invalid");
+  createCampaign(skipDb, "c-skip");
+  const skipCampaign = { id: "c-skip", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await prepareRealSend(skipEnv, skipCampaign, new Date());
+  skipDb.db.prepare("UPDATE newsletter_subscribers SET status = 'unsubscribed' WHERE id = ?").run(skipSub.subscriberId);
+  const skipBatch = await processCampaignBatch(skipEnv, skipCampaign, { limit: 5 });
+  assert.equal(skipBatch.sent, 0);
+  assert.equal(skipBatch.skipped, 1);
+  assert.equal(await settleCampaignStatus(skipEnv, "c-skip"), "skipped");
+
+  // Empty audience: no delivery rows at all.
+  const emptyDb = createLocalD1();
+  const emptyEnv = realSendEnv(emptyDb);
+  createCampaign(emptyDb, "c-empty");
+  const emptyCampaign = { id: "c-empty", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  assert.equal(await prepareRealSend(emptyEnv, emptyCampaign, new Date()), 0);
+  await processCampaignBatch(emptyEnv, emptyCampaign, { limit: 5 });
+  assert.equal(await settleCampaignStatus(emptyEnv, "c-empty"), "empty");
+});
+
+test("pending retry keeps the campaign sending, and pause/cancel are never overwritten by finalisation", async (t) => {
+  stubProvider(t, [() => new Response("upstream down", { status: 503 })]);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  await subscriber(db, env, "pending@example.invalid");
+  createCampaign(db, "c-pending");
+  const campaign = { id: "c-pending", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await prepareRealSend(env, campaign, new Date());
+  await processCampaignBatch(env, campaign, { limit: 5, random: () => 0 });
+  assert.equal(await settleCampaignStatus(env, "c-pending"), "sending", "retry pending is not a final state");
+
+  db.db.prepare("UPDATE newsletter_campaigns SET status = 'paused' WHERE id = 'c-pending'").run();
+  assert.equal(await settleCampaignStatus(env, "c-pending"), "paused");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-pending'").get().status, "paused");
+
+  db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-pending'").run();
+  assert.equal(await settleCampaignStatus(env, "c-pending"), "cancelled");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-pending'").get().status, "cancelled");
+
+  // Send endpoint reports the classified status.
+  const partialDb = createLocalD1();
+  insertUser(partialDb.db, { id: "admin-1", email: "admin@example.invalid" });
+  const partialEnv = realSendEnv(partialDb);
+  const cookie = await createSessionCookie("admin-1", partialEnv);
+  await subscriber(partialDb, partialEnv, "ok1@example.invalid");
+  await subscriber(partialDb, partialEnv, "bad1@example.invalid");
+  createCampaign(partialDb, "c-api-partial", { status: "draft" });
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (url, options = {}) => {
+    const payload = JSON.parse(options.body);
+    if (payload.to[0] === "bad1@example.invalid") return new Response("invalid", { status: 400 });
+    return new Response(JSON.stringify({ id: "msg-api" }), { status: 200, headers: { "content-type": "application/json" } });
+  };
+  t.after(() => { globalThis.fetch = originalFetch; });
+  const response = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-api-partial", limit: 10 })
+    }),
+    env: partialEnv
+  });
+  const body = await response.json();
+  assert.equal(body.status, "partial");
+  assert.equal(body.sent, 1);
+  assert.equal(body.failed, 1);
+  assert.equal(body.stats.accepted, 1);
+  assert.equal(body.stats.delivered, 0);
+});

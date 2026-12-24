@@ -24,6 +24,19 @@ const FIELD_LABELS = {
   checklist: "Daftar rencana (satu baris per item)"
 };
 
+const STATUS_LABELS = {
+  draft: "Draft",
+  scheduled: "Terjadwal",
+  sending: "Mengirim / menunggu retry",
+  paused: "Dijeda",
+  sent: "Terkirim semua",
+  partial: "Gagal sebagian",
+  failed: "Gagal total",
+  empty: "Tanpa penerima",
+  skipped: "Semua dilewati",
+  cancelled: "Dibatalkan"
+};
+
 function message(text, kind = "") {
   const element = $("#message");
   element.textContent = text;
@@ -129,7 +142,7 @@ function renderCampaignRows() {
 
     const row = el("tr", {}, [
       el("td", {}, [el("b", { text: campaign.name }), el("div", { text: campaign.subject }) ]),
-      el("td", {}, [el("span", { className: "status " + campaign.status, text: campaign.status })]),
+      el("td", {}, [el("span", { className: "status " + campaign.status, text: STATUS_LABELS[campaign.status] || campaign.status })]),
       el("td", { text: (state.segments.find((segment) => segment.key === campaign.segment) || {}).label || campaign.segment }),
       el("td", { text: "diterima " + (stats.delivered || 0) + " · diserahkan ke provider " + (stats.accepted || 0) + " · antre " + (stats.pending || 0) + " · gagal " + ((stats.deliveries || {}).failed || 0) + " · bounce " + (stats.bounced || 0) + " · komplain " + (stats.complaints || 0) + " · dry-run " + (stats.dryRunDeliveries || 0) }),
       el("td", { text: (stats.clickThroughRate || 0) + "% · " + (stats.uniqueClicks || 0) + " klik · " + (stats.referralClicks || 0) + " referral" }),

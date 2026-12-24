@@ -15,7 +15,7 @@ export const CAMPAIGN_TEMPLATES = [
   { id: "campaign_one", label: "Campaign 1 — Sudah Sejauh Mana?", description: "Kampanye retensi pertama dengan tiga CTA." }
 ];
 
-export const CAMPAIGN_STATUSES = ["draft", "scheduled", "sending", "paused", "sent", "cancelled"];
+export const CAMPAIGN_STATUSES = ["draft", "scheduled", "sending", "paused", "sent", "partial", "failed", "empty", "skipped", "cancelled"];
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -125,11 +125,26 @@ export function newsletterTokenSecret(env) {
   return tokenSecret(env);
 }
 
+async function safeEqual(expected, actual) {
+  if (typeof expected !== "string" || typeof actual !== "string" || expected.length !== actual.length) return false;
+  let diff = 0;
+  for (let i = 0; i < expected.length; i++) diff |= expected.charCodeAt(i) ^ actual.charCodeAt(i);
+  return diff === 0;
+}
+
 // The unsubscribe token is derived, never stored, and contains no email
-// address: it is a random subscriber id plus an HMAC over that id.
-export async function createUnsubscribeToken(subscriberId, env) {
+// address. Two shapes are accepted:
+//   new:      base64url({s: subscriberId, d: deliveryId}) . hmac("newsletter:s|d")
+//   legacy:   base64url(subscriberId) . hmac("newsletter:s")
+// The delivery id lets an unsubscribe be attributed to the exact campaign the
+// recipient clicked, instead of guessing from the most recent send.
+export async function createUnsubscribeToken(subscriberId, env, deliveryId = null) {
   const secret = tokenSecret(env);
   if (!secret) throw new Error("Newsletter token secret is not configured.");
+  if (deliveryId) {
+    const payload = base64UrlEncode(JSON.stringify({ s: subscriberId, d: deliveryId }));
+    return payload + "." + await hmac(secret, "newsletter:" + subscriberId + "|" + deliveryId);
+  }
   return base64UrlEncode(subscriberId) + "." + await hmac(secret, "newsletter:" + subscriberId);
 }
 
@@ -140,13 +155,21 @@ export async function verifyUnsubscribeToken(token, env) {
   const parts = token.split(".");
   if (parts.length !== 2 || !/^[A-Za-z0-9_-]+$/.test(parts[0]) || !/^[A-Za-z0-9_-]{43}$/.test(parts[1])) return null;
   try {
-    const subscriberId = base64UrlDecode(parts[0]);
-    if (!subscriberId || subscriberId.length > 128) return null;
-    const expected = await hmac(secret, "newsletter:" + subscriberId);
-    if (expected.length !== parts[1].length) return null;
-    let diff = 0;
-    for (let i = 0; i < expected.length; i++) diff |= expected.charCodeAt(i) ^ parts[1].charCodeAt(i);
-    return diff === 0 ? subscriberId : null;
+    const decoded = base64UrlDecode(parts[0]);
+    if (!decoded || decoded.length > 512) return null;
+
+    let payload = null;
+    try { payload = JSON.parse(decoded); } catch { payload = null; }
+
+    if (payload && typeof payload === "object" && typeof payload.s === "string" && typeof payload.d === "string") {
+      if (!payload.s || payload.s.length > 128 || !payload.d || payload.d.length > 128) return null;
+      const expected = await hmac(secret, "newsletter:" + payload.s + "|" + payload.d);
+      return (await safeEqual(expected, parts[1])) ? { subscriberId: payload.s, deliveryId: payload.d } : null;
+    }
+
+    if (decoded.length > 128) return null;
+    const expected = await hmac(secret, "newsletter:" + decoded);
+    return (await safeEqual(expected, parts[1])) ? { subscriberId: decoded, deliveryId: null } : null;
   } catch {
     return null;
   }
@@ -181,14 +204,14 @@ export function siteUrl(env) {
 }
 
 // Footer link: opens the preferences page with the signed token.
-export async function preferencesUrl(env, subscriberId) {
-  const token = await createUnsubscribeToken(subscriberId, env);
+export async function preferencesUrl(env, subscriberId, deliveryId = null) {
+  const token = await createUnsubscribeToken(subscriberId, env, deliveryId);
   return siteUrl(env) + "/newsletter.html?token=" + encodeURIComponent(token);
 }
 
 // RFC 8058 target: a POST-only endpoint that mail clients call directly.
-export async function oneClickUnsubscribeUrl(env, subscriberId) {
-  const token = await createUnsubscribeToken(subscriberId, env);
+export async function oneClickUnsubscribeUrl(env, subscriberId, deliveryId = null) {
+  const token = await createUnsubscribeToken(subscriberId, env, deliveryId);
   return siteUrl(env) + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(token);
 }
 
@@ -214,11 +237,12 @@ export async function getSubscriptionForUser(env, userId) {
 }
 
 export async function getSubscriptionByToken(env, token) {
-  const subscriberId = await verifyUnsubscribeToken(token, env);
-  if (!subscriberId) return null;
-  return env.DB.prepare(
+  const verified = await verifyUnsubscribeToken(token, env);
+  if (!verified) return null;
+  const row = await env.DB.prepare(
     "SELECT id, user_id, email, status, consented_at, unsubscribed_at FROM newsletter_subscribers WHERE id = ? LIMIT 1"
-  ).bind(subscriberId).first();
+  ).bind(verified.subscriberId).first();
+  return row ? { ...row, delivery_id: verified.deliveryId || null } : null;
 }
 
 // Opt-in is always explicit. `pending: true` records consent at registration
@@ -285,7 +309,7 @@ export async function activatePendingSubscription(env, userId) {
   return true;
 }
 
-export async function unsubscribe(env, subscriber, { source, request }) {
+export async function unsubscribe(env, subscriber, { source, request, deliveryId = null }) {
   if (!subscriber) return false;
   const now = new Date().toISOString();
   await env.DB.prepare(
@@ -299,17 +323,30 @@ export async function unsubscribe(env, subscriber, { source, request }) {
     ipHash: request ? await hashIp(request, env) : null
   });
 
-  // Attribute the unsubscribe to the most recent campaign that reached this
-  // subscriber so unsubscribe rate can be reported per campaign.
-  const latest = await env.DB.prepare(
-    "SELECT id, campaign_id FROM newsletter_deliveries WHERE subscriber_id = ? AND status IN ('sent', 'bounced', 'complained') ORDER BY sent_at DESC LIMIT 1"
-  ).bind(subscriber.id).first();
-  if (latest) {
+  // Attribution uses the signed delivery id carried by the email link. Only a
+  // delivery that actually belongs to this subscriber counts, and only for the
+  // email-originated sources: an opt-out from account settings is global and is
+  // never pinned to a campaign.
+  let attribution = null;
+  if (deliveryId && (source === "one_click" || source === "email_link")) {
+    attribution = await env.DB.prepare(
+      "SELECT id, campaign_id FROM newsletter_deliveries WHERE id = ? AND subscriber_id = ? LIMIT 1"
+    ).bind(deliveryId, subscriber.id).first();
+  }
+  if (!attribution && (source === "one_click" || source === "email_link")) {
+    // Legacy links carry no delivery id. Fall back only to a delivery that the
+    // provider accepted and that did not bounce, so a failed send is never
+    // credited with the unsubscribe.
+    attribution = await env.DB.prepare(
+      "SELECT id, campaign_id FROM newsletter_deliveries WHERE subscriber_id = ? AND status IN ('sent', 'complained') ORDER BY sent_at DESC LIMIT 1"
+    ).bind(subscriber.id).first();
+  }
+  if (attribution) {
     const existing = await env.DB.prepare(
       "SELECT id FROM newsletter_events WHERE delivery_id = ? AND event_type = 'unsubscribe' LIMIT 1"
-    ).bind(latest.id).first();
+    ).bind(attribution.id).first();
     if (!existing) {
-      await recordEvent(env, { campaignId: latest.campaign_id, deliveryId: latest.id, subscriberId: subscriber.id, type: "unsubscribe", detail: { source } });
+      await recordEvent(env, { campaignId: attribution.campaign_id, deliveryId: attribution.id, subscriberId: subscriber.id, type: "unsubscribe", detail: { source } });
     }
   }
   return true;
@@ -596,29 +633,62 @@ export async function prepareRealSend(env, campaign, now = new Date()) {
   return enqueueDeliveries(env, campaign, now);
 }
 
-// Decides the final campaign status. A campaign only becomes `sent` when no
-// work is pending and at least one real (non-rehearsal) delivery exists, or
-// when it never had any delivery at all (empty audience). Rehearsal rows are
-// left as draft so a dry-run tick can never mark a campaign as sent.
+// Decides the final campaign status from the delivery rows:
+//   pending retry/queue            -> sending
+//   rehearsal rows only            -> draft  (a dry-run never marks a send)
+//   no recipients at all           -> empty
+//   accepted by provider, no fails -> sent
+//   accepted + failures/skips      -> partial
+//   accepted none, some failed     -> failed
+//   every recipient skipped        -> skipped
+// paused/cancelled are never overwritten.
+export function classifyCampaignOutcome({ accepted, failed, skipped, pending, dry, real }) {
+  if (pending > 0) return "sending";
+  if (real === 0 && dry > 0) return "draft";
+  if (real === 0) return "empty";
+  if (accepted > 0) return (failed > 0 || skipped > 0) ? "partial" : "sent";
+  if (failed > 0) return "failed";
+  return "skipped";
+}
+
 export async function settleCampaignStatus(env, campaignId, now = new Date()) {
+  const current = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaignId).first();
+  if (!current) return null;
+  if (!["sending", "scheduled"].includes(current.status)) return current.status;
+
   const pending = await remainingQueued(env, campaignId);
-  if (pending > 0) {
-    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status IN ('sending', 'scheduled')").bind(now.toISOString(), campaignId).run();
-    return "sending";
-  }
   const counts = await env.DB.prepare(
-    "SELECT SUM(CASE WHEN status = 'dry_run' THEN 1 ELSE 0 END) AS dry, SUM(CASE WHEN status IN ('sent', 'bounced', 'complained', 'failed', 'skipped') THEN 1 ELSE 0 END) AS real FROM newsletter_deliveries WHERE campaign_id = ?"
+    "SELECT " +
+    "SUM(CASE WHEN status = 'dry_run' THEN 1 ELSE 0 END) AS dry, " +
+    "SUM(CASE WHEN status IN ('sent', 'bounced', 'complained') THEN 1 ELSE 0 END) AS accepted, " +
+    "SUM(CASE WHEN status = 'failed' THEN 1 ELSE 0 END) AS failed, " +
+    "SUM(CASE WHEN status = 'skipped' THEN 1 ELSE 0 END) AS skipped, " +
+    "SUM(CASE WHEN status IN ('sent', 'bounced', 'complained', 'failed', 'skipped') THEN 1 ELSE 0 END) AS real " +
+    "FROM newsletter_deliveries WHERE campaign_id = ?"
   ).bind(campaignId).first();
-  const dry = Number(counts?.dry || 0);
-  const real = Number(counts?.real || 0);
-  if (dry > 0 && real === 0) {
-    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'draft', updated_at = ? WHERE id = ? AND status = 'sending'").bind(now.toISOString(), campaignId).run();
+
+  const outcome = classifyCampaignOutcome({
+    pending,
+    dry: Number(counts?.dry || 0),
+    accepted: Number(counts?.accepted || 0),
+    failed: Number(counts?.failed || 0),
+    skipped: Number(counts?.skipped || 0),
+    real: Number(counts?.real || 0)
+  });
+
+  const stamp = now.toISOString();
+  if (outcome === "draft") {
+    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'draft', updated_at = ? WHERE id = ? AND status = 'sending'").bind(stamp, campaignId).run();
     return "draft";
   }
+  if (outcome === "sending") {
+    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status IN ('sending', 'scheduled')").bind(stamp, campaignId).run();
+    return "sending";
+  }
   await env.DB.prepare(
-    "UPDATE newsletter_campaigns SET status = 'sent', sent_at = COALESCE(sent_at, ?), updated_at = ? WHERE id = ? AND status IN ('sending', 'scheduled')"
-  ).bind(now.toISOString(), now.toISOString(), campaignId).run();
-  return "sent";
+    "UPDATE newsletter_campaigns SET status = ?, sent_at = CASE WHEN ? IN ('sent', 'partial') THEN COALESCE(sent_at, ?) ELSE sent_at END, updated_at = ? WHERE id = ? AND status IN ('sending', 'scheduled')"
+  ).bind(outcome, outcome, stamp, stamp, campaignId).run();
+  return outcome;
 }
 
 // Sends at most `limit` deliveries for a campaign. In dry-run, or while sending
@@ -698,10 +768,10 @@ export async function processCampaignBatch(env, campaign, options = {}) {
 
     const message = renderCampaignEmail(env, campaign, {
       name: await displayNameFor(env, row.subscriber_id),
-      unsubscribeUrl: await preferencesUrl(env, row.subscriber_id),
+      unsubscribeUrl: await preferencesUrl(env, row.subscriber_id, row.id),
       deliveryId: row.id,
       clickToken: await createClickToken(row.id, env),
-      oneClickUrl: await oneClickUnsubscribeUrl(env, row.subscriber_id)
+      oneClickUrl: await oneClickUnsubscribeUrl(env, row.subscriber_id, row.id)
     });
 
     try {

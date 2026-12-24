@@ -108,7 +108,7 @@ Preview lokal: `node scripts/preview-newsletter-templates.mjs` → `artifacts/ne
 - **Pause/cancel**: status campaign dibaca ulang sebelum setiap pengiriman; bila bukan `sending`, batch berhenti dan klaim dilepas.
 - **Status campaign**: `sent` hanya ketika tidak ada `queued`, `processing`, atau `failed` retryable yang tersisa.
 - **Dry-run** (default terkunci): baris ditandai `dry_run`, tidak dihitung sebagai delivery, dan saat pengiriman nyata dimulai (`prepareRealSend`) baris `dry_run` dihapus lalu di-enqueue ulang sesuai segmen saat itu.
-- **Status akhir** (`settleCampaignStatus`): `sent` hanya ketika tidak ada antrean dan ada minimal satu baris non-rehearsal (atau tidak ada baris sama sekali); campaign yang hanya berisi baris `dry_run` dikembalikan ke `draft`.
+- **Status akhir** (`settleCampaignStatus` / `classifyCampaignOutcome`): `sending` bila masih ada antrean/retry; `draft` bila hanya ada baris rehearsal; `empty` bila tidak ada penerima; `sent` bila semua penerima diterima provider tanpa kegagalan; `partial` bila sebagian gagal/dilewati; `failed` bila tidak ada yang diterima provider dan ada yang gagal; `skipped` bila semua penerima dilewati. `paused` dan `cancelled` tidak pernah ditimpa. `sent_at` hanya diisi untuk `sent`/`partial`.
 - **Scheduler**: `POST /api/newsletter/scheduler/tick`. Middleware meloloskannya tanpa sesi, tetapi handler mewajibkan `NEWSLETTER_SCHEDULER_ENABLED=true` + bearer `NEWSLETTER_SCHEDULER_SECRET` (≥16 karakter, timing-safe). Ia memproses campaign `scheduled` yang jatuh tempo dan `sending` yang masih punya antrean, sampai 5 campaign × 6 batch per tick, menghormati pause/cancel/kuota/retry. Tick dalam mode terkunci hanya melakukan rehearsal dan tidak pernah mengubah status campaign. Tidak ada cron baru yang dibuat.
 
 ## 8. Webhook Resend
@@ -119,7 +119,7 @@ Endpoint `https://belajarskd.pages.dev/api/webhooks/resend` dengan event `email.
 
 `/admin/newsletter.html`: statistik pengguna, subscriber aktif, pending, unsub, suppression, signup dari campaign; hitungan segmen; composer dengan preview desktop/mobile; aksi draft/duplikat/jadwal/jeda/batal/kirim; baris campaign menampilkan **diterima** (webhook `email.delivered`), **diserahkan ke provider** (diterima API Resend), antre, gagal, bounce, komplain, dry-run, klik, referral, dan unsubscribe per campaign.
 
-Definisi metrik: `accepted` = provider menerima permintaan kirim; `delivered` = webhook `email.delivered` diterima; CTR dan unsubscribe rate memakai `delivered` sebagai penyebut; unsubscribe diatribusikan ke campaign terakhir yang berhasil menjangkau subscriber tersebut melalui event `unsubscribe`.
+Definisi metrik: `accepted` = provider menerima permintaan kirim; `delivered` = webhook `email.delivered` diterima; CTR dan unsubscribe rate memakai `delivered` sebagai penyebut. Unsubscribe dari tautan email (footer maupun one-click) diatribusikan lewat token bertanda tangan yang membawa `deliveryId`; token lama tanpa `deliveryId` tetap diterima dan jatuh ke pengiriman terakhir yang tidak bounced. Opt-out dari pengaturan akun bersifat global dan tidak dipasangkan ke campaign mana pun.
 
 ## 10. Migrasi & deployment
 
