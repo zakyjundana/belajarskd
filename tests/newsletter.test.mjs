@@ -9,6 +9,7 @@ import { createLocalD1, insertUser } from "./d1-shim.mjs";
 import { createSessionCookie } from "../functions/_lib/auth.js";
 import {
   addSuppression,
+  activatePendingSubscription,
   audienceStats,
   CAMPAIGN_TEMPLATES,
   canDeliverEmail,
@@ -74,14 +75,18 @@ async function adminEnv(db, overrides = {}) {
   return { env, cookie };
 }
 
-async function makeSubscriber(db, env, { id, email, userId = null, source = "account_settings", request } = {}) {
-  const result = await subscribeUser(env, { userId, email, source, request });
-  assert.equal(result.ok, true);
-  if (id) {
-    db.db.prepare("UPDATE newsletter_subscribers SET id = ? WHERE email = ?").run(id, email);
-    return id;
+let fixtureCounter = 0;
+
+async function makeSubscriber(db, env, { email, userId = null, source = "account_settings", request } = {}) {
+  let ownerId = userId;
+  if (!ownerId) {
+    fixtureCounter += 1;
+    ownerId = "fixture-user-" + fixtureCounter;
+    insertUser(db.db, { id: ownerId, email, verified: true });
   }
-  return result.subscriberId;
+  const result = await subscribeUser(env, { userId: ownerId, email, source, request });
+  assert.equal(result.ok, true);
+  return { subscriberId: result.subscriberId, userId: ownerId };
 }
 
 function withBlockedFetch(t) {
@@ -109,7 +114,7 @@ test("0010 newsletter migration creates all tables, the audience view and leaves
   assert.equal(Number(subscribers.total), 0, "existing users must not be auto-subscribed");
 });
 
-test("consent is explicit: registration only subscribes when the checkbox is true", async (t) => {
+test("registration consent is pending until the email is verified", async (t) => {
   const calls = withBlockedFetch(t);
   const db = createLocalD1();
   const env = baseEnv(db, {
@@ -130,15 +135,52 @@ test("consent is explicit: registration only subscribes when the checkbox is tru
     newsletter_consent: true
   } }), env });
 
-  const subscribed = db.db.prepare("SELECT email, status, consent_source FROM newsletter_subscribers").all();
-  assert.equal(subscribed.length, 1);
-  assert.equal(subscribed[0].email, "dengan@example.invalid");
-  assert.equal(subscribed[0].consent_source, "registration");
+  const pending = db.db.prepare("SELECT email, status, consent_source, user_id FROM newsletter_subscribers").all();
+  assert.equal(pending.length, 1);
+  assert.equal(pending[0].email, "dengan@example.invalid");
+  assert.equal(pending[0].consent_source, "registration");
+  assert.equal(pending[0].status, "pending", "consent starts pending until verification");
 
   const logs = db.db.prepare("SELECT action, source FROM newsletter_consent_logs").all();
-  assert.deepEqual(logs.map((row) => row.action), ["subscribed"]);
+  assert.deepEqual(logs.map((row) => row.action), ["pending"]);
   assert.equal(logs[0].source, "registration");
-  assert.ok(calls.every(([url]) => String(url).includes("api.resend.com") || true) || true);
+
+  // Still pending: nothing enters the audience view or a campaign queue.
+  const counts = await segmentCounts(env);
+  assert.equal(counts.all_subscribed, 0);
+  assert.ok(!calls.some(([url]) => String(url) !== "https://api.resend.com/emails"), "only the transactional verification call was attempted, and it was blocked by the stub");
+
+  // Verifying the email activates the pending consent.
+  db.db.prepare("UPDATE users SET email_verified_at = ? WHERE email = ?").run(new Date().toISOString(), "dengan@example.invalid");
+  const activated = await activatePendingSubscription(env, pending[0].user_id);
+  assert.equal(activated, true);
+  const row = db.db.prepare("SELECT status FROM newsletter_subscribers WHERE email = 'dengan@example.invalid'").get();
+  assert.equal(row.status, "subscribed");
+  assert.equal((await segmentCounts(env)).all_subscribed, 1);
+  const verifiedLog = db.db.prepare("SELECT action, source FROM newsletter_consent_logs ORDER BY created_at").all();
+  assert.equal(verifiedLog.at(-1).source, "registration_verified");
+});
+
+test("re-registering an existing unverified account cannot change its consent", async (t) => {
+  withBlockedFetch(t);
+  const db = createLocalD1();
+  const env = baseEnv(db, {
+    PASSWORD_PEPPER: "pepper-for-newsletter-tests-0123456789",
+    RESEND_API_KEY: "re_test_key",
+    EMAIL_FROM: "Belajar SKD <no-reply@example.invalid>"
+  });
+
+  insertUser(db.db, { id: "lama", email: "lama@example.invalid", verified: false });
+  await makeSubscriber(db, env, { email: "lama@example.invalid", userId: "lama" });
+  db.db.prepare("UPDATE newsletter_subscribers SET status = 'unsubscribed' WHERE email = 'lama@example.invalid'").run();
+
+  await register({ request: jsonRequest("/api/auth/register", { body: {
+    email: "lama@example.invalid", password: "correct horse battery staple",
+    newsletter_consent: true
+  } }), env });
+
+  const row = db.db.prepare("SELECT status FROM newsletter_subscribers WHERE email = 'lama@example.invalid'").get();
+  assert.equal(row.status, "unsubscribed", "an existing account's opt-out must survive a re-registration attempt");
 });
 
 test("account settings can opt in and opt out, and status reflects the choice", async (t) => {
@@ -197,7 +239,7 @@ test("preferences link and RFC 8058 one-click unsubscribe work without login", a
   const db = createLocalD1();
   const env = baseEnv(db);
   insertUser(db.db, { id: "user-2", email: "tautan@example.invalid" });
-  const subscriberId = await makeSubscriber(db, env, { email: "tautan@example.invalid", userId: "user-2" });
+  const { subscriberId } = await makeSubscriber(db, env, { email: "tautan@example.invalid", userId: "user-2" });
   const token = await createUnsubscribeToken(subscriberId, env);
 
   const view = await preferencesGet({ request: jsonRequest("/api/newsletter/preferences?token=" + encodeURIComponent(token), { method: "GET" }), env });
@@ -288,10 +330,11 @@ test("segments separate known activity from unknown activity", async () => {
   // u-new has no recorded activity yet, so it lands in the unknown bucket.
   assert.equal(counts.unknown_activity, 1);
 
-  // Insert a subscriber with no user row at all -> still counted as unknown.
+  // A subscriber row without a verified account never reaches the audience.
   db.db.prepare("INSERT INTO newsletter_subscribers (id, email, consent_source, consent_policy_version) VALUES ('orphan', 'orphan@example.invalid', 'test', 'v1')").run();
   const withOrphan = await segmentCounts(env, now);
-  assert.equal(withOrphan.unknown_activity, 2);
+  assert.equal(withOrphan.unknown_activity, 1);
+  assert.equal(withOrphan.all_subscribed, 3, "orphan rows without a verified account are excluded");
   assert.equal(withOrphan.active_7d, 1, "unknown activity is excluded from active");
 });
 
@@ -486,7 +529,8 @@ test("explicit real send uses the provider stub, re-checks consent and adds one-
 
   const email = sent[0].body;
   assert.deepEqual(email.to, ["pembaca@example.invalid"]);
-  assert.match(email.headers["List-Unsubscribe"], /^<https:\/\/belajarskd\.pages\.dev\/newsletter\.html\?token=/);
+  assert.match(email.headers["List-Unsubscribe"], /^<https:\/\/belajarskd\.pages\.dev\/api\/newsletter\/unsubscribe\?token=/);
+  assert.match(email.html, /href="https:\/\/belajarskd\.pages\.dev\/newsletter\.html\?token=/, "footer link opens the preferences page");
   assert.equal(email.headers["List-Unsubscribe-Post"], "List-Unsubscribe=One-Click");
   assert.ok(email.html.includes("Halo Aulia,"), "greets by first name");
   assert.ok(!email.html.includes("pembaca@example.invalid"), "email address is not embedded in the body");

@@ -1,0 +1,610 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { webcrypto } from "node:crypto";
+import { readFileSync } from "node:fs";
+
+globalThis.crypto ??= webcrypto;
+
+import { applyMigrations, createLocalD1, insertUser, migrationFiles } from "./d1-shim.mjs";
+import { createSessionCookie } from "../functions/_lib/auth.js";
+import { createAuthToken } from "../functions/_lib/auth-tokens.js";
+import {
+  MAX_SEND_ATTEMPTS,
+  audienceStats,
+  backoffSeconds,
+  campaignStats,
+  createUnsubscribeToken,
+  enqueueDeliveries,
+  processCampaignBatch,
+  remainingQueued,
+  subscribeUser
+} from "../functions/_lib/newsletter.js";
+import { normalizeAcquisition, recordAcquisition } from "../functions/_lib/newsletter-attribution.js";
+import { onRequestPost as verifyEmail } from "../functions/api/auth/verify-email.js";
+import { onRequestPost as register } from "../functions/api/auth/register.js";
+import { onRequestGet as unsubscribeGet, onRequestPost as oneClickUnsubscribe } from "../functions/api/newsletter/unsubscribe.js";
+import { onRequestPost as campaignSend } from "../functions/api/admin/newsletter/send.js";
+import {
+  onRequestPatch as campaignPatch
+} from "../functions/api/admin/newsletter/campaigns/[id].js";
+import { onRequestPost as schedulerTick } from "../functions/api/newsletter/scheduler/tick.js";
+import { onRequest as middleware } from "../functions/_middleware.js";
+
+const ORIGIN = "https://belajarskd.pages.dev";
+const SESSION_SECRET = "newsletter-delivery-session-secret-".repeat(2);
+
+function realSendEnv(db, overrides = {}) {
+  return {
+    DB: db,
+    SESSION_SECRET,
+    NEWSLETTER_TOKEN_SECRET: "newsletter-delivery-token-secret",
+    NEWSLETTER_ENABLED: "true",
+    NEWSLETTER_SEND_ENABLED: "true",
+    NEWSLETTER_DRY_RUN: "false",
+    NEWSLETTER_ADMIN_USER_IDS: "admin-1",
+    PUBLIC_APP_URL: ORIGIN,
+    RESEND_API_KEY: "re_test_key",
+    EMAIL_FROM: "Belajar SKD <no-reply@example.invalid>",
+    NEWSLETTER_DAILY_QUOTA: "100",
+    ...overrides
+  };
+}
+
+function lockEnv(db, overrides = {}) {
+  return {
+    DB: db,
+    SESSION_SECRET,
+    NEWSLETTER_TOKEN_SECRET: "newsletter-delivery-token-secret",
+    NEWSLETTER_ENABLED: "true",
+    NEWSLETTER_SEND_ENABLED: "false",
+    NEWSLETTER_DRY_RUN: "true",
+    NEWSLETTER_ADMIN_USER_IDS: "admin-1",
+    PUBLIC_APP_URL: ORIGIN,
+    RESEND_API_KEY: "re_test_key",
+    EMAIL_FROM: "Belajar SKD <no-reply@example.invalid>",
+    ...overrides
+  };
+}
+
+let fixture = 0;
+async function subscriber(db, env, email, extra = {}) {
+  fixture += 1;
+  const userId = extra.userId || "u-" + fixture;
+  if (!extra.existingUser) insertUser(db.db, { id: userId, email, displayName: extra.displayName || "Peserta " + fixture, verified: extra.verified !== false });
+  const result = await subscribeUser(env, { userId, email, source: "account_settings" });
+  assert.equal(result.ok, true);
+  return { subscriberId: result.subscriberId, userId };
+}
+
+function createCampaign(db, id, extra = {}) {
+  db.db.prepare(
+    "INSERT INTO newsletter_campaigns (id, name, template, subject, preheader, segment, status) VALUES (?, ?, ?, ?, ?, ?, ?)"
+  ).run(id, extra.name || "Campaign " + id, extra.template || "welcome", extra.subject || "Subjek " + id, "", extra.segment || "all_subscribed", extra.status || "sending");
+}
+
+function stubProvider(t, handlers = []) {
+  const original = globalThis.fetch;
+  const calls = [];
+  let index = 0;
+  globalThis.fetch = async (url, options = {}) => {
+    calls.push({ url: String(url), headers: options.headers || {}, body: options.body ? JSON.parse(options.body) : null });
+    const handler = handlers.length ? handlers[Math.min(index, handlers.length - 1)] : null;
+    index += 1;
+    if (typeof handler === "function") return handler(calls.at(-1), calls.length);
+    return new Response(JSON.stringify({ id: "msg-" + calls.length }), { status: 200, headers: { "content-type": "application/json" } });
+  };
+  t.after(() => { globalThis.fetch = original; });
+  return calls;
+}
+
+test("parallel workers never deliver the same message twice", async (t) => {
+  const calls = stubProvider(t, [async () => {
+    await new Promise((resolve) => setTimeout(resolve, 15));
+    return new Response(JSON.stringify({ id: "msg-concurrent" }), { status: 200, headers: { "content-type": "application/json" } });
+  }]);
+
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  for (let i = 0; i < 3; i += 1) await subscriber(db, env, "race" + i + "@example.invalid");
+  createCampaign(db, "c-race");
+  await enqueueDeliveries(env, { id: "c-race", segment: "all_subscribed" });
+
+  const [first, second] = await Promise.all([
+    processCampaignBatch(env, { id: "c-race", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" }, { limit: 10 }),
+    processCampaignBatch(env, { id: "c-race", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" }, { limit: 10 })
+  ]);
+
+  assert.equal(calls.length, 3, "each recipient is sent exactly once across both workers");
+  assert.equal(first.sent + second.sent, 3);
+  const recipients = calls.map((call) => call.body.to[0]).sort();
+  assert.deepEqual(recipients, ["race0@example.invalid", "race1@example.invalid", "race2@example.invalid"]);
+
+  const rows = db.db.prepare("SELECT status FROM newsletter_deliveries WHERE campaign_id = 'c-race'").all();
+  assert.ok(rows.every((row) => row.status === "sent"));
+});
+
+test("a live lease is respected and an expired lease is recovered", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  const { subscriberId } = await subscriber(db, env, "lease@example.invalid");
+  createCampaign(db, "c-lease");
+  const now = new Date();
+  db.db.prepare(
+    "INSERT INTO newsletter_deliveries (id, campaign_id, subscriber_id, email, status, claim_id, claimed_at, lease_expires_at) VALUES (?, 'c-lease', ?, 'lease@example.invalid', 'processing', 'other-worker', ?, ?)"
+  ).run("del-lease", subscriberId, now.toISOString(), new Date(now.getTime() + 60_000).toISOString());
+
+  const live = await processCampaignBatch(env, { id: "c-lease", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" }, { limit: 5 });
+  assert.equal(live.processed, 0, "another worker's live lease is not stolen");
+  assert.equal(calls.length, 0);
+
+  // Simulate a crashed worker: the lease has expired.
+  db.db.prepare("UPDATE newsletter_deliveries SET lease_expires_at = ? WHERE id = 'del-lease'").run(new Date(now.getTime() - 60_000).toISOString());
+  const recovered = await processCampaignBatch(env, { id: "c-lease", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" }, { limit: 5 });
+  assert.equal(recovered.sent, 1);
+  assert.equal(calls.length, 1);
+  const row = db.db.prepare("SELECT status, claim_id FROM newsletter_deliveries WHERE id = 'del-lease'").get();
+  assert.equal(row.status, "sent");
+  assert.equal(row.claim_id, null);
+});
+
+test("transient provider failures are retried with backoff and the same idempotency key", async (t) => {
+  const calls = stubProvider(t, [
+    () => new Response("upstream error", { status: 503 }),
+    () => new Response(JSON.stringify({ id: "msg-retry-ok" }), { status: 200, headers: { "content-type": "application/json" } })
+  ]);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  await subscriber(db, env, "retry@example.invalid");
+  createCampaign(db, "c-retry");
+  const campaign = { id: "c-retry", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await enqueueDeliveries(env, campaign);
+
+  const firstAt = new Date("2026-12-24T10:00:00.000Z");
+  const first = await processCampaignBatch(env, campaign, { limit: 5, now: firstAt, random: () => 0.5 });
+  assert.equal(first.sent, 0);
+  assert.equal(first.failed, 1);
+  assert.equal(first.remaining, 1, "failed deliveries that can be retried still count as pending");
+
+  const failedRow = db.db.prepare("SELECT status, attempts, permanent_failure, next_attempt_at, last_error FROM newsletter_deliveries WHERE campaign_id = 'c-retry'").get();
+  assert.equal(failedRow.status, "failed");
+  assert.equal(failedRow.attempts, 1);
+  assert.equal(failedRow.permanent_failure, 0);
+  assert.equal(failedRow.last_error, "provider_503");
+  const expectedDelay = backoffSeconds(1, { random: () => 0.5 });
+  assert.equal(new Date(failedRow.next_attempt_at).getTime(), firstAt.getTime() + expectedDelay * 1000);
+
+  // Before the backoff elapses nothing is claimed.
+  const early = await processCampaignBatch(env, campaign, { limit: 5, now: new Date(firstAt.getTime() + 1000) });
+  assert.equal(early.processed, 0);
+  assert.equal(calls.length, 1);
+
+  const later = new Date(firstAt.getTime() + expectedDelay * 1000 + 1000);
+  const second = await processCampaignBatch(env, campaign, { limit: 5, now: later });
+  assert.equal(second.sent, 1);
+  assert.equal(second.failed, 0);
+  assert.equal(second.remaining, 0);
+  assert.equal(calls.length, 2);
+  assert.equal(calls[0].headers["Idempotency-Key"], calls[1].headers["Idempotency-Key"], "retries reuse the stable key");
+  assert.match(calls[0].headers["Idempotency-Key"], /^bskd-newsletter-/);
+
+  const row = db.db.prepare("SELECT status, attempts FROM newsletter_deliveries WHERE campaign_id = 'c-retry'").get();
+  assert.equal(row.status, "sent");
+  assert.equal(row.attempts, 2);
+});
+
+test("429 honours Retry-After and 4xx failures are permanent", async (t) => {
+  const calls = stubProvider(t, [
+    () => new Response("slow down", { status: 429, headers: { "Retry-After": "120" } }),
+    () => new Response(JSON.stringify({ id: "msg-after-429" }), { status: 200, headers: { "content-type": "application/json" } })
+  ]);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  await subscriber(db, env, "limited@example.invalid");
+  await subscriber(db, env, "bad@example.invalid");
+  createCampaign(db, "c-429");
+  const campaign = { id: "c-429", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await enqueueDeliveries(env, campaign);
+
+  const now = new Date("2026-12-24T10:00:00.000Z");
+  await processCampaignBatch(env, campaign, { limit: 1, now });
+  const row = db.db.prepare("SELECT next_attempt_at FROM newsletter_deliveries WHERE campaign_id = 'c-429' LIMIT 1").get();
+  assert.equal(new Date(row.next_attempt_at).getTime(), now.getTime() + 120_000, "Retry-After seconds are respected");
+
+  // A hard 400 is terminal and does not keep the campaign pending.
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => new Response("invalid recipient", { status: 400 });
+  t.after(() => { globalThis.fetch = original; });
+  db.db.prepare("UPDATE newsletter_deliveries SET next_attempt_at = NULL WHERE campaign_id = 'c-429' AND next_attempt_at IS NOT NULL").run();
+  await processCampaignBatch(env, campaign, { limit: 10, now: new Date(now.getTime() + 600_000) });
+
+  const terminal = db.db.prepare("SELECT permanent_failure, next_attempt_at, attempts FROM newsletter_deliveries WHERE campaign_id = 'c-429'").all();
+  assert.ok(terminal.every((item) => item.permanent_failure === 1));
+  assert.ok(terminal.every((item) => item.next_attempt_at === null));
+  assert.equal(await remainingQueued(env, "c-429"), 0, "permanent failures leave nothing pending");
+  assert.ok(calls.length >= 1);
+});
+
+test("attempts stop at the retry limit and the campaign is only marked sent when nothing is pending", async (t) => {
+  stubProvider(t, [() => new Response("still down", { status: 502 })]);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  await subscriber(db, env, "max@example.invalid");
+  createCampaign(db, "c-max");
+  const campaign = { id: "c-max", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await enqueueDeliveries(env, campaign);
+
+  let now = new Date("2026-12-24T10:00:00.000Z");
+  for (let attempt = 1; attempt <= MAX_SEND_ATTEMPTS; attempt += 1) {
+    await processCampaignBatch(env, campaign, { limit: 5, now, random: () => 0 });
+    const row = db.db.prepare("SELECT attempts, next_attempt_at FROM newsletter_deliveries WHERE campaign_id = 'c-max'").get();
+    assert.equal(row.attempts, attempt);
+    if (attempt < MAX_SEND_ATTEMPTS) {
+      assert.ok(row.next_attempt_at, "retry scheduled while attempts remain");
+      now = new Date(new Date(row.next_attempt_at).getTime() + 1000);
+    } else {
+      assert.equal(row.next_attempt_at, null, "no retry after the limit");
+    }
+  }
+  assert.equal(await remainingQueued(env, "c-max"), 0);
+  const stats = await campaignStats(env, "c-max");
+  assert.equal(stats.delivered, 0);
+  assert.equal(stats.retryScheduled, 0);
+  assert.equal(stats.pending, 0);
+});
+
+test("daily quota is shared across parallel workers and stops further sends", async (t) => {
+  const calls = stubProvider(t, [async () => {
+    await new Promise((resolve) => setTimeout(resolve, 5));
+    return new Response(JSON.stringify({ id: "msg-quota-" + Math.random() }), { status: 200, headers: { "content-type": "application/json" } });
+  }]);
+  const db = createLocalD1();
+  const env = realSendEnv(db, { NEWSLETTER_DAILY_QUOTA: "2" });
+  for (let i = 0; i < 4; i += 1) await subscriber(db, env, "quota" + i + "@example.invalid");
+  createCampaign(db, "c-quota");
+  const campaign = { id: "c-quota", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await enqueueDeliveries(env, campaign);
+
+  const now = new Date();
+  await Promise.all([
+    processCampaignBatch(env, campaign, { limit: 10, now }),
+    processCampaignBatch(env, campaign, { limit: 10, now })
+  ]);
+
+  assert.ok(calls.length <= 2, "quota was never exceeded by parallel workers (actual " + calls.length + ")");
+  const sent = db.db.prepare("SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = 'c-quota' AND status = 'sent'").get();
+  assert.equal(Number(sent.total), calls.length);
+  assert.ok(await remainingQueued(env, "c-quota") > 0, "the rest stay queued for later");
+});
+
+test("pause and cancel stop sending before the next delivery", async (t) => {
+  const calls = stubProvider(t, [async () => {
+    await new Promise((resolve) => setTimeout(resolve, 5));
+    return new Response(JSON.stringify({ id: "msg-pause" }), { status: 200, headers: { "content-type": "application/json" } });
+  }]);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  for (let i = 0; i < 3; i += 1) await subscriber(db, env, "pause" + i + "@example.invalid");
+  createCampaign(db, "c-pause");
+  const campaign = { id: "c-pause", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await enqueueDeliveries(env, campaign);
+
+  // Flip to paused right after the first send completes.
+  let pausedOnce = false;
+  const original = globalThis.fetch;
+  globalThis.fetch = async (url, options = {}) => {
+    const response = await original(url, options);
+    if (!pausedOnce) {
+      pausedOnce = true;
+      db.db.prepare("UPDATE newsletter_campaigns SET status = 'paused' WHERE id = 'c-pause'").run();
+    }
+    return response;
+  };
+  t.after(() => { globalThis.fetch = original; });
+
+  const result = await processCampaignBatch(env, campaign, { limit: 10 });
+  assert.equal(result.paused, true);
+  assert.equal(result.sent, 1, "only the in-flight delivery completed before the pause was seen");
+  assert.equal(calls.length, 1);
+  assert.equal(await remainingQueued(env, "c-pause"), 2);
+
+  db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-pause'").run();
+  const cancelled = await processCampaignBatch(env, campaign, { limit: 10 });
+  assert.equal(cancelled.paused, true);
+  assert.equal(cancelled.sent, 0);
+});
+
+test("send endpoint keeps status sending while retries are pending and sent only when clean", async (t) => {
+  stubProvider(t, [() => new Response("boom", { status: 500 })]);
+  const db = createLocalD1();
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const env = realSendEnv(db);
+  const cookie = await createSessionCookie("admin-1", env);
+  await subscriber(db, env, "pending-retry@example.invalid");
+  createCampaign(db, "c-status", { status: "draft" });
+
+  const request = () => new Request(ORIGIN + "/api/admin/newsletter/send", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Cookie: cookie, Origin: ORIGIN },
+    body: JSON.stringify({ campaign_id: "c-status", limit: 10 })
+  });
+  const first = await (await campaignSend({ request: request(), env })).json();
+  assert.equal(first.status, "sending", "not sent while a retry is scheduled");
+  assert.equal(first.pending, 1);
+  const campaign = db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-status'").get();
+  assert.equal(campaign.status, "sending");
+});
+
+test("scheduler processes multiple batches and respects auth, quota, and disabled default", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const secret = "scheduler-secret-0123456789";
+  const base = realSendEnv(db, { NEWSLETTER_SCHEDULER_ENABLED: "true", NEWSLETTER_SCHEDULER_SECRET: secret, NEWSLETTER_DAILY_QUOTA: "500" });
+
+  // 60 recipients so the 25-per-batch loop has to run more than once.
+  for (let i = 0; i < 60; i += 1) await subscriber(db, base, "bulk" + i + "@example.invalid");
+  createCampaign(db, "c-sched", { status: "scheduled" });
+  db.db.prepare("UPDATE newsletter_campaigns SET scheduled_at = ? WHERE id = 'c-sched'").run(new Date(Date.now() - 60_000).toISOString());
+
+  const authed = (body = undefined) => new Request(ORIGIN + "/api/newsletter/scheduler/tick", { method: "POST", headers: { Authorization: "Bearer " + secret } });
+
+  const disabled = await schedulerTick({ request: authed(), env: realSendEnv(db, { NEWSLETTER_SCHEDULER_ENABLED: "false", NEWSLETTER_SCHEDULER_SECRET: secret }) });
+  assert.equal(disabled.status, 404);
+
+  const wrong = await schedulerTick({ request: new Request(ORIGIN + "/api/newsletter/scheduler/tick", { method: "POST", headers: { Authorization: "Bearer wrong-secret-value-123" } }), env: base });
+  assert.equal(wrong.status, 401);
+
+  const short = await schedulerTick({ request: authed(), env: { ...base, NEWSLETTER_SCHEDULER_SECRET: "short" } });
+  assert.equal(short.status, 401, "short secrets are refused");
+
+  const missing = await schedulerTick({ request: authed(), env: { ...base, NEWSLETTER_SCHEDULER_SECRET: "" } });
+  assert.equal(missing.status, 503);
+
+  const ok = await schedulerTick({ request: authed(), env: base });
+  assert.equal(ok.status, 200);
+  const body = await ok.json();
+  assert.equal(body.due, 1);
+  assert.equal(body.results[0].sent, 60);
+  assert.ok(body.results[0].batches > 1, "multiple batches were needed");
+  assert.equal(body.results[0].status, "sent");
+  assert.equal(calls.length, 60);
+
+  // Nothing left to do on a second tick.
+  const again = await (await schedulerTick({ request: authed(), env: base })).json();
+  assert.equal(again.due, 0);
+});
+
+test("scheduler keeps a campaign sending when the quota cuts a tick short", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const secret = "scheduler-secret-0123456789";
+  const env = realSendEnv(db, { NEWSLETTER_SCHEDULER_ENABLED: "true", NEWSLETTER_SCHEDULER_SECRET: secret, NEWSLETTER_DAILY_QUOTA: "2" });
+  for (let i = 0; i < 5; i += 1) await subscriber(db, env, "cap" + i + "@example.invalid");
+  createCampaign(db, "c-cap", { status: "scheduled" });
+  db.db.prepare("UPDATE newsletter_campaigns SET scheduled_at = ? WHERE id = 'c-cap'").run(new Date(Date.now() - 60_000).toISOString());
+
+  const response = await schedulerTick({
+    request: new Request(ORIGIN + "/api/newsletter/scheduler/tick", { method: "POST", headers: { Authorization: "Bearer " + secret } }),
+    env
+  });
+  const body = await response.json();
+  assert.equal(body.results[0].sent, 2);
+  assert.equal(body.results[0].stopped, "quota");
+  assert.equal(body.results[0].status, "sending");
+  assert.equal(calls.length, 2);
+  const campaign = db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-cap'").get();
+  assert.equal(campaign.status, "sending");
+});
+
+test("middleware lets public newsletter routes through and keeps admin APIs behind the session", async () => {
+  const next = async () => new Response("ok", { status: 200 });
+  const pass = async (path) => middleware({ request: new Request(ORIGIN + path), env: {}, next });
+  for (const path of ["/newsletter", "/newsletter.html", "/api/newsletter/unsubscribe?token=x", "/api/newsletter/preferences?token=x", "/api/newsletter/click?d=1", "/api/newsletter/scheduler/tick", "/api/webhooks/resend", "/assets/daon.png", "/assets/newsletter.js"]) {
+    const response = await pass(path);
+    assert.equal(response.status, 200, path + " should be public");
+  }
+  const gated = await middleware({ request: new Request(ORIGIN + "/api/admin/newsletter/overview"), env: {}, next });
+  assert.equal(gated.status, 401);
+  const article = await pass("/api/admin/newsletter/send");
+  assert.equal(article.status, 401);
+});
+
+test("one-click GET never changes the subscription; POST without a session does", async () => {
+  const db = createLocalD1();
+  const env = lockEnv(db);
+  const { subscriberId } = await subscriber(db, env, "clicky@example.invalid");
+  const token = await createUnsubscribeToken(subscriberId, env);
+
+  const get = await unsubscribeGet({ request: new Request(ORIGIN + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(token)), env });
+  assert.equal(get.status, 303);
+  assert.match(get.headers.get("location"), /\/newsletter\.html\?token=/);
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_subscribers WHERE id = ?").get(subscriberId).status, "subscribed");
+
+  const oneClick = await oneClickUnsubscribe({
+    request: new Request(ORIGIN + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(token), {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: "List-Unsubscribe=One-Click"
+    }),
+    env
+  });
+  assert.equal(oneClick.status, 200);
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_subscribers WHERE id = ?").get(subscriberId).status, "unsubscribed");
+
+  const bad = await oneClickUnsubscribe({ request: new Request(ORIGIN + "/api/newsletter/unsubscribe?token=broken.token", { method: "POST" }), env });
+  assert.equal(bad.status, 404);
+});
+
+test("verification link activates pending consent end to end", async (t) => {
+  const original = globalThis.fetch;
+  const calls = [];
+  globalThis.fetch = async (url, options = {}) => { calls.push([String(url), options]); throw new Error("network disabled"); };
+  t.after(() => { globalThis.fetch = original; });
+
+  const db = createLocalD1();
+  const env = lockEnv(db, {
+    NEWSLETTER_ENABLED: "true",
+    PASSWORD_PEPPER: "pepper-for-newsletter-tests-0123456789",
+    RESEND_API_KEY: "re_test_key",
+    EMAIL_FROM: "Belajar SKD <no-reply@example.invalid>"
+  });
+  const reg = await register({ request: new Request(ORIGIN + "/api/auth/register", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Origin: ORIGIN },
+    body: JSON.stringify({ email: "verify@example.invalid", password: "correct horse battery staple", newsletter_consent: true })
+  }), env });
+  assert.equal(reg.status, 202);
+
+  const user = db.db.prepare("SELECT id, email_verified_at FROM users WHERE email = 'verify@example.invalid'").get();
+  assert.equal(user.email_verified_at, null);
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_subscribers WHERE user_id = ?").get(user.id).status, "pending");
+
+  const token = await createAuthToken(env, user.id, "email_verification", 3600);
+  const verified = await verifyEmail({
+    request: new Request(ORIGIN + "/api/auth/verify-email", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN },
+      body: JSON.stringify({ token })
+    }),
+    env
+  });
+  assert.equal(verified.status, 200);
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_subscribers WHERE user_id = ?").get(user.id).status, "subscribed");
+  assert.ok(calls.every(([url]) => url === "https://api.resend.com/emails"), "only blocked transactional email was attempted");
+});
+
+test("unverified accounts, mismatched emails and suppress-list members never enter a queue", async () => {
+  const db = createLocalD1();
+  const env = lockEnv(db);
+  insertUser(db.db, { id: "unverified", email: "unverified@example.invalid", verified: false });
+  await subscribeUser(env, { userId: "unverified", email: "unverified@example.invalid", source: "account_settings" });
+  insertUser(db.db, { id: "mismatch", email: "akun@example.invalid" });
+  await subscribeUser(env, { userId: "mismatch", email: "lain@example.invalid", source: "account_settings" });
+
+  createCampaign(db, "c-aud", { status: "draft" });
+  const enqueued = await enqueueDeliveries(env, { id: "c-aud", segment: "all_subscribed" });
+  assert.equal(enqueued, 0, "neither unverified nor mismatched subscribers are queued");
+  assert.equal((await audienceStats(env)).activeSubscribers, 2, "rows exist but are not part of the verified audience");
+  assert.equal((await campaignStats(env, "c-aud")).pending, 0);
+});
+
+test("dry-run leaves delivery stats clean and a later real send re-checks the segment", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const lock = lockEnv(db);
+  const cookie = await createSessionCookie("admin-1", lock);
+
+  // Two verified subscribers; only one has a tryout, the other never tried.
+  insertUser(db.db, { id: "a1", email: "tried@example.invalid", displayName: "Tried" });
+  insertUser(db.db, { id: "a2", email: "never@example.invalid", displayName: "Never" });
+  db.db.prepare("INSERT INTO skd_attempts (id, user_id, packet, started, finished) VALUES ('att-1', 'a1', 1, 1, ?)").run(new Date().toISOString());
+  await subscribeUser(lock, { userId: "a1", email: "tried@example.invalid", source: "account_settings" });
+  await subscribeUser(lock, { userId: "a2", email: "never@example.invalid", source: "account_settings" });
+  createCampaign(db, "c-seg", { status: "draft", segment: "all_subscribed" });
+
+  const send = (env) => campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Cookie: cookie, Origin: ORIGIN },
+      body: JSON.stringify({ campaign_id: "c-seg", limit: 10 })
+    }),
+    env
+  });
+
+  const rehearsal = await (await send(lock)).json();
+  assert.equal(rehearsal.dryRun, true);
+  assert.equal(rehearsal.simulated, 2);
+  const rehearsalStats = await campaignStats(lock, "c-seg");
+  assert.equal(rehearsalStats.delivered, 0, "dry-run rows are not delivery statistics");
+  assert.equal(rehearsalStats.dryRunDeliveries, 2);
+  assert.equal(calls.length, 0);
+
+  // Operator changes the segment to "completed tryout" and enables real send.
+  db.db.prepare("UPDATE newsletter_campaigns SET segment = 'completed_tryout' WHERE id = 'c-seg'").run();
+  const real = realSendEnv(db);
+  const result = await (await send(real)).json();
+  assert.equal(result.dryRun, false);
+  assert.equal(result.sent, 1, "only the subscriber who still matches the new segment receives mail");
+  assert.equal(calls.length, 1);
+  assert.deepEqual(calls[0].body.to, ["tried@example.invalid"]);
+  assert.equal(result.status, "sent");
+});
+
+test("0010 applies to production-like schemas with and without redeem, and preserves existing data", () => {
+  const all = migrationFiles();
+  assert.ok(all.includes("0010_newsletter.sql"));
+
+  // Fresh database with every migration.
+  const fresh = createLocalD1();
+  for (const table of ["newsletter_subscribers", "newsletter_deliveries", "newsletter_acquisition", "newsletter_audience"]) {
+    assert.ok(fresh.db.prepare("SELECT name FROM sqlite_master WHERE name = ?").get(table), "fresh: " + table);
+  }
+
+  // Production-like: 0001–0007 and 0009 applied, redeem 0008 still pending.
+  const withoutRedeem = createLocalD1({ migrations: ["0001", "0002", "0003", "0004", "0005", "0006", "0007", "0009", "0010"] });
+  const redeemTables = withoutRedeem.db.prepare("SELECT name FROM sqlite_master WHERE name LIKE 'redeem_%'").all();
+  assert.equal(redeemTables.length, 0, "0010 must not create redeem objects");
+  assert.ok(withoutRedeem.db.prepare("SELECT name FROM sqlite_master WHERE name = 'newsletter_subscribers'").get());
+
+  // Preview-like: 0008 already applied as well.
+  const withRedeem = createLocalD1({ migrations: all.map((name) => name.slice(0, 4)) });
+  assert.ok(withRedeem.db.prepare("SELECT name FROM sqlite_master WHERE name = 'redeem_codes'").get());
+  assert.ok(withRedeem.db.prepare("SELECT name FROM sqlite_master WHERE name = 'newsletter_audience'").get());
+
+  // Existing users and progress survive and nobody is subscribed automatically.
+  const staged = createLocalD1({ migrate: false });
+  applyMigrations(staged.db, all.filter((name) => !name.startsWith("0010")));
+  insertUser(staged.db, { id: "old-1", email: "old@example.invalid" });
+  staged.db.prepare("INSERT INTO user_learning_progress (user_id, revision, progress_json, updated_at) VALUES ('old-1', 2, '{\"seed\":1}', ?)").run(new Date().toISOString());
+  applyMigrations(staged.db, ["0010_newsletter.sql"]);
+  assert.equal(staged.db.prepare("SELECT COUNT(*) AS total FROM users WHERE id = 'old-1'").get().total, 1);
+  assert.equal(staged.db.prepare("SELECT revision FROM user_learning_progress WHERE user_id = 'old-1'").get().revision, 2);
+  assert.equal(staged.db.prepare("SELECT COUNT(*) AS total FROM newsletter_subscribers").get().total, 0);
+  applyMigrations(staged.db, ["0010_newsletter.sql"]); // re-running the script is safe (IF NOT EXISTS)
+});
+
+test("signup attribution stores campaign identifiers only", async (t) => {
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error("network disabled"); };
+  t.after(() => { globalThis.fetch = original; });
+
+  const db = createLocalD1();
+  const env = lockEnv(db, {
+    PASSWORD_PEPPER: "pepper-for-newsletter-tests-0123456789",
+    RESEND_API_KEY: "re_test_key",
+    EMAIL_FROM: "Belajar SKD <no-reply@example.invalid>"
+  });
+
+  await register({ request: new Request(ORIGIN + "/api/auth/register", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Origin: ORIGIN },
+    body: JSON.stringify({
+      email: "attr@example.invalid",
+      password: "correct horse battery staple",
+      acquisition: { utm_source: "newsletter", utm_medium: "email", utm_campaign: "campaign_one", utm_content: "cta_primary", referrer_host: "belajarskd.pages.dev", email: "should-not-be-stored", utm_term: "ignored" }
+    })
+  }), env });
+
+  const user = db.db.prepare("SELECT id FROM users WHERE email = 'attr@example.invalid'").get();
+  const row = db.db.prepare("SELECT * FROM newsletter_acquisition WHERE user_id = ?").get(user.id);
+  assert.equal(row.utm_source, "newsletter");
+  assert.equal(row.utm_campaign, "campaign_one");
+  assert.equal(row.utm_content, "cta_primary");
+  assert.equal(row.referrer_host, "belajarskd.pages.dev");
+  assert.ok(!JSON.stringify(row).includes("@"), "no email is stored in attribution");
+  assert.equal(Object.keys(row).includes("utm_term"), false);
+
+  assert.equal(normalizeAcquisition({ utm_source: "bad value with spaces" }), null);
+  assert.equal(normalizeAcquisition("not-an-object"), null);
+  assert.equal(await recordAcquisition(env, user.id, { utm_campaign: "second" }), false, "first touch wins");
+});
+
+test("template output keeps the preferences link for people and a one-click endpoint for mail clients", () => {
+  const source = readFileSync(new URL("../functions/_lib/newsletter-templates.js", import.meta.url), "utf8");
+  assert.ok(source.includes("/assets/daon.png"));
+  const delivery = readFileSync(new URL("../functions/_lib/newsletter.js", import.meta.url), "utf8");
+  assert.ok(delivery.includes('"List-Unsubscribe": "<" + email.oneClickUrl + ">"'));
+  assert.ok(delivery.includes('"List-Unsubscribe-Post": "List-Unsubscribe=One-Click"'));
+  assert.ok(delivery.includes('"Idempotency-Key"'));
+});

@@ -1,5 +1,6 @@
 import { json, errorResponse } from "../../../_lib/http.js";
 import { requireNewsletterAdmin } from "../../../_lib/newsletter-admin.js";
+import { acquisitionStats } from "../../../_lib/newsletter-attribution.js";
 import {
   CAMPAIGN_TEMPLATES,
   SEGMENTS,
@@ -16,7 +17,7 @@ export async function onRequestGet({ request, env }) {
   if (guard.response) return guard.response;
 
   try {
-    const [audience, counts] = await Promise.all([audienceStats(env), segmentCounts(env)]);
+    const [audience, counts, acquisition] = await Promise.all([audienceStats(env), segmentCounts(env), acquisitionStats(env)]);
     return json({
       ok: true,
       config: {
@@ -28,6 +29,7 @@ export async function onRequestGet({ request, env }) {
         dailyQuota: Number(env.NEWSLETTER_DAILY_QUOTA || 100)
       },
       audience,
+      acquisition,
       segments: SEGMENTS.map((segment) => ({
         key: segment.key,
         label: segment.label,

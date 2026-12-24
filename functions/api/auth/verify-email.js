@@ -1,6 +1,7 @@
 import { hashAuthToken } from "../../_lib/auth-tokens.js";
 import { isRateLimited } from "../../_lib/rate-limit.js";
 import { errorResponse, isSameOrigin, json, readJson } from "../../_lib/http.js";
+import { activatePendingSubscription } from "../../_lib/newsletter.js";
 
 export async function onRequestPost({ request, env }) {
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
@@ -29,5 +30,17 @@ export async function onRequestPost({ request, env }) {
 
   const changed = Number(results?.[0]?.meta?.changes || 0);
   if (!changed) return errorResponse("Link verifikasi tidak valid atau sudah kedaluwarsa.", 400);
+
+  // Pending newsletter consent is activated only now that the address is
+  // verified. A failure here must never break account verification.
+  try {
+    const verified = await env.DB.prepare(
+      "SELECT user_id FROM auth_tokens WHERE token_hash = ? AND purpose = 'email_verification' LIMIT 1"
+    ).bind(tokenHash).first();
+    if (verified?.user_id) await activatePendingSubscription(env, verified.user_id);
+  } catch (error) {
+    console.warn("Newsletter activation after verification failed", error instanceof Error ? error.name : "unknown");
+  }
+
   return json({ ok: true, message: "Email berhasil diverifikasi. Sekarang kamu bisa login." });
 }

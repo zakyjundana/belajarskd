@@ -1,12 +1,14 @@
 -- Newsletter and retention system. Additive only: no existing table is altered
 -- and no row is inserted, so every existing account stays unsubscribed until
--- the owner explicitly opts in.
+-- the owner explicitly opts in. Independent from 0008 (redeem): only users,
+-- auth_sessions, user_learning_progress and skd_attempts are referenced.
 
 CREATE TABLE IF NOT EXISTS newsletter_subscribers (
   id TEXT PRIMARY KEY,
   user_id TEXT UNIQUE REFERENCES users(id) ON DELETE SET NULL,
   email TEXT NOT NULL UNIQUE COLLATE NOCASE,
-  status TEXT NOT NULL DEFAULT 'subscribed' CHECK (status IN ('subscribed', 'unsubscribed')),
+  -- pending: consent given at registration, waiting for email verification.
+  status TEXT NOT NULL DEFAULT 'subscribed' CHECK (status IN ('pending', 'subscribed', 'unsubscribed')),
   consent_source TEXT NOT NULL,
   consent_policy_version TEXT NOT NULL,
   consented_at TEXT,
@@ -38,16 +40,23 @@ CREATE TABLE IF NOT EXISTS newsletter_campaigns (
 CREATE INDEX IF NOT EXISTS idx_newsletter_campaigns_status
   ON newsletter_campaigns(status, scheduled_at);
 
+-- One row per (campaign, subscriber). Workers claim rows atomically with a
+-- lease (status = 'processing' plus claim_id/lease_expires_at) so two parallel
+-- workers can never send the same delivery twice.
 CREATE TABLE IF NOT EXISTS newsletter_deliveries (
   id TEXT PRIMARY KEY,
   campaign_id TEXT NOT NULL REFERENCES newsletter_campaigns(id) ON DELETE CASCADE,
   subscriber_id TEXT NOT NULL REFERENCES newsletter_subscribers(id) ON DELETE CASCADE,
   email TEXT NOT NULL COLLATE NOCASE,
   status TEXT NOT NULL DEFAULT 'queued'
-    CHECK (status IN ('queued', 'dry_run', 'sent', 'failed', 'bounced', 'complained', 'skipped')),
+    CHECK (status IN ('queued', 'processing', 'dry_run', 'sent', 'failed', 'bounced', 'complained', 'skipped')),
   provider_message_id TEXT,
   attempts INTEGER NOT NULL DEFAULT 0,
+  permanent_failure INTEGER NOT NULL DEFAULT 0 CHECK (permanent_failure IN (0, 1)),
   last_error TEXT,
+  claim_id TEXT,
+  claimed_at TEXT,
+  lease_expires_at TEXT,
   next_attempt_at TEXT,
   sent_at TEXT,
   created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')),
@@ -57,6 +66,12 @@ CREATE TABLE IF NOT EXISTS newsletter_deliveries (
 
 CREATE INDEX IF NOT EXISTS idx_newsletter_deliveries_campaign_status
   ON newsletter_deliveries(campaign_id, status);
+
+CREATE INDEX IF NOT EXISTS idx_newsletter_deliveries_retry
+  ON newsletter_deliveries(status, next_attempt_at);
+
+CREATE INDEX IF NOT EXISTS idx_newsletter_deliveries_lease
+  ON newsletter_deliveries(status, lease_expires_at);
 
 CREATE INDEX IF NOT EXISTS idx_newsletter_deliveries_provider
   ON newsletter_deliveries(provider_message_id);
@@ -90,7 +105,7 @@ CREATE TABLE IF NOT EXISTS newsletter_consent_logs (
   id TEXT PRIMARY KEY,
   user_id TEXT,
   email TEXT NOT NULL COLLATE NOCASE,
-  action TEXT NOT NULL CHECK (action IN ('subscribed', 'unsubscribed', 'resubscribed', 'suppressed')),
+  action TEXT NOT NULL CHECK (action IN ('pending', 'subscribed', 'unsubscribed', 'resubscribed', 'suppressed')),
   source TEXT NOT NULL,
   policy_version TEXT NOT NULL,
   ip_hash TEXT,
@@ -100,8 +115,22 @@ CREATE TABLE IF NOT EXISTS newsletter_consent_logs (
 CREATE INDEX IF NOT EXISTS idx_newsletter_consent_logs_email
   ON newsletter_consent_logs(email, created_at DESC);
 
--- Segment source. Segments are evaluated in application code against this view
--- so the definitions live next to the dashboard that explains them.
+-- First-touch signup attribution. Stores campaign identifiers only; no email
+-- address, IP or full URL is kept here.
+CREATE TABLE IF NOT EXISTS newsletter_acquisition (
+  user_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+  utm_source TEXT,
+  utm_medium TEXT,
+  utm_campaign TEXT,
+  utm_content TEXT,
+  referrer_host TEXT,
+  created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+);
+
+-- Segment source. Only verified accounts whose subscriber email still matches
+-- the account email are auditable here; pending or mismatched rows are absent
+-- and can never be queued. Segments are evaluated in application code so the
+-- definitions live next to the dashboard that explains them.
 CREATE VIEW IF NOT EXISTS newsletter_audience AS
 SELECT
   s.id AS subscriber_id,
@@ -123,4 +152,5 @@ SELECT
     SELECT 1 FROM skd_attempts a WHERE a.user_id = s.user_id AND a.finished IS NOT NULL
   ) AS has_tryout
 FROM newsletter_subscribers s
-LEFT JOIN users u ON u.id = s.user_id;
+JOIN users u ON u.id = s.user_id AND lower(u.email) = lower(s.email) AND u.email_verified_at IS NOT NULL
+WHERE s.status = 'subscribed';

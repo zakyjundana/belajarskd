@@ -1,13 +1,19 @@
 import { errorResponse, json } from "../../../_lib/http.js";
 import {
   enqueueDeliveries,
+  newsletterDryRun,
   newsletterSchedulerEnabled,
-  processCampaignBatch
+  newsletterSendEnabled,
+  processCampaignBatch,
+  remainingQueued
 } from "../../../_lib/newsletter.js";
+
+const MAX_BATCHES_PER_CAMPAIGN = 6;
+const MAX_CAMPAIGNS_PER_TICK = 5;
 
 function authorized(request, env) {
   const secret = env.NEWSLETTER_SCHEDULER_SECRET;
-  if (!secret) return false;
+  if (typeof secret !== "string" || secret.length < 16) return false;
   const header = request.headers.get("Authorization") || "";
   if (!header.startsWith("Bearer ")) return false;
   const provided = header.slice(7);
@@ -17,39 +23,61 @@ function authorized(request, env) {
   return diff === 0;
 }
 
+async function finishOrKeep(env, campaign, now) {
+  const pending = await remainingQueued(env, campaign.id);
+  const status = pending === 0 ? "sent" : "sending";
+  await env.DB.prepare(
+    "UPDATE newsletter_campaigns SET status = ?, sent_at = CASE WHEN ? = 'sent' THEN COALESCE(sent_at, ?) ELSE sent_at END, updated_at = ? WHERE id = ? AND status = 'sending'"
+  ).bind(status, status, now.toISOString(), now.toISOString(), campaign.id).run();
+  return status;
+}
+
 // The scheduler is inert by default: without NEWSLETTER_SCHEDULER_ENABLED=true
-// and a bearer secret this route does not exist. It is designed to be called
-// from an operator-run cron later, never exposed to the browser.
+// and a >=16 character bearer secret this route refuses every request. It is
+// meant to be called from an operator-run cron, never from the browser.
 export async function onRequestPost({ request, env }) {
   if (!newsletterSchedulerEnabled(env)) return errorResponse("Scheduler tidak aktif.", 404);
   if (!env.DB) return errorResponse("Layanan belum dikonfigurasi.", 503);
   if (!env.NEWSLETTER_SCHEDULER_SECRET) return errorResponse("Secret scheduler belum dikonfigurasi.", 503);
   if (!authorized(request, env)) return errorResponse("Akses ditolak.", 401);
 
+  const rehearsal = newsletterDryRun(env) || !newsletterSendEnabled(env);
   const now = new Date();
   const due = await env.DB.prepare(
-    "SELECT id, name, template, subject, preheader, content_json, segment, status, scheduled_at FROM newsletter_campaigns WHERE status = 'scheduled' AND scheduled_at IS NOT NULL AND scheduled_at <= ? ORDER BY scheduled_at LIMIT 5"
-  ).bind(now.toISOString()).all();
+    "SELECT id, name, template, subject, preheader, content_json, segment, status FROM newsletter_campaigns " +
+    "WHERE (status = 'scheduled' AND scheduled_at IS NOT NULL AND scheduled_at <= ?) " +
+    "OR (status = 'sending' AND EXISTS (SELECT 1 FROM newsletter_deliveries d WHERE d.campaign_id = newsletter_campaigns.id AND d.status IN ('queued', 'processing', 'failed'))) " +
+    "ORDER BY COALESCE(scheduled_at, updated_at) LIMIT ?"
+  ).bind(now.toISOString(), MAX_CAMPAIGNS_PER_TICK).all();
 
   const results = [];
   for (const campaign of due.results || []) {
-    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status = 'scheduled'").bind(now.toISOString(), campaign.id).run();
+    const startedScheduled = campaign.status === "scheduled";
+    if (startedScheduled && !rehearsal) {
+      await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status = 'scheduled'").bind(now.toISOString(), campaign.id).run();
+    }
     const enqueued = await enqueueDeliveries(env, campaign, now);
-    const batch = await processCampaignBatch(env, campaign, { limit: 25, now });
 
-    if (!batch.dryRun) {
-      const pending = await env.DB.prepare(
-        "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = ? AND status IN ('queued', 'failed') AND (next_attempt_at IS NULL OR next_attempt_at <= ?)"
-      ).bind(campaign.id, now.toISOString()).first();
-      const status = Number(pending?.total || 0) === 0 && !batch.quotaReached ? "sent" : "sending";
-      await env.DB.prepare(
-        "UPDATE newsletter_campaigns SET status = ?, sent_at = CASE WHEN ? = 'sent' THEN ? ELSE sent_at END, updated_at = ? WHERE id = ?"
-      ).bind(status, status, now.toISOString(), now.toISOString(), campaign.id).run();
-    } else {
-      await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'scheduled', updated_at = ? WHERE id = ?").bind(now.toISOString(), campaign.id).run();
+    let sent = 0;
+    let failed = 0;
+    let skipped = 0;
+    let batches = 0;
+    let stopped = "";
+    for (let round = 0; round < MAX_BATCHES_PER_CAMPAIGN; round += 1) {
+      const batch = await processCampaignBatch(env, campaign, { limit: 25, now });
+      batches += 1;
+      if (batch.dryRun) { stopped = "dry_run"; break; }
+      sent += batch.sent;
+      failed += batch.failed;
+      skipped += batch.skipped;
+      if (batch.paused) { stopped = "paused"; break; }
+      if (batch.quotaReached) { stopped = "quota"; break; }
+      if (batch.processed === 0) { stopped = "idle"; break; }
     }
 
-    results.push({ id: campaign.id, enqueued, processed: batch.processed, dryRun: batch.dryRun });
+    let status = "unchanged";
+    if (!rehearsal) status = await finishOrKeep(env, campaign, now);
+    results.push({ id: campaign.id, enqueued, batches, sent, failed, skipped, stopped, status });
   }
 
   return json({ ok: true, due: results.length, results });

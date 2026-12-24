@@ -332,7 +332,11 @@ export function renderCampaignEmail(env, campaign, recipient = {}) {
     unsubscribeUrl,
     track
   }, override);
-  return { ...rendered, unsubscribeUrl };
+  return {
+    ...rendered,
+    unsubscribeUrl,
+    oneClickUrl: recipient.oneClickUrl || (site + "/api/newsletter/unsubscribe?token=preview")
+  };
 }
 
 export function previewContext(env) {

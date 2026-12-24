@@ -135,11 +135,14 @@
         return setMessage("Password minimal 15 karakter. Kamu bisa memakai frasa sandi yang mudah diingat.", "error");
       }
       const newsletterConsent = Boolean($("#registerNewsletter")?.checked);
+      let acquisition = null;
+      try { acquisition = JSON.parse(localStorage.getItem("bskd.attribution") || "null"); } catch {}
       const result = await submitForm(event.currentTarget, "/api/auth/register", {
         display_name: $("#registerName").value.trim(),
         email: $("#registerEmail").value.trim(),
         password: $("#registerPassword").value,
-        newsletter_consent: newsletterConsent
+        newsletter_consent: newsletterConsent,
+        acquisition
       }, "Cek email untuk verifikasi akun.");
       if (result?.ok) event.currentTarget.reset();
     });

@@ -2,6 +2,9 @@ import { renderCampaignEmail } from "./newsletter-templates.js";
 
 export const CONSENT_POLICY_VERSION = "2026-12-24";
 export const SITE_ORIGIN = "https://belajarskd.pages.dev";
+export const MAX_SEND_ATTEMPTS = 4;
+export const CLAIM_LEASE_SECONDS = 300;
+const BASE_BACKOFF_SECONDS = 60;
 
 export const CAMPAIGN_TEMPLATES = [
   { id: "welcome", label: "Welcome Newsletter", description: "Sapaan setelah pengguna memilih berlangganan." },
@@ -16,10 +19,10 @@ export const CAMPAIGN_STATUSES = ["draft", "scheduled", "sending", "paused", "se
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
-// Segments are expressed relative to "now" so a campaign always targets the
-// audience that matches its definition at send time.
+// Segments are evaluated against the newsletter_audience view, which already
+// excludes pending, unverified and email-mismatched subscribers.
 export const SEGMENTS = [
-  { key: "all_subscribed", label: "Seluruh subscriber aktif", description: "Status subscribed dan tidak ada di suppression list.", where: "subscriber_status = 'subscribed'" },
+  { key: "all_subscribed", label: "Seluruh subscriber aktif", description: "Terverifikasi, status subscribed, dan tidak ada di suppression list.", where: "subscriber_status = 'subscribed'" },
   { key: "new_users", label: "Pengguna baru", description: "Bergabung dalam 7 hari terakhir.", where: "subscriber_status = 'subscribed' AND joined_at >= ?", days: 7 },
   { key: "active_7d", label: "Aktif 7 hari terakhir", description: "Ada aktivitas tercatat dalam 7 hari terakhir.", where: "subscriber_status = 'subscribed' AND last_seen IS NOT NULL AND last_seen >= ?", days: 7 },
   { key: "inactive_7d", label: "Tidak aktif 7 hari", description: "Aktivitas terakhir lebih dari 7 hari lalu.", where: "subscriber_status = 'subscribed' AND last_seen IS NOT NULL AND last_seen < ?", days: 7 },
@@ -140,8 +143,8 @@ export async function verifyUnsubscribeToken(token, env) {
     const subscriberId = base64UrlDecode(parts[0]);
     if (!subscriberId || subscriberId.length > 128) return null;
     const expected = await hmac(secret, "newsletter:" + subscriberId);
-    let diff = 0;
     if (expected.length !== parts[1].length) return null;
+    let diff = 0;
     for (let i = 0; i < expected.length; i++) diff |= expected.charCodeAt(i) ^ parts[1].charCodeAt(i);
     return diff === 0 ? subscriberId : null;
   } catch {
@@ -177,10 +180,19 @@ export function siteUrl(env) {
   return String(env?.PUBLIC_APP_URL || SITE_ORIGIN).replace(/\/+$/, "");
 }
 
-export async function unsubscribeUrl(env, subscriberId) {
+// Footer link: opens the preferences page with the signed token.
+export async function preferencesUrl(env, subscriberId) {
   const token = await createUnsubscribeToken(subscriberId, env);
   return siteUrl(env) + "/newsletter.html?token=" + encodeURIComponent(token);
 }
+
+// RFC 8058 target: a POST-only endpoint that mail clients call directly.
+export async function oneClickUnsubscribeUrl(env, subscriberId) {
+  const token = await createUnsubscribeToken(subscriberId, env);
+  return siteUrl(env) + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(token);
+}
+
+export const unsubscribeUrl = preferencesUrl;
 
 export async function isSuppressed(env, email) {
   const row = await env.DB.prepare(
@@ -209,9 +221,9 @@ export async function getSubscriptionByToken(env, token) {
   ).bind(subscriberId).first();
 }
 
-// Opt-in is always explicit. Subscribing a suppressed address is refused so a
-// hard bounce cannot be re-sent by a fresh checkbox click without review.
-export async function subscribeUser(env, { userId, email, source, request }) {
+// Opt-in is always explicit. `pending: true` records consent at registration
+// without activating it: activation happens only after the email is verified.
+export async function subscribeUser(env, { userId, email, source, request, pending = false }) {
   const normalized = normalizeEmail(email);
   const existing = await env.DB.prepare(
     "SELECT id, status FROM newsletter_subscribers WHERE email = ? COLLATE NOCASE LIMIT 1"
@@ -223,23 +235,54 @@ export async function subscribeUser(env, { userId, email, source, request }) {
 
   const now = new Date().toISOString();
   const ipHash = request ? await hashIp(request, env) : null;
+  const targetStatus = pending ? "pending" : "subscribed";
 
   if (existing) {
-    if (existing.status !== "subscribed") {
+    if (existing.status !== targetStatus) {
       await env.DB.prepare(
-        "UPDATE newsletter_subscribers SET status = 'subscribed', user_id = ?, consent_source = ?, consent_policy_version = ?, consented_at = ?, unsubscribed_at = NULL, updated_at = ? WHERE id = ?"
-      ).bind(userId || null, source, CONSENT_POLICY_VERSION, now, now, existing.id).run();
-      await logConsent(env, { userId, email: normalized, action: "resubscribed", source, ipHash });
+        "UPDATE newsletter_subscribers SET status = ?, user_id = ?, consent_source = ?, consent_policy_version = ?, consented_at = ?, unsubscribed_at = NULL, updated_at = ? WHERE id = ?"
+      ).bind(targetStatus, userId || null, source, CONSENT_POLICY_VERSION, now, now, existing.id).run();
+      await logConsent(env, { userId, email: normalized, action: pending ? "pending" : (existing.status === "unsubscribed" ? "resubscribed" : "subscribed"), source, ipHash });
     }
-    return { ok: true, subscriberId: existing.id, status: "subscribed" };
+    return { ok: true, subscriberId: existing.id, status: targetStatus };
   }
 
   const subscriberId = crypto.randomUUID();
   await env.DB.prepare(
-    "INSERT INTO newsletter_subscribers (id, user_id, email, status, consent_source, consent_policy_version, consented_at, created_at, updated_at) VALUES (?, ?, ?, 'subscribed', ?, ?, ?, ?, ?)"
-  ).bind(subscriberId, userId || null, normalized, source, CONSENT_POLICY_VERSION, now, now, now).run();
-  await logConsent(env, { userId, email: normalized, action: "subscribed", source, ipHash });
-  return { ok: true, subscriberId, status: "subscribed" };
+    "INSERT INTO newsletter_subscribers (id, user_id, email, status, consent_source, consent_policy_version, consented_at, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
+  ).bind(subscriberId, userId || null, normalized, targetStatus, source, CONSENT_POLICY_VERSION, now, now, now).run();
+  await logConsent(env, { userId, email: normalized, action: pending ? "pending" : "subscribed", source, ipHash });
+  return { ok: true, subscriberId, status: targetStatus };
+}
+
+// Called after a successful email verification. Only a pending consent that
+// belongs to the verified account is activated, and the stored email must
+// still match the account email.
+export async function activatePendingSubscription(env, userId) {
+  if (!env?.DB || !userId) return false;
+  const user = await env.DB.prepare(
+    "SELECT id, email, email_verified_at FROM users WHERE id = ? LIMIT 1"
+  ).bind(userId).first();
+  if (!user?.email_verified_at) return false;
+
+  const pending = await env.DB.prepare(
+    "SELECT id, email FROM newsletter_subscribers WHERE user_id = ? AND status = 'pending' LIMIT 1"
+  ).bind(userId).first();
+  if (!pending) return false;
+
+  const userEmail = normalizeEmail(user.email);
+  if (normalizeEmail(pending.email) !== userEmail) {
+    await unsubscribe(env, { id: pending.id, user_id: userId, email: pending.email }, { source: "email_mismatch" });
+    return false;
+  }
+  if (await isSuppressed(env, userEmail)) return false;
+
+  const now = new Date().toISOString();
+  await env.DB.prepare(
+    "UPDATE newsletter_subscribers SET status = 'subscribed', email = ?, updated_at = ? WHERE id = ? AND status = 'pending'"
+  ).bind(userEmail, now, pending.id).run();
+  await logConsent(env, { userId, email: userEmail, action: "subscribed", source: "registration_verified", ipHash: null });
+  return true;
 }
 
 export async function unsubscribe(env, subscriber, { source, request }) {
@@ -261,13 +304,37 @@ export async function unsubscribe(env, subscriber, { source, request }) {
 export async function addSuppression(env, email, reason, note) {
   const normalized = normalizeEmail(email);
   if (!validEmail(normalized)) return;
+  const now = new Date().toISOString();
   await env.DB.prepare(
     "INSERT INTO newsletter_suppressions (email, reason, note) VALUES (?, ?, ?) ON CONFLICT(email) DO UPDATE SET reason = excluded.reason, note = COALESCE(excluded.note, newsletter_suppressions.note)"
   ).bind(normalized, reason, note || null).run();
   await env.DB.prepare(
-    "UPDATE newsletter_subscribers SET status = 'unsubscribed', unsubscribed_at = COALESCE(unsubscribed_at, ?), updated_at = ? WHERE email = ? COLLATE NOCASE AND status = 'subscribed'"
-  ).bind(new Date().toISOString(), new Date().toISOString(), normalized).run();
+    "UPDATE newsletter_subscribers SET status = 'unsubscribed', unsubscribed_at = COALESCE(unsubscribed_at, ?), updated_at = ? WHERE email = ? COLLATE NOCASE AND status IN ('subscribed', 'pending')"
+  ).bind(now, now, normalized).run();
   await logConsent(env, { userId: null, email: normalized, action: "suppressed", source: "system:" + reason, ipHash: null });
+}
+
+// Live check before every send: account must be verified, subscriber email
+// must still match the account email, status subscribed and not suppressed.
+export async function subscriberDeliverable(env, subscriberId) {
+  const row = await env.DB.prepare(
+    "SELECT s.id, s.email, s.status, u.email AS user_email, u.email_verified_at FROM newsletter_subscribers s LEFT JOIN users u ON u.id = s.user_id WHERE s.id = ? LIMIT 1"
+  ).bind(subscriberId).first();
+  if (!row || row.status !== "subscribed") return { ok: false, reason: row?.status === "pending" ? "pending_verification" : "not_subscribed" };
+  if (!row.user_email || !row.email_verified_at) return { ok: false, reason: "unverified" };
+  if (normalizeEmail(row.user_email) !== normalizeEmail(row.email)) return { ok: false, reason: "email_mismatch" };
+  if (await isSuppressed(env, row.email)) return { ok: false, reason: "suppressed" };
+  return { ok: true, email: row.email };
+}
+
+export async function isSegmentMember(env, subscriberId, segmentKey, now = new Date()) {
+  const segment = getSegment(segmentKey);
+  if (!segment) return false;
+  const params = segmentParams(segment, now);
+  const row = await env.DB.prepare(
+    "SELECT subscriber_id FROM newsletter_audience WHERE subscriber_id = ? AND (" + segment.where + ") LIMIT 1"
+  ).bind(subscriberId, ...params).first();
+  return Boolean(row);
 }
 
 export async function countSegment(env, segmentKey, now = new Date()) {
@@ -288,7 +355,7 @@ export async function segmentCounts(env, now = new Date()) {
 
 export async function audienceStats(env) {
   const subscribers = await env.DB.prepare(
-    "SELECT COUNT(*) AS total, SUM(CASE WHEN status = 'subscribed' THEN 1 ELSE 0 END) AS subscribed, SUM(CASE WHEN status = 'unsubscribed' THEN 1 ELSE 0 END) AS unsubscribed FROM newsletter_subscribers"
+    "SELECT COUNT(*) AS total, SUM(CASE WHEN status = 'subscribed' THEN 1 ELSE 0 END) AS subscribed, SUM(CASE WHEN status = 'unsubscribed' THEN 1 ELSE 0 END) AS unsubscribed, SUM(CASE WHEN status = 'pending' THEN 1 ELSE 0 END) AS pending FROM newsletter_subscribers"
   ).first();
   const users = await env.DB.prepare("SELECT COUNT(*) AS total FROM users").first();
   const suppressed = await env.DB.prepare("SELECT COUNT(*) AS total FROM newsletter_suppressions").first();
@@ -296,6 +363,7 @@ export async function audienceStats(env) {
     registeredUsers: Number(users?.total || 0),
     subscribersTotal: Number(subscribers?.total || 0),
     activeSubscribers: Number(subscribers?.subscribed || 0),
+    pendingVerification: Number(subscribers?.pending || 0),
     unsubscribed: Number(subscribers?.unsubscribed || 0),
     suppressed: Number(suppressed?.total || 0)
   };
@@ -305,8 +373,12 @@ export async function campaignStats(env, campaignId) {
   const rows = await env.DB.prepare(
     "SELECT status, COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = ? GROUP BY status"
   ).bind(campaignId).all();
-  const delivery = { queued: 0, dry_run: 0, sent: 0, failed: 0, bounced: 0, complained: 0, skipped: 0 };
+  const delivery = { queued: 0, processing: 0, dry_run: 0, sent: 0, failed: 0, bounced: 0, complained: 0, skipped: 0 };
   for (const row of rows.results || []) delivery[row.status] = Number(row.total || 0);
+
+  const retryable = await env.DB.prepare(
+    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = ? AND status = 'failed' AND permanent_failure = 0 AND attempts < ?"
+  ).bind(campaignId, MAX_SEND_ATTEMPTS).first();
 
   const events = await env.DB.prepare(
     "SELECT event_type, COUNT(*) AS total FROM newsletter_events WHERE campaign_id = ? GROUP BY event_type"
@@ -318,26 +390,26 @@ export async function campaignStats(env, campaignId) {
     "SELECT COUNT(DISTINCT delivery_id) AS total FROM newsletter_events WHERE campaign_id = ? AND event_type = 'click'"
   ).bind(campaignId).first();
 
-  const delivered = delivery.sent + delivery.bounced + delivery.complained;
-  const clicks = Number(uniqueClicks?.total || 0);
-
   const referralClicks = await env.DB.prepare(
     "SELECT COUNT(*) AS total FROM newsletter_events WHERE campaign_id = ? AND event_type = 'click' AND detail_json LIKE '%\"host\":\"wa.me\"%'"
   ).bind(campaignId).first();
 
-  // A subscriber counts as returning when they recorded activity after their
-  // copy of the campaign left the server.
   const returned = await env.DB.prepare(
     "SELECT COUNT(DISTINCT d.subscriber_id) AS total FROM newsletter_deliveries d " +
     "JOIN newsletter_audience a ON a.subscriber_id = d.subscriber_id " +
     "WHERE d.campaign_id = ? AND d.sent_at IS NOT NULL AND a.last_seen IS NOT NULL AND a.last_seen > d.sent_at"
   ).bind(campaignId).first();
 
+  // Real delivery numbers only: dry_run rows and rehearsal events are excluded.
+  const delivered = delivery.sent + delivery.bounced + delivery.complained;
+  const clicks = Number(uniqueClicks?.total || 0);
   return {
     deliveries: delivery,
     delivered: delivery.sent,
     bounced: delivery.bounced,
     complaints: delivery.complained,
+    pending: delivery.queued + delivery.processing + Number(retryable?.total || 0),
+    retryScheduled: Number(retryable?.total || 0),
     opensTracked: false,
     uniqueClicks: clicks,
     clickThroughRate: delivered > 0 ? Math.round((clicks / delivered) * 10000) / 100 : 0,
@@ -353,6 +425,8 @@ export async function enqueueDeliveries(env, campaign, now = new Date()) {
   const segment = getSegment(campaign.segment);
   if (!segment) throw new Error("Unknown segment");
   const params = segmentParams(segment, now);
+  // newsletter_audience already excludes pending, unverified, mismatched and
+  // unsubscribed rows; suppression is checked here once more.
   const recipients = await env.DB.prepare(
     "SELECT a.subscriber_id, a.email FROM newsletter_audience a " +
     "LEFT JOIN newsletter_suppressions s ON s.email = a.email COLLATE NOCASE " +
@@ -370,9 +444,10 @@ export async function enqueueDeliveries(env, campaign, now = new Date()) {
   return statements.length;
 }
 
-function nextAttemptDelaySeconds(attempts) {
-  const base = 60;
-  return Math.min(base * 2 ** Math.max(0, attempts - 1), 6 * 60 * 60);
+export function backoffSeconds(attempts, { random = Math.random } = {}) {
+  const base = Math.min(BASE_BACKOFF_SECONDS * 2 ** Math.max(0, attempts - 1), 6 * 60 * 60);
+  const jitter = 0.25 * base * random();
+  return Math.round(base + jitter);
 }
 
 export async function sentTodayCount(env, now = new Date()) {
@@ -383,103 +458,95 @@ export async function sentTodayCount(env, now = new Date()) {
   return Number(row?.total || 0);
 }
 
-// Sends at most `limit` queued deliveries for a campaign. In dry-run, or while
-// sending is locked, nothing leaves the server: rows are marked dry_run so the
-// operator can inspect the audience, and the provider is never called.
-export async function processCampaignBatch(env, campaign, options = {}) {
-  const now = options.now instanceof Date ? options.now : new Date();
-  const limit = Math.max(1, Math.min(Number(options.limit) || 20, 50));
-  const dailyQuota = Number.isFinite(Number(options.dailyQuota))
-    ? Number(options.dailyQuota)
-    : Number(env.NEWSLETTER_DAILY_QUOTA || 100);
-
-  const dryRun = newsletterDryRun(env) || !newsletterSendEnabled(env);
-  if (!dryRun) {
-    // A campaign that was rehearsed in dry-run keeps its rows; promote them
-    // back to queued so the real send covers the same audience exactly once.
-    await env.DB.prepare(
-      "UPDATE newsletter_deliveries SET status = 'queued', updated_at = ? WHERE campaign_id = ? AND status = 'dry_run'"
-    ).bind(now.toISOString(), campaign.id).run();
-  }
-  const claimed = await env.DB.prepare(
-    "SELECT id, subscriber_id, email, attempts FROM newsletter_deliveries WHERE campaign_id = ? AND status = 'queued' AND (next_attempt_at IS NULL OR next_attempt_at <= ?) ORDER BY created_at LIMIT ?"
-  ).bind(campaign.id, now.toISOString(), limit).all();
-
-  const rows = claimed.results || [];
-  let sent = 0;
-  let dryRunMarked = 0;
-  let failed = 0;
-
-  if (dryRun) {
-    for (const row of rows) {
-      await env.DB.prepare(
-        "UPDATE newsletter_deliveries SET status = 'dry_run', updated_at = ? WHERE id = ? AND status = 'queued'"
-      ).bind(now.toISOString(), row.id).run();
-      dryRunMarked += 1;
-    }
-    return { processed: dryRunMarked, sent: 0, failed: 0, dryRun: true, remaining: await remainingQueued(env, campaign.id), locked: !newsletterSendEnabled(env) };
-  }
-
-  const remainingQuota = Math.max(0, dailyQuota - await sentTodayCount(env, now));
-  if (remainingQuota === 0) {
-    return { processed: 0, sent: 0, failed: 0, dryRun: false, remaining: await remainingQueued(env, campaign.id), quotaReached: true };
-  }
-
-  for (const row of rows.slice(0, remainingQuota)) {
-    const subscriber = await env.DB.prepare(
-      "SELECT id, email, status FROM newsletter_subscribers WHERE id = ? LIMIT 1"
-    ).bind(row.subscriber_id).first();
-    const suppressed = await isSuppressed(env, row.email);
-
-    // Re-check consent immediately before every send: an unsubscribe that
-    // landed after the campaign was queued always wins.
-    if (!subscriber || subscriber.status !== "subscribed" || suppressed) {
-      await env.DB.prepare(
-        "UPDATE newsletter_deliveries SET status = 'skipped', last_error = ?, updated_at = ? WHERE id = ?"
-      ).bind(suppressed ? "suppressed" : "not_subscribed", now.toISOString(), row.id).run();
-      await recordEvent(env, { campaignId: campaign.id, deliveryId: row.id, subscriberId: row.subscriber_id, type: "skipped", detail: { reason: suppressed ? "suppressed" : "not_subscribed" } });
-      continue;
-    }
-
-    const unsubscribe = await unsubscribeUrl(env, subscriber.id);
-    const email = renderCampaignEmail(env, campaign, {
-      name: await displayNameFor(env, subscriber.id),
-      unsubscribeUrl: unsubscribe,
-      deliveryId: row.id,
-      clickToken: await createClickToken(row.id, env)
-    });
-
-    try {
-      const messageId = await deliverViaProvider(env, row.email, email);
-      await env.DB.prepare(
-        "UPDATE newsletter_deliveries SET status = 'sent', provider_message_id = ?, attempts = attempts + 1, sent_at = ?, updated_at = ? WHERE id = ?"
-      ).bind(messageId, now.toISOString(), now.toISOString(), row.id).run();
-      sent += 1;
-    } catch (error) {
-      const attempts = Number(row.attempts || 0) + 1;
-      const nextAt = new Date(now.getTime() + nextAttemptDelaySeconds(attempts) * 1000).toISOString();
-      await env.DB.prepare(
-        "UPDATE newsletter_deliveries SET status = 'failed', attempts = ?, last_error = ?, next_attempt_at = ?, updated_at = ? WHERE id = ?"
-      ).bind(attempts, (error instanceof Error ? error.message : "send_failed").slice(0, 200), nextAt, now.toISOString(), row.id).run();
-      failed += 1;
-    }
-  }
-
-  return {
-    processed: sent + failed,
-    sent,
-    failed,
-    dryRun: false,
-    remaining: await remainingQueued(env, campaign.id),
-    quotaReached: remainingQuota < rows.length
-  };
+// Sends in flight count against the daily quota too, so two parallel workers
+// cannot both consume the last remaining slot.
+async function reservedTodayCount(env, now = new Date()) {
+  const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
+  const row = await env.DB.prepare(
+    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE (status = 'sent' AND sent_at >= ?) OR (status = 'processing' AND claimed_at >= ?)"
+  ).bind(start, start).first();
+  return Number(row?.total || 0);
 }
 
-async function remainingQueued(env, campaignId) {
+export async function remainingQueued(env, campaignId) {
   const row = await env.DB.prepare(
-    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = ? AND status IN ('queued', 'failed')"
-  ).bind(campaignId).first();
+    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = ? AND (status IN ('queued', 'processing') OR (status = 'failed' AND permanent_failure = 0 AND attempts < ?))"
+  ).bind(campaignId, MAX_SEND_ATTEMPTS).first();
   return Number(row?.total || 0);
+}
+
+async function releaseClaim(env, deliveryId, claimId, now) {
+  await env.DB.prepare(
+    "UPDATE newsletter_deliveries SET status = 'queued', claim_id = NULL, claimed_at = NULL, lease_expires_at = NULL, updated_at = ? WHERE id = ? AND claim_id = ?"
+  ).bind(now.toISOString(), deliveryId, claimId).run();
+}
+
+export async function recoverExpiredLeases(env, campaignId, now = new Date()) {
+  const result = await env.DB.prepare(
+    "UPDATE newsletter_deliveries SET status = 'queued', claim_id = NULL, claimed_at = NULL, lease_expires_at = NULL, updated_at = ? WHERE campaign_id = ? AND status = 'processing' AND lease_expires_at <= ?"
+  ).bind(now.toISOString(), campaignId, now.toISOString()).run();
+  return Number(result?.meta?.changes || 0);
+}
+
+export class ProviderError extends Error {
+  constructor(message, { retryable = false, status = 0, retryAfterSeconds = 0 } = {}) {
+    super(message);
+    this.name = "ProviderError";
+    this.retryable = retryable;
+    this.status = status;
+    this.retryAfterSeconds = retryAfterSeconds;
+  }
+}
+
+function classifyProviderStatus(status, retryAfter) {
+  if (status === 429) {
+    const seconds = Number(retryAfter);
+    return new ProviderError("provider_429", { retryable: true, status, retryAfterSeconds: Number.isFinite(seconds) ? Math.max(0, seconds) : 0 });
+  }
+  if (status >= 500) return new ProviderError("provider_" + status, { retryable: true, status });
+  if (status >= 400) return new ProviderError("provider_" + status, { retryable: false, status });
+  return new ProviderError("provider_" + status, { retryable: true, status });
+}
+
+async function deliverViaProvider(env, to, email, deliveryId, signal) {
+  if (!canDeliverEmail(env)) throw new ProviderError("sending_locked", { retryable: false });
+  let response;
+  try {
+    response = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      signal,
+      headers: {
+        Authorization: "Bearer " + env.RESEND_API_KEY,
+        "Content-Type": "application/json",
+        "User-Agent": "Belajar-SKD-Newsletter/1.0",
+        // Stable per delivery so a retry after an uncertain outcome is deduped
+        // by the provider instead of producing a second email.
+        "Idempotency-Key": "bskd-newsletter-" + deliveryId
+      },
+      body: JSON.stringify({
+        from: env.EMAIL_FROM,
+        to: [to],
+        reply_to: env.EMAIL_REPLY_TO || undefined,
+        subject: email.subject,
+        html: email.html,
+        text: email.text,
+        headers: {
+          "List-Unsubscribe": "<" + email.oneClickUrl + ">",
+          "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"
+        }
+      })
+    });
+  } catch (error) {
+    // Network failures are ambiguous: the provider may have accepted the
+    // request. The stable idempotency key makes a retry safe.
+    throw new ProviderError("network_uncertain:" + (error instanceof Error ? error.name : "unknown"), { retryable: true });
+  }
+  if (!response.ok) {
+    await response.text().catch(() => "");
+    throw classifyProviderStatus(response.status, response.headers?.get?.("Retry-After"));
+  }
+  const payload = await response.json().catch(() => ({}));
+  return payload.id || null;
 }
 
 async function displayNameFor(env, subscriberId) {
@@ -489,34 +556,132 @@ async function displayNameFor(env, subscriberId) {
   return row?.display_name || "";
 }
 
-async function deliverViaProvider(env, to, email) {
-  if (!canDeliverEmail(env)) throw new Error("sending_locked");
-  const response = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: "Bearer " + env.RESEND_API_KEY,
-      "Content-Type": "application/json",
-      "User-Agent": "Belajar-SKD-Newsletter/1.0"
-    },
-    body: JSON.stringify({
-      from: env.EMAIL_FROM,
-      to: [to],
-      reply_to: env.EMAIL_REPLY_TO || undefined,
-      subject: email.subject,
-      html: email.html,
-      text: email.text,
-      headers: {
-        "List-Unsubscribe": "<" + email.unsubscribeUrl + ">",
-        "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"
-      }
-    })
-  });
-  if (!response.ok) {
-    const detail = await response.text().catch(() => "");
-    throw new Error("provider_" + response.status + "_" + detail.slice(0, 120));
+// Atomic claim: only one worker can flip a row from queued/failed/retryable
+// into 'processing' because the UPDATE itself carries the status predicate.
+async function claimDelivery(env, row, claimId, now, leaseMs) {
+  const result = await env.DB.prepare(
+    "UPDATE newsletter_deliveries SET status = 'processing', claim_id = ?, claimed_at = ?, lease_expires_at = ?, updated_at = ? " +
+    "WHERE id = ? AND (status = 'queued' OR (status = 'failed' AND permanent_failure = 0 AND attempts < ?)) " +
+    "AND (next_attempt_at IS NULL OR next_attempt_at <= ?)"
+  ).bind(claimId, now.toISOString(), new Date(now.getTime() + leaseMs).toISOString(), now.toISOString(), row.id, MAX_SEND_ATTEMPTS, now.toISOString()).run();
+  return Number(result?.meta?.changes || 0) === 1;
+}
+
+// Sends at most `limit` deliveries for a campaign. In dry-run, or while sending
+// is locked, nothing leaves the server: queued rows become dry_run so the
+// operator can inspect the audience and the provider is never called.
+export async function processCampaignBatch(env, campaign, options = {}) {
+  const now = options.now instanceof Date ? options.now : new Date();
+  const limit = Math.max(1, Math.min(Number(options.limit) || 20, 50));
+  const dailyQuota = Number.isFinite(Number(options.dailyQuota))
+    ? Number(options.dailyQuota)
+    : Number(env.NEWSLETTER_DAILY_QUOTA || 100);
+  const claimId = options.claimId || crypto.randomUUID();
+  const leaseMs = Math.max(1000, Number(options.leaseSeconds || CLAIM_LEASE_SECONDS) * 1000);
+  const random = options.random || Math.random;
+
+  await recoverExpiredLeases(env, campaign.id, now);
+
+  const dryRun = newsletterDryRun(env) || !newsletterSendEnabled(env);
+
+  const candidates = await env.DB.prepare(
+    "SELECT id, subscriber_id, email, attempts FROM newsletter_deliveries WHERE campaign_id = ? " +
+    "AND (status = 'queued' OR (status = 'failed' AND permanent_failure = 0 AND attempts < ?)) " +
+    "AND (next_attempt_at IS NULL OR next_attempt_at <= ?) ORDER BY created_at LIMIT ?"
+  ).bind(campaign.id, MAX_SEND_ATTEMPTS, now.toISOString(), limit).all();
+  const rows = candidates.results || [];
+
+  if (dryRun) {
+    let marked = 0;
+    for (const row of rows) {
+      const result = await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'dry_run', updated_at = ? WHERE id = ? AND status IN ('queued', 'failed')"
+      ).bind(now.toISOString(), row.id).run();
+      if (Number(result?.meta?.changes || 0) === 1) marked += 1;
+    }
+    return { processed: marked, sent: 0, failed: 0, skipped: 0, dryRun: true, remaining: await remainingQueued(env, campaign.id), locked: !newsletterSendEnabled(env) };
   }
-  const payload = await response.json().catch(() => ({}));
-  return payload.id || null;
+
+  let sent = 0;
+  let failed = 0;
+  let skipped = 0;
+  let paused = false;
+  let quotaReached = false;
+
+  for (const row of rows) {
+    // Re-read the campaign before every send so pause/cancel always wins.
+    const current = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first();
+    if (!current || current.status !== "sending") { paused = true; break; }
+
+    if (!(await claimDelivery(env, row, claimId, now, leaseMs))) continue; // another worker owns it
+
+    if (await reservedTodayCount(env, now) > dailyQuota) {
+      await releaseClaim(env, row.id, claimId, now);
+      quotaReached = true;
+      break;
+    }
+
+    const deliverable = await subscriberDeliverable(env, row.subscriber_id);
+    if (!deliverable.ok) {
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'skipped', last_error = ?, claim_id = NULL, claimed_at = NULL, lease_expires_at = NULL, updated_at = ? WHERE id = ? AND claim_id = ?"
+      ).bind(deliverable.reason, now.toISOString(), row.id, claimId).run();
+      await recordEvent(env, { campaignId: campaign.id, deliveryId: row.id, subscriberId: row.subscriber_id, type: "skipped", detail: { reason: deliverable.reason } });
+      skipped += 1;
+      continue;
+    }
+
+    // A segment change after enqueue (for example after a dry-run) must not
+    // send to someone who no longer matches the audience definition.
+    if (!(await isSegmentMember(env, row.subscriber_id, campaign.segment, now))) {
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'skipped', last_error = 'segment_changed', claim_id = NULL, claimed_at = NULL, lease_expires_at = NULL, updated_at = ? WHERE id = ? AND claim_id = ?"
+      ).bind(now.toISOString(), row.id, claimId).run();
+      await recordEvent(env, { campaignId: campaign.id, deliveryId: row.id, subscriberId: row.subscriber_id, type: "skipped", detail: { reason: "segment_changed" } });
+      skipped += 1;
+      continue;
+    }
+
+    const message = renderCampaignEmail(env, campaign, {
+      name: await displayNameFor(env, row.subscriber_id),
+      unsubscribeUrl: await preferencesUrl(env, row.subscriber_id),
+      deliveryId: row.id,
+      clickToken: await createClickToken(row.id, env),
+      oneClickUrl: await oneClickUnsubscribeUrl(env, row.subscriber_id)
+    });
+
+    try {
+      const timeout = options.timeoutMs ? AbortSignal.timeout(options.timeoutMs) : AbortSignal.timeout(10000);
+      const providerMessageId = await deliverViaProvider(env, deliverable.email, message, row.id, timeout);
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'sent', provider_message_id = ?, attempts = attempts + 1, sent_at = ?, claim_id = NULL, claimed_at = NULL, lease_expires_at = NULL, permanent_failure = 0, last_error = NULL, updated_at = ? WHERE id = ? AND claim_id = ?"
+      ).bind(providerMessageId, now.toISOString(), now.toISOString(), row.id, claimId).run();
+      sent += 1;
+    } catch (error) {
+      const attempts = Number(row.attempts || 0) + 1;
+      const retryable = error instanceof ProviderError ? error.retryable : false;
+      const willRetry = retryable && attempts < MAX_SEND_ATTEMPTS;
+      const delay = error instanceof ProviderError && error.retryAfterSeconds > 0
+        ? error.retryAfterSeconds
+        : backoffSeconds(attempts, { random });
+      const nextAttemptAt = willRetry ? new Date(now.getTime() + delay * 1000).toISOString() : null;
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'failed', attempts = ?, permanent_failure = ?, last_error = ?, next_attempt_at = ?, claim_id = NULL, claimed_at = NULL, lease_expires_at = NULL, updated_at = ? WHERE id = ? AND claim_id = ?"
+      ).bind(attempts, willRetry || retryable ? 0 : 1, (error instanceof Error ? error.message : "send_failed").slice(0, 200), nextAttemptAt, now.toISOString(), row.id, claimId).run();
+      failed += 1;
+    }
+  }
+
+  return {
+    processed: sent + failed + skipped,
+    sent,
+    failed,
+    skipped,
+    paused,
+    dryRun: false,
+    remaining: await remainingQueued(env, campaign.id),
+    quotaReached
+  };
 }
 
 export async function recordEvent(env, { campaignId, deliveryId, subscriberId, type, detail, providerEventId }) {
