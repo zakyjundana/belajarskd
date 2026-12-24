@@ -1,0 +1,545 @@
+import { renderCampaignEmail } from "./newsletter-templates.js";
+
+export const CONSENT_POLICY_VERSION = "2026-12-24";
+export const SITE_ORIGIN = "https://belajarskd.pages.dev";
+
+export const CAMPAIGN_TEMPLATES = [
+  { id: "welcome", label: "Welcome Newsletter", description: "Sapaan setelah pengguna memilih berlangganan." },
+  { id: "reactivation", label: "Reaktivasi pengguna tidak aktif", description: "Ajakan kembali untuk pengguna yang lama tidak berlatih." },
+  { id: "weekly", label: "Newsletter latihan mingguan", description: "Rutinitas latihan dan pengingat mingguan." },
+  { id: "feature", label: "Pengumuman fitur baru", description: "Memperkenalkan fitur baru tanpa janji berlebihan." },
+  { id: "referral", label: "Ajak teman belajar bersama", description: "Ajakan berbagi ke teman sesama pendaftar CPNS." },
+  { id: "campaign_one", label: "Campaign 1 — Sudah Sejauh Mana?", description: "Kampanye retensi pertama dengan tiga CTA." }
+];
+
+export const CAMPAIGN_STATUSES = ["draft", "scheduled", "sending", "paused", "sent", "cancelled"];
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+// Segments are expressed relative to "now" so a campaign always targets the
+// audience that matches its definition at send time.
+export const SEGMENTS = [
+  { key: "all_subscribed", label: "Seluruh subscriber aktif", description: "Status subscribed dan tidak ada di suppression list.", where: "subscriber_status = 'subscribed'" },
+  { key: "new_users", label: "Pengguna baru", description: "Bergabung dalam 7 hari terakhir.", where: "subscriber_status = 'subscribed' AND joined_at >= ?", days: 7 },
+  { key: "active_7d", label: "Aktif 7 hari terakhir", description: "Ada aktivitas tercatat dalam 7 hari terakhir.", where: "subscriber_status = 'subscribed' AND last_seen IS NOT NULL AND last_seen >= ?", days: 7 },
+  { key: "inactive_7d", label: "Tidak aktif 7 hari", description: "Aktivitas terakhir lebih dari 7 hari lalu.", where: "subscriber_status = 'subscribed' AND last_seen IS NOT NULL AND last_seen < ?", days: 7 },
+  { key: "inactive_14d", label: "Tidak aktif 14 hari", description: "Aktivitas terakhir lebih dari 14 hari lalu.", where: "subscriber_status = 'subscribed' AND last_seen IS NOT NULL AND last_seen < ?", days: 14 },
+  { key: "inactive_30d", label: "Tidak aktif 30 hari", description: "Aktivitas terakhir lebih dari 30 hari lalu.", where: "subscriber_status = 'subscribed' AND last_seen IS NOT NULL AND last_seen < ?", days: 30 },
+  { key: "never_completed_tryout", label: "Belum pernah menyelesaikan tryout", description: "Tidak ada tryout selesai di riwayat.", where: "subscriber_status = 'subscribed' AND has_tryout = 0" },
+  { key: "completed_tryout", label: "Sudah menyelesaikan tryout", description: "Pernah menyelesaikan minimal satu tryout.", where: "subscriber_status = 'subscribed' AND has_tryout = 1" },
+  { key: "unknown_activity", label: "Aktivitas tidak diketahui", description: "Tidak ada data aktivitas; dipisahkan agar tidak dibombardir.", where: "subscriber_status = 'subscribed' AND last_seen IS NULL" }
+];
+
+export function getSegment(key) {
+  return SEGMENTS.find((segment) => segment.key === key) || null;
+}
+
+function cutoffIso(now, days) {
+  return new Date(now.getTime() - days * DAY_MS).toISOString();
+}
+
+export function segmentParams(segment, now = new Date()) {
+  return segment.days ? [cutoffIso(now, segment.days)] : [];
+}
+
+export function newsletterEnabled(env) {
+  return env?.NEWSLETTER_ENABLED === "true";
+}
+
+// Sending requires three independent switch positions plus a dry-run that is
+// fail-safe: anything other than the literal string "false" keeps dry-run on.
+export function newsletterSendEnabled(env) {
+  return newsletterEnabled(env) && env?.NEWSLETTER_SEND_ENABLED === "true";
+}
+
+export function newsletterDryRun(env) {
+  return env?.NEWSLETTER_DRY_RUN !== "false";
+}
+
+export function newsletterSchedulerEnabled(env) {
+  return newsletterEnabled(env) && env?.NEWSLETTER_SCHEDULER_ENABLED === "true";
+}
+
+export function canDeliverEmail(env) {
+  return Boolean(newsletterSendEnabled(env) && !newsletterDryRun(env) && env?.RESEND_API_KEY && env?.EMAIL_FROM);
+}
+
+export function isNewsletterAdmin(userId, env) {
+  if (typeof userId !== "string" || !userId) return false;
+  const source = typeof env?.NEWSLETTER_ADMIN_USER_IDS === "string" && env.NEWSLETTER_ADMIN_USER_IDS.trim()
+    ? env.NEWSLETTER_ADMIN_USER_IDS
+    : env?.REDEEM_ADMIN_USER_IDS;
+  if (typeof source !== "string") return false;
+  return source.split(",").map((value) => value.trim()).filter(Boolean).includes(userId);
+}
+
+export function normalizeEmail(value) {
+  return typeof value === "string" ? value.trim().toLowerCase() : "";
+}
+
+export function validEmail(value) {
+  return typeof value === "string" && value.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+}
+
+export function maskEmail(email) {
+  const [local, domain] = normalizeEmail(email).split("@");
+  if (!domain) return "•••";
+  const visible = local.slice(0, 1);
+  return visible + "•••@" + domain;
+}
+
+function base64UrlEncode(value) {
+  let binary = "";
+  for (const byte of new TextEncoder().encode(value)) binary += String.fromCharCode(byte);
+  return btoa(binary).replace(/=/g, "").replace(/\+/g, "-").replace(/\//g, "_");
+}
+
+function base64UrlDecode(value) {
+  const normalized = value.replace(/-/g, "+").replace(/_/g, "/");
+  const binary = atob(normalized + "=".repeat((4 - normalized.length % 4) % 4));
+  return new TextDecoder().decode(Uint8Array.from(binary, (char) => char.charCodeAt(0)));
+}
+
+function bytesToBase64Url(bytes) {
+  let binary = "";
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary).replace(/=/g, "").replace(/\+/g, "-").replace(/\//g, "_");
+}
+
+async function hmac(secret, value) {
+  const key = await crypto.subtle.importKey(
+    "raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]
+  );
+  const signature = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(value)));
+  return bytesToBase64Url(signature);
+}
+
+function tokenSecret(env) {
+  return env?.NEWSLETTER_TOKEN_SECRET || env?.SESSION_SECRET || "";
+}
+
+export function newsletterTokenSecret(env) {
+  return tokenSecret(env);
+}
+
+// The unsubscribe token is derived, never stored, and contains no email
+// address: it is a random subscriber id plus an HMAC over that id.
+export async function createUnsubscribeToken(subscriberId, env) {
+  const secret = tokenSecret(env);
+  if (!secret) throw new Error("Newsletter token secret is not configured.");
+  return base64UrlEncode(subscriberId) + "." + await hmac(secret, "newsletter:" + subscriberId);
+}
+
+export async function verifyUnsubscribeToken(token, env) {
+  if (typeof token !== "string" || token.length > 512) return null;
+  const secret = tokenSecret(env);
+  if (!secret) return null;
+  const parts = token.split(".");
+  if (parts.length !== 2 || !/^[A-Za-z0-9_-]+$/.test(parts[0]) || !/^[A-Za-z0-9_-]{43}$/.test(parts[1])) return null;
+  try {
+    const subscriberId = base64UrlDecode(parts[0]);
+    if (!subscriberId || subscriberId.length > 128) return null;
+    const expected = await hmac(secret, "newsletter:" + subscriberId);
+    let diff = 0;
+    if (expected.length !== parts[1].length) return null;
+    for (let i = 0; i < expected.length; i++) diff |= expected.charCodeAt(i) ^ parts[1].charCodeAt(i);
+    return diff === 0 ? subscriberId : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function createClickToken(deliveryId, env) {
+  const secret = tokenSecret(env);
+  if (!secret || !deliveryId) return null;
+  return hmac(secret, "click:" + deliveryId);
+}
+
+export async function verifyClickToken(token, deliveryId, env) {
+  if (typeof token !== "string" || typeof deliveryId !== "string" || !deliveryId) return false;
+  const secret = tokenSecret(env);
+  if (!secret) return false;
+  const expected = await hmac(secret, "click:" + deliveryId);
+  if (expected.length !== token.length) return false;
+  let diff = 0;
+  for (let i = 0; i < expected.length; i++) diff |= expected.charCodeAt(i) ^ token.charCodeAt(i);
+  return diff === 0;
+}
+
+export async function hashIp(request, env) {
+  const ip = request?.headers?.get("CF-Connecting-IP");
+  if (!ip || !tokenSecret(env)) return null;
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(tokenSecret(env) + "|" + ip));
+  return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+
+export function siteUrl(env) {
+  return String(env?.PUBLIC_APP_URL || SITE_ORIGIN).replace(/\/+$/, "");
+}
+
+export async function unsubscribeUrl(env, subscriberId) {
+  const token = await createUnsubscribeToken(subscriberId, env);
+  return siteUrl(env) + "/newsletter.html?token=" + encodeURIComponent(token);
+}
+
+export async function isSuppressed(env, email) {
+  const row = await env.DB.prepare(
+    "SELECT email FROM newsletter_suppressions WHERE email = ? COLLATE NOCASE LIMIT 1"
+  ).bind(normalizeEmail(email)).first();
+  return Boolean(row);
+}
+
+async function logConsent(env, { userId, email, action, source, ipHash }) {
+  await env.DB.prepare(
+    "INSERT INTO newsletter_consent_logs (id, user_id, email, action, source, policy_version, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?)"
+  ).bind(crypto.randomUUID(), userId || null, email, action, source, CONSENT_POLICY_VERSION, ipHash || null).run();
+}
+
+export async function getSubscriptionForUser(env, userId) {
+  return env.DB.prepare(
+    "SELECT id, user_id, email, status, consent_source, consented_at, unsubscribed_at FROM newsletter_subscribers WHERE user_id = ? LIMIT 1"
+  ).bind(userId).first();
+}
+
+export async function getSubscriptionByToken(env, token) {
+  const subscriberId = await verifyUnsubscribeToken(token, env);
+  if (!subscriberId) return null;
+  return env.DB.prepare(
+    "SELECT id, user_id, email, status, consented_at, unsubscribed_at FROM newsletter_subscribers WHERE id = ? LIMIT 1"
+  ).bind(subscriberId).first();
+}
+
+// Opt-in is always explicit. Subscribing a suppressed address is refused so a
+// hard bounce cannot be re-sent by a fresh checkbox click without review.
+export async function subscribeUser(env, { userId, email, source, request }) {
+  const normalized = normalizeEmail(email);
+  const existing = await env.DB.prepare(
+    "SELECT id, status FROM newsletter_subscribers WHERE email = ? COLLATE NOCASE LIMIT 1"
+  ).bind(normalized).first();
+
+  if (await isSuppressed(env, normalized)) {
+    return { ok: false, code: "SUPPRESSED" };
+  }
+
+  const now = new Date().toISOString();
+  const ipHash = request ? await hashIp(request, env) : null;
+
+  if (existing) {
+    if (existing.status !== "subscribed") {
+      await env.DB.prepare(
+        "UPDATE newsletter_subscribers SET status = 'subscribed', user_id = ?, consent_source = ?, consent_policy_version = ?, consented_at = ?, unsubscribed_at = NULL, updated_at = ? WHERE id = ?"
+      ).bind(userId || null, source, CONSENT_POLICY_VERSION, now, now, existing.id).run();
+      await logConsent(env, { userId, email: normalized, action: "resubscribed", source, ipHash });
+    }
+    return { ok: true, subscriberId: existing.id, status: "subscribed" };
+  }
+
+  const subscriberId = crypto.randomUUID();
+  await env.DB.prepare(
+    "INSERT INTO newsletter_subscribers (id, user_id, email, status, consent_source, consent_policy_version, consented_at, created_at, updated_at) VALUES (?, ?, ?, 'subscribed', ?, ?, ?, ?, ?)"
+  ).bind(subscriberId, userId || null, normalized, source, CONSENT_POLICY_VERSION, now, now, now).run();
+  await logConsent(env, { userId, email: normalized, action: "subscribed", source, ipHash });
+  return { ok: true, subscriberId, status: "subscribed" };
+}
+
+export async function unsubscribe(env, subscriber, { source, request }) {
+  if (!subscriber) return false;
+  const now = new Date().toISOString();
+  await env.DB.prepare(
+    "UPDATE newsletter_subscribers SET status = 'unsubscribed', unsubscribed_at = ?, updated_at = ? WHERE id = ?"
+  ).bind(now, now, subscriber.id).run();
+  await logConsent(env, {
+    userId: subscriber.user_id || null,
+    email: subscriber.email,
+    action: "unsubscribed",
+    source,
+    ipHash: request ? await hashIp(request, env) : null
+  });
+  return true;
+}
+
+export async function addSuppression(env, email, reason, note) {
+  const normalized = normalizeEmail(email);
+  if (!validEmail(normalized)) return;
+  await env.DB.prepare(
+    "INSERT INTO newsletter_suppressions (email, reason, note) VALUES (?, ?, ?) ON CONFLICT(email) DO UPDATE SET reason = excluded.reason, note = COALESCE(excluded.note, newsletter_suppressions.note)"
+  ).bind(normalized, reason, note || null).run();
+  await env.DB.prepare(
+    "UPDATE newsletter_subscribers SET status = 'unsubscribed', unsubscribed_at = COALESCE(unsubscribed_at, ?), updated_at = ? WHERE email = ? COLLATE NOCASE AND status = 'subscribed'"
+  ).bind(new Date().toISOString(), new Date().toISOString(), normalized).run();
+  await logConsent(env, { userId: null, email: normalized, action: "suppressed", source: "system:" + reason, ipHash: null });
+}
+
+export async function countSegment(env, segmentKey, now = new Date()) {
+  const segment = getSegment(segmentKey);
+  if (!segment) return 0;
+  const params = segmentParams(segment, now);
+  const row = await env.DB.prepare(
+    "SELECT COUNT(*) AS total FROM newsletter_audience WHERE " + segment.where
+  ).bind(...params).first();
+  return Number(row?.total || 0);
+}
+
+export async function segmentCounts(env, now = new Date()) {
+  const counts = {};
+  for (const segment of SEGMENTS) counts[segment.key] = await countSegment(env, segment.key, now);
+  return counts;
+}
+
+export async function audienceStats(env) {
+  const subscribers = await env.DB.prepare(
+    "SELECT COUNT(*) AS total, SUM(CASE WHEN status = 'subscribed' THEN 1 ELSE 0 END) AS subscribed, SUM(CASE WHEN status = 'unsubscribed' THEN 1 ELSE 0 END) AS unsubscribed FROM newsletter_subscribers"
+  ).first();
+  const users = await env.DB.prepare("SELECT COUNT(*) AS total FROM users").first();
+  const suppressed = await env.DB.prepare("SELECT COUNT(*) AS total FROM newsletter_suppressions").first();
+  return {
+    registeredUsers: Number(users?.total || 0),
+    subscribersTotal: Number(subscribers?.total || 0),
+    activeSubscribers: Number(subscribers?.subscribed || 0),
+    unsubscribed: Number(subscribers?.unsubscribed || 0),
+    suppressed: Number(suppressed?.total || 0)
+  };
+}
+
+export async function campaignStats(env, campaignId) {
+  const rows = await env.DB.prepare(
+    "SELECT status, COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = ? GROUP BY status"
+  ).bind(campaignId).all();
+  const delivery = { queued: 0, dry_run: 0, sent: 0, failed: 0, bounced: 0, complained: 0, skipped: 0 };
+  for (const row of rows.results || []) delivery[row.status] = Number(row.total || 0);
+
+  const events = await env.DB.prepare(
+    "SELECT event_type, COUNT(*) AS total FROM newsletter_events WHERE campaign_id = ? GROUP BY event_type"
+  ).bind(campaignId).all();
+  const byEvent = {};
+  for (const row of events.results || []) byEvent[row.event_type] = Number(row.total || 0);
+
+  const uniqueClicks = await env.DB.prepare(
+    "SELECT COUNT(DISTINCT delivery_id) AS total FROM newsletter_events WHERE campaign_id = ? AND event_type = 'click'"
+  ).bind(campaignId).first();
+
+  const delivered = delivery.sent + delivery.bounced + delivery.complained;
+  const clicks = Number(uniqueClicks?.total || 0);
+
+  const referralClicks = await env.DB.prepare(
+    "SELECT COUNT(*) AS total FROM newsletter_events WHERE campaign_id = ? AND event_type = 'click' AND detail_json LIKE '%\"host\":\"wa.me\"%'"
+  ).bind(campaignId).first();
+
+  // A subscriber counts as returning when they recorded activity after their
+  // copy of the campaign left the server.
+  const returned = await env.DB.prepare(
+    "SELECT COUNT(DISTINCT d.subscriber_id) AS total FROM newsletter_deliveries d " +
+    "JOIN newsletter_audience a ON a.subscriber_id = d.subscriber_id " +
+    "WHERE d.campaign_id = ? AND d.sent_at IS NOT NULL AND a.last_seen IS NOT NULL AND a.last_seen > d.sent_at"
+  ).bind(campaignId).first();
+
+  return {
+    deliveries: delivery,
+    delivered: delivery.sent,
+    bounced: delivery.bounced,
+    complaints: delivery.complained,
+    opensTracked: false,
+    uniqueClicks: clicks,
+    clickThroughRate: delivered > 0 ? Math.round((clicks / delivered) * 10000) / 100 : 0,
+    referralClicks: Number(referralClicks?.total || 0),
+    returnedToPractice: Number(returned?.total || 0),
+    unsubscribes: byEvent.unsubscribe || 0,
+    unsubscribeRate: delivered > 0 ? Math.round(((byEvent.unsubscribe || 0) / delivered) * 10000) / 100 : 0,
+    dryRunDeliveries: delivery.dry_run
+  };
+}
+
+export async function enqueueDeliveries(env, campaign, now = new Date()) {
+  const segment = getSegment(campaign.segment);
+  if (!segment) throw new Error("Unknown segment");
+  const params = segmentParams(segment, now);
+  const recipients = await env.DB.prepare(
+    "SELECT a.subscriber_id, a.email FROM newsletter_audience a " +
+    "LEFT JOIN newsletter_suppressions s ON s.email = a.email COLLATE NOCASE " +
+    "WHERE " + segment.where.replace(/\b(subscriber_status|joined_at|last_seen|has_tryout)\b/g, "a.$1") +
+    " AND s.email IS NULL AND a.subscriber_id NOT IN (SELECT subscriber_id FROM newsletter_deliveries WHERE campaign_id = ? AND status <> 'dry_run')"
+  ).bind(...params, campaign.id).all();
+
+  const statements = [];
+  for (const row of recipients.results || []) {
+    statements.push(env.DB.prepare(
+      "INSERT OR IGNORE INTO newsletter_deliveries (id, campaign_id, subscriber_id, email, status, created_at, updated_at) VALUES (?, ?, ?, ?, 'queued', ?, ?)"
+    ).bind(crypto.randomUUID(), campaign.id, row.subscriber_id, row.email, now.toISOString(), now.toISOString()));
+  }
+  if (statements.length) await env.DB.batch(statements);
+  return statements.length;
+}
+
+function nextAttemptDelaySeconds(attempts) {
+  const base = 60;
+  return Math.min(base * 2 ** Math.max(0, attempts - 1), 6 * 60 * 60);
+}
+
+export async function sentTodayCount(env, now = new Date()) {
+  const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
+  const row = await env.DB.prepare(
+    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE status = 'sent' AND sent_at >= ?"
+  ).bind(start).first();
+  return Number(row?.total || 0);
+}
+
+// Sends at most `limit` queued deliveries for a campaign. In dry-run, or while
+// sending is locked, nothing leaves the server: rows are marked dry_run so the
+// operator can inspect the audience, and the provider is never called.
+export async function processCampaignBatch(env, campaign, options = {}) {
+  const now = options.now instanceof Date ? options.now : new Date();
+  const limit = Math.max(1, Math.min(Number(options.limit) || 20, 50));
+  const dailyQuota = Number.isFinite(Number(options.dailyQuota))
+    ? Number(options.dailyQuota)
+    : Number(env.NEWSLETTER_DAILY_QUOTA || 100);
+
+  const dryRun = newsletterDryRun(env) || !newsletterSendEnabled(env);
+  if (!dryRun) {
+    // A campaign that was rehearsed in dry-run keeps its rows; promote them
+    // back to queued so the real send covers the same audience exactly once.
+    await env.DB.prepare(
+      "UPDATE newsletter_deliveries SET status = 'queued', updated_at = ? WHERE campaign_id = ? AND status = 'dry_run'"
+    ).bind(now.toISOString(), campaign.id).run();
+  }
+  const claimed = await env.DB.prepare(
+    "SELECT id, subscriber_id, email, attempts FROM newsletter_deliveries WHERE campaign_id = ? AND status = 'queued' AND (next_attempt_at IS NULL OR next_attempt_at <= ?) ORDER BY created_at LIMIT ?"
+  ).bind(campaign.id, now.toISOString(), limit).all();
+
+  const rows = claimed.results || [];
+  let sent = 0;
+  let dryRunMarked = 0;
+  let failed = 0;
+
+  if (dryRun) {
+    for (const row of rows) {
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'dry_run', updated_at = ? WHERE id = ? AND status = 'queued'"
+      ).bind(now.toISOString(), row.id).run();
+      dryRunMarked += 1;
+    }
+    return { processed: dryRunMarked, sent: 0, failed: 0, dryRun: true, remaining: await remainingQueued(env, campaign.id), locked: !newsletterSendEnabled(env) };
+  }
+
+  const remainingQuota = Math.max(0, dailyQuota - await sentTodayCount(env, now));
+  if (remainingQuota === 0) {
+    return { processed: 0, sent: 0, failed: 0, dryRun: false, remaining: await remainingQueued(env, campaign.id), quotaReached: true };
+  }
+
+  for (const row of rows.slice(0, remainingQuota)) {
+    const subscriber = await env.DB.prepare(
+      "SELECT id, email, status FROM newsletter_subscribers WHERE id = ? LIMIT 1"
+    ).bind(row.subscriber_id).first();
+    const suppressed = await isSuppressed(env, row.email);
+
+    // Re-check consent immediately before every send: an unsubscribe that
+    // landed after the campaign was queued always wins.
+    if (!subscriber || subscriber.status !== "subscribed" || suppressed) {
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'skipped', last_error = ?, updated_at = ? WHERE id = ?"
+      ).bind(suppressed ? "suppressed" : "not_subscribed", now.toISOString(), row.id).run();
+      await recordEvent(env, { campaignId: campaign.id, deliveryId: row.id, subscriberId: row.subscriber_id, type: "skipped", detail: { reason: suppressed ? "suppressed" : "not_subscribed" } });
+      continue;
+    }
+
+    const unsubscribe = await unsubscribeUrl(env, subscriber.id);
+    const email = renderCampaignEmail(env, campaign, {
+      name: await displayNameFor(env, subscriber.id),
+      unsubscribeUrl: unsubscribe,
+      deliveryId: row.id,
+      clickToken: await createClickToken(row.id, env)
+    });
+
+    try {
+      const messageId = await deliverViaProvider(env, row.email, email);
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'sent', provider_message_id = ?, attempts = attempts + 1, sent_at = ?, updated_at = ? WHERE id = ?"
+      ).bind(messageId, now.toISOString(), now.toISOString(), row.id).run();
+      sent += 1;
+    } catch (error) {
+      const attempts = Number(row.attempts || 0) + 1;
+      const nextAt = new Date(now.getTime() + nextAttemptDelaySeconds(attempts) * 1000).toISOString();
+      await env.DB.prepare(
+        "UPDATE newsletter_deliveries SET status = 'failed', attempts = ?, last_error = ?, next_attempt_at = ?, updated_at = ? WHERE id = ?"
+      ).bind(attempts, (error instanceof Error ? error.message : "send_failed").slice(0, 200), nextAt, now.toISOString(), row.id).run();
+      failed += 1;
+    }
+  }
+
+  return {
+    processed: sent + failed,
+    sent,
+    failed,
+    dryRun: false,
+    remaining: await remainingQueued(env, campaign.id),
+    quotaReached: remainingQuota < rows.length
+  };
+}
+
+async function remainingQueued(env, campaignId) {
+  const row = await env.DB.prepare(
+    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE campaign_id = ? AND status IN ('queued', 'failed')"
+  ).bind(campaignId).first();
+  return Number(row?.total || 0);
+}
+
+async function displayNameFor(env, subscriberId) {
+  const row = await env.DB.prepare(
+    "SELECT u.display_name FROM newsletter_subscribers s LEFT JOIN users u ON u.id = s.user_id WHERE s.id = ? LIMIT 1"
+  ).bind(subscriberId).first();
+  return row?.display_name || "";
+}
+
+async function deliverViaProvider(env, to, email) {
+  if (!canDeliverEmail(env)) throw new Error("sending_locked");
+  const response = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: {
+      Authorization: "Bearer " + env.RESEND_API_KEY,
+      "Content-Type": "application/json",
+      "User-Agent": "Belajar-SKD-Newsletter/1.0"
+    },
+    body: JSON.stringify({
+      from: env.EMAIL_FROM,
+      to: [to],
+      reply_to: env.EMAIL_REPLY_TO || undefined,
+      subject: email.subject,
+      html: email.html,
+      text: email.text,
+      headers: {
+        "List-Unsubscribe": "<" + email.unsubscribeUrl + ">",
+        "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"
+      }
+    })
+  });
+  if (!response.ok) {
+    const detail = await response.text().catch(() => "");
+    throw new Error("provider_" + response.status + "_" + detail.slice(0, 120));
+  }
+  const payload = await response.json().catch(() => ({}));
+  return payload.id || null;
+}
+
+export async function recordEvent(env, { campaignId, deliveryId, subscriberId, type, detail, providerEventId }) {
+  const id = crypto.randomUUID();
+  const result = await env.DB.prepare(
+    "INSERT OR IGNORE INTO newsletter_events (id, campaign_id, delivery_id, subscriber_id, event_type, provider_event_id, detail_json) VALUES (?, ?, ?, ?, ?, ?, ?)"
+  ).bind(id, campaignId || null, deliveryId || null, subscriberId || null, type, providerEventId || null, JSON.stringify(detail || {})).run();
+  return Number(result?.meta?.changes || 0) > 0;
+}
+
+export function campaignPublicRow(row, extra = {}) {
+  return {
+    id: row.id,
+    name: row.name,
+    template: row.template,
+    subject: row.subject,
+    preheader: row.preheader,
+    segment: row.segment,
+    status: row.status,
+    scheduled_at: row.scheduled_at,
+    sent_at: row.sent_at,
+    created_at: row.created_at,
+    updated_at: row.updated_at,
+    ...extra
+  };
+}

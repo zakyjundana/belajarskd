@@ -3,6 +3,7 @@ import { createAuthToken } from "../../_lib/auth-tokens.js";
 import { hashPassword, isValidNewPassword } from "../../_lib/password.js";
 import { isRateLimited } from "../../_lib/rate-limit.js";
 import { errorResponse, isSameOrigin, json, readJson } from "../../_lib/http.js";
+import { newsletterEnabled, subscribeUser } from "../../_lib/newsletter.js";
 
 const genericMessage = "Kalau alamat email bisa didaftarkan, link verifikasi akan dikirim ke inbox.";
 
@@ -29,6 +30,8 @@ export async function onRequestPost({ request, env }) {
   const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
   const password = typeof body?.password === "string" ? body.password : "";
   const displayName = typeof body?.display_name === "string" ? body.display_name.trim().slice(0, 120) : null;
+  // Newsletter consent is opt-in only: anything other than an explicit true is a no.
+  const newsletterConsent = body?.newsletter_consent === true;
 
   if (!validEmail(email)) return errorResponse("Format email belum benar.");
   if (!isValidNewPassword(password)) {
@@ -61,6 +64,14 @@ export async function onRequestPost({ request, env }) {
     } catch (error) {
       logDispatchFailure(error);
       return json({ ok: true, message: genericMessage }, 202);
+    }
+  }
+
+  if (newsletterConsent && newsletterEnabled(env)) {
+    try {
+      await subscribeUser(env, { userId: user.id, email, source: "registration", request });
+    } catch (error) {
+      console.warn("Newsletter consent could not be stored", error instanceof Error ? error.name : "unknown");
     }
   }
 

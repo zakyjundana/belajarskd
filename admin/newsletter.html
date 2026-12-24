@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin newsletter — Belajar SKD</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:light;--ink:#172536;--muted:#65758a;--line:#e4e9f0;--blue:#24466b;--blue2:#1b3654;--bg:#f4f6fa;--card:#fff;--good:#166534;--bad:#b42318;--soft:#eef3f8;--warn:#854d0e;--accent:#c8102e}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-decoration:none}.top{min-height:66px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center}
+    .wrap{width:min(1180px,calc(100% - 36px));margin:auto}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:750;color:var(--ink)}.flag{width:20px;height:14px;border:1px solid #d6dce5;border-radius:3px;background:linear-gradient(#e3323b 50%,#fff 50%)}
+    .topnav{display:flex;gap:16px;font-size:13px;color:var(--muted)}
+    main{padding:30px 0 70px}h1{font-size:29px;letter-spacing:-.035em;margin:0 0 6px}.lead{color:var(--muted);margin:0 0 20px}
+    .banner{border-radius:12px;padding:12px 15px;font-size:13px;margin:0 0 18px;border:1px solid #f0d9a8;background:#fff8e8;color:var(--warn)}
+    .banner.locked{border-color:#f1c8c4;background:#fff1f0;color:var(--bad)}
+    .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+    .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:26px;margin-top:4px;font-variant-numeric:tabular-nums}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 12px 36px rgba(31,50,75,.045);margin-bottom:18px}
+    h2{font-size:18px;margin:0 0 5px}.sub{font-size:13px;color:var(--muted);margin:0 0 14px}
+    .grid2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:18px;align-items:start}
+    label{display:block;font-size:12px;font-weight:750;margin:12px 0 6px}
+    input,select,textarea{width:100%;border:1px solid #d8e0e9;border-radius:8px;padding:10px 11px;font:inherit;color:var(--ink);background:#fff}
+    textarea{min-height:78px;resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid rgba(61,112,165,.2);border-color:#577da8}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    button{min-height:40px;border:1px solid var(--line);border-radius:8px;padding:8px 13px;background:#fff;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+    button.primary{background:var(--blue);border-color:var(--blue);color:#fff}button.danger{color:var(--bad);border-color:#f1c8c4}
+    button:disabled{opacity:.55;cursor:wait}
+    .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .message{display:none;padding:10px 12px;border-radius:8px;background:var(--soft);font-size:13px;margin:0 0 14px}.message.show{display:block}.message.error{background:#fff1f0;color:var(--bad)}.message.success{background:#ecfdf3;color:var(--good)}
+    .hidden{display:none!important}
+    table{border-collapse:collapse;width:100%;min-width:720px;font-size:12px}th,td{text-align:left;padding:10px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{color:var(--muted);font-weight:700;background:#f8fafc}.tablewrap{overflow:auto;margin-top:8px}
+    .status{display:inline-block;padding:3px 8px;border-radius:99px;font-weight:750;font-size:11px;background:var(--soft);color:#334155}
+    .status.sending,.status.scheduled{background:#e8f1fb;color:#1d4ed8}.status.sent{background:#ecfdf3;color:var(--good)}.status.cancelled,.status.paused{background:#fff1f0;color:var(--bad)}
+    .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .seg-item{border:1px solid var(--line);border-radius:11px;padding:12px}.seg-item b{display:block;font-size:13px}.seg-item small{display:block;color:var(--muted);font-size:11px;line-height:1.45;margin-top:3px}
+    .seg-item strong{display:block;font-size:20px;margin-top:6px;font-variant-numeric:tabular-nums}
+    .preview-tabs{display:flex;gap:8px;margin:10px 0}
+    .preview-tabs button.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+    .preview-frame{display:flex;justify-content:center;background:#e9eef4;border:1px solid var(--line);border-radius:12px;padding:12px;overflow:auto}
+    .preview-frame iframe{border:0;background:#fff;border-radius:8px;box-shadow:0 8px 26px rgba(23,37,54,.12);width:100%;max-width:640px;height:640px}
+    .preview-frame.mobile iframe{width:375px;max-width:100%;height:640px}
+    .hint{font-size:12px;color:var(--muted);margin-top:8px}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .pill{font-size:11px;font-weight:750;padding:2px 8px;border-radius:99px;background:var(--soft);color:#334155;margin-left:6px}
+    @media(max-width:980px){.grid2{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.seg{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.row{grid-template-columns:1fr}.seg{grid-template-columns:1fr}.card{padding:16px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="/"><span class="flag" aria-hidden="true"></span>Belajar SKD · Admin newsletter</a>
+    <nav class="topnav"><a href="/admin/redeem.html">Admin redeem</a><a href="/">Beranda</a></nav>
+  </div></header>
+  <main class="wrap">
+    <h1>Newsletter &amp; retensi</h1>
+    <p class="lead">Kelola audiens, kampanye, dan pengiriman email Belajar SKD.</p>
+    <div id="configBanner" class="banner hidden"></div>
+    <div id="message" class="message" role="status"></div>
+
+    <section class="cards" aria-live="polite">
+      <div class="stat"><small>Pengguna terdaftar</small><strong id="statUsers">—</strong></div>
+      <div class="stat"><small>Subscriber aktif</small><strong id="statSubscribers">—</strong></div>
+      <div class="stat"><small>Berhenti berlangganan</small><strong id="statUnsubscribed">—</strong></div>
+      <div class="stat"><small>Suppression list</small><strong id="statSuppressed">—</strong></div>
+    </section>
+
+    <section class="card">
+      <h2>Segmentasi audiens</h2>
+      <p class="sub">Dihitung dari data yang tersedia saat ini. Pengguna tanpa data aktivitas dipisahkan.</p>
+      <div id="segments" class="seg"></div>
+    </section>
+
+    <div class="grid2">
+      <section class="card">
+        <div class="toolbar"><div><h2>Campaign</h2><p class="sub">Riwayat, draft, dan jadwal pengiriman.</p></div><button type="button" id="newCampaign">+ Campaign baru</button></div>
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>Nama</th><th>Status</th><th>Segmen</th><th>Penerima</th><th>Klik</th><th>Unsub</th><th></th></tr></thead>
+            <tbody id="campaignBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="composer">
+        <h2 id="composerTitle">Campaign baru</h2>
+        <p class="sub">Simpan sebagai draft dulu, lalu preview sebelum dijadwalkan.</p>
+        <form id="campaignForm" autocomplete="off">
+          <input type="hidden" id="campaignId">
+          <label for="campaignName">Nama internal</label>
+          <input id="campaignName" type="text" maxlength="120" required placeholder="Mis. Reaktivasi Desember">
+          <div class="row">
+            <div><label for="campaignTemplate">Template</label><select id="campaignTemplate"></select></div>
+            <div><label for="campaignSegment">Segmen</label><select id="campaignSegment"></select></div>
+          </div>
+          <label for="campaignSubject">Subject</label>
+          <input id="campaignSubject" type="text" maxlength="150" required>
+          <label for="campaignPreheader">Preheader</label>
+          <input id="campaignPreheader" type="text" maxlength="200">
+          <div id="contentFields"></div>
+          <div class="actions">
+            <button type="submit" class="primary">Simpan draft</button>
+            <button type="button" id="previewButton">Preview</button>
+            <button type="button" id="scheduleButton">Jadwalkan</button>
+          </div>
+          <p class="hint" id="sendHint"></p>
+        </form>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="toolbar"><div><h2>Preview email</h2><p class="sub">Dirender dengan data dummy. Tidak ada email yang dikirim.</p></div>
+        <div class="preview-tabs"><button type="button" id="previewDesktop" class="active">Desktop</button><button type="button" id="previewMobile">Mobile</button></div>
+      </div>
+      <div id="previewFrame" class="preview-frame"><iframe id="previewIframe" title="Preview email" sandbox=""></iframe></div>
+      <p class="hint" id="previewMeta"></p>
+    </section>
+  </main>
+<script src="/assets/admin-newsletter.js"></script>
+</body>
+</html>

@@ -134,10 +134,12 @@
       if (Array.from($("#registerPassword").value.normalize("NFKC")).length < 15) {
         return setMessage("Password minimal 15 karakter. Kamu bisa memakai frasa sandi yang mudah diingat.", "error");
       }
+      const newsletterConsent = Boolean($("#registerNewsletter")?.checked);
       const result = await submitForm(event.currentTarget, "/api/auth/register", {
         display_name: $("#registerName").value.trim(),
         email: $("#registerEmail").value.trim(),
-        password: $("#registerPassword").value
+        password: $("#registerPassword").value,
+        newsletter_consent: newsletterConsent
       }, "Cek email untuk verifikasi akun.");
       if (result?.ok) event.currentTarget.reset();
     });
@@ -258,6 +260,7 @@
         $("#userEmail").textContent = result.user.email;
         $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";
         await loadLearningDashboard();
+        await loadNewsletterPreferences();
         const sectionId = location.hash === "#dashHistory" ? "dashHistory" :
           location.hash === "#learningDashboard" ? "learningDashboard" : "";
         if (sectionId) requestAnimationFrame(() => document.getElementById(sectionId)?.scrollIntoView({ behavior:"smooth", block:"start" }));
@@ -285,6 +288,61 @@
         setMessage("Kamu sudah keluar dari akun.", "success");
       } catch {
         setMessage("Belum bisa keluar. Coba lagi.", "error");
+      }
+    });
+
+    let newsletterSubscribed = false;
+
+    function renderNewsletter(available, state) {
+      const panel = $("#newsletterPanel");
+      if (!panel) return;
+      if (!available) {
+        panel.classList.add("hidden");
+        return;
+      }
+      newsletterSubscribed = Boolean(state.subscribed);
+      panel.classList.remove("hidden");
+      const toggle = $("#newsletterToggle");
+      toggle.textContent = newsletterSubscribed ? "Berhenti berlangganan newsletter" : "Aktifkan newsletter";
+      toggle.disabled = false;
+      $("#newsletterStatus").textContent = newsletterSubscribed
+        ? "Kamu menerima newsletter di " + (state.email_masked || "email akunmu") + "."
+        : "Kamu belum berlangganan newsletter. Akses belajar tetap gratis dan lengkap tanpa newsletter.";
+    }
+
+    async function loadNewsletterPreferences() {
+      const panel = $("#newsletterPanel");
+      if (!panel) return;
+      try {
+        const response = await fetch("/api/newsletter/status", { credentials: "same-origin", cache: "no-store" });
+        if (!response.ok) { panel.classList.add("hidden"); return; }
+        const data = await response.json();
+        renderNewsletter(data.available === true, data);
+      } catch {
+        panel.classList.add("hidden");
+      }
+    }
+
+    $("#newsletterToggle")?.addEventListener("click", async (event) => {
+      const button = event.currentTarget;
+      button.disabled = true;
+      try {
+        const response = await fetch("/api/newsletter/consent", {
+          method: "POST",
+          credentials: "same-origin",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ subscribed: !newsletterSubscribed })
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok || !data.ok) {
+          $("#newsletterStatus").textContent = data.error || "Pengaturan belum dapat disimpan. Coba lagi.";
+          button.disabled = false;
+          return;
+        }
+        renderNewsletter(true, data);
+      } catch {
+        $("#newsletterStatus").textContent = "Koneksi terputus. Coba lagi.";
+        button.disabled = false;
       }
     });
 

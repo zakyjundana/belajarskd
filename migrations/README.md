@@ -16,3 +16,5 @@ Current sequence:
 6. `0006_incident_events.sql`
 7. `0007_user_learning_progress.sql`
 8. `0008_redeem_system.sql`
+9. `0009_competition.sql`
+10. `0010_newsletter.sql`
