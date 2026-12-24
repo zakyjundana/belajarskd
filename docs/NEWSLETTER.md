@@ -123,6 +123,8 @@ Definisi metrik: `accepted` = provider menerima permintaan kirim; `delivered` = 
 
 ## 10. Migrasi & deployment
 
+Prosedur operasional langkah demi langkah (preflight konfigurasi, backup terverifikasi, pemeriksaan target, penerapan selektif 0010, validasi, pemulihan, konfigurasi Resend, scheduler nonaktif) ada di [NEWSLETTER-OPERATIONS.md](NEWSLETTER-OPERATIONS.md). Placeholder env tersedia di `docs/newsletter-env.example`, dan `node scripts/newsletter-ops-check.mjs` memeriksa konfigurasi tanpa menampilkan secret.
+
 ### Matriks kompatibilitas 0010
 
 | Kondisi database | 0010 bisa diterapkan | Hasil |

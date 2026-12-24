@@ -1,0 +1,31 @@
+# Placeholder newsletter configuration. Copy the values you need into the
+# Cloudflare Pages environment for Preview or Production. Never commit real
+# secrets: the values below are deliberately blank or placeholder-only.
+
+# Lock switches. Keep these safe defaults until Zaky explicitly approves.
+NEWSLETTER_ENABLED=false
+NEWSLETTER_SEND_ENABLED=false
+NEWSLETTER_SCHEDULER_ENABLED=false
+NEWSLETTER_DRY_RUN=true
+PAYMENTS_ENABLED=false
+
+# Admin allowlist (comma separated users.id). Falls back to REDEEM_ADMIN_USER_IDS.
+NEWSLETTER_ADMIN_USER_IDS=
+
+# HMAC key for unsubscribe and click tokens. Leave blank to fall back to SESSION_SECRET.
+NEWSLETTER_TOKEN_SECRET=
+
+# Scheduler secret: at least 16 characters, required only when the scheduler is enabled.
+NEWSLETTER_SCHEDULER_SECRET=
+
+# Daily send cap shared with transactional email on Resend Free (100/day UTC).
+NEWSLETTER_DAILY_QUOTA=100
+
+# Placeholder for the Resend (Svix) webhook signing secret.
+RESEND_WEBHOOK_SECRET=whsec_PLACEHOLDER
+
+# Already present for transactional email; listed here for completeness only.
+PUBLIC_APP_URL=https://belajarskd.pages.dev
+# RESEND_API_KEY=
+# EMAIL_FROM=
+# EMAIL_REPLY_TO=
