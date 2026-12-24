@@ -17,6 +17,9 @@ const pages = ["index.html", "account.html", "donate.html", "404.html"];
 if (existsSync(join(root, "redeem.html")) && existsSync(join(root, "functions/api/redeem.js"))) {
   pages.push("redeem.html", "admin/redeem.html");
 }
+if (existsSync(join(root, "newsletter.html")) && existsSync(join(root, "functions/api/newsletter/status.js"))) {
+  pages.push("newsletter.html", "admin/newsletter.html");
+}
 for (const page of pages) {
   files.add(page);
   const html = readFileSync(join(root, page), "utf8");

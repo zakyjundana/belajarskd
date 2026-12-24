@@ -13,3 +13,6 @@ __pycache__/
 **/reviewer_a.csv
 **/reviewer_b.csv
 **/coordinator_option_map.json
+
+# Local newsletter template previews (generated, never shipped)
+/artifacts/

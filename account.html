@@ -44,6 +44,8 @@
     .account-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
     .secondary{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:#fff;color:var(--ink);font:inherit;font-weight:650;cursor:pointer}
     .small{font-size:12px;color:var(--muted);margin-top:16px}
+    .check{display:flex;align-items:flex-start;gap:10px;font-size:13px;font-weight:650;margin:16px 0 0;cursor:pointer}
+    .check input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--blue)}
     .dashboard-wrap{width:min(940px,100%);margin:28px auto 0}
     .dash-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:16px}
     .dash-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -108,6 +110,8 @@
             <label for="registerPassword">Password</label>
             <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="15" maxlength="128" placeholder="Minimal 15 karakter" required>
             <div class="strength">Gunakan minimal 15 karakter. Frasa sandi yang unik dan mudah diingat boleh menggunakan spasi; tidak perlu kombinasi huruf, angka, dan simbol tertentu.</div>
+            <label class="check" for="registerNewsletter"><input id="registerNewsletter" name="newsletter_consent" type="checkbox"> <span>Kirim newsletter Belajar SKD ke email ini (opsional)</span></label>
+            <div class="strength">Berisi pengingat latihan, rencana belajar mingguan, dan kabar fitur baru. Bisa berhenti kapan saja. Email keamanan akun seperti verifikasi dan reset password tetap dikirim terpisah.</div>
             <button class="primary" type="submit">Buat akun</button>
             <div class="links"><span class="small">Setelah daftar, cek inbox untuk verifikasi email.</span></div>
           </form>
@@ -144,11 +148,13 @@
       <div id="dashStats" class="dash-grid"></div>
       <section class="dash-panel"><h3>Perkembangan skor tryout</h3><p class="dash-muted">Total skor dari maksimal 550 poin.</p><div id="dashTrend" class="dash-trend"></div></section>
       <section class="dash-panel"><h3>Riwayat belajar</h3><p class="dash-muted">Aktivitas latihan dan tryout terbaru yang tersimpan di akun.</p><div id="dashHistory" class="dash-list"></div></section>
+      <section id="newsletterPanel" class="dash-panel hidden"><h3>Newsletter Belajar SKD</h3><p class="dash-muted">Pengingat latihan, rencana belajar mingguan, dan kabar fitur baru lewat email. Ini pilihan sukarela dan terpisah dari email keamanan akun.</p><div class="account-actions"><button id="newsletterToggle" class="secondary" type="button">Memuat…</button></div><p id="newsletterStatus" class="dash-status"></p></section>
       <p id="dashStatus" class="dash-status">Data diambil dari progres akun yang tersinkron.</p>
     </section>
   </main>
 
   
+<script src="/assets/attribution.js"></script>
 <script src="/assets/account.js"></script>
 </body>
 </html>

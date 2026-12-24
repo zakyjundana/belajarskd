@@ -10,7 +10,7 @@ test("Pages ships runtime files and scheduled articles only", () => {
     .filter(entry => !entry.isDirectory())
     .map(entry => (entry.parentPath + "/" + entry.name).replaceAll("\\", "/").replace(/^dist\//, ""));
   for (const file of files) {
-    assert.match(file, /^(?:(?:assets|question-bank)\/[\w.-]+\.js|data\/(?:bank|formasi|cpns-2026|skd-history|skd-archive)\.json|assets\/daon\.png|assets\/competition\.css|(?:admin\/)?redeem\.html|blog\/(?:[a-z0-9-]+\/)?index\.html|blog\/feed\.xml|(?:account|index|donate|404)\.html|favicon\.svg|sitemap\.xml|_headers|_routes\.json)$/);
+    assert.match(file, /^(?:(?:assets|question-bank)\/[\w.-]+\.js|data\/(?:bank|formasi|cpns-2026|skd-history|skd-archive)\.json|assets\/daon\.png|assets\/competition\.css|(?:admin\/)?redeem\.html|(?:admin\/)?newsletter\.html|blog\/(?:[a-z0-9-]+\/)?index\.html|blog\/feed\.xml|(?:account|index|donate|404)\.html|favicon\.svg|sitemap\.xml|_headers|_routes\.json)$/);
     assert.deepEqual(readFileSync("dist/" + file), readFileSync(file));
   }
   for (const file of ["data/formasi.json","data/cpns-2026.json","data/skd-history.json","data/skd-archive.json","assets/daon.png","assets/competition.css","assets/competition.js","data/bank.json","assets/app.js","assets/pilot-capture.js","assets/account.js","assets/donate.js","question-bank/batch-02.js","_headers","_routes.json"]) {
