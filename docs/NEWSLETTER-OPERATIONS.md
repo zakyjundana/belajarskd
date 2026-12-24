@@ -116,6 +116,7 @@ allowance newsletter = min(NEWSLETTER_DAILY_QUOTA, override) - NEWSLETTER_TRANSA
 - `NEWSLETTER_TRANSACTIONAL_RESERVE` (default 20) tidak bisa dilewati override; override hanya bisa menurunkan batas. Jika reserve ≥ kuota, preflight gagal dan pengiriman diblokir.
 - Email transaksional **tidak pernah** ditahan, ditunda, atau ditolak oleh logika newsletter. Setiap pengiriman verifikasi/reset menaikkan penghitung `newsletter_quota_usage` (tabel dari migrasi 0011) secara best-effort; kegagalan menulis penghitung diabaikan.
 - Delivery newsletter yang sudah diterima provider hari ini tetap dihitung walau statusnya kemudian menjadi `bounced` atau `complained`; klaim `processing` yang masih aktif dihitung sekali per baris.
+- Pemakaian transaksional dan reservasi newsletter dibaca ulang dalam satu snapshot SQL menjelang setiap pengiriman, sehingga email verifikasi/reset yang masuk di tengah batch langsung mengurangi sisa anggaran dan menghentikan batch pada batas yang benar.
 - Biarkan `NEWSLETTER_DAILY_QUOTA=100` selama di Free. Saat naik ke Pro ($20/bulan), kuota bisa dinaikkan setelah persetujuan biaya; naikkan juga reserve bila volume verifikasi/reset ikut naik.
 
 Batas jaminan yang perlu diketahui:

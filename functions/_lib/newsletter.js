@@ -523,17 +523,30 @@ export async function sentTodayCount(env, now = new Date()) {
   return Number(row?.total || 0);
 }
 
-// Sends in flight count against the daily quota too, so two parallel workers
-// cannot both consume the last remaining slot. A delivery that the provider
-// accepted today keeps consuming a slot even after a bounce or complaint
-// webhook changes its status; each row is counted once because the predicate
-// is evaluated per row.
-async function reservedTodayCount(env, now = new Date()) {
+// One SQL snapshot of today's shared Resend usage: newsletter slots already
+// consumed (sent today even after a bounce/complaint webhook, plus live
+// claims; each row is counted once) and transactional email recorded today.
+// When the 0011 counter table is missing the combined query fails and we fall
+// back to the delivery count alone, so the static reserve still applies.
+async function sharedQuotaSnapshot(env, now = new Date()) {
   const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
-  const row = await env.DB.prepare(
-    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE (sent_at >= ? AND status IN ('sent', 'bounced', 'complained')) OR (status = 'processing' AND claimed_at >= ?)"
-  ).bind(start, start).first();
-  return Number(row?.total || 0);
+  try {
+    const row = await env.DB.prepare(
+      "SELECT " +
+      "(SELECT COUNT(*) FROM newsletter_deliveries WHERE (sent_at >= ? AND status IN ('sent', 'bounced', 'complained')) OR (status = 'processing' AND claimed_at >= ?)) AS reserved, " +
+      "(SELECT transactional_sent FROM newsletter_quota_usage WHERE day = ?) AS transactional"
+    ).bind(start, start, utcDay(now)).first();
+    const transactional = Number(row?.transactional);
+    return {
+      reserved: Number(row?.reserved || 0),
+      transactionalUsed: Number.isSafeInteger(transactional) && transactional > 0 ? transactional : 0
+    };
+  } catch {
+    const row = await env.DB.prepare(
+      "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE (sent_at >= ? AND status IN ('sent', 'bounced', 'complained')) OR (status = 'processing' AND claimed_at >= ?)"
+    ).bind(start, start).first();
+    return { reserved: Number(row?.total || 0), transactionalUsed: 0 };
+  }
 }
 
 function utcDay(now) {
@@ -789,7 +802,9 @@ export async function processCampaignBatch(env, campaign, options = {}) {
     return { processed: marked, sent: 0, failed: 0, skipped: 0, dryRun: true, remaining: await remainingQueued(env, campaign.id), locked: !newsletterSendEnabled(env), blocked: null };
   }
 
-  const allowance = budget.newsletterAllowance;
+  // Recomputed from a fresh snapshot before every delivery so transactional
+  // email sent while the batch is running immediately reduces the allowance.
+  const allowedWith = (snapshot) => Math.max(0, budget.sharedCap - budget.transactionalReserve - snapshot.transactionalUsed);
   let sent = 0;
   let failed = 0;
   let skipped = 0;
@@ -801,7 +816,8 @@ export async function processCampaignBatch(env, campaign, options = {}) {
     const current = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first();
     if (!current || current.status !== "sending") { paused = true; break; }
 
-    if (allowance <= 0) { quotaReached = true; break; }
+    const beforeClaim = await sharedQuotaSnapshot(env, now);
+    if (beforeClaim.reserved >= allowedWith(beforeClaim)) { quotaReached = true; break; }
 
     if (!(await claimDelivery(env, row, campaignIdOf(campaign), claimId, now, leaseMs))) {
       // Either another worker owns the row, or the campaign stopped being
@@ -812,7 +828,8 @@ export async function processCampaignBatch(env, campaign, options = {}) {
       continue;
     }
 
-    if (await reservedTodayCount(env, now) > allowance) {
+    const afterClaim = await sharedQuotaSnapshot(env, now);
+    if (afterClaim.reserved > allowedWith(afterClaim)) {
       await releaseClaim(env, row.id, claimId, now);
       quotaReached = true;
       break;

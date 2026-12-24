@@ -249,18 +249,32 @@ test("the transactional reserve cannot be bypassed by a quota override", async (
 });
 
 test("transactional usage recorded today reduces the newsletter allowance", async (t) => {
-  const calls = stubProvider(t);
   const db = createLocalD1();
   const env = realSendEnv(db, { NEWSLETTER_DAILY_QUOTA: "5", NEWSLETTER_TRANSACTIONAL_RESERVE: "1" });
-  db.db.prepare("INSERT INTO newsletter_quota_usage (day, transactional_sent) VALUES (?, ?)").run(todayKey(), 2);
   for (let i = 0; i < 4; i += 1) await subscriber(db, env, "shared" + i + "@example.invalid");
   const campaign = createCampaign(db, "c-shared");
   await enqueueDeliveries(env, campaign);
 
+  let calls = 0;
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => {
+    calls += 1;
+    if (calls === 1) {
+      // Verification/reset email lands in the middle of the newsletter batch:
+      // 5 quota - 1 reserve - 2 transactional leaves room for only 2 sends.
+      db.db.prepare(
+        "INSERT INTO newsletter_quota_usage (day, transactional_sent) VALUES (?, 2) " +
+        "ON CONFLICT(day) DO UPDATE SET transactional_sent = transactional_sent + 2"
+      ).run(todayKey());
+    }
+    return new Response(JSON.stringify({ id: "msg-" + calls }), { status: 200, headers: { "content-type": "application/json" } });
+  };
+  t.after(() => { globalThis.fetch = original; });
+
   const result = await processCampaignBatch(env, campaign, { limit: 10 });
-  assert.equal(result.sent, 2, "5 quota - 1 reserve - 2 transactional = 2");
+  assert.equal(result.sent, 2, "5 quota - 1 reserve - 2 mid-batch transactional = 2");
   assert.equal(result.quotaReached, true);
-  assert.equal(calls.length, 2);
+  assert.equal(calls, 2);
 });
 
 test("when the transactional counter is unavailable only the static reserve applies", async (t) => {
