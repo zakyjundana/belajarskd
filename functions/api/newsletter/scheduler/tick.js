@@ -1,11 +1,11 @@
 import { errorResponse, json } from "../../../_lib/http.js";
 import {
-  enqueueDeliveries,
   newsletterDryRun,
   newsletterSchedulerEnabled,
   newsletterSendEnabled,
+  prepareRealSend,
   processCampaignBatch,
-  remainingQueued
+  settleCampaignStatus
 } from "../../../_lib/newsletter.js";
 
 const MAX_BATCHES_PER_CAMPAIGN = 6;
@@ -21,15 +21,6 @@ function authorized(request, env) {
   let diff = 0;
   for (let i = 0; i < secret.length; i++) diff |= secret.charCodeAt(i) ^ provided.charCodeAt(i);
   return diff === 0;
-}
-
-async function finishOrKeep(env, campaign, now) {
-  const pending = await remainingQueued(env, campaign.id);
-  const status = pending === 0 ? "sent" : "sending";
-  await env.DB.prepare(
-    "UPDATE newsletter_campaigns SET status = ?, sent_at = CASE WHEN ? = 'sent' THEN COALESCE(sent_at, ?) ELSE sent_at END, updated_at = ? WHERE id = ? AND status = 'sending'"
-  ).bind(status, status, now.toISOString(), now.toISOString(), campaign.id).run();
-  return status;
 }
 
 // The scheduler is inert by default: without NEWSLETTER_SCHEDULER_ENABLED=true
@@ -56,7 +47,7 @@ export async function onRequestPost({ request, env }) {
     if (startedScheduled && !rehearsal) {
       await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status = 'scheduled'").bind(now.toISOString(), campaign.id).run();
     }
-    const enqueued = await enqueueDeliveries(env, campaign, now);
+    const enqueued = await prepareRealSend(env, campaign, now);
 
     let sent = 0;
     let failed = 0;
@@ -76,7 +67,7 @@ export async function onRequestPost({ request, env }) {
     }
 
     let status = "unchanged";
-    if (!rehearsal) status = await finishOrKeep(env, campaign, now);
+    if (!rehearsal) status = await settleCampaignStatus(env, campaign.id, now);
     results.push({ id: campaign.id, enqueued, batches, sent, failed, skipped, stopped, status });
   }
 

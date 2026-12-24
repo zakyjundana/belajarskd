@@ -298,6 +298,20 @@ export async function unsubscribe(env, subscriber, { source, request }) {
     source,
     ipHash: request ? await hashIp(request, env) : null
   });
+
+  // Attribute the unsubscribe to the most recent campaign that reached this
+  // subscriber so unsubscribe rate can be reported per campaign.
+  const latest = await env.DB.prepare(
+    "SELECT id, campaign_id FROM newsletter_deliveries WHERE subscriber_id = ? AND status IN ('sent', 'bounced', 'complained') ORDER BY sent_at DESC LIMIT 1"
+  ).bind(subscriber.id).first();
+  if (latest) {
+    const existing = await env.DB.prepare(
+      "SELECT id FROM newsletter_events WHERE delivery_id = ? AND event_type = 'unsubscribe' LIMIT 1"
+    ).bind(latest.id).first();
+    if (!existing) {
+      await recordEvent(env, { campaignId: latest.campaign_id, deliveryId: latest.id, subscriberId: subscriber.id, type: "unsubscribe", detail: { source } });
+    }
+  }
   return true;
 }
 
@@ -400,12 +414,18 @@ export async function campaignStats(env, campaignId) {
     "WHERE d.campaign_id = ? AND d.sent_at IS NOT NULL AND a.last_seen IS NOT NULL AND a.last_seen > d.sent_at"
   ).bind(campaignId).first();
 
-  // Real delivery numbers only: dry_run rows and rehearsal events are excluded.
-  const delivered = delivery.sent + delivery.bounced + delivery.complained;
+  // "accepted" is what the provider acknowledged at send time; "delivered"
+  // only counts email.delivered webhooks, so provider acceptance is never
+  // presented as inbox delivery. Rehearsal rows are excluded from both.
+  const deliveredRow = await env.DB.prepare(
+    "SELECT COUNT(DISTINCT delivery_id) AS total FROM newsletter_events WHERE campaign_id = ? AND event_type = 'delivered'"
+  ).bind(campaignId).first();
+  const delivered = Number(deliveredRow?.total || 0);
   const clicks = Number(uniqueClicks?.total || 0);
   return {
     deliveries: delivery,
-    delivered: delivery.sent,
+    accepted: delivery.sent,
+    delivered,
     bounced: delivery.bounced,
     complaints: delivery.complained,
     pending: delivery.queued + delivery.processing + Number(retryable?.total || 0),
@@ -565,6 +585,40 @@ async function claimDelivery(env, row, claimId, now, leaseMs) {
     "AND (next_attempt_at IS NULL OR next_attempt_at <= ?)"
   ).bind(claimId, now.toISOString(), new Date(now.getTime() + leaseMs).toISOString(), now.toISOString(), row.id, MAX_SEND_ATTEMPTS, now.toISOString()).run();
   return Number(result?.meta?.changes || 0) === 1;
+}
+
+// Prepares the queue for a real send. Rows from an earlier rehearsal are
+// discarded and re-enqueued against the current segment so a dry-run can
+// never be mistaken for, or block, a real delivery.
+export async function prepareRealSend(env, campaign, now = new Date()) {
+  if (newsletterDryRun(env) || !newsletterSendEnabled(env)) return enqueueDeliveries(env, campaign, now);
+  await env.DB.prepare("DELETE FROM newsletter_deliveries WHERE campaign_id = ? AND status = 'dry_run'").bind(campaign.id).run();
+  return enqueueDeliveries(env, campaign, now);
+}
+
+// Decides the final campaign status. A campaign only becomes `sent` when no
+// work is pending and at least one real (non-rehearsal) delivery exists, or
+// when it never had any delivery at all (empty audience). Rehearsal rows are
+// left as draft so a dry-run tick can never mark a campaign as sent.
+export async function settleCampaignStatus(env, campaignId, now = new Date()) {
+  const pending = await remainingQueued(env, campaignId);
+  if (pending > 0) {
+    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ? AND status IN ('sending', 'scheduled')").bind(now.toISOString(), campaignId).run();
+    return "sending";
+  }
+  const counts = await env.DB.prepare(
+    "SELECT SUM(CASE WHEN status = 'dry_run' THEN 1 ELSE 0 END) AS dry, SUM(CASE WHEN status IN ('sent', 'bounced', 'complained', 'failed', 'skipped') THEN 1 ELSE 0 END) AS real FROM newsletter_deliveries WHERE campaign_id = ?"
+  ).bind(campaignId).first();
+  const dry = Number(counts?.dry || 0);
+  const real = Number(counts?.real || 0);
+  if (dry > 0 && real === 0) {
+    await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'draft', updated_at = ? WHERE id = ? AND status = 'sending'").bind(now.toISOString(), campaignId).run();
+    return "draft";
+  }
+  await env.DB.prepare(
+    "UPDATE newsletter_campaigns SET status = 'sent', sent_at = COALESCE(sent_at, ?), updated_at = ? WHERE id = ? AND status IN ('sending', 'scheduled')"
+  ).bind(now.toISOString(), now.toISOString(), campaignId).run();
+  return "sent";
 }
 
 // Sends at most `limit` deliveries for a campaign. In dry-run, or while sending

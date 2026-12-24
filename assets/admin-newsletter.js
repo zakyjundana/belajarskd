@@ -131,7 +131,7 @@ function renderCampaignRows() {
       el("td", {}, [el("b", { text: campaign.name }), el("div", { text: campaign.subject }) ]),
       el("td", {}, [el("span", { className: "status " + campaign.status, text: campaign.status })]),
       el("td", { text: (state.segments.find((segment) => segment.key === campaign.segment) || {}).label || campaign.segment }),
-      el("td", { text: "terkirim " + (stats.delivered || 0) + " · antre " + (stats.pending || 0) + " · gagal " + ((stats.deliveries || {}).failed || 0) + " · bounce " + (stats.bounced || 0) + " · komplain " + (stats.complaints || 0) + " · dry-run " + (stats.dryRunDeliveries || 0) }),
+      el("td", { text: "diterima " + (stats.delivered || 0) + " · diserahkan ke provider " + (stats.accepted || 0) + " · antre " + (stats.pending || 0) + " · gagal " + ((stats.deliveries || {}).failed || 0) + " · bounce " + (stats.bounced || 0) + " · komplain " + (stats.complaints || 0) + " · dry-run " + (stats.dryRunDeliveries || 0) }),
       el("td", { text: (stats.clickThroughRate || 0) + "% · " + (stats.uniqueClicks || 0) + " klik · " + (stats.referralClicks || 0) + " referral" }),
       el("td", { text: (stats.unsubscribeRate || 0) + "%" }),
       el("td", {}, [actions])

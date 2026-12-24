@@ -34,7 +34,13 @@ export function utm(site, path, campaign, content) {
 }
 
 export function whatsappShareUrl(campaign) {
-  return "https://wa.me/?text=" + encodeURIComponent(SHARE_MESSAGE + "\n?utm_source=newsletter&utm_medium=email&utm_campaign=" + campaign);
+  const link = "https://belajarskd.pages.dev/?" + new URLSearchParams({
+    utm_source: "newsletter",
+    utm_medium: "email",
+    utm_campaign: campaign,
+    utm_content: "whatsapp_share"
+  }).toString();
+  return "https://wa.me/?text=" + encodeURIComponent(SHARE_MESSAGE.replace("https://belajarskd.pages.dev", link));
 }
 
 function tracked(track, url) {

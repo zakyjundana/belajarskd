@@ -2,12 +2,13 @@ import { errorResponse, json, readJson } from "../../../_lib/http.js";
 import { requireNewsletterAdmin } from "../../../_lib/newsletter-admin.js";
 import {
   campaignStats,
-  enqueueDeliveries,
   newsletterDryRun,
   newsletterEnabled,
   newsletterSendEnabled,
+  prepareRealSend,
   processCampaignBatch,
-  remainingQueued
+  remainingQueued,
+  settleCampaignStatus
 } from "../../../_lib/newsletter.js";
 
 const SELECT = "SELECT id, name, template, subject, preheader, content_json, segment, status, scheduled_at, sent_at FROM newsletter_campaigns WHERE id = ? LIMIT 1";
@@ -38,13 +39,7 @@ export async function onRequestPost({ request, env }) {
   await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'sending', updated_at = ? WHERE id = ?").bind(now, campaign.id).run();
 
   try {
-    // A real send starts from the current segment definition: rehearsal rows
-    // from an earlier dry-run are discarded and re-queued against today's
-    // audience, so a segment edit can never leak to stale recipients.
-    if (!rehearsal) {
-      await env.DB.prepare("DELETE FROM newsletter_deliveries WHERE campaign_id = ? AND status = 'dry_run'").bind(campaign.id).run();
-    }
-    const enqueued = await enqueueDeliveries(env, { ...campaign, status: "sending" }, new Date());
+    const enqueued = await prepareRealSend(env, { ...campaign, status: "sending" }, new Date());
     const result = await processCampaignBatch(env, campaign, { limit });
 
     if (result.dryRun) {
@@ -64,17 +59,16 @@ export async function onRequestPost({ request, env }) {
       });
     }
 
-    const pending = await remainingQueued(env, campaign.id);
-    let status = "sending";
+    let status;
     if (result.paused) {
       status = "paused";
-    } else if (pending === 0 && !result.quotaReached) {
-      status = "sent";
+      await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'paused', updated_at = ? WHERE id = ?").bind(new Date().toISOString(), campaign.id).run();
+    } else if (result.quotaReached) {
+      status = "sending";
+    } else {
+      status = await settleCampaignStatus(env, campaign.id, new Date());
     }
-    const stamp = new Date().toISOString();
-    await env.DB.prepare(
-      "UPDATE newsletter_campaigns SET status = ?, sent_at = CASE WHEN ? = 'sent' THEN COALESCE(sent_at, ?) ELSE sent_at END, updated_at = ? WHERE id = ?"
-    ).bind(status, status, stamp, stamp, campaign.id).run();
+    const pending = await remainingQueued(env, campaign.id);
 
     return json({
       ok: true,

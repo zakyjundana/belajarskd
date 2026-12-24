@@ -15,11 +15,16 @@ import {
   campaignStats,
   createUnsubscribeToken,
   enqueueDeliveries,
+  prepareRealSend,
   processCampaignBatch,
   remainingQueued,
+  segmentCounts,
+  settleCampaignStatus,
   subscribeUser
 } from "../functions/_lib/newsletter.js";
 import { normalizeAcquisition, recordAcquisition } from "../functions/_lib/newsletter-attribution.js";
+import { SHARE_MESSAGE, renderTemplate, whatsappShareUrl } from "../functions/_lib/newsletter-templates.js";
+import { onRequestPost as resendWebhook } from "../functions/api/webhooks/resend.js";
 import { onRequestPost as verifyEmail } from "../functions/api/auth/verify-email.js";
 import { onRequestPost as register } from "../functions/api/auth/register.js";
 import { onRequestGet as unsubscribeGet, onRequestPost as oneClickUnsubscribe } from "../functions/api/newsletter/unsubscribe.js";
@@ -607,4 +612,174 @@ test("template output keeps the preferences link for people and a one-click endp
   assert.ok(delivery.includes('"List-Unsubscribe": "<" + email.oneClickUrl + ">"'));
   assert.ok(delivery.includes('"List-Unsubscribe-Post": "List-Unsubscribe=One-Click"'));
   assert.ok(delivery.includes('"Idempotency-Key"'));
+});
+
+// --- Round 2 review fixes -------------------------------------------------
+
+test("scheduler never marks a dry-run campaign as sent, and a real tick still sends it", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const secret = "scheduler-secret-0123456789";
+  for (let i = 0; i < 2; i += 1) await subscriber(db, lockEnv(db), "rehearsed" + i + "@example.invalid");
+  createCampaign(db, "c-rehearse", { status: "scheduled" });
+  db.db.prepare("UPDATE newsletter_campaigns SET scheduled_at = ? WHERE id = 'c-rehearse'").run(new Date(Date.now() - 60_000).toISOString());
+
+  const tick = (env) => schedulerTick({
+    request: new Request(ORIGIN + "/api/newsletter/scheduler/tick", { method: "POST", headers: { Authorization: "Bearer " + secret } }),
+    env
+  });
+
+  // Locked environment: the tick only rehearses and must leave status alone.
+  const locked = lockEnv(db, { NEWSLETTER_SCHEDULER_ENABLED: "true", NEWSLETTER_SCHEDULER_SECRET: secret });
+  const rehearsal = await (await tick(locked)).json();
+  assert.equal(rehearsal.results[0].stopped, "dry_run");
+  let campaign = db.db.prepare("SELECT status, sent_at FROM newsletter_campaigns WHERE id = 'c-rehearse'").get();
+  assert.equal(campaign.status, "scheduled", "dry-run tick never marks the campaign sent");
+  assert.equal(campaign.sent_at, null);
+  assert.equal(calls.length, 0);
+  const rows = db.db.prepare("SELECT status FROM newsletter_deliveries WHERE campaign_id = 'c-rehearse'").all();
+  assert.deepEqual(rows.map((row) => row.status), ["dry_run", "dry_run"]);
+
+  // Even if a real tick sees only rehearsal rows, nothing is sent and the
+  // campaign is not marked sent. The queue is rebuilt from the current segment
+  // and the two recipients are actually delivered to once.
+  const real = realSendEnv(db, { NEWSLETTER_SCHEDULER_ENABLED: "true", NEWSLETTER_SCHEDULER_SECRET: secret });
+  const second = await (await tick(real)).json();
+  assert.equal(second.results[0].sent, 2);
+  campaign = db.db.prepare("SELECT status, sent_at FROM newsletter_campaigns WHERE id = 'c-rehearse'").get();
+  assert.equal(campaign.status, "sent");
+  assert.ok(campaign.sent_at);
+  assert.equal(calls.length, 2, "the dry-run rows did not block real delivery");
+
+  // settleCampaignStatus refuses to call a dry-run-only campaign sent.
+  createCampaign(db, "c-dryonly", { status: "sending" });
+  const { subscriberId } = await subscriber(db, lockEnv(db), "dryonly@example.invalid");
+  db.db.prepare("INSERT INTO newsletter_deliveries (id, campaign_id, subscriber_id, email, status) VALUES ('dry-only', 'c-dryonly', ?, 'dryonly@example.invalid', 'dry_run')").run(subscriberId);
+  const settled = await settleCampaignStatus(real, "c-dryonly", new Date());
+  assert.equal(settled, "draft");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-dryonly'").get().status, "draft");
+});
+
+test("tryout completion stored as epoch milliseconds counts as recent activity", async () => {
+  const db = createLocalD1();
+  const env = lockEnv(db);
+  insertUser(db.db, { id: "recent-tryout", email: "recent@example.invalid" });
+  insertUser(db.db, { id: "old-tryout", email: "old@example.invalid" });
+  const now = Date.now();
+  // Only an attempt row: no progress row, no session row.
+  db.db.prepare("INSERT INTO skd_attempts (id, user_id, packet, started, finished) VALUES ('t1', 'recent-tryout', 1, ?, ?)").run(now - 3_600_000, now - 60_000);
+  db.db.prepare("INSERT INTO skd_attempts (id, user_id, packet, started, finished) VALUES ('t2', 'old-tryout', 1, ?, ?)").run(now - 40 * 86_400_000, now - 35 * 86_400_000);
+  await subscribeUser(env, { userId: "recent-tryout", email: "recent@example.invalid", source: "account_settings" });
+  await subscribeUser(env, { userId: "old-tryout", email: "old@example.invalid", source: "account_settings" });
+
+  const counts = await segmentCounts(env);
+  assert.equal(counts.active_7d, 1, "a fresh tryout is active, not inactive");
+  assert.equal(counts.inactive_30d, 1, "only the 35-day-old tryout is inactive");
+  assert.equal(counts.completed_tryout, 2);
+
+  const view = db.db.prepare("SELECT subscriber_id, last_seen FROM newsletter_audience ORDER BY last_seen DESC").all();
+  assert.match(view[0].last_seen, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/, "last_seen is normalised to ISO text");
+});
+
+test("WhatsApp share link keeps UTM inside the URL, not on a new line", () => {
+  const link = whatsappShareUrl("campaign_one");
+  const decoded = decodeURIComponent(link.replace("https://wa.me/?text=", ""));
+  assert.ok(decoded.startsWith(SHARE_MESSAGE.split("\n\n")[0]), "message text is preserved");
+  assert.ok(!decoded.includes("\n?utm_"), "no stray UTM line after the link");
+  assert.match(decoded, /https:\/\/belajarskd\.pages\.dev\/\?utm_source=newsletter&utm_medium=email&utm_campaign=campaign_one&utm_content=whatsapp_share/);
+  assert.ok(decoded.includes("Yuk belajar bareng!"));
+
+  const rendered = renderTemplate("referral", { name: "Aulia", site: ORIGIN, unsubscribeUrl: ORIGIN + "/newsletter.html?token=t" }, {});
+  const waHref = rendered.html.match(/href="(https:\/\/wa\.me\/\?text=[^"]+)"/);
+  assert.ok(waHref, "referral email contains a WhatsApp link");
+  const waText = decodeURIComponent(waHref[1].replace("https://wa.me/?text=", ""));
+  assert.ok(waText.includes("utm_campaign=referral"));
+  assert.ok(waText.includes("utm_content=whatsapp_share"));
+});
+
+test("attribution script recovers UTM parameters carried through the login redirect", async () => {
+  const { runInNewContext } = await import("node:vm");
+  const source = readFileSync(new URL("../assets/attribution.js", import.meta.url), "utf8");
+  const storage = new Map();
+  const sandbox = {
+    URL,
+    URLSearchParams,
+    location: { origin: ORIGIN, search: "?next=" + encodeURIComponent("/?utm_source=newsletter&utm_medium=email&utm_campaign=campaign_one&utm_content=cta_primary") },
+    document: { referrer: "https://belajarskd.pages.dev/blog/" },
+    localStorage: { getItem: (key) => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) }
+  };
+  runInNewContext(source, sandbox);
+  const saved = JSON.parse(storage.get("bskd.attribution"));
+  assert.equal(saved.utm_source, "newsletter");
+  assert.equal(saved.utm_campaign, "campaign_one");
+  assert.equal(saved.utm_content, "cta_primary");
+  assert.equal(saved.referrer_host, "belajarskd.pages.dev");
+
+  // Direct landing still works, and first touch is never overwritten.
+  const direct = new Map();
+  const sandbox2 = {
+    URL, URLSearchParams,
+    location: { origin: ORIGIN, search: "?utm_source=newsletter&utm_campaign=weekly" },
+    document: { referrer: "" },
+    localStorage: { getItem: (key) => direct.get(key) ?? null, setItem: (key, value) => direct.set(key, value) }
+  };
+  runInNewContext(source, sandbox2);
+  assert.equal(JSON.parse(direct.get("bskd.attribution")).utm_campaign, "weekly");
+  runInNewContext(source, { ...sandbox2, location: { origin: ORIGIN, search: "?utm_campaign=other" } });
+  assert.equal(JSON.parse(direct.get("bskd.attribution")).utm_campaign, "weekly");
+});
+
+test("delivered comes from the provider webhook, and unsubscribe is reported per campaign", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  const { subscriberId } = await subscriber(db, env, "receipt@example.invalid");
+  createCampaign(db, "c-campaign-stats");
+  const campaign = { id: "c-campaign-stats", segment: "all_subscribed", template: "welcome", subject: "S", content_json: "{}" };
+  await prepareRealSend(env, campaign, new Date());
+  const batch = await processCampaignBatch(env, campaign, { limit: 5 });
+  assert.equal(batch.sent, 1);
+  assert.equal(calls.length, 1);
+
+  let stats = await campaignStats(env, "c-campaign-stats");
+  assert.equal(stats.accepted, 1, "provider accepted the message");
+  assert.equal(stats.delivered, 0, "acceptance alone is not delivery");
+
+  // Webhook: email.delivered for that provider message.
+  const secretBytes = Buffer.from("resend-webhook-secret-for-tests");
+  const secret = "whsec_" + secretBytes.toString("base64");
+  const raw = JSON.stringify({ type: "email.delivered", data: { email_id: "msg-1", to: ["receipt@example.invalid"] } });
+  const id = "evt-delivered-1";
+  const timestamp = Math.floor(Date.now() / 1000);
+  const key = await crypto.subtle.importKey("raw", secretBytes, { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const signature = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(id + "." + timestamp + "." + raw));
+  const delivered = await resendWebhook({
+    request: new Request(ORIGIN + "/api/webhooks/resend", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "svix-id": id, "svix-timestamp": String(timestamp), "svix-signature": "v1," + Buffer.from(new Uint8Array(signature)).toString("base64") },
+      body: raw
+    }),
+    env: { ...env, RESEND_WEBHOOK_SECRET: secret }
+  });
+  assert.equal(delivered.status, 200);
+
+  stats = await campaignStats(env, "c-campaign-stats");
+  assert.equal(stats.delivered, 1);
+  assert.equal(stats.accepted, 1);
+
+  const subscriberRow = db.db.prepare("SELECT email FROM newsletter_subscribers WHERE id = ?").get(subscriberId);
+  const token = await createUnsubscribeToken(subscriberId, env);
+  const unsubscribed = await oneClickUnsubscribe({
+    request: new Request(ORIGIN + "/api/newsletter/unsubscribe?token=" + encodeURIComponent(token), { method: "POST" }),
+    env
+  });
+  assert.equal(unsubscribed.status, 200);
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_subscribers WHERE email = ?").get(subscriberRow.email).status, "unsubscribed");
+
+  stats = await campaignStats(env, "c-campaign-stats");
+  assert.equal(stats.unsubscribes, 1, "unsubscribe is attributed to the campaign that reached the subscriber");
+  assert.equal(stats.unsubscribeRate, 100);
+  const event = db.db.prepare("SELECT campaign_id, delivery_id FROM newsletter_events WHERE event_type = 'unsubscribe'").get();
+  assert.equal(event.campaign_id, "c-campaign-stats");
+  assert.ok(event.delivery_id);
 });

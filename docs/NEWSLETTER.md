@@ -8,7 +8,7 @@ Sistem newsletter Belajar SKD: consent, segmentasi, kampanye, pengiriman bertaha
 - **Pengiriman terkunci di server.** Tiga switch (`NEWSLETTER_ENABLED`, `NEWSLETTER_SEND_ENABLED`, `NEWSLETTER_DRY_RUN`) diperiksa di setiap jalur kirim. Tombol dashboard atau pemanggilan API langsung tidak bisa melewatinya.
 - **Satu penerima, satu email.** Klaim atomik + lease + `Idempotency-Key` stabil membuat dua worker paralel tidak pernah mengirim dua kali.
 - **Email marketing terpisah dari email transaksional.** Verifikasi akun dan reset password memakai `functions/_lib/email.js`; newsletter memakai `functions/_lib/newsletter.js` + `newsletter-templates.js`.
-- **Tidak ada pelacakan yang membocorkan identitas.** URL hanya membawa id pengiriman dan HMAC; tidak ada email, nama, atau pixel pembuka. Atribusi pendaftaran menyimpan identifier campaign saja.
+- **Tidak ada pelacakan yang membocorkan identitas.** URL hanya membawa id pengiriman dan HMAC; tidak ada email, nama, atau pixel pembuka. Atribusi pendaftaran menyimpan identifier campaign saja dan membaca UTM juga dari parameter `next` saat pengunjung diarahkan ke halaman login; tautan WhatsApp menaruh UTM di dalam URL (bukan baris terpisah).
 - **Tidak ada angka karangan.** Campaign 1 tidak menyebut statistik atau janji kelulusan.
 
 ## 2. Arsitektur
@@ -47,7 +47,7 @@ flowchart LR
 | `newsletter_suppressions` | Email yang dibatasi karena bounce/complaint/manual. |
 | `newsletter_consent_logs` | Jejak audit: `pending`, `subscribed`, `unsubscribed`, `resubscribed`, `suppressed`. |
 | `newsletter_acquisition` | Atribusi first-touch: `utm_*`, `referrer_host` — tanpa email/IP. |
-| `newsletter_audience` (view) | Hanya subscriber `subscribed` yang akunnya terverifikasi dan emailnya masih cocok, plus `last_seen` dan `has_tryout`. |
+| `newsletter_audience` (view) | Hanya subscriber `subscribed` yang akunnya terverifikasi dan emailnya masih cocok, plus `last_seen` (timestamp `skd_attempts.finished` yang berupa epoch ms dinormalkan ke ISO) dan `has_tryout`. |
 
 Migrasi ini aditif, tanpa mengubah tabel lama, dan tidak menyentuh objek redeem. Ia hanya membutuhkan `users`, `auth_sessions`, `user_learning_progress`, `skd_attempts`.
 
@@ -107,8 +107,9 @@ Preview lokal: `node scripts/preview-newsletter-templates.mjs` → `artifacts/ne
 - **Kuota harian**: `NEWSLETTER_DAILY_QUOTA` menghitung baris `sent` hari ini **dan** baris `processing` yang sudah diklaim, sehingga dua worker tidak bisa memakai slot terakhir yang sama.
 - **Pause/cancel**: status campaign dibaca ulang sebelum setiap pengiriman; bila bukan `sending`, batch berhenti dan klaim dilepas.
 - **Status campaign**: `sent` hanya ketika tidak ada `queued`, `processing`, atau `failed` retryable yang tersisa.
-- **Dry-run** (default terkunci): baris ditandai `dry_run`, tidak dihitung sebagai delivery, dan saat pengiriman nyata dimulai baris `dry_run` dihapus lalu di-enqueue ulang sesuai segmen saat itu.
-- **Scheduler**: `POST /api/newsletter/scheduler/tick`. Middleware meloloskannya tanpa sesi, tetapi handler mewajibkan `NEWSLETTER_SCHEDULER_ENABLED=true` + bearer `NEWSLETTER_SCHEDULER_SECRET` (≥16 karakter, timing-safe). Ia memproses campaign `scheduled` yang jatuh tempo dan `sending` yang masih punya antrean, sampai 5 campaign × 6 batch per tick, menghormati pause/cancel/kuota/retry. Tidak ada cron baru yang dibuat.
+- **Dry-run** (default terkunci): baris ditandai `dry_run`, tidak dihitung sebagai delivery, dan saat pengiriman nyata dimulai (`prepareRealSend`) baris `dry_run` dihapus lalu di-enqueue ulang sesuai segmen saat itu.
+- **Status akhir** (`settleCampaignStatus`): `sent` hanya ketika tidak ada antrean dan ada minimal satu baris non-rehearsal (atau tidak ada baris sama sekali); campaign yang hanya berisi baris `dry_run` dikembalikan ke `draft`.
+- **Scheduler**: `POST /api/newsletter/scheduler/tick`. Middleware meloloskannya tanpa sesi, tetapi handler mewajibkan `NEWSLETTER_SCHEDULER_ENABLED=true` + bearer `NEWSLETTER_SCHEDULER_SECRET` (≥16 karakter, timing-safe). Ia memproses campaign `scheduled` yang jatuh tempo dan `sending` yang masih punya antrean, sampai 5 campaign × 6 batch per tick, menghormati pause/cancel/kuota/retry. Tick dalam mode terkunci hanya melakukan rehearsal dan tidak pernah mengubah status campaign. Tidak ada cron baru yang dibuat.
 
 ## 8. Webhook Resend
 
@@ -116,7 +117,9 @@ Endpoint `https://belajarskd.pages.dev/api/webhooks/resend` dengan event `email.
 
 ## 9. Dashboard admin
 
-`/admin/newsletter.html`: statistik pengguna, subscriber aktif, pending, unsub, suppression, signup dari campaign; hitungan segmen; composer dengan preview desktop/mobile; aksi draft/duplikat/jadwal/jeda/batal/kirim; baris campaign menampilkan terkirim, antre, gagal, bounce, komplain, dry-run, klik, referral, dan unsubscribe.
+`/admin/newsletter.html`: statistik pengguna, subscriber aktif, pending, unsub, suppression, signup dari campaign; hitungan segmen; composer dengan preview desktop/mobile; aksi draft/duplikat/jadwal/jeda/batal/kirim; baris campaign menampilkan **diterima** (webhook `email.delivered`), **diserahkan ke provider** (diterima API Resend), antre, gagal, bounce, komplain, dry-run, klik, referral, dan unsubscribe per campaign.
+
+Definisi metrik: `accepted` = provider menerima permintaan kirim; `delivered` = webhook `email.delivered` diterima; CTR dan unsubscribe rate memakai `delivered` sebagai penyebut; unsubscribe diatribusikan ke campaign terakhir yang berhasil menjangkau subscriber tersebut melalui event `unsubscribe`.
 
 ## 10. Migrasi & deployment
 

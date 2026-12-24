@@ -142,7 +142,9 @@ SELECT
     SELECT MAX(activity_at) FROM (
       SELECT MAX(p.updated_at) AS activity_at FROM user_learning_progress p WHERE p.user_id = s.user_id
       UNION ALL
-      SELECT MAX(a.finished) AS activity_at FROM skd_attempts a
+      -- skd_attempts stores epoch milliseconds; normalise to ISO text so it
+      -- compares correctly with the ISO timestamps used elsewhere.
+      SELECT strftime('%Y-%m-%dT%H:%M:%fZ', MAX(a.finished) / 1000.0, 'unixepoch') AS activity_at FROM skd_attempts a
         WHERE a.user_id = s.user_id AND a.finished IS NOT NULL
       UNION ALL
       SELECT MAX(ss.created_at) AS activity_at FROM auth_sessions ss WHERE ss.user_id = s.user_id
