@@ -539,6 +539,10 @@ export async function remainingQueued(env, campaignId) {
   return Number(row?.total || 0);
 }
 
+function campaignIdOf(campaign) {
+  return campaign.id;
+}
+
 async function releaseClaim(env, deliveryId, claimId, now) {
   await env.DB.prepare(
     "UPDATE newsletter_deliveries SET status = 'queued', claim_id = NULL, claimed_at = NULL, lease_expires_at = NULL, updated_at = ? WHERE id = ? AND claim_id = ?"
@@ -622,12 +626,15 @@ async function displayNameFor(env, subscriberId) {
 
 // Atomic claim: only one worker can flip a row from queued/failed/retryable
 // into 'processing' because the UPDATE itself carries the status predicate.
-async function claimDelivery(env, row, claimId, now, leaseMs) {
+// The campaign status is part of the same statement, so a pause or cancel that
+// lands between the previous loop iteration and this claim wins immediately.
+async function claimDelivery(env, row, campaignId, claimId, now, leaseMs) {
   const result = await env.DB.prepare(
     "UPDATE newsletter_deliveries SET status = 'processing', claim_id = ?, claimed_at = ?, lease_expires_at = ?, updated_at = ? " +
     "WHERE id = ? AND (status = 'queued' OR (status = 'failed' AND permanent_failure = 0 AND attempts < ?)) " +
-    "AND (next_attempt_at IS NULL OR next_attempt_at <= ?)"
-  ).bind(claimId, now.toISOString(), new Date(now.getTime() + leaseMs).toISOString(), now.toISOString(), row.id, MAX_SEND_ATTEMPTS, now.toISOString()).run();
+    "AND (next_attempt_at IS NULL OR next_attempt_at <= ?) " +
+    "AND EXISTS (SELECT 1 FROM newsletter_campaigns c WHERE c.id = ? AND c.status = 'sending')"
+  ).bind(claimId, now.toISOString(), new Date(now.getTime() + leaseMs).toISOString(), now.toISOString(), row.id, MAX_SEND_ATTEMPTS, now.toISOString(), campaignId).run();
   return Number(result?.meta?.changes || 0) === 1;
 }
 
@@ -744,7 +751,14 @@ export async function processCampaignBatch(env, campaign, options = {}) {
     const current = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first();
     if (!current || current.status !== "sending") { paused = true; break; }
 
-    if (!(await claimDelivery(env, row, claimId, now, leaseMs))) continue; // another worker owns it
+    if (!(await claimDelivery(env, row, campaignIdOf(campaign), claimId, now, leaseMs))) {
+      // Either another worker owns the row, or the campaign stopped being
+      // "sending" at the exact moment of the claim. Only the latter ends the
+      // batch; in the former case the loop simply moves on.
+      const state = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first();
+      if (!state || state.status !== "sending") { paused = true; break; }
+      continue;
+    }
 
     if (await reservedTodayCount(env, now) > dailyQuota) {
       await releaseClaim(env, row.id, claimId, now);

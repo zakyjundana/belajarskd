@@ -1281,3 +1281,65 @@ test("scheduler skips a scheduled campaign cancelled between its query and its c
   assert.equal(calls.length, 0, "no email sent for the cancelled campaign");
   assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-schedcancel'").get().status, "cancelled");
 });
+
+// --- Round 6 review note: pause racing the delivery claim ----------------
+
+test("a pause landing at the delivery claim stops the batch before any email is sent", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const cookie = await createSessionCookie("admin-1", env);
+  for (let i = 0; i < 2; i += 1) await subscriber(db, env, "claimpause" + i + "@example.invalid");
+  createCampaign(db, "c-claimpause", { status: "draft" });
+
+  // The admin presses Pause at the exact moment the worker claims the first
+  // queued recipient (after the campaign was already marked sending).
+  const raced = racedDb(db, (sql) => sql.includes("SET status = 'processing'"), () => {
+    db.db.prepare("UPDATE newsletter_campaigns SET status = 'paused' WHERE id = 'c-claimpause'").run();
+  });
+
+  const response = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-claimpause", limit: 10 })
+    }),
+    env: { ...env, DB: raced }
+  });
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.equal(calls.length, 0, "no email may reach the provider once the campaign is paused");
+  assert.equal(body.status, "paused");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-claimpause'").get().status, "paused");
+
+  const rows = db.db.prepare("SELECT status FROM newsletter_deliveries WHERE campaign_id = 'c-claimpause'").all();
+  assert.ok(rows.every((row) => row.status === "queued"), "the recipient stays queued, not processing");
+});
+
+test("a cancel landing at the delivery claim stops the batch and leaves nothing processing", async (t) => {
+  const calls = stubProvider(t);
+  const db = createLocalD1();
+  const env = realSendEnv(db);
+  insertUser(db.db, { id: "admin-1", email: "admin@example.invalid" });
+  const cookie = await createSessionCookie("admin-1", env);
+  await subscriber(db, env, "claimcancel@example.invalid");
+  createCampaign(db, "c-claimcancel", { status: "draft" });
+
+  const raced = racedDb(db, (sql) => sql.includes("SET status = 'processing'"), () => {
+    db.db.prepare("UPDATE newsletter_campaigns SET status = 'cancelled' WHERE id = 'c-claimcancel'").run();
+  });
+
+  const response = await campaignSend({
+    request: new Request(ORIGIN + "/api/admin/newsletter/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Origin: ORIGIN, Cookie: cookie },
+      body: JSON.stringify({ campaign_id: "c-claimcancel", limit: 10 })
+    }),
+    env: { ...env, DB: raced }
+  });
+  const body = await response.json();
+  assert.equal(calls.length, 0);
+  assert.equal(body.status, "cancelled");
+  assert.equal(db.db.prepare("SELECT status FROM newsletter_campaigns WHERE id = 'c-claimcancel'").get().status, "cancelled");
+});
