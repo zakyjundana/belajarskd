@@ -127,21 +127,21 @@ Definisi metrik: `accepted` = provider menerima permintaan kirim; `delivered` = 
 
 Prosedur operasional langkah demi langkah (preflight konfigurasi, backup terverifikasi, pemeriksaan target, penerapan selektif 0010 + 0011, validasi, pemulihan, konfigurasi Resend, scheduler nonaktif) ada di [NEWSLETTER-OPERATIONS.md](NEWSLETTER-OPERATIONS.md). Placeholder env tersedia di `docs/newsletter-env.example`, dan `node scripts/newsletter-ops-check.mjs` memeriksa konfigurasi tanpa menampilkan secret. Prosedur D1 (backup, restore drill, Time Travel) mengikuti [pages-d1-operations.md](pages-d1-operations.md); runbook newsletter tidak pernah menyarankan impor ke database aktif maupun `DROP`.
 
-### Matriks kompatibilitas 0010
+### Matriks kompatibilitas 0010 & 0011
 
-| Kondisi database | 0010 bisa diterapkan | Hasil |
+| Kondisi database | 0010 + 0011 bisa diterapkan | Hasil |
 | --- | --- | --- |
-| Database baru, semua migrasi | ya | Tabel newsletter + view terbentuk |
+| Database baru, semua migrasi | ya | 8 tabel newsletter + 1 view + 9 indeks eksplisit terbentuk |
 | Produksi: 0001–0007 + 0009 (0008 redeem ditunda) | ya, mandiri | Tidak ada objek redeem yang dibuat |
-| Preview dengan 0008 sudah ada | ya | Bersama tabel redeem, tanpa konflik |
+| Preview: 0001–0009 termasuk 0008 | ya | Bersama tabel redeem, tanpa konflik |
 | Database berisi users & progress | ya | Data lama utuh; tidak ada row subscriber baru |
-| Menjalankan ulang 0010 | ya | `IF NOT EXISTS`, aman |
+| Menjalankan ulang 0010 dan 0011 | ya | `IF NOT EXISTS`, aman |
 
 Urutan saat siap mengaktifkan:
 
 1. Deploy kode ke Preview. Tidak ada migrasi otomatis.
 2. Backup D1 dengan workflow `D1 backup and migration` (mode `backup-only`) — itu tetap satu-satunya jalur backup dan guardrail-nya tidak diubah.
-3. **Penerapan selektif 0010 dan 0011** bila redeem masih ditunda: jangan jalankan mode `migrate` pada `scripts/d1-ops.mjs`, karena guardrail sengaja menolak riwayat yang melewati 0008 dan akan ikut menerapkan 0008. Terapkan manual setelah backup terverifikasi (lihat `NEWSLETTER-OPERATIONS.md` §1.2):
+3. **Penerapan selektif 0010 dan 0011** untuk tiap environment (Preview `0001–0009` termasuk 0008, atau produksi `0001–0007` + `0009` tanpa 0008): jangan jalankan mode `migrate` pada `scripts/d1-ops.mjs`, karena guardrail sengaja menolak riwayat yang melewati 0008 dan akan ikut menerapkan 0008. Terapkan manual setelah backup terverifikasi (lihat `NEWSLETTER-OPERATIONS.md` §1.2):
    ```bash
    wrangler d1 execute <nama-db-preview-atau-produksi> --remote --file migrations/0010_newsletter.sql
    wrangler d1 execute <nama-db-preview-atau-produksi> --remote --file migrations/0011_newsletter_quota_usage.sql

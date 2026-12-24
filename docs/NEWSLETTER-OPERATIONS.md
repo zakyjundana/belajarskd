@@ -25,13 +25,19 @@ Override kuota internal hanya boleh menurunkan batas; nilai override yang tidak 
 
 ## 1. Migrasi selektif 0010 dan 0011
 
-Konteks ledger: produksi sudah menjalankan 0001–0007 dan 0009; 0008 (redeem) sengaja ditunda. Guardrail `scripts/d1-ops.mjs` tidak diubah dan akan menolak `migrate` selama riwayat belum lengkap — itu disengaja. 0010 (objek newsletter) dan 0011 (`newsletter_quota_usage` untuk hitungan email transaksional harian) diterapkan manual dan terpisah, hanya setelah backup terverifikasi.
+Konteks ledger berbeda per environment:
+
+- **Preview (`belajar-skd-payments`)**: ledger sudah `0001–0009`, **termasuk 0008** (redeem sudah ada).
+- **Produksi (`belajar-skd-production`)**: ledger `0001–0007` + `0009`; **0008 (redeem) sengaja ditunda** sehingga objek redeem belum ada.
+
+Guardrail `scripts/d1-ops.mjs` tidak diubah dan akan menolak `migrate` selama riwayat belum lengkap — itu disengaja. 0010 (objek newsletter) dan 0011 (`newsletter_quota_usage` untuk hitungan email transaksional harian) diterapkan manual dan terpisah, hanya setelah backup terverifikasi. Jangan memakai `wrangler migrations apply` dan jangan menulis ke `d1_migrations`.
 
 ### 1.1 Verifikasi lokal (sudah dijalankan di lingkungan terisolasi)
 
 `node --test tests/newsletter-migration.test.mjs` dan `node --test tests/newsletter-quota.test.mjs` membuktikan pada SQLite lokal:
 
 - 0010 dan 0011 terpasang di atas 0001–0007 + 0009 tanpa 0008, dan tidak membuat objek `redeem_*`.
+- 0010 dan 0011 juga terpasang di atas ledger Preview `0001–0009` termasuk 0008, tanpa konflik dengan objek redeem.
 - Baris lama (`users`, `auth_sessions`, `auth_tokens`, `user_learning_progress`, `skd_attempts`, `skd_targets`, `skd_alias`) identik sebelum dan sesudah.
 - Tidak ada tabel/index/view non-newsletter yang dibuat, diubah, atau dihapus.
 - Menjalankan file dua kali aman (`IF NOT EXISTS`).
@@ -48,7 +54,11 @@ Semua perintah dijalankan operator di mesin tepercaya dengan env `CLOUDFLARE_ACC
    wrangler d1 list --json | jq -r '.[] | [.name, .uuid] | @tsv'
    wrangler d1 execute <db> --remote --command "SELECT name FROM d1_migrations ORDER BY id" --json
    ```
-   Pastikan nama database tepat dan ledger berisi 0001–0007 + 0009 (tanpa 0008). Abort bila ada 0008 atau urutan lain yang tidak diharapkan.
+   Prasyarat ledger per environment:
+   - **Preview (`belajar-skd-payments`, UUID `9888a45f-9247-4028-b4a7-44342e0a80b1`)**: ledger `0001–0009` **termasuk 0008**; objek `redeem_*` memang ada. Jangan abort hanya karena 0008.
+   - **Produksi (`belajar-skd-production`)**: ledger `0001–0007` + `0009`, **tanpa 0008**; objek `redeem_*` memang belum ada. Abort bila 0008 muncul atau urutan lain tidak diharapkan.
+
+   Pada keduanya, ledger sebelum migrasi tidak boleh memuat 0010/0011.
 3. **Terapkan selektif** (hanya file ini, bukan `wrangler migrations apply`):
    ```bash
    wrangler d1 execute <db> --remote --file migrations/0010_newsletter.sql
@@ -57,11 +67,12 @@ Semua perintah dijalankan operator di mesin tepercaya dengan env `CLOUDFLARE_ACC
 4. **Validasi**:
    ```bash
    wrangler d1 execute <db> --remote --command \
-     "SELECT name, type FROM sqlite_master WHERE name LIKE 'newsletter_%' ORDER BY type, name" --json
+     "SELECT type, name FROM sqlite_master WHERE name LIKE 'newsletter_%' OR name LIKE 'idx_newsletter_%' ORDER BY type, name" --json
    wrangler d1 execute <db> --remote --command \
      "SELECT (SELECT COUNT(*) FROM users) AS users, (SELECT COUNT(*) FROM newsletter_subscribers) AS subscribers, (SELECT COUNT(*) FROM newsletter_quota_usage) AS quota_rows" --json
+   wrangler d1 execute <db> --remote --command "PRAGMA foreign_key_check" --json
    ```
-   Yang diharapkan: 9 tabel + 1 view (`newsletter_audience`), `subscribers = 0`, `quota_rows = 0`, dan jumlah `users` sama dengan sebelum migrasi. Di preview yang sudah punya 0008, pastikan juga `redeem_codes` tetap ada; di produksi yang belum, objek redeem memang belum ada.
+   Yang diharapkan: **8 tabel** (`newsletter_subscribers`, `newsletter_campaigns`, `newsletter_deliveries`, `newsletter_events`, `newsletter_suppressions`, `newsletter_consent_logs`, `newsletter_acquisition`, `newsletter_quota_usage`), **1 view** (`newsletter_audience`), dan **9 indeks eksplisit** `idx_newsletter_*`. Semua tabel newsletter harus 0 baris (`subscribers = 0`, `quota_rows = 0`), `PRAGMA foreign_key_check` kosong, dan hitungan tabel lama (termasuk `users`) sama dengan sebelum migrasi. Di Preview yang sudah punya 0008, pastikan `redeem_batches`, `redeem_codes`, dan `redeem_events` tetap ada beserta hitungannya; di produksi yang belum, objek redeem memang belum ada.
 5. **Rekonsiliasi ledger**: jangan menulis apa pun ke `d1_migrations` secara manual tanpa persetujuan pemilik. Ledger akan direkonsiliasi terpisah saat 0008 diaktifkan nanti; sampai saat itu guardrail tetap menolak `migrate` dan itu benar.
 6. **Rollback / pemulihan bila validasi tidak sesuai** — ikuti `docs/pages-d1-operations.md`, jangan mengimpor backup ke database aktif dan jangan `DROP` objek:
    - Hentikan semua penulisan dan pengiriman: `NEWSLETTER_ENABLED=false`, `NEWSLETTER_SEND_ENABLED=false`, `NEWSLETTER_SCHEDULER_ENABLED=false`, **`NEWSLETTER_DRY_RUN=true`** (dry-run wajib `true` selama rollback), `PAYMENTS_ENABLED=false`.
