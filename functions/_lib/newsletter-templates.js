@@ -54,9 +54,10 @@ function button(href, label, variant = "primary", track = null) {
   const background = variant === "primary" ? BRAND.navy : "#ffffff";
   const color = variant === "primary" ? "#ffffff" : BRAND.navy;
   const border = variant === "primary" ? BRAND.navy : "#c7d5e5";
+  const className = variant === "primary" ? "btn" : "btn btn-secondary";
   return '<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 12px">' +
     '<tr><td bgcolor="' + background + '" style="border-radius:10px;border:1px solid ' + border + '">' +
-    '<a class="btn" href="' + escapeHtml(tracked(track, href)) + '" target="_blank" rel="noopener" ' +
+    '<a class="' + className + '" href="' + escapeHtml(tracked(track, href)) + '" target="_blank" rel="noopener" ' +
     'style="display:inline-block;padding:13px 22px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:700;line-height:20px;color:' + color + ';text-decoration:none;border-radius:10px">' +
     escapeHtml(label) + "</a></td></tr></table>";
 }
@@ -75,7 +76,7 @@ function bullets(items) {
 
 function callout(inner) {
   return '<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 18px">' +
-    '<tr><td class="soft" style="background:' + BRAND.soft + ';border-radius:12px;padding:16px 18px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:' + BRAND.ink + '">' +
+    '<tr><td class="mail-soft" style="background:' + BRAND.soft + ';border-radius:12px;padding:16px 18px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:' + BRAND.ink + '">' +
     inner + "</td></tr></table>";
 }
 
@@ -97,7 +98,7 @@ export function emailLayout({ site, title, preheader, bodyHtml, unsubscribeUrl, 
     '<meta name="color-scheme" content="light dark">' +
     '<meta name="supported-color-schemes" content="light dark">' +
     "<title>" + escapeHtml(title) + "</title>" +
-    (darkMode ? '<style>@media (prefers-color-scheme: dark){.mail-bg{background:#0f1a26!important}.mail-card{background:#16222f!important;border-color:#26384a!important}.mail-ink,.mail-ink p,.mail-ink h1,.mail-ink h2,.mail-ink td,.mail-ink a.mail-link{color:#e8eef5!important}.mail-muted,.mail-muted a{color:#a7b6c7!important}.mail-soft{background:#1d2c3b!important}.btn{color:#ffffff!important}.mail-line{border-color:#2b3d50!important}}' +
+    (darkMode ? '<style>@media (prefers-color-scheme: dark){.mail-bg{background:#0f1a26!important}.mail-card{background:#16222f!important;border-color:#26384a!important}.mail-ink,.mail-ink p,.mail-ink h1,.mail-ink h2,.mail-ink td,.mail-ink a.mail-link{color:#e8eef5!important}.mail-muted,.mail-muted a{color:#a7b6c7!important}.mail-soft{background:#1d2c3b!important}.btn{color:#ffffff!important}.btn-secondary{background:#1d2c3b!important;border-color:#2b3d50!important;color:#ffffff!important}.mail-line{border-color:#2b3d50!important}}' +
       '@media (max-width:620px){.mail-container{width:100%!important}.mail-pad{padding:22px 18px!important}.btn{display:block!important;text-align:center!important}}' +
       '@media (max-width:420px){.mail-brand{font-size:15px!important}.mail-tag{display:none!important}}</style>' : "") +
     "</head>" +
@@ -232,7 +233,7 @@ const TEMPLATES = {
       callout("Latihan TWK, TIU, TKP, tryout simulasi CAT, ranking, dan referensi nilai seleksi sebelumnya — semuanya bisa diakses gratis."),
       button(tracked(ctx.track, whatsappShareUrl(content.campaign || "referral")), content.primary_label || "Ajak Teman via WhatsApp", "primary", ctx.track),
       divider(),
-      paragraph("Atau kirim tautan ini:<br>" + escapeHtml(utm(site, "/", content.campaign || "referral", "referral_link"))),
+      '<p style="margin:0 0 16px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:26px;color:' + BRAND.ink + ';word-break:break-all;overflow-wrap:anywhere">Atau kirim tautan ini:<br>' + escapeHtml(utm(site, "/", content.campaign || "referral", "referral_link")) + "</p>",
       "<p style=\"margin:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:" + BRAND.ink + "\">Terima kasih sudah ikut membangun kebiasaan belajar,<br><strong>Tim Belajar SKD 2026</strong></p>"
     ].join("");
     const text = "Halo " + (ctx.name || "teman") + ",\n\n" + (content.headline || "Belajar lebih semangat kalau bareng teman") + "\n\nAjak temanmu: " + whatsappShareUrl(content.campaign || "referral") + "\n\nAtau bagikan tautan: " + utm(site, "/", content.campaign || "referral", "referral_link") + textFooter(ctx.unsubscribeUrl);

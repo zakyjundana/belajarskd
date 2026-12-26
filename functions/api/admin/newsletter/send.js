@@ -9,6 +9,7 @@ import {
   prepareRealSend,
   processCampaignBatch,
   remainingQueued,
+  resolveSendBudget,
   settleCampaignStatus
 } from "../../../_lib/newsletter.js";
 
@@ -18,6 +19,10 @@ export async function onRequestPost({ request, env }) {
   const guard = await requireNewsletterAdmin(request, env, { write: true });
   if (guard.response) return guard.response;
   if (!newsletterEnabled(env)) return errorResponse("Newsletter belum diaktifkan.", 404);
+
+  // Fail closed before the campaign is claimed, enqueued or sent.
+  const budget = await resolveSendBudget(env);
+  if (!budget.ok) return errorResponse("Konfigurasi kuota newsletter tidak valid: " + budget.error, 503);
 
   const body = await readJson(request);
   const campaignId = typeof body?.campaign_id === "string" ? body.campaign_id : "";
@@ -54,6 +59,13 @@ export async function onRequestPost({ request, env }) {
   try {
     const enqueued = await prepareRealSend(env, { ...campaign, status: "sending" }, new Date());
     const result = await processCampaignBatch(env, campaign, { limit });
+
+    if (result.blocked) {
+      await env.DB.prepare(
+        "UPDATE newsletter_campaigns SET status = ?, updated_at = ? WHERE id = ? AND status = 'sending'"
+      ).bind(previousStatus, new Date().toISOString(), campaign.id).run().catch(() => {});
+      return errorResponse("Konfigurasi kuota newsletter tidak valid: " + result.error, 503);
+    }
 
     if (result.dryRun) {
       // Rehearsal only: put the campaign back where it was so the operator can
