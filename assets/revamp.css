@@ -6,6 +6,8 @@
   --rail-bg:light-dark(#fffdf8,#181512);
   --ink-soft:light-dark(#57534e,#b8b0a4);
   --hair:light-dark(rgba(28,25,23,.12),rgba(239,233,222,.12));
+  --mission-bg:light-dark(#f5e9df,#2a211b);
+  --mission-line:light-dark(#e8d6c7,#3c2e24);
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
   --sans:"Plus Jakarta Sans",system-ui,sans-serif;
   --bg:var(--paper);--card:var(--paper-2);--raised:var(--paper-3);--line:var(--hair);
@@ -100,7 +102,8 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
 .home-intro h1{font-size:clamp(38px,4.2vw,56px);line-height:1.02;margin:10px 0 12px;max-width:16ch}
 .home-intro .home-lead{max-width:58ch;color:var(--sec);font-size:16px;line-height:1.55}
 .view.returning .hero{display:none}
-.view.beginner .home-intro h1{max-width:17ch}
+.view.beginner .home-intro{display:none}
+.view.beginner #daily-home{display:none!important}
 .side-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
 .side-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .side-eyebrow{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:600}
@@ -128,9 +131,12 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
 
 /* home hero / beginner */
 .hero{display:block}
-.home-start{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-bottom:18px}
-.home-start h2{font-size:clamp(25px,2.4vw,32px);line-height:1.08;margin:0}
-.home-start p{color:var(--sec);font-size:14px;line-height:1.55;margin-top:8px;max-width:48ch}
+.home-start{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px 24px;background:var(--mission-bg);border:1px solid var(--mission-line);border-radius:24px;padding:24px 24px 24px 26px;margin-bottom:18px}
+.home-start-copy{min-width:0}
+.home-start .eyebrow{color:var(--red);font-size:10.5px}
+.home-start h1{font-size:clamp(32px,3.7vw,50px);line-height:1.03;margin:7px 0 10px;max-width:15ch}
+.home-start p{color:var(--sec);font-size:14px;line-height:1.55;margin:0;max-width:46ch}
+.home-daon{width:116px;height:auto;object-fit:contain;display:block}
 .home-cta{margin-top:16px}
 .home-cta .pri,.home-cta button{min-width:148px}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:18px;border-block:1px solid var(--line)}
@@ -175,17 +181,17 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
 #daily-home:not([hidden]){display:flex;flex-direction:column;gap:14px;margin:0}
 .plan-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
 .plan-title{display:flex;align-items:flex-start;gap:14px;min-width:0}
-.plan-title img{width:78px;height:auto;object-fit:contain;flex:none}
 .plan-title h2{font-size:clamp(25px,2.4vw,34px);line-height:1.08;margin:5px 0 0}
 .plan-title p{font-size:12.5px;color:var(--sec);line-height:1.45;margin-top:5px}
 .study-settings{flex:none;border-radius:999px;font-size:12px;padding:8px 14px;color:var(--ink);background:var(--card)}
-.plan-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);margin-top:2px}
+.plan-stats{display:none;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);margin-top:2px}
 .plan-stat{display:block;text-align:left;border:0;background:transparent;border-radius:0;padding:11px 12px 11px 0;min-height:62px;color:var(--ink);text-decoration:none}
 .plan-stat+.plan-stat{border-left:1px solid var(--line);padding-left:14px}
 .plan-stat small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);font-weight:600}
 .plan-stat b{display:block;font-size:17px;line-height:1.25;margin-top:4px;font-weight:600;font-variant-numeric:tabular-nums}
 .plan-stat span{display:block;font-size:10px;color:var(--mut);margin-top:1px}
-.mission-card{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.mission-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;justify-content:space-between;gap:16px 20px;background:var(--mission-bg);border:1px solid var(--mission-line);border-radius:24px;padding:20px 22px}
+.mission-daon{width:124px;height:auto;object-fit:contain;display:block}
 .mission-copy{min-width:0}
 .mission-copy .eyebrow{color:var(--red)}
 .mission-line{font-size:22px;line-height:1.15;font-weight:600;letter-spacing:-.015em;margin-top:4px}
@@ -195,7 +201,7 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
 .agenda-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:2px}
 .agenda-head h3{font-size:16px;margin:0;font-family:var(--sans)}
 .agenda-head span{font-size:11px;color:var(--mut)}
-.study-tasks{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.study-tasks{display:flex;flex-direction:column;border-top:1px solid var(--line);width:100%;align-self:stretch}
 .study-task{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);min-height:58px}
 .study-task>div{flex:1;min-width:0}
 .study-task strong{font-size:13.5px;font-weight:600;display:block}
@@ -239,6 +245,7 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
 .rank-rec h3{font-family:var(--serif);font-size:27px;line-height:1.08;margin:6px 0 6px;letter-spacing:-.02em}
 .rank-rec p{font-size:12px;line-height:1.5;color:var(--sec)}
 .rank-rec button{margin-top:12px;width:100%;border-radius:999px}
+.rank-basis{font-size:10px;line-height:1.45;color:var(--mut);margin-top:8px}
 .rank-throughput{padding:12px 0;border-top:1px solid var(--line);margin-top:8px;font-size:12px;color:var(--sec)}
 
 /* result C */
@@ -288,6 +295,7 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
   .home-grid{grid-template-columns:minmax(0,1fr)}
   .home-side{order:3}
   .home-intro h1{max-width:19ch}
+  .home-start{grid-template-columns:minmax(0,1fr) auto}
   .result-hero{grid-template-columns:minmax(0,1fr)}
   .result-target{margin-left:0;text-align:left}
   .rank-latest{grid-template-columns:minmax(0,1fr)}
@@ -297,10 +305,11 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
   .home-intro h1{font-size:clamp(36px,10vw,46px)}
   .home-intro .home-lead{font-size:14.5px}
   .plan-top{align-items:flex-start}
-  .plan-title img{width:64px}
   .plan-title h2{font-size:27px}
-  .mission-card{flex-direction:column;align-items:stretch;gap:12px;padding:16px}
-  .mission-cta{width:100%}
+  .plan-stats{display:grid}
+  .mission-card{grid-template-columns:auto minmax(0,1fr);gap:12px 14px;padding:16px;border-radius:22px}
+  .mission-daon{width:82px;align-self:start}
+  .mission-cta{grid-column:1/-1;width:100%}
   .mission-line{font-size:21px}
   .plan-stat{padding:10px 8px 10px 0}
   .plan-stat+.plan-stat{padding-left:10px}
@@ -308,8 +317,13 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
   .plan-stat span{display:none}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .facts div,.facts div+div{padding:12px 0;border-left:0}
-  .home-start{padding:18px}
-  .home-cta .pri,.home-cta button{flex:1;min-width:0}
+  .home-start{display:block;position:relative;padding:18px 16px}
+  .home-start-copy{min-width:0}
+  .home-daon{position:absolute;top:16px;right:16px;width:76px}
+  .home-start .eyebrow{padding-right:78px}
+  .home-start h1{font-size:clamp(32px,9vw,40px);max-width:16ch;padding-right:78px}
+  .home-start p{max-width:none}
+  .home-cta .pri,.home-cta button{flex:1;min-width:0;padding-inline:10px;font-size:14px;white-space:nowrap}
   .res{grid-template-columns:minmax(0,1fr)}
   .rank-subtests{gap:8px}
   .rank-rec h3{font-size:24px}
@@ -327,9 +341,15 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
 @media(max-width:380px){
   .topbar-brand em{display:none}
   .support-global{font-size:10.5px;padding-inline:8px}
-  .plan-title{gap:10px}
-  .plan-title img{width:54px}
   .plan-title h2{font-size:24px}
   .plan-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
   .plan-stat b{font-size:13.5px}
+  .home-start h1{font-size:30px;padding-right:72px}
+  .home-daon{width:64px;top:14px;right:14px}
+  .home-cta button{font-size:13px;padding-inline:8px}
+  .mission-daon{width:64px}
+  .mission-copy .eyebrow{font-size:9.5px}
+  .mission-line{font-size:19px}
+  .study-task>div{flex-basis:74%}
+  .study-task button,.study-task a{width:auto}
 }

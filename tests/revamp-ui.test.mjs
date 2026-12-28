@@ -32,7 +32,8 @@ test('mobile navigation is pinned with safe area padding and does not overlap co
 test('home keeps one Daon and offers real mission, streak, bank, agenda, and target surfaces', () => {
   assert.equal((html.match(/id="support-home"/g) || []).length, 1, 'one secondary support link in the shell');
   const homeSummary = daily.slice(daily.indexOf('function summary()'), daily.indexOf('function journey()'));
-  assert.equal((homeSummary.match(/<img src="\/assets\/daon.png"/g) || []).length, 1, 'daily home renders one Daon image');
+  assert.equal((homeSummary.match(/<img[^>]+src="\/assets\/daon.png"/g) || []).length, 1, 'daily home renders one Daon image');
+  assert.equal((html.match(/class="home-daon"[^>]+src="\/assets\/daon.png"/g) || []).length, 1, 'beginner intro renders one Daon image');
   assert.match(daily, /Rencana Belajar Daon/);
   assert.match(daily, /Learning streak/);
   assert.match(daily, /Bank Kesalahan/);
@@ -75,4 +76,47 @@ test('progress and result show real score and target markers with separate subte
   assert.match(app, /id="resultMeter"/);
   assert.match(app, /id="resultTarget"/);
   assert.match(css, /\.result-meter s\{[^}]*width:2px/);
+});
+
+test('target changes keep result labels, meter aria, and home panels in sync', () => {
+  assert.match(app, /id="resultMeterTarget"/);
+  assert.match(app, /meter\.setAttribute\('aria-label','Skor '\+total\+' dari 550, target '\+goal\)/);
+  assert.match(app, /meterTarget\.textContent='Target '\+goal/);
+  assert.match(app, /daily\?\.setGoal\(goal\)/);
+  assert.match(daily, /function setStudy\(changes\)[\s\S]*?summary\(\);/);
+});
+
+test('tryout start and navigation focus the active question and completion returns to the top', () => {
+  assert.match(app, /#tstart.*?startTick\(\);tryout\(1\);gotoQuestion\(0\)/);
+  assert.match(app, /\.onclick=\(\)=>gotoQuestion\(TO\.i-1\);\$\('#tnext'\)\.onclick=\(\)=>gotoQuestion\(TO\.i\+1\)/);
+  assert.match(app, /#thome[\s\S]*?window\.scrollTo\(0,0\)/);
+});
+
+test('home mission block uses one visible Daon and prioritizes the CTA over mobile stats', () => {
+  assert.match(css, /\.mission-card\{[^}]*background:var\(--mission-bg\)/);
+  assert.match(css, /\.plan-stats\{display:none/);
+  assert.match(css, /\.plan-stats\{display:grid\}/);
+  assert.match(css, /\.study-tasks\{[^}]*width:100%/);
+  assert.match(css, /\.view\.beginner #daily-home\{display:none!important\}/);
+  assert.match(css, /\.home-start\{[^}]*background:var\(--mission-bg\)/);
+});
+
+test('progress recommendation follows the adaptive Daon agenda and explains its basis', () => {
+  assert.match(app, /if\(snap\?\.focus&&T\[snap\.focus\]\)\{/);
+  assert.match(app, /basis:'agenda Daon'/);
+  assert.match(app, /Sejalan dengan agenda adaptif Daon hari ini/);
+  assert.match(app, /class="rank-basis"/);
+});
+
+
+test('mobile menu moves focus into the sheet and restores it on close', () => {
+  assert.match(app, /sheet\.querySelector\('a,button'\)\?\.focus\(\{preventScroll:true\}\)/);
+  assert.match(app, /mobileSheetClose[^]*?button\.focus\(\{preventScroll:true\}\)/);
+});
+
+test('design documentation reflects the editorial serif and shell revamp', () => {
+  const design = readFileSync(new URL('../DESIGN.md', import.meta.url), 'utf8');
+  assert.match(design, /serif editorial/);
+  assert.match(design, /rail vertikal/);
+  assert.match(design, /bottom nav berlabel/);
 });

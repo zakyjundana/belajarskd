@@ -353,17 +353,19 @@
         ${t.done?'':'<button data-'+t.type+'="'+t.k+'">'+(t.type==='lesson'?'Baca':'Latihan')+'</button>'}</div>`).join('');
       const missionCta=n===5?'Lihat hasil':n?'Lanjutkan misi':'Mulai misi';
       const missionTitle=n===5?'Misi hari ini selesai.':n>0?'Lanjutkan, tinggal '+(5-n)+' soal.':'Satu sesi kecil untuk hari ini.';
-      home.innerHTML=`<div class="plan-top"><div class="plan-title"><img src="/assets/daon.png" alt="" width="86" height="58">
-        <div><div class="eyebrow">Rencana Belajar Daon</div><h2>${missionTitle}</h2><p>${finished} dari ${tasks.length+1} kegiatan selesai · ±${minutes} menit${timing}</p></div></div>
+      home.innerHTML=`<div class="plan-top"><div class="plan-title"><div><div class="eyebrow">Rencana Belajar Daon</div><h2>${missionTitle}</h2><p>${finished} dari ${tasks.length+1} kegiatan selesai · ±${minutes} menit${timing}</p></div></div>
         <button class="study-settings pill" data-settings>Atur rencana</button></div>
+        <div class="mission-card">
+         <img class="mission-daon" src="/assets/daon.png" alt="" width="120" height="80">
+         <div class="mission-copy"><div class="eyebrow">Daily Mission Daon</div>
+         <div class="mission-line">${n} dari 5 soal<span>${missionHint}${n===5?'':' · ±10 menit'}</span></div>${bar(n)}</div>
+         <button class="pri pill mission-cta" data-go="misi">${missionCta}</button>
+        </div>
         <div class="plan-stats">
          <div class="plan-stat"><small>Learning streak</small><b>${streakDays} hari</b><span>Rekor ${state.best|0} hari</span></div>
          <button class="plan-stat" data-go="kesalahan"><small>Bank Kesalahan</small><b>${ids.length} soal</b><span>${due} jatuh tempo</span></button>
          <div class="plan-stat"><small>Target</small><b>${goal}</b><span>${gap}</span></div>
         </div>
-        <div class="mission-card"><div class="mission-copy"><div class="eyebrow">Daily Mission Daon</div>
-         <div class="mission-line">${n} dari 5 soal<span>${missionHint}${n===5?'':' · ±10 menit'}</span></div>${bar(n)}</div>
-         <button class="pri pill mission-cta" data-go="misi">${missionCta}</button></div>
         ${tasks.length?'<div class="agenda-head"><h3>Agenda hari ini</h3><span>±'+minutes+' menit</span></div><div class="study-tasks">'+todo+'</div>':''}
         <div class="daily-foot"><a href="#perjalanan">Perjalanan Seleksi CPNS →</a><a href="#perjalanan" data-notice-badge hidden></a><small data-daily-status>${note()}</small></div>`;
       window.SKDNotices?.watch(uid);
