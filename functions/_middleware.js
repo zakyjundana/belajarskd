@@ -57,7 +57,7 @@ const PUBLIC_API_PATHS = new Set([
   "/api/webhooks/resend"
 ]);
 
-const PUBLIC_CONTENT_PATHS = new Set(["/blog", "/sitemap.xml"]);
+const PUBLIC_CONTENT_PATHS = new Set(["/blog", "/sitemap.xml", "/robots.txt"]);
 
 function isPublicRequest(pathname) {
   return PUBLIC_PAGE_PATHS.has(pathname) ||
