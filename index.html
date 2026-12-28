@@ -142,7 +142,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .pass{color:var(--ok)}.fail{color:var(--bad)}
 </style>
 <style>
-#daily-home:not([hidden]){display:grid;grid-template-columns:1.5fr 1fr 1.2fr;gap:18px 30px;align-items:center;margin-bottom:24px}
+#daily-home:not([hidden]){display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px 30px;align-items:center;margin-bottom:24px}
 #daily-home h2{font-size:21px;margin:0}
 #daily-home p,#daily-home small,#daily-view small{font-size:14px;color:var(--sec);line-height:1.5;margin:4px 0 0}
 .daily-main,.daily-foot,.daily-head{display:flex;align-items:center;gap:12px}
@@ -163,8 +163,27 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .daily-list button{display:flex;align-items:center;justify-content:space-between;gap:12px;white-space:normal;text-align:left;height:auto;padding:16px}
 .daily-list small{display:block}
 .daily-list button span:last-child{font-size:14px;color:var(--red);flex-shrink:0}
-@media(max-width:900px){#daily-home:not([hidden]){grid-template-columns:1fr 1fr}.daily-main{grid-column:1/-1}}
-@media(max-width:610px){#daily-home:not([hidden]){grid-template-columns:1fr;padding:18px;gap:14px}.daily-main img{width:70px;height:auto}.daily-list button{align-items:flex-start;flex-direction:column}#daily-home .pri,.daily-foot button{width:100%}}
+.study-title,.study-task{display:flex;align-items:center;gap:12px}
+.study-title{grid-column:1/-1;justify-content:space-between;flex-wrap:wrap}
+.study-tasks{align-self:start}
+.study-task{padding:12px 0;border-top:1px solid var(--line)}
+.study-task div{flex:1;min-width:0;overflow-wrap:anywhere}
+.study-task small{display:block}
+.study-task .daily-bar{margin:7px 0 0;max-width:180px}
+.study-mark{color:var(--mut);font-weight:700}
+.study-mark.done{color:var(--pass,#208552)}
+.study-score{background:var(--bg);padding:18px;border-radius:14px}
+.study-score strong{display:block}
+.study-score strong:not(:first-child){margin-top:16px}
+.study-baseline{display:inline-block;font-size:14px;margin-top:6px;color:var(--red)}
+.study-form label{display:grid;gap:6px;margin:14px 0 6px;font-weight:600}
+.study-form input,.study-form select{box-sizing:border-box;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;width:100%;min-width:0}
+#study-dialog{width:min(440px,94vw);max-width:94vw;max-height:90dvh;overflow:auto}
+#study-dialog small{color:var(--sec)}
+#study-dialog ul{padding-left:20px;line-height:1.55}
+#study-dialog h2{margin:6px 0}
+@media(max-width:780px){#daily-home:not([hidden]){grid-template-columns:minmax(0,1fr);padding:16px;gap:12px}.daily-main img{width:62px;height:auto}.daily-list button{align-items:flex-start;flex-direction:column}.daily-foot button{width:100%}.study-task{gap:8px}.study-task button{padding-inline:10px}.study-score{padding:14px}}
+@media(max-width:430px){.study-task{flex-wrap:wrap}.study-task div{flex-basis:80%}.study-task button{width:100%}.study-title>button{width:100%}}
 </style>
 <section class="view" id="v-misi"><div class="qcard" id="daily-view"></div></section>
 <section class="view" id="v-beranda">
@@ -398,6 +417,7 @@ dialog h2{font-size:20px}dialog p{color:var(--sec);margin-top:8px}
 <section class="view" id="v-formasi"></section>
 <section class="view" id="v-leaderboard"></section>
 <section class="view" id="v-tryout"><div id="tbody"></div></section>
+<dialog id="study-dialog" aria-label="Rencana Belajar Daon"></dialog>
 <dialog id="modal"><h2 id="mtitle">Konfirmasi</h2><p id="mtext"></p><div class="row"><button class="pri" id="myes">Ya, lanjutkan</button><button id="mno">Batal</button></div></dialog>
 
 

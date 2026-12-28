@@ -403,3 +403,18 @@ test('invalid daily refs, duplicate days, scores and review schedules cannot ent
   }
   assert.equal(db.progress.size,0);
 });
+
+test('study preferences and lesson persist across legacy writes, invalid settings fail closed',async()=>{
+  const db=new ProgressD1(),a=await sessionFor(db,'user-a'),b=await sessionFor(db,'user-a');
+  const daily=dailyFixture();
+  const study={goal:450,minutes:30,exam:20828,at:100},lesson={k:'der',day:20800,at:120};
+  const save=(rev,fields)=>writeProgress(a.env,a.cookie,'user-a',rev,{...snapshot(),daily:{...daily,...fields}});
+  for(const fields of [{study:{...study,goal:551}},{study:{...study,minutes:0}},{study:{...study,exam:'tomorrow'}},{lesson:{...lesson,k:'unknown'}}]){
+    assert.equal((await save(0,fields)).response.status,400);
+  }
+  assert.equal((await save(0,{study,lesson})).response.status,200);
+  assert.equal((await save(1,{})).response.status,200);
+  const loaded=(await readProgress(b.env,b.cookie)).body.progress.daily;
+  assert.deepEqual(loaded.study,study);
+  assert.deepEqual(loaded.lesson,lesson);
+});

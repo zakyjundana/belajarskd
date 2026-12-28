@@ -9,6 +9,8 @@
     const days = new Set();
     for (const source of [remote,local]) {
       if (!source) continue;
+      if(source.study && source.study.at>(result.study?.at||0))result.study={...source.study};
+      if(source.lesson && source.lesson.at>(result.lesson?.at||0))result.lesson={...source.lesson};
       for (const d of source.days) days.add(d);
       const p = source.plan, prev = result.plan;
       // Keep one complete sequence; never splice scores from different missions.
@@ -68,7 +70,45 @@
     }
   }
 
-  function planFor(state, today, ids, topic, stats, shuffle) {
+  const defaultStudy = {goal:425,minutes:30,exam:null,at:0};
+  const isoDay = d => new Date(d*86400000).toISOString().slice(0,10);
+
+  // Give threshold deficits precedence over the remaining overall target.
+  function agenda({today,study=defaultStudy,latest,scorePlan,T,stats,due,history,lesson}) {
+    const remaining=study.exam===null ? null : study.exam-today;
+    const light=remaining!==null && remaining>=0 && remaining<=2;
+    const minutes=light?Math.min(20,study.minutes):study.minutes;
+    const score=latest && scorePlan(latest,[],study.goal);
+    const deficit=score?.below[0];
+    const subject=deficit?.s || (score?.gap ? score.focus[0]?.s : null);
+    const completed=history.filter(h=>day(Date.parse(h.createdAt))===today && Object.hasOwn(T,h.k))
+      .sort((a,b)=>Date.parse(a.createdAt)-Date.parse(b.createdAt));
+    const known=k=>stats[k]?.n>0;
+    const priority=k=>(T[k].s===subject?100:0)+Math.min(due[k]||0,5)*5+
+      (known(k)?(1-stats[k].c/stats[k].n)*10:3);
+    const keys=Object.keys(T);
+    // Rotate equally suitable topics for learners without a score history.
+    const ranked=keys.slice(today%keys.length).concat(keys.slice(0,today%keys.length))
+      .sort((a,b)=>priority(b)-priority(a));
+    const focus=ranked[0],name=T[focus].n;
+    const reason=deficit ? deficit.s+' masih kurang '+deficit.need+' poin dari ambang simulasi.' :
+      subject ? 'Daon memprioritaskan '+subject+' untuk mengejar target.' :
+      due[focus] ? 'Ada soal '+name+' yang perlu diulang.' :
+      known(focus) ? 'Skor latihan '+name+' sebesar '+Math.round(100*stats[focus].c/stats[focus].n)+'%.' :
+      'Coba '+name+' untuk memetakan kemampuanmu.';
+    const read=lesson?.day===today && Object.hasOwn(T,lesson.k);
+    const tasks=[];
+    if(minutes>=20) tasks.push({type:'lesson',k:read?lesson.k:focus,done:!!read,min:minutes===20?10:5});
+    const used=new Set();
+    for(let i=0;i<(minutes===45?2:minutes===30?1:0);i++){
+      const k=completed[i]?.k || ranked.find(key=>!used.has(key)) || focus;
+      tasks.push({type:'practice',k,done:!!completed[i],min:15});
+      used.add(k);
+    }
+    return {remaining,minutes,light,focus,reason,tasks,score};
+  }
+
+  function planFor(state, today, ids, topic, stats, shuffle, focus) {
     if (state.plan?.day === today) return state.plan;
     const ready = Object.keys(state.bank).filter(id => state.bank[id].due <= today && topic(id))
       .sort((a,b) => state.bank[a].due - state.bank[b].due);
@@ -76,6 +116,10 @@
     const fresh = shuffle(ids.filter(id => !state.bank[id] && !state.plan?.ids.includes(id)))
       .sort((a,b) => strength(topic(a)) - strength(topic(b)));
     const chosen = ready.slice(0,5);
+    if(focus && chosen.length<5){
+      const slots=Math.max(0,2-chosen.filter(id=>topic(id)===focus).length);
+      chosen.push(...fresh.filter(id=>topic(id)===focus).slice(0,Math.min(5-chosen.length,slots)));
+    }
     const used = new Set(chosen.map(topic));
     for (const id of fresh) {
       if (chosen.length === 5) break;
@@ -97,7 +141,7 @@
     return true;
   }
 
-  function create({uid,T,pool,GEN,inst,stats,rec,qHTML,practiceFeedback,hash,shuffle,scheduleSync}) {
+  function create({uid,T,pool,GEN,inst,stats,rec,qHTML,practiceFeedback,hash,shuffle,scheduleSync,M,LS,scorePlan,practice}) {
     const key = 'skd26.daily.v1.' + uid;
     let state = empty(), volatile = false, current, filter = '', date = day();
     let loading = !!scheduleSync, pending = false;
@@ -126,6 +170,68 @@
         else state = empty();
       } catch { volatile = true; }
     }
+    const dialog=document.querySelector('#study-dialog');
+    const goalKey='skd26.goal.'+uid;
+    function preferences() {
+      const prior=LS.get(goalKey,null);
+      return state.study || (Number.isInteger(prior)&&prior>=1&&prior<=550 ?
+        {...defaultStudy,goal:prior,at:1}:defaultStudy);
+    }
+    function setStudy(changes) {
+      read();
+      const previous=preferences();
+      state.study={...previous,...changes,at:Math.max(Date.now(),previous.at+1)};
+      LS.set(goalKey,state.study.goal);
+      save();
+      summary();
+    }
+    function todayPlan() {
+      if(!fixed.size && window.SKD_BANK_V3_STATUS?.status!=='loading') catalog();
+      const due={};
+      for(const id of entries()){
+        if(state.bank[id].due>date) continue;
+        const k=topic(id);
+        if(k) due[k]=(due[k]||0)+1;
+      }
+      return agenda({today:date,study:preferences(),latest:LS.get('skd26.hist',[])[0],
+        T,stats:stats(),due,history:LS.get('skd26.practiceHist',[]),lesson:state.lesson,scorePlan});
+    }
+    function editStudy() {
+      read();
+      const {goal,minutes,exam}=preferences();
+      dialog.innerHTML=`<form class="study-form"><h2>Atur rencana belajar</h2>
+        <label>Target skor SKD<input name="goal" type="number" min="1" max="550" required value="${goal}"></label>
+        <small>Target ini juga dipakai di hasil tryout. Skor maksimal 550.</small>
+        <label>Waktu belajar per hari<select name="minutes">${[10,20,30,45].map(n=>'<option value="'+n+'" '+(minutes===n?'selected':'')+'>'+n+' menit</option>').join('')}</select></label>
+        <label>Tanggal ujian (opsional)<input type="date" name="exam" min="${isoDay(date)}" value="${exam && exam>=date?isoDay(exam):''}"></label>
+        <small>Mulai H−2, Daon membatasi agenda hingga 20 menit untuk mengulang materi. Tanggal memakai WIB.</small>
+        <div class="row"><button type="submit" class="pri">Simpan rencana</button><button type="button" data-close>Batal</button></div></form>`;
+      dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+      dialog.querySelector('form').onsubmit=e=>{
+        e.preventDefault();
+        const fields=e.target.elements;
+        setStudy({goal:fields.goal.valueAsNumber,minutes:Number(fields.minutes.value),
+          exam:fields.exam.value?fields.exam.valueAsNumber/86400000:null});
+        dialog.close();
+      };
+      dialog.showModal();
+    }
+    function lesson(k) {
+      if(!Object.hasOwn(T,k)||!M[k])return;
+      const opened=date;
+      dialog.innerHTML=`<small>${T[k].s} · Ringkasan materi</small><h2>${T[k].n}</h2>
+        <ul>${M[k].r.map(line=>'<li>'+line+'</li>').join('')}</ul><p>${M[k].t}</p>
+        <div class="row"><button class="pri" data-read>Sudah dipelajari</button><button data-close>Tutup</button></div>`;
+      dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+      dialog.querySelector('[data-read]').onclick=()=>{
+        read();
+        if(opened===date){state.lesson={day:date,k,at:Date.now()};save();}
+        dialog.close();
+        summary();
+      };
+      dialog.showModal();
+    }
+
     function status(text) {
       syncText=text;
       document.querySelectorAll('[data-daily-status]').forEach(el=>el.textContent=note());
@@ -143,14 +249,16 @@
       read();
       pending=false;
       const prior=state;
-      state=mergeDaily(remote,prior);
+      const prefs=preferences();
+      state=mergeDaily(remote,prefs.at && !prior.study?{...prior,study:prefs}:prior);
+      if(state.study)LS.set(goalKey,state.study.goal);
       const planChanged=JSON.stringify(prior.plan)!==JSON.stringify(state.plan);
       const bankChanged=JSON.stringify(prior.bank)!==JSON.stringify(state.bank);
       if (JSON.stringify(prior)!==JSON.stringify(state)) save(false);
       summary();
       if (!loading && ((location.hash==='#misi' && planChanged) ||
           (location.hash==='#kesalahan' && bankChanged && !current && !root.querySelector('[data-next]')))) render();
-      return state.plan || state.days.length || entries().length || Object.keys(state.cleared).length ? state : undefined;
+      return state.study || state.lesson || state.plan || state.days.length || entries().length || Object.keys(state.cleared).length ? state : undefined;
     }
     function settled(ok,enabled) {
       if (!enabled) status('Sesi berubah. Muat ulang untuk menyinkronkan progres.');
@@ -182,11 +290,32 @@
         return '<span class="'+(state.days.includes(d)?'filled':'')+'" title="'+(state.days.includes(d)?'Selesai':'Belum selesai')+'">'+label+'</span>';
       }).join('');
       home.hidden = false;
-      home.innerHTML = `<div class="daily-main"><img src="/assets/daon.png" alt="" width="96" height="64">
-        <div><h2>Daily Mission Daon</h2><p>${n===5?'Misi selesai! Besok kita lanjut lagi.':n?'Lanjutkan dari soal ke-'+(n+1)+'.':due?'Daon dahulukan soal yang perlu diulang.':'Jawab 5 soal untuk menjaga streak.'}</p></div></div>
-        <div><strong>${n} / 5 soal</strong>${bar(n)}<button class="pri" data-go="misi">${n===5?'Lihat hasil':n?'Lanjutkan misi':'Mulai misi'}</button></div>
-        <div><strong>Learning Streak · ${streak(state,date)} hari</strong><div class="daily-week">${week}</div>
-        <p>Rekor ${state.best|0} hari · ${due} soal siap diulang</p></div>
+      const {minutes,remaining,light,score,reason,tasks}=todayPlan();
+      const {goal}=preferences();
+      const streakDays=streak(state,date);
+      const missionHint=n===5?'Streak tercatat':streakDays?'Jaga streak '+streakDays+' hari':state.days.length?'Mulai lagi hari ini':'Mulai streak hari ini';
+      const finished=tasks.filter(t=>t.done).length+Number(n===5);
+      const timing=remaining===null?'':remaining<0?' · Perbarui tanggal ujian':remaining===0?' · Hari ujian':' · H−'+remaining;
+      const gap=score?(score.gap?'Kurang '+score.gap+' poin':'Target tercapai'):'Belum ada skor tryout';
+      const todo=tasks.map(t=>`<div class="study-task">
+        <span class="study-mark ${t.done?'done':''}" aria-hidden="true">${t.done?'✓':'○'}</span>
+        <div><strong>${t.type==='lesson'?'Pelajari':'Latihan'} ${T[t.k].n}</strong>
+        <small>${T[t.k].s} · ${t.done?'Selesai':t.min+' menit'}</small></div>
+        ${t.done?'':'<button data-'+t.type+'="'+t.k+'">'+(t.type==='lesson'?'Baca':'Latihan')+'</button>'}</div>`).join('');
+      home.innerHTML=`<div class="study-title"><div class="daily-main"><img src="/assets/daon.png" alt="" width="86" height="58">
+        <div><h2>Rencana Belajar Daon</h2><p>${finished} dari ${tasks.length+1} kegiatan selesai · ±${minutes} menit${timing}</p></div></div>
+        <button data-settings>Atur rencana</button></div>
+        <div class="study-tasks"><div class="study-task">
+        <span class="study-mark ${n===5?'done':''}" aria-hidden="true">${n===5?'✓':'○'}</span>
+        <div><strong>Daily Mission Daon</strong><small>${n} / 5 soal · ${missionHint}${n===5?'':' · 10 menit'}</small>${bar(n)}</div>
+        <button class="pri" data-go="misi">${n===5?'Lihat hasil':n?'Lanjutkan misi':'Mulai misi'}</button></div>
+        ${todo}</div>
+        <div class="study-score"><strong>${score?'Skor '+score.total+' · ':''}Target ${goal}</strong>
+        <p>${gap}. ${finished===tasks.length+1?'Agenda hari ini selesai. Besok kita lanjut lagi!':light?'Fokus pada pengulangan menjelang ujian.':reason}</p>
+        ${!score?'<a class="study-baseline" href="#tryout">Ukur skor lewat tryout</a>':''}
+        <strong>Learning Streak · ${streak(state,date)} hari</strong><div class="daily-week">${week}</div>
+        <p>Rekor ${state.best|0} hari · ${due} soal siap diulang</p>
+        ${due && !n && state.plan?.day!==date?'<p>Misi mendahulukan hingga 5 soal dari bank.</p>':''}</div>
         <div class="daily-foot"><button data-go="kesalahan">Bank Kesalahan (${ids.length})</button><small data-daily-status>${note()}</small></div>`;
     }
     function bank() {
@@ -216,7 +345,7 @@
       if (select) select.onchange=()=>{filter=select.value;bank();};
     }
     function mission() {
-      const plan=planFor(state,date,[...fixed.keys()],topic,stats(),shuffle);
+      const plan=planFor(state,date,[...fixed.keys()],topic,stats(),shuffle,todayPlan().focus);
       if (plan.ids.length<5) {root.textContent='Soal belum tersedia. Coba muat ulang.';return;}
       if (plan!==state.plan) {state.plan=plan;save();}
       const i=count();
@@ -224,7 +353,7 @@
         root.innerHTML=`<img src="/assets/daon.png" alt="" width="102" height="68"><h1>Misi hari ini selesai!</h1>
         <p>${plan.scores.filter(s=>s===5).length} dari 5 jawaban mendapat poin penuh. Streak kamu sekarang <b>${streak(state,date)} hari</b>.</p>
         <p>${entries().length?'Daon menyimpan soal yang masih perlu diulang di Bank Kesalahan.':'Semua soal di bank sudah tuntas.'} Misi baru tersedia besok.</p>
-        <div class="row"><button class="pri" data-go="kesalahan">Bank Kesalahan</button><button data-go="beranda">Beranda</button></div>`;
+        <div class="row"><button class="pri" data-go="kesalahan">Bank Kesalahan</button><button data-go="beranda">Lihat rencana belajar</button></div>`;
       } else question(plan.ids[i],i);
     }
     function appendStatus() {
@@ -262,7 +391,14 @@
       } else bank();
       root.scrollIntoView({block:'start'});
     }
-    home.onclick=e=>{const go=e.target.closest('[data-go]');if(go) location.hash=go.dataset.go;};
+    home.onclick=e=>{
+      const b=e.target.closest('button');
+      if(!b)return;
+      if(b.hasAttribute('data-settings'))editStudy();
+      else if(b.dataset.lesson)lesson(b.dataset.lesson);
+      else if(b.dataset.practice)practice(b.dataset.practice);
+      else if(b.dataset.go)location.hash=b.dataset.go;
+    };
     root.onclick=e=>{
       const b=e.target.closest('button');
       if (!b) return;
@@ -303,7 +439,7 @@
     }
     window.addEventListener('focus',rollover);
     setInterval(rollover,30000);
-    return {render,capture,summary,reconcile,settled,uid};
+    return {render,capture,summary,reconcile,settled,uid,setGoal:goal=>setStudy({goal})};
   }
-  window.DaonDaily={create,day,empty,record,streak,answer,planFor,mergeDaily};
+  window.DaonDaily={create,day,empty,record,streak,answer,planFor,mergeDaily,agenda};
 })();
