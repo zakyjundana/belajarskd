@@ -877,8 +877,9 @@ function resultSupport(){
   observer.disconnect();
   if(LS.get(key,0)>Date.now()){dismissed=true;card.remove();return}
   snooze(7);
+  window.trackSupport?.("card_view");
  },{threshold:0.5});
- link.onclick=()=>{observer.disconnect();snooze(7)};
+ link.onclick=()=>{observer.disconnect();snooze(7);window.trackSupport?.("card_click")};
  later.onclick=()=>{
   observer.disconnect();
   dismissed=true;

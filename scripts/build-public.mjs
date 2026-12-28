@@ -5,14 +5,14 @@ import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const output = join(root, "dist");
 const files = new Set([
-  "index.html", "account.html", "donate.html", "404.html", "favicon.svg",
+  "admin/analytics.html", "index.html", "account.html", "donate.html", "404.html", "favicon.svg",
   "_headers", "_routes.json", "sitemap.xml", "data/bank.json",
   "assets/daon.png", "assets/daon-cendol.webp", "assets/competition.css", "data/formasi.json","data/cpns-2026.json","data/skd-history.json","data/skd-archive.json",
   "blog/index.html", "blog/feed.xml"
 ]);
 
 // Only ship runtime scripts referenced by the pages, never editorial files.
-const pages = ["index.html", "account.html", "donate.html", "404.html"];
+const pages = ["admin/analytics.html", "index.html", "account.html", "donate.html", "404.html"];
 // #39 predates the Pages allowlist. Ship both pages only with that feature.
 if (existsSync(join(root, "redeem.html")) && existsSync(join(root, "functions/api/redeem.js"))) {
   pages.push("redeem.html", "admin/redeem.html");
