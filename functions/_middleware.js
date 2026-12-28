@@ -86,6 +86,14 @@ async function handleRequest(context) {
   const { request, env } = context;
   const url = new URL(request.url);
 
+  // Keep the Google verification file at its exact URL, without Pages' HTML redirect.
+  if (url.hostname === "belajarskd.pages.dev" && url.pathname === "/google316ce4f417f92f32.html"
+      && (request.method === "GET" || request.method === "HEAD")) {
+    return new Response(request.method === "HEAD" ? null : "google-site-verification: google316ce4f417f92f32.html", {
+      headers: { "Content-Type": "text/html; charset=utf-8" }
+    });
+  }
+
   if (!redeemEnabled(env) && /^\/(?:admin\/)?redeem(?:\.html)?\/?$/i.test(url.pathname)) {
     return new Response("Not Found", { status: 404 });
   }
