@@ -91,9 +91,40 @@ function validateTryoutHistory(history) {
   return true;
 }
 
+// Daily data lives in the same revision as practice counters, outside the
+// small history budget. Only references to questions are accepted.
+const MAX_PROGRESS_BYTES = 1024 * 1024;
+const validDay = d => safeInteger(d, 1, 100000);
+const validRef = id => typeof id === "string" &&
+  /^(?:q:[a-zA-Z0-9_.:-]{1,96}|g:(?:hit|der|fan|fse|fma):[0-9]{1,10})$/.test(id);
+const validTime = t => safeInteger(t, 1, 8640000000000000);
+function validateDaily(data) {
+  if (!isObject(data) || !isObject(data.bank) || !isObject(data.cleared) ||
+      Object.keys(data).some(k => !["plan","bank","days","best","cleared"].includes(k)) ||
+      !Array.isArray(data.days) || data.days.length > 36500 ||
+      !data.days.every((d,i) => validDay(d) && (!i || d > data.days[i-1])) ||
+      !safeInteger(data.best,0,data.days.length)) return false;
+  const plan = data.plan;
+  if (plan !== null && (!isObject(plan) || Object.keys(plan).length !== 3 ||
+      !validDay(plan.day) || !Array.isArray(plan.ids) || plan.ids.length !== 5 ||
+      !plan.ids.every(validRef) || new Set(plan.ids).size !== 5 ||
+      !Array.isArray(plan.scores) || plan.scores.length > 5 ||
+      !plan.scores.every(n => safeInteger(n,0,5)) ||
+      (plan.scores.length === 5) !== data.days.includes(plan.day))) return false;
+  for (const [id,item] of Object.entries(data.bank)) {
+    if (!validRef(id) || !isObject(item) || Object.keys(item).length !== 5 ||
+        !validDay(item.last) || !validDay(item.due) || !validTime(item.at) ||
+        !safeInteger(item.stage,0,3) || item.due !== item.last + [0,1,3,7][item.stage] ||
+        !(item.score === null || safeInteger(item.score,0,4))) return false;
+  }
+  return Object.entries(data.cleared).every(([id,t]) =>
+    validRef(id) && !Object.hasOwn(data.bank,id) && validTime(t));
+}
+
 function validateProgress(value) {
   if (!isObject(value) || value.version !== 1 ||
       !validateStats(value.stats) ||
+      (value.daily !== undefined && !validateDaily(value.daily)) ||
       !validatePracticeHistory(value.practiceHistory) ||
       !validateTryoutHistory(value.tryoutHistory)) return false;
 
@@ -147,7 +178,7 @@ export async function onRequestPut({ request, env }) {
   const user = await currentUser(request, env);
   if (!user) return errorResponse("Silakan login terlebih dahulu.", 401);
 
-  const body = await readJson(request);
+  const body = await readJson(request, MAX_PROGRESS_BYTES);
   if (!isObject(body) ||
       !safeInteger(body.expectedRevision, 0, Number.MAX_SAFE_INTEGER) ||
       !validateProgress(body.progress)) {
@@ -160,7 +191,10 @@ export async function onRequestPut({ request, env }) {
     return json({ ok: false, conflict: true, accountChanged: true }, 409);
   }
 
-  const progressJson = JSON.stringify(body.progress);
+  const {daily, ...base} = body.progress;
+  if (new TextEncoder().encode(JSON.stringify(base)).length > 16384) {
+    return errorResponse("Ukuran progres belajar tidak valid.");
+  }
   const updatedAt = new Date().toISOString();
 
   try {
@@ -175,6 +209,13 @@ export async function onRequestPut({ request, env }) {
       }, 409);
     }
 
+    // Older clients know only the base fields and must not erase Daon.
+    const previous = existing && parseStoredProgress(existing);
+    if (existing && !previous) return errorResponse("Progres akun perlu diperiksa.", 500);
+    const progressJson = JSON.stringify({...base, daily: daily ?? previous?.daily});
+    if (new TextEncoder().encode(progressJson).length > MAX_PROGRESS_BYTES) {
+      return errorResponse("Ukuran progres belajar terlalu besar.", 413);
+    }
     if (!existing) {
       try {
         await env.DB.prepare(

@@ -602,10 +602,11 @@ async function syncProgressNow(){
  if(!progressSyncEnabled)return;
  if(progressSyncBusy){progressSyncAgain=true;return}
  progressSyncBusy=true;
+ let synced=false;
  setProgressSyncStatus('Menyinkronkan progres dengan akun…',false);
  try{
   for(let attempt=0;attempt<3;attempt++){
-   const getResponse=await fetch('/api/progress',{credentials:'same-origin',cache:'no-store'});
+   const getResponse=await fetch('/api/progress',{credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout?.(10000)});
    const remote=await getResponse.json().catch(()=>({}));
    if(getResponse.status===401){
     progressSyncEnabled=false;
@@ -613,6 +614,11 @@ async function syncProgressNow(){
     return;
    }
    if(!getResponse.ok||!remote.ok||typeof remote.userId!=='string')throw new Error('Progress read failed');
+   if(remote.userId!==accessState.userId){
+    progressSyncEnabled=false;
+    setProgressSyncStatus('Akun berubah. Muat ulang sebelum melanjutkan.',true);
+    return;
+   }
    const owner=LS.get('skd26.progressOwnerId',null);
    if(owner&&owner!==remote.userId)clearLocalLearningProgress();
    LS.set('skd26.progressOwnerId',remote.userId);
@@ -620,11 +626,12 @@ async function syncProgressNow(){
    const server=remote.progress||{version:1,stats:{},practiceHistory:[],tryoutHistory:[]};
    const merged=mergeProgress(server,local);
    applyProgressSnapshot(merged);
+   if(daily && daily.uid===remote.userId)merged.daily=daily.reconcile(server.daily);
    const requestBody=buildProgressRequestBody(remote.userId,remote.revision,merged);
    const requestProgress=JSON.parse(requestBody).progress;
    if(JSON.stringify(requestProgress)!==JSON.stringify(server)){
     const putResponse=await fetch('/api/progress',{
-     method:'PUT',credentials:'same-origin',
+     method:'PUT',credentials:'same-origin',signal:AbortSignal.timeout?.(15000),
      headers:{'Content-Type':'application/json'},
      body:requestBody
     });
@@ -637,6 +644,7 @@ async function syncProgressNow(){
     const when=remote.updatedAt?new Date(remote.updatedAt).toLocaleString('id-ID'):'belum ada perubahan';
     setProgressSyncStatus('Progres akun sudah terbaru · '+when,false);
    }
+   synced=true;
    if(!location.hash||location.hash==='#beranda')home();else if(location.hash==='#riwayat')historyDashboard();
    return;
   }
@@ -645,6 +653,7 @@ async function syncProgressNow(){
   setProgressSyncStatus('Sinkronisasi belum berhasil. Progres lokal tetap tersimpan dan akan dicoba lagi saat online.',true);
  }finally{
   progressSyncBusy=false;
+  daily?.settled(synced,progressSyncEnabled);
   if(progressSyncAgain){progressSyncAgain=false;scheduleProgressSync(300)}
  }
 }
@@ -669,6 +678,8 @@ function buildProgressRequestBody(expectedUserId,expectedRevision,progress){
   }
   body=makeBody();
  }
+ // Bank references have their own capacity; never trim histories to fit them.
+ if(progress.daily){candidate.daily=progress.daily;body=makeBody()}
  return body;
 }
 function scheduleProgressSync(delay){
@@ -1078,7 +1089,7 @@ function route(){
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
  if(!accessState.checking&&!accessState.error&&(!accessState.requiresDonation||accessState.fullAccess)&&window.DaonDaily){
-  daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf});
+  daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf,scheduleSync:accessState.authenticated&&accessState.userId?scheduleProgressSync:null});
   if(v==='beranda')daily.summary();
  }
  if(v==='misi'||v==='kesalahan'){
@@ -1113,12 +1124,12 @@ async function refreshDonationAccess(){
   if(owner&&accessState.userId&&owner!==accessState.userId)clearLocalLearningProgress();
   progressSyncEnabled=true;
   setProgressSyncStatus('Mengambil progres dari akun…',false);
-  syncProgressNow();
  }else{
   progressSyncEnabled=false;
   setProgressSyncStatus('Masuk ke akun untuk menyinkronkan progres. Data lokal tetap tersimpan.',false);
  }
  route();
+ if(progressSyncEnabled)syncProgressNow();
  if(accessState.authenticated && accessState.fullAccess && !accessState.error)
    window.SKDCompetition?.welcome?.(accessState.userId);
 }

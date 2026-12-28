@@ -68,3 +68,43 @@ test('perfect reviews schedule 1, 3, 7 days before graduation, mistakes reset',(
   assert.equal(s.bank.x,undefined);
   assert.equal(streak(s,15),0);
 });
+
+const {mergeDaily}=window.DaonDaily;
+test('older browser records migrate and a stale device cannot revive a graduated item',()=>{
+  const old={days:[20,21],best:2,plan:null,bank:{'q:x':{score:null,stage:0,due:21,last:21}}};
+  const migrated=mergeDaily(null,old);
+  assert.ok(migrated.bank['q:x'].at>0);
+  for(const d of [21,22,25,32]) record(migrated,'q:x',5,d);
+  const merged=mergeDaily(migrated,old);
+  assert.equal(merged.bank['q:x'],undefined);
+  assert.ok(merged.cleared['q:x']);
+  record(merged,'q:x',2,33);
+  assert.equal(mergeDaily(migrated,merged).bank['q:x'].score,2);
+});
+
+test('two devices unite completion days, derive best streak and preserve the furthest mission',()=>{
+  const a=empty(), b=empty();
+  a.days=[2,3,5]; b.days=[1,2,4];
+  a.plan=make(a,6);b.plan=make(b,6);
+  answer(a,6,0,'a',0);
+  answer(b,6,0,'a',5);
+  answer(b,6,1,'b',4);
+  const merged=mergeDaily(a,b);
+  assert.deepEqual([...merged.days],[1,2,3,4,5]);
+  assert.equal(merged.best,5);
+  assert.deepEqual([...merged.plan.scores],[5,4]);
+  assert.equal(merged.bank.a.score,0);
+  assert.equal(merged.bank.b.score,4);
+  assert.deepEqual(mergeDaily(merged,a),merged);
+});
+
+test('equal offline missions keep the server sequence, newer daily plan supersedes old scores',()=>{
+  const a=empty(),b=empty();
+  a.plan=make(a,7);b.plan=make(b,7);
+  b.plan.ids.reverse();
+  answer(a,7,0,a.plan.ids[0],0);
+  answer(b,7,0,b.plan.ids[0],4);
+  assert.deepEqual(mergeDaily(a,b).plan,a.plan);
+  b.plan=make(b,8);
+  assert.equal(mergeDaily(a,b).plan.day,8);
+});
