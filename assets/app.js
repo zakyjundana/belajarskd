@@ -2,9 +2,17 @@
 {
 /* ---------- util ---------- */
 const $=s=>document.querySelector(s);
-const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
-const pick=a=>a[Math.floor(Math.random()*a.length)];
-const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+// Replay generated exercises from a seed, never from saved question markup.
+let randomValue=()=>Math.random();
+function generatedItem(raw,seed){
+ const previous=randomValue;
+ let x=seed;
+ randomValue=()=>((x=(Math.imul(x,1664525)+1013904223)>>>0)/4294967296);
+ try{return raw.gen()}finally{randomValue=previous}
+}
+const R=(a,b)=>a+Math.floor(randomValue()*(b-a+1));
+const pick=a=>a[Math.floor(randomValue()*a.length)];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(randomValue()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const escExplanation=s=>esc(s).replace(/&lt;br\s*\/?&gt;/gi,'<br>');
 const fmt=n=>Number(n).toLocaleString('id-ID');
@@ -224,7 +232,7 @@ tk('rad','Seorang pemengaruh di media sosial menyebut Pancasila tidak lagi relev
 
 /* ---------- generator numerik ---------- */
 const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
-function mcNum(ans,extra,show=fmt){const set=new Set([ans]);for(const e of extra||[])if(set.size<5)set.add(e);for(const d of shuf([1,2,3,4,5,6,10,12,20]))if(set.size<5){const v=ans+(Math.random()<.5?d:-d);set.add(v)}const o=shuf([...set]);return{o:o.map(show),a:o.indexOf(ans)}}
+function mcNum(ans,extra,show=fmt){const set=new Set([ans]);for(const e of extra||[])if(set.size<5)set.add(e);for(const d of shuf([1,2,3,4,5,6,10,12,20]))if(set.size<5){const v=ans+(randomValue()<.5?d:-d);set.add(v)}const o=shuf([...set]);return{o:o.map(show),a:o.indexOf(ans)}}
 function gHit(){const t=R(0,3);
  if(t==0){const p=pick([10,20,25,40,50,75]),b=20*R(2,20),d=pick([3,4,5,8]),n=R(1,d-1),m=R(3,15),e=d*m,ans=p*b/100+n*m;return{...mcNum(ans,[p*b/100+n*e/10|0]),q:`${p}% dari ${fmt(b)} + ${n}/${d} dari ${fmt(e)} = ...`,p:`${p}% × ${fmt(b)} = ${fmt(p*b/100)}; ${n}/${d} × ${e} = ${n*m}. Jumlah ${fmt(ans)}.`}}
  if(t==1){let a,b,P,cs;do{a=R(12,48);b=R(6,36);P=a*b;cs=[];for(let c=4;c<100;c++)if(P%c==0&&c!=a&&c!=b&&P/c!=a&&P/c!=b)cs.push(c)}while(!cs.length);const c=pick(cs),v=P/c;return{...mcNum(v,[v*2,Math.round(v/2)]),q:`Perkalian setara: ${a} × ${b} = ${c} × ...`,p:`${a} × ${b} = ${fmt(P)}; ${fmt(P)} : ${c} = ${v}.`}}
@@ -237,7 +245,7 @@ function gHit(){const t=R(0,3);
 function gDer(){const t=R(0,6);let s=[],nm,ex,show=7;
  if(t==0){let a=R(2,20),d=R(1,6),e=R(1,4);for(let i=0;i<8;i++){s.push(a);a+=d;d+=e}nm='1 towew bertingkat';ex=`Selisih naik ${e} setiap langkah.`}
  else if(t==1){let a=R(1,6);const m=R(2,3),c=R(0,3);for(let i=0;i<7;i++){s.push(a);a=a*m+c}show=6;nm='1 towew (kali lalu tambah)';ex=`Setiap suku = suku sebelumnya × ${m} ${c<0?'−':'+'} ${Math.abs(c)}.`}
- else if(t==2){let a=R(2,15),b=R(20,60);const d1=R(2,7),d2=R(1,6)*(Math.random()<.5?1:-1);for(let i=0;i<8;i++){s.push(i%2?b:a);if(i%2)b+=d2;else a+=d1}nm='2 towew';ex=`Suku ganjil +${d1}, suku genap ${d2>0?'+':''}${d2}.`}
+ else if(t==2){let a=R(2,15),b=R(20,60);const d1=R(2,7),d2=R(1,6)*(randomValue()<.5?1:-1);for(let i=0;i<8;i++){s.push(i%2?b:a);if(i%2)b+=d2;else a+=d1}nm='2 towew';ex=`Suku ganjil +${d1}, suku genap ${d2>0?'+':''}${d2}.`}
  else if(t==3){let a=[R(1,9),R(10,30),R(31,60)];const d=[R(1,5),R(2,6),-R(1,5)];for(let i=0;i<9;i++){s.push(a[i%3]);a[i%3]+=d[i%3]}show=8;nm='3 towew';ex=`Tiga deret selang-seling dengan beda ${d.join(', ')}.`}
  else if(t==4){let a=R(1,6),b=R(2,8);for(let i=0;i<8;i++){s.push(a);[a,b]=[b,a+b]}nm='Fibonacci';ex='Setiap suku = jumlah dua suku sebelumnya.'}
  else if(t==5){let a=R(2,9);const p=R(2,9),m=R(2,3);for(let i=0;i<8;i++){s.push(a);a=i%2?a*m:a+p}nm='Campuran (bergantian)';ex=`Operasi bergantian: +${p}, ×${m}.`}
@@ -356,14 +364,16 @@ fetch('/data/bank.json',{cache:'no-cache'})
   }
   BANK.push(...items);
   window.SKD_BANK_V3_STATUS={loaded:true,status:d.status||'unknown',version:d.version||null,count:BANK.length,replaced:removed.size};
+  if(['#misi','#kesalahan'].includes(location.hash))daily?.render();
   if(location.hash==='#latihan'&&$('#v-latihan')?.classList.contains('on')){tlist();if(!LSess)latihan(1);}
  })
  .catch(error=>{
   window.SKD_BANK_V3_STATUS={loaded:false,status:'unavailable',count:0};
+  if(['#misi','#kesalahan'].includes(location.hash))daily?.render();
   console.warn('Bank v3 tidak dimuat; bank bawaan tetap digunakan.',error);
  });
 function inst(raw){if(!raw)return null;
- if(raw.gen){const item={...raw.gen(),k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):generatedNumericRationale(item,v)]));return item}
+ if(raw.gen){const seed=raw.seed??Math.floor(Math.random()*4294967296);const item={...generatedItem(raw,seed),seed,k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):generatedNumericRationale(item,v)]));return item}
  const base={k:raw.k,q:raw.q,p:raw.p||'',raw,id:raw.id||null,difficulty:raw.difficulty||null,topic:raw.topic||null};
  if(raw.tkp){
   if(raw.id?.startsWith("SKD26-SET08-TKP-")&&!legacySet08.has(raw)&&!validSet08Scores(raw))throw new Error('Invalid Set 08 scores or rationales: '+raw.id);
@@ -747,7 +757,7 @@ function latihan(anim){tlist();const t=T[lk];
   savePracticeSession(S,lk);
   const pc=Math.round(S.score/S.max*100),isTkp=!!(S.items[0]&&S.items[0].tkp);
   const detail=isTkp?S.bestScores+' dari '+S.items.length+' pilihan mendapat skor 5':S.correct+' benar · '+S.incorrect+' belum tepat';
-  $('#lbody').innerHTML='<div class="qcard enter"><div class="qhead"><span>'+t.n+'</span><span>Selesai · tersimpan</span></div><div class="big">'+pc+'%</div><p class="sec" style="margin-top:8px">Skor '+S.score+' dari '+S.max+' poin. '+detail+'. '+(pc>=70?'Pertahankan hasilnya, lalu coba topik lain atau tryout penuh.':'Baca ringkasan materi dan ulangi topik ini untuk memperkuat pemahaman.')+'</p><div class="row"><button class="pri" id="lagain">Ulangi topik</button><button id="lmat">Baca materi</button></div></div>';
+  $('#lbody').innerHTML='<div class="qcard enter"><div class="qhead"><span>'+t.n+'</span><span>Selesai · tersimpan</span></div><div class="big">'+pc+'%</div><p class="sec" style="margin-top:8px">Skor '+S.score+' dari '+S.max+' poin. '+detail+'. '+(pc>=70?'Pertahankan hasilnya, lalu coba topik lain atau tryout penuh.':'Baca ringkasan materi dan ulangi topik ini untuk memperkuat pemahaman.')+'</p><div class="row"><button class="pri" id="lagain">Ulangi topik</button><button id="lmat">Baca materi</button><a href="#kesalahan">Bank Kesalahan</a></div></div>';
   $('#lagain').onclick=()=>{LSess=null;latihan(1)};$('#lmat').onclick=()=>{mSel=t.s;location.hash='materi'};return
  }
  const it=S.items[S.i],rv=S.sel!==null;
@@ -758,6 +768,7 @@ $('#tlist').onclick=e=>{const b=e.target.closest('button');if(b){lk=b.dataset.k;
 $('#lbody').addEventListener('click',async e=>{const b=e.target.closest('.opt');if(!b||!LSess||LSess.sel!==null)return;const S=LSess,it=S.items[S.i],i=+b.dataset.i;S.sel=i;
  const sc=it.tkp?it.w[i]:(i===it.a?5:0);S.score+=sc;S.max+=5;
  if(it.tkp){if(sc===5)S.bestScores++}else if(i===it.a)S.correct++;else S.incorrect++;
+ daily?.capture([it],[i]);
  await rec(it.k,sc,5);latihan()});
 /* ---------- tryout ---------- */
 const COMP={TIU:{sil:4,ana:6,ind:3,hit:5,der:5,kec:2,cer:3,fan:2,fse:2,fma:3}};
@@ -828,6 +839,7 @@ function finish(){if(!TO||TO.done)return;TO.done=true;clearInterval(tick);const 
     window.SKDCompetition.post({action:'submit',id:TO.rankId,answers})
     .then(data=>'Skor peringkat terverifikasi server · '+data.scores.reduce((a,b)=>a+b,0)+'/550',err=>'Peringkat belum tercatat. '+err.message);
  }
+ if(typeof daily!=='undefined')daily?.capture(TO.items,TO.ans);
  TO.sc=sc;const ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166,now=new Date();
  const h=LS.get('skd26.hist',[]);h.unshift({id:progressId('t'),createdAt:now.toISOString(),d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),...sc,ok,r:r.join('')});LS.set('skd26.hist',h.slice(0,10));scheduleProgressSync();
  if(location.hash!='#tryout')location.hash='tryout';else tryout()}
@@ -1005,7 +1017,7 @@ function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>
  <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <section id="score-coach" class="panel"></section>
- <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button></div>
+ <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button><a href="#kesalahan">Bank Kesalahan</a></div>
  <div id="result-support"></div>
  ${TO.pilot?'<section class="qcard" style="margin-top:18px"><h3>Ekspor respons untuk uji kualitas soal</h3><p class="sm mut">Opsional. File CSV berisi ID peserta acak, ID sesi, ID soal, dan indeks opsi asli (0–4); tidak berisi nama, email, atau teks jawaban. File dibuat di perangkat ini dan tidak dikirim ke server. Respons kosong tetap dicatat sebagai kolom kosong.</p><div class="row"><button class="pri" id="tpilot-export">Unduh CSV respons</button><button id="tpilot-reset">Ganti ID peserta anonim</button></div><p id="tpilot-export-status" class="sm mut" aria-live="polite"></p><p class="sm mut">ID peserta berupa kode acak yang disimpan lokal agar beberapa sesi dari browser yang sama dapat dihubungkan. Pada perangkat bersama, buat ID baru sebelum peserta berikutnya. Tidak ada nama/email dan tidak ada unggahan otomatis. Skor TKP memakai rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.</p></section>':''}
  <div id="rankResult" role="status"></div><div id="targetResult"></div>
@@ -1036,8 +1048,9 @@ $('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<
 /* Jadwal SKD/SKB ditampilkan sebagai rentang rencana resmi BKN; tidak ada countdown tanggal pasti. */
 
 /* ---------- router + permanent donation access ---------- */
-const V=['beranda','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber'];
-const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','formasi','leaderboard','riwayat','sumber']);
+let daily;
+const V=['beranda','misi','kesalahan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber'];
+const ACCESS_PROTECTED=new Set(['misi','kesalahan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber']);
 const accessState={checking:true,error:false,authenticated:false,userId:null,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
@@ -1064,7 +1077,15 @@ function route(){
  const v=blocked?'akses':target;
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
- if(blocked)renderAccessGate();
+ if(!accessState.checking&&!accessState.error&&(!accessState.requiresDonation||accessState.fullAccess)&&window.DaonDaily){
+  daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf});
+  if(v==='beranda')daily.summary();
+ }
+ if(v==='misi'||v==='kesalahan'){
+  $('#v-misi').classList.add('on');
+  daily?.render();
+  return;
+ }else if(blocked)renderAccessGate();
  else ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),formasi:()=>competitionPage('formasi'),leaderboard:()=>competitionPage('leaderboard'),riwayat:historyDashboard,sumber:()=>{}})[v]();
  window.scrollTo(0,0);
  if(focusPractice&&v==='latihan'){

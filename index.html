@@ -141,7 +141,34 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px
 td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .pass{color:var(--ok)}.fail{color:var(--bad)}
 </style>
+<style>
+#daily-home:not([hidden]){display:grid;grid-template-columns:1.5fr 1fr 1.2fr;gap:18px 30px;align-items:center;margin-bottom:24px}
+#daily-home h2{font-size:21px;margin:0}
+#daily-home p,#daily-home small,#daily-view small{font-size:14px;color:var(--sec);line-height:1.5;margin:4px 0 0}
+.daily-main,.daily-foot,.daily-head{display:flex;align-items:center;gap:12px}
+.daily-main img{object-fit:contain}
+.daily-foot,.daily-head{flex-wrap:wrap;justify-content:space-between}
+.daily-foot{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px}
+.daily-bar,.daily-week{display:flex;gap:5px;margin:10px 0}
+.daily-bar i,.daily-week span{flex:1;text-align:center;border-radius:6px;background:var(--bg);font-size:12px;padding:5px 0;border:1px solid var(--line)}
+.daily-bar i{padding:0;height:7px}
+.daily-week span:last-child{outline:1px solid var(--red)}
+#daily-home .filled,#daily-view .filled{background:var(--red);color:white;border-color:var(--red)}
+#daily-view{scroll-margin-top:14px;max-width:820px;margin:auto;overflow-wrap:anywhere}
+#daily-view h1{font-size:clamp(26px,4vw,38px)}
+#daily-view p{margin:14px 0;line-height:1.55}
+#daily-view select{max-width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);font:inherit;color:inherit}
+#daily-view .practice-feedback{scroll-margin-top:96px}
+.daily-list{display:grid;gap:10px}
+.daily-list button{display:flex;align-items:center;justify-content:space-between;gap:12px;white-space:normal;text-align:left;height:auto;padding:16px}
+.daily-list small{display:block}
+.daily-list button span:last-child{font-size:14px;color:var(--red);flex-shrink:0}
+@media(max-width:900px){#daily-home:not([hidden]){grid-template-columns:1fr 1fr}.daily-main{grid-column:1/-1}}
+@media(max-width:610px){#daily-home:not([hidden]){grid-template-columns:1fr;padding:18px;gap:14px}.daily-main img{width:70px;height:auto}.daily-list button{align-items:flex-start;flex-direction:column}#daily-home .pri,.daily-foot button{width:100%}}
+</style>
+<section class="view" id="v-misi"><div class="qcard" id="daily-view"></div></section>
 <section class="view" id="v-beranda">
+ <section class="panel" id="daily-home" hidden></section>
  <div class="hero">
   <div>
    <h1>Persiapan SKD CPNS 2026 sesuai kisi-kisi terbaru</h1>
@@ -438,6 +465,7 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
 <script src="/assets/pilot-capture.js"></script>
 <script src="/assets/competition.js"></script>
 <script src="/assets/attribution.js"></script>
+<script src="/assets/daon-daily.js"></script>
 <script src="/assets/app.js"></script>
 </body>
 </html>
