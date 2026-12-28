@@ -5,74 +5,103 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#f5f7fb">
+  <meta name="theme-color" content="#f7f3ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap">
   <title>Akun — Belajar SKD 2026</title>
   <style>
-    :root{color-scheme:light;--ink:#172536;--muted:#65758a;--line:#e4e9f0;--blue:#24466b;--blue2:#1b3654;--bg:#f4f6fa;--card:#fff;--good:#166534;--bad:#b42318}
+    /* Match the home palette while keeping the public sign-in page independent of protected assets. */
+    :root{
+      color-scheme:light dark;
+      --bg:light-dark(#f7f3ec,#141210);--card:light-dark(#fffdf8,#1d1a17);--raised:light-dark(#efe9df,#25201b);
+      --ink:light-dark(#1c1917,#efe9de);--muted:light-dark(#57534e,#b8b0a4);
+      --line:light-dark(rgba(28,25,23,.12),rgba(239,233,222,.12));
+      --red:light-dark(#c8102e,#ff6b7a);--btn:light-dark(#c8102e,#efe9de);--btnink:light-dark(#fff,#161513);--btnh:light-dark(#a80d26,#fff);
+      --good:light-dark(#166534,#86efac);--bad:light-dark(#b42318,#ffa39c);
+      --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    }
+    h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.025em}
+    :focus-visible{outline:2px solid var(--red);outline-offset:3px}
     *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    a{color:var(--blue);text-decoration:none}
-    .top{height:66px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center}
+    body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Plus Jakarta Sans",system-ui,sans-serif}
+    a{color:var(--red);text-decoration:none}
+    .top{min-height:58px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center}
     .wrap{width:min(1060px,calc(100% - 36px));margin:auto}
-    .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}
-    .brand{display:flex;align-items:center;gap:11px;font-weight:750;color:var(--ink);letter-spacing:-.02em}
-    .flag{width:20px;height:14px;border:1px solid #d6dce5;border-radius:3px;background:linear-gradient(#e3323b 50%,#fff 50%)}
-    .back{font-size:14px;color:var(--muted)}
-    main{min-height:calc(100vh - 66px);display:flex;flex-direction:column;align-items:center;padding:42px 18px}
+    .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-block:7px;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+    .flag{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#c8102e;color:#fff;font: bold 25px var(--serif)}
+    .back{min-height:44px;display:flex;align-items:center;font-size:13px;color:var(--red);font-weight:600}
+    main{min-height:calc(100vh - 58px);display:flex;flex-direction:column;align-items:center;padding:42px 18px}
     .layout{width:min(940px,100%);display:grid;grid-template-columns:1fr 430px;gap:54px;align-items:center}
     .intro h1{font-size:clamp(30px,4vw,44px);letter-spacing:-.045em;line-height:1.08;margin:0 0 16px;max-width:460px}
     .intro p{color:var(--muted);max-width:430px;margin:0 0 22px}
-    .note{font-size:13px;color:var(--muted);border-left:3px solid #bdcde0;padding:8px 0 8px 14px}.gov-disclaimer{margin-top:16px;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:9px;background:#fff;color:var(--muted);font-size:12px;line-height:1.6}.gov-disclaimer strong{color:var(--ink)}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 18px 55px rgba(31,50,75,.08)}
+    .note{font-size:13px;color:var(--muted);border-left:3px solid var(--red);padding:8px 0 8px 14px}.gov-disclaimer{margin-top:16px;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:9px;background:var(--card);color:var(--muted);font-size:12px;line-height:1.6}.gov-disclaimer strong{color:var(--ink)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:none}
     .card h2{font-size:23px;letter-spacing:-.025em;margin:0 0 6px}
     .sub{margin:0 0 22px;color:var(--muted);font-size:14px}
-    .tabs{display:grid;grid-template-columns:1fr 1fr;background:#f0f3f7;border-radius:10px;padding:4px;margin-bottom:22px}
-    .tabs button{border:0;background:transparent;padding:9px;border-radius:7px;color:var(--muted);font:inherit;font-weight:650;cursor:pointer}
-    .tabs button.active{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(20,40,65,.10)}
-    label{display:block;font-size:13px;font-weight:650;margin:14px 0 6px}
-    input{width:100%;height:46px;border:1px solid #d8e0e9;border-radius:9px;padding:0 12px;font:inherit;color:var(--ink);background:#fff;outline:none}
-    input:focus{border-color:#577da8;box-shadow:0 0 0 3px rgba(61,112,165,.12)}
-    input::placeholder{color:#9aa7b6}
-    .primary{width:100%;height:47px;border:0;border-radius:9px;background:var(--blue);color:#fff;font:inherit;font-weight:700;margin-top:20px;cursor:pointer}
-    .primary:hover{background:var(--blue2)}.primary:disabled{opacity:.6;cursor:wait}
+    .tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--raised);border-radius:10px;padding:4px;margin-bottom:22px}
+    .tabs button{border:0;background:transparent;padding:9px;border-radius:7px;color:var(--muted);font:inherit;font-weight:600;cursor:pointer}
+    .tabs button.active{background:var(--card);color:var(--ink);box-shadow:0 1px 4px var(--line)}
+    label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+    input{width:100%;height:46px;border:1px solid var(--line);border-radius:9px;padding:0 12px;font:inherit;color:var(--ink);background:var(--card);outline:none}
+    input:focus{border-color:var(--red);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 15%,transparent)}
+    input::placeholder{color:var(--muted)}
+    .primary{width:100%;height:47px;border:0;border-radius:999px;background:var(--btn);color:var(--btnink);font:inherit;font-weight:700;margin-top:20px;cursor:pointer}
+    .primary:hover{background:var(--btnh)}.primary:disabled{opacity:.6;cursor:wait}
     .links{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;font-size:13px}
-    .textbtn{border:0;background:none;padding:0;color:var(--blue);font:inherit;cursor:pointer}
-    .message{display:none;padding:11px 13px;border-radius:9px;background:#f1f5f9;color:#334155;font-size:13px;margin:0 0 16px}
-    .message.show{display:block}.message.error{background:#fff1f0;color:var(--bad)}.message.success{background:#ecfdf3;color:var(--good)}
+    .textbtn{border:0;background:none;padding:0;color:var(--red);font:inherit;cursor:pointer}
+    .message{display:none;padding:11px 13px;border-radius:9px;background:var(--raised);color:var(--ink);font-size:13px;margin:0 0 16px}
+    .message.show{display:block}.message.error{background:light-dark(#fff1f0,#361b1b);color:var(--bad)}.message.success{background:light-dark(#ecfdf3,#12291b);color:var(--good)}
     .hidden{display:none!important}
     .strength{font-size:12px;color:var(--muted);margin-top:6px}
     .account-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-    .secondary{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:#fff;color:var(--ink);font:inherit;font-weight:650;cursor:pointer}
+    .secondary:hover{border-color:var(--red)}
+    .secondary{border:1px solid var(--line);border-radius:999px;padding:10px 14px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
     .small{font-size:12px;color:var(--muted);margin-top:16px}
-    .check{display:flex;align-items:flex-start;gap:10px;font-size:13px;font-weight:650;margin:16px 0 0;cursor:pointer}
-    .check input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--blue)}
-    .dashboard-wrap{width:min(940px,100%);margin:28px auto 0}
-    .dash-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+    .check{display:flex;align-items:flex-start;gap:10px;font-size:13px;font-weight:600;margin:16px 0 0;cursor:pointer}
+    .check input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--red)}
+    .dashboard-wrap{width:min(1060px,100%);margin:36px auto 0;scroll-margin-top:24px}
+    .dash-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}
+    .dash-head h2{font-size:clamp(34px,5vw,52px);line-height:1.1;margin:0 0 8px}
+    .dash-head img{width:clamp(78px,14vw,130px);height:auto}
+    .dash-muted,.dash-status,.dash-item small,.dash-stat small{color:var(--muted);font-size:13px;line-height:1.5}
+    .dash-muted{margin:4px 0 0}
+    #dashUpdated{display:block;font-size:12px}
     .dash-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-    .dash-stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}
-    .dash-stat small{display:block;color:var(--muted);font-size:13px}
-    .dash-stat strong{display:block;font-size:27px;line-height:1.25;margin-top:5px;font-variant-numeric:tabular-nums}
-    .dash-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:14px}
-    .dash-panel h3{font-size:17px;margin:0 0 5px}
-    .dash-muted{font-size:13px;color:var(--muted)}
-    .dash-trend{display:flex;align-items:end;gap:9px;height:132px;margin-top:18px;border-bottom:1px solid var(--line);padding:0 4px}
-    .dash-trend-item{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:5px}
-    .dash-trend-bar{width:min(100%,34px);background:#24466b;border-radius:5px 5px 0 0;min-height:3px}
-    .dash-trend-item small{font-size:10px;color:var(--muted);white-space:nowrap}
-    .dash-list{display:grid;gap:9px;margin-top:14px}
-    .dash-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:11px}
-    .dash-item b{display:block;font-size:14px}
-    .dash-item small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
-    .dash-score{text-align:right;font-size:20px;font-weight:750;font-variant-numeric:tabular-nums}
-    .dash-empty{padding:22px;text-align:center;border:1px dashed #d5deea;border-radius:11px;color:var(--muted);font-size:14px}
-    .dash-status{margin-top:12px;color:var(--muted);font-size:12px}
-    @media(max-width:760px){.dashboard-wrap{margin-top:22px}.dash-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-stat{padding:14px}.dash-stat strong{font-size:23px}.dash-panel{padding:16px}.dash-item{padding:11px}}
+    .dash-stat,.dash-panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;min-width:0}
+    .dash-stat small{display:block;font-size:12px}
+    .dash-stat small:first-child{font-weight:600;color:var(--ink)}
+    .dash-stat strong,.dash-score{display:block;font:500 38px/1.1 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:-.025em;margin:6px 0}
+    .dash-stat:last-child{background:light-dark(#f5e9df,#2a211b)}
+    .dash-stat:last-child strong,.dash-score{color:var(--red)}
+    .dash-panel{margin-top:16px;scroll-margin-top:18px}
+    .dash-panel h3{font-size:19px;line-height:1.3;font-weight:600;letter-spacing:-.02em;margin:0}
+    .dash-trend,.dash-list{display:grid;margin-top:16px}
+    .dash-trend{gap:12px}
+    .dash-trend-item{display:grid;grid-template-columns:12ch minmax(0,1fr) 4ch;align-items:center;gap:12px;font-size:14px;font-variant-numeric:tabular-nums}
+    .dash-trend-item small{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+    .dash-trend-item strong{text-align:right;font-weight:600}
+    .dash-track{background:var(--raised);height:8px;border-radius:8px;overflow:hidden}
+    .dash-trend-bar{display:block;height:100%;background:var(--red);border-radius:inherit}
+    .dash-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:16px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+    .dash-item:last-child{padding-bottom:0}
+    .dash-item b{display:block;font-weight:600}
+    .dash-item small{display:block;margin-top:4px;font:12px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:normal}
+    .dash-score{text-align:right;font-size:30px}
+    .dash-empty{padding:18px 12px;text-align:center;background:var(--bg);border-radius:12px;color:var(--muted);font-size:14px}
+    .dash-status{margin-top:14px;font-size:12px}
+    @media(max-width:760px){
+      .dashboard-wrap{margin-top:28px}.dash-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .dash-stat{padding:14px}.dash-stat strong{font-size:32px}.dash-panel{padding:16px}
+      .dash-head{align-items:start}.dash-head img{margin-top:4px}
+      .dash-trend-item{grid-template-columns:78px minmax(0,1fr) 3ch;gap:8px}
+    }
     @media(max-width:760px){main{padding:28px 16px}.layout{grid-template-columns:1fr;gap:24px}.intro{text-align:center}.intro h1,.intro p{margin-left:auto;margin-right:auto}.intro .note{display:none}.card{padding:23px}.layout{max-width:460px}}
   </style>
 </head>
 <body>
   <header class="top"><div class="wrap">
-    <a class="brand" href="/"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
+    <a class="brand" href="/"><span class="flag" aria-hidden="true">b</span>Belajar SKD</a>
     <a class="back" href="/">← Kembali belajar</a>
   </div></header>
   <main>
@@ -144,10 +173,10 @@
       </section>
     </div>
     <section id="learningDashboard" class="dashboard-wrap hidden" aria-live="polite">
-      <div class="dash-head"><div><h2 style="font-size:25px;margin:0">Dashboard belajar</h2><p class="dash-muted">Ringkasan progres dan aktivitas belajar di akunmu.</p></div><span id="dashUpdated" class="dash-muted">Memuat data…</span></div>
+      <div class="dash-head"><div><h2>Dashboard belajar</h2><span id="dashUpdated" class="dash-muted">Memuat data…</span></div><img src="/assets/daon.png" alt="" width="120" height="80"></div>
       <div id="dashStats" class="dash-grid"></div>
       <section class="dash-panel"><h3>Perkembangan skor tryout</h3><p class="dash-muted">Total skor dari maksimal 550 poin.</p><div id="dashTrend" class="dash-trend"></div></section>
-      <section class="dash-panel"><h3>Riwayat belajar</h3><p class="dash-muted">Aktivitas latihan dan tryout terbaru yang tersimpan di akun.</p><div id="dashHistory" class="dash-list"></div></section>
+      <section class="dash-panel" id="dashHistory"><h3>Riwayat belajar</h3><p class="dash-muted">Aktivitas latihan dan tryout terbaru yang tersimpan di akun.</p><div id="dashActivities" class="dash-list"></div></section>
       <section id="newsletterPanel" class="dash-panel hidden"><h3>Newsletter Belajar SKD</h3><p class="dash-muted">Pengingat latihan, rencana belajar mingguan, dan kabar fitur baru lewat email. Ini pilihan sukarela dan terpisah dari email keamanan akun.</p><div class="account-actions"><button id="newsletterToggle" class="secondary" type="button">Memuat…</button></div><p id="newsletterStatus" class="dash-status"></p></section>
       <p id="dashStatus" class="dash-status">Data diambil dari progres akun yang tersinkron.</p>
     </section>
