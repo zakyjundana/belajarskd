@@ -47,3 +47,11 @@ for (const pathname of ["/", "/assets/app.js", "/latihan", "/qa/figural-preview"
     assert.equal(destination.searchParams.get("next"), pathname);
   });
 }
+
+test("Search Console receives the exact file without login or redirects", async () => {
+  const { response, nextCalled } = await requestPath("/google316ce4f417f92f32.html");
+  assert.equal(nextCalled, false);
+  assert.equal(response.status, 200);
+  assert.equal(await response.text(), "google-site-verification: google316ce4f417f92f32.html");
+  assert.equal((await requestPath("/google-other.html")).response.status, 302);
+});
