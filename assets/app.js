@@ -855,7 +855,45 @@ function scorePlan(scores,topics,goal){
  return {total,gap,gains,below:rows.filter(r=>r.need),focus:gains.length?gains:rows.slice(0,1),
   projected:total+gains.reduce((n,r)=>n+r.gain,0)};
 }
-function scoreCoach(topics){
+function resultSupport(){
+ const slot=$('#result-support');
+ const key='skd26.support.'+(accessState.userId||'guest');
+ const day=86400000;
+ if(LS.get(key,0)>Date.now()||!window.IntersectionObserver)return ()=>{};
+ const card=document.createElement('aside');
+ card.className='panel result-support';
+ card.setAttribute('aria-label','Dukungan sukarela');
+ card.innerHTML=`<img src="/assets/daon-cendol.webp" width="120" height="120" loading="lazy" alt="Daon memegang es cendol">
+  <h3></h3><p class="sm sec">Kalau latihan ini membantu, kamu bisa traktir Daon es cendol lewat Trakteer. Dukunganmu ikut menjaga akses belajar tetap gratis.</p>
+  <div class="row"><button type="button">Nanti aja</button></div>`;
+ const link=$('#support-home').cloneNode(true);
+ link.removeAttribute('id');
+ const later=card.querySelector('button');
+ later.before(link);
+ let dismissed=false;
+ function snooze(days){LS.set(key,Date.now()+days*day)}
+ const observer=new IntersectionObserver(entries=>{
+  if(!card.isConnected||!entries.some(e=>e.isIntersecting&&e.intersectionRatio>=0.5))return;
+  observer.disconnect();
+  if(LS.get(key,0)>Date.now()){dismissed=true;card.remove();return}
+  snooze(7);
+ },{threshold:0.5});
+ link.onclick=()=>{observer.disconnect();snooze(7)};
+ later.onclick=()=>{
+  observer.disconnect();
+  dismissed=true;
+  snooze(30);
+  card.remove();
+  $('#tnew').focus({preventScroll:true});
+ };
+ return (goal,reached)=>{
+  if(dismissed)return;
+  card.querySelector('h3').textContent=reached?
+   `Selamat, kamu mencapai target ${goal}!`:'Makasih sudah latihan bareng Daon!';
+  if(!card.isConnected){slot.append(card);observer.observe(card)}
+ };
+}
+function scoreCoach(topics,passed){
  const key='skd26.goal.'+accessState.userId;
  const valid=n=>Number.isInteger(n)&&n>=1&&n<=550;
  const saved=LS.get(key,null);
@@ -871,8 +909,10 @@ function scoreCoach(topics){
   </form>
   <div id="goal-summary" role="status"></div><div id="goal-practice" class="row"></div>`;
  const input=$('#goal-value');
+ const showSupport=passed?resultSupport():null;
  function update(goal){
   const {total,gap,gains,below,focus,projected}=scorePlan(TO.sc,topics,goal);
+  showSupport?.(goal,gap===0);
   input.value=goal;
   for(const b of root.querySelectorAll('[data-goal]'))b.setAttribute('aria-pressed',Number(b.dataset.goal)===goal);
   const heading=gap?`Kurang ${gap} poin ke target ${goal}`:`Target ${goal} tercapai!`;
@@ -965,11 +1005,12 @@ function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <section id="score-coach" class="panel"></section>
  <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button></div>
+ <div id="result-support"></div>
  ${TO.pilot?'<section class="qcard" style="margin-top:18px"><h3>Ekspor respons untuk uji kualitas soal</h3><p class="sm mut">Opsional. File CSV berisi ID peserta acak, ID sesi, ID soal, dan indeks opsi asli (0–4); tidak berisi nama, email, atau teks jawaban. File dibuat di perangkat ini dan tidak dikirim ke server. Respons kosong tetap dicatat sebagai kolom kosong.</p><div class="row"><button class="pri" id="tpilot-export">Unduh CSV respons</button><button id="tpilot-reset">Ganti ID peserta anonim</button></div><p id="tpilot-export-status" class="sm mut" aria-live="polite"></p><p class="sm mut">ID peserta berupa kode acak yang disimpan lokal agar beberapa sesi dari browser yang sama dapat dihubungkan. Pada perangkat bersama, buat ID baru sebelum peserta berikutnya. Tidak ada nama/email dan tidak ada unggahan otomatis. Skor TKP memakai rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.</p></section>':''}
  <div id="rankResult" role="status"></div><div id="targetResult"></div>
  ${evaluationMarkup(topics)}<h2 style="margin:48px 0 8px">Pembahasan</h2>${TO.items.map((it,i)=>{const a=TO.ans[i],st=a==null?'kosong':it.tkp?'skor '+it.w[a]:a===it.a?'benar':'salah',c=a==null?'mut':it.tkp?(it.w[a]>=4?'pass':'fail'):a===it.a?'pass':'fail';return `<details><summary><span class="num mut" style="width:32px">${i+1}</span><span>${it.s} · ${T[it.k]?T[it.k].n:''}</span><span class="st ${c}">${st}</span></summary><div class="qcard">${qHTML(it,a??null,true)}</div></details>`}).join('')}`;
 
- scoreCoach(topics);
+ scoreCoach(topics,ok);
  if(window.SKDCompetition){
   const note=$('#rankResult');
   if(TO.ranking){note.textContent='Memeriksa skor…';TO.ranking.then(text=>note.textContent=text)}
