@@ -361,3 +361,45 @@ test("a failed first-write INSERT with no competing row returns 503, not 409", a
   assert.equal(failed.body.conflict, undefined);
   assert.equal(db.progress.has("user-a"), false);
 });
+
+function dailyFixture(){
+  const ids=Array.from({length:250},(_,i)=>'q:SKD26-SET01-TWK-'+i);
+  return {
+    bank:Object.fromEntries(ids.map(id=>[id,{score:null,stage:0,due:20800,last:20800,at:1797120000000}])),
+    days:[20798,20799],best:2,
+    plan:{day:20800,ids:[...ids.slice(0,4),'g:der:4294967295'],scores:[0,5]},
+    cleared:{'q:retired':1797120000001}
+  };
+}
+test('large Daon bank, partial mission and streak sync only within the account and survive a legacy write',async()=>{
+  const db=new ProgressD1(),a=await sessionFor(db,'user-a'),b=await sessionFor(db,'user-a'),other=await sessionFor(db,'user-b');
+  const daily=dailyFixture();
+  assert.ok(JSON.stringify(daily).length>16384);
+  const save=(device,rev,progress)=>writeProgress(device.env,device.cookie,'user-a',rev,progress);
+  assert.equal((await save(a,0,{...snapshot(),daily})).response.status,200);
+  const read=async device=>(await readProgress(device.env,device.cookie)).body.progress;
+  assert.deepEqual((await read(b)).daily,daily);
+  assert.equal(await read(other),null);
+  daily.days.push(20800);
+  daily.best=3;
+  daily.plan.scores.push(5,5,5);
+  assert.equal((await save(b,1,{...snapshot(),daily})).response.status,200);
+  assert.equal((await save(a,1,snapshot())).response.status,409);
+  assert.equal((await save(a,2,snapshot())).response.status,200);
+  assert.deepEqual((await read(a)).daily,daily);
+});
+test('invalid daily refs, duplicate days, scores and review schedules cannot enter account storage',async()=>{
+  const db=new ProgressD1(),a=await sessionFor(db,'user-a');
+  for (const change of [
+    d=>d.plan.ids[0]='<img>',
+    d=>d.days.push(20799),
+    d=>d.plan.scores.push(8),
+    d=>d.bank[d.plan.ids[0]].stage=2,
+    d=>d.cleared[d.plan.ids[0]]=1,
+    d=>d.plan.ids[1]=d.plan.ids[0]
+  ]){
+    const daily=dailyFixture();change(daily);
+    assert.equal((await writeProgress(a.env,a.cookie,'user-a',0,{...snapshot(),daily})).response.status,400);
+  }
+  assert.equal(db.progress.size,0);
+});

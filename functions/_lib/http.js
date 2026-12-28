@@ -12,14 +12,14 @@ export function json(data, status = 200, extraHeaders = {}) {
   });
 }
 
-export async function readJson(request) {
+export async function readJson(request, maxBytes = MAX_JSON_BODY_BYTES) {
   const body = request?.body;
   if (!body) return null;
 
   const contentLength = request.headers.get("Content-Length");
   if (contentLength !== null) {
     const normalizedLength = contentLength.trim();
-    if (!/^\d+$/.test(normalizedLength) || Number(normalizedLength) > MAX_JSON_BODY_BYTES) {
+    if (!/^\d+$/.test(normalizedLength) || Number(normalizedLength) > maxBytes) {
       return null;
     }
   }
@@ -34,7 +34,7 @@ export async function readJson(request) {
       if (done) break;
 
       totalBytes += value.byteLength;
-      if (totalBytes > MAX_JSON_BODY_BYTES) {
+      if (totalBytes > maxBytes) {
         await reader.cancel().catch(() => {});
         return null;
       }
