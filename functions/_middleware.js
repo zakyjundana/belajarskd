@@ -34,9 +34,10 @@ function withSecurityHeaders(response, pathname = "") {
 
 const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html", "/newsletter", "/newsletter/", "/newsletter.html"]);
 // The public account page needs this one same-origin bootstrap script before login.
-const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js", "/assets/newsletter.js", "/assets/attribution.js", "/assets/daon.png", "/favicon.svg"]);
+const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js", "/assets/newsletter.js", "/assets/attribution.js", "/assets/site-analytics.js", "/assets/daon.png", "/favicon.svg"]);
 const PUBLIC_API_PATHS = new Set([
   "/api/health",
+  "/api/analytics/visit",
   "/api/webhooks/klikqris",
   // Exact allowlist: do not make future /api/auth/* routes public by default.
   "/api/auth/login",
