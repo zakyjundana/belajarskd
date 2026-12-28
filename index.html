@@ -37,7 +37,7 @@ p{margin:0}a{color:var(--red);text-underline-offset:3px}
 button{font:inherit;font-size:15px;font-weight:500;cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:8px 16px;
  transition:background-color 150ms var(--ease),border-color 150ms var(--ease),color 150ms var(--ease),transform 120ms var(--ease)}
 button:hover{background:var(--raised)}button:active{transform:scale(.97)}button:disabled{opacity:.45;cursor:default;transform:none}
-button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .pri{background:var(--btn);border-color:var(--btn);color:var(--btnink)}.pri:hover{background:var(--btnh);border-color:var(--btnh)}
 .new{color:var(--new);font-size:13px;font-weight:500;white-space:nowrap}.new::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:6px;vertical-align:2px}
 .ico{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
@@ -52,7 +52,8 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid va
 .account-menu{position:fixed;z-index:1000;width:220px;padding:6px;background:var(--card);border:1px solid var(--line2);border-radius:12px;box-shadow:0 12px 36px rgba(20,30,45,.16)}
 .account-menu[hidden]{display:none}
 .account-menu a{display:block;padding:11px 12px;border-radius:8px;color:var(--ink);font-size:14px;text-decoration:none}
-.account-menu a:hover,.account-menu a:focus-visible{background:var(--raised);outline:none}
+.account-menu a:hover,.account-menu a:focus-visible{background:var(--raised)}
+.account-menu a:focus-visible,.account-menu-logout:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
 @media(max-width:600px){.account-menu{width:min(240px,calc(100vw - 24px));padding:7px}.account-menu a{padding:13px 12px;min-height:44px;display:flex;align-items:center}}
 </style>
 <link rel="stylesheet" href="/assets/competition.css">
@@ -85,7 +86,7 @@ main.wrap{padding-top:40px;padding-bottom:80px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}
 
 .account-menu-logout{display:block;width:100%;min-height:44px;padding:11px 12px;border:0;border-top:1px solid var(--line);border-radius:0 0 8px 8px;margin-top:5px;background:transparent;color:var(--sec);font:inherit;font-size:14px;text-align:left;cursor:pointer}
-.account-menu-logout:hover,.account-menu-logout:focus-visible{background:var(--raised);color:var(--ink);outline:none}
+.account-menu-logout:hover,.account-menu-logout:focus-visible{background:var(--raised);color:var(--ink)}
 </style>
 <header><div class="wrap">
  <a class="logo" href="#beranda"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
@@ -198,6 +199,12 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:450px){.journey summary{padding:12px 8px;gap:7px;font-size:14px}.step-body{padding:0 12px 12px}}
 .study-title,.study-task{display:flex;align-items:center;gap:12px}
 .study-title{grid-column:1/-1;justify-content:space-between;flex-wrap:wrap}
+.study-settings{width:auto;padding:8px 12px;font-size:14px;color:var(--sec)}
+.study-quick{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.study-streak{flex:1;min-width:132px;display:flex;flex-direction:column;justify-content:center;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.study-streak strong{font-size:14px}
+.study-streak small{font-size:12px;margin:0}
+.study-bank{min-height:44px;padding:8px 12px;font-size:14px}
 .study-tasks{align-self:start}
 .study-task{padding:12px 0;border-top:1px solid var(--line)}
 .study-task div{flex:1;min-width:0;overflow-wrap:anywhere}
@@ -216,7 +223,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 #study-dialog ul{padding-left:20px;line-height:1.55}
 #study-dialog h2{margin:6px 0}
 @media(max-width:780px){#daily-home:not([hidden]){grid-template-columns:minmax(0,1fr);padding:16px;gap:12px}.daily-main img{width:62px;height:auto}.daily-list button{align-items:flex-start;flex-direction:column}.daily-foot button{width:100%}.study-task{gap:8px}.study-task button{padding-inline:10px}.study-score{padding:14px}}
-@media(max-width:430px){.study-task{flex-wrap:wrap}.study-task div{flex-basis:80%}.study-task button{width:100%}.study-title>button{width:100%}}
+@media(max-width:430px){.study-task{flex-wrap:wrap}.study-task div{flex-basis:80%}.study-task button{width:100%}.study-settings{width:auto}}
 </style>
 <section class="view" id="v-misi"><div class="qcard" id="daily-view"></div></section>
 <section class="view" id="v-beranda">
@@ -225,13 +232,13 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <div>
    <h1>Persiapan SKD CPNS 2026 sesuai kisi-kisi terbaru</h1>
    <p class="lead">Rujukan materi dan format SKD mengikuti KepmenPANRB Nomor 674 Tahun 2026: TWK, TIU, dan TKP. Contoh dan soal latihan disusun mandiri untuk membantu belajar, bukan soal resmi pemerintah.</p>
+   <div class="row"><button class="pri" id="homePracticeBtn">Mulai latihan</button><button id="homeTryoutBtn">Coba tryout</button></div>
    <div class="facts">
     <div><b>110</b><span>soal</span></div>
     <div><b>100</b><span>menit</span></div>
     <div><b>550</b><span>skor maksimal</span></div>
     <div><b id="cd">Jan–Mar</b><span>rencana SKD/SKB 2027</span></div>
    </div>
-   <div class="row"><button class="pri" id="homeTryoutBtn">Mulai tryout</button><button id="homePracticeBtn">Latihan per topik</button></div>
    <div class="reco"><h2>Mulai dari sini</h2><div id="reco"></div></div>
   </div>
   <div class="panel">
@@ -353,16 +360,19 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:800px){.lgrid{grid-template-columns:minmax(0,1fr);gap:24px}}
 .tlist{display:grid;gap:2px}
 .tlist h4{margin:20px 0 4px;padding-left:12px;font-size:13px;color:var(--mut);font-weight:500}.tlist h4:first-child{margin-top:0}
-.tlist button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;min-height:40px;padding:6px 12px;border:0;background:none;border-radius:8px;font-weight:400;color:var(--sec)}
+.tlist button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;min-height:44px;padding:6px 12px;border:0;background:none;border-radius:8px;font-weight:400;color:var(--sec)}
 .tlist button:hover{background:var(--raised);color:var(--ink)}.tlist button.on{background:var(--raised);color:var(--ink);font-weight:500}
 .tlist .c{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
-@media(max-width:800px){.tlist{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}.tlist h4{grid-column:1/-1}}
+.tlist-select{display:none}
+@media(max-width:800px){#v-latihan .head{margin-bottom:16px}.tlist{display:none}.tlist-select{display:block;width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+.qcard.intro{display:flex;flex-direction:column}.qcard.intro .qhead{order:1}.qcard.intro h2{order:2}.qcard.intro>.row{order:3;margin-top:12px}.qcard.intro>ul{order:4;margin-top:18px}.qcard.intro>.tip{order:5}.qcard.intro>.sm{order:6}}
 .intro ul{color:var(--sec);padding-left:20px;margin:16px 0}.intro li{margin-bottom:6px}
 </style>
 <section class="view" id="v-latihan">
  <div class="head"><div><h1>Latihan per topik</h1><p class="lead">Latihan beta ini menggunakan soal mandiri. Skor TKP mengikuti rubrik editorial Belajar SKD.</p></div></div>
  <div class="lgrid">
   <div class="tlist" id="tlist" aria-label="Daftar topik"></div>
+  <select class="tlist-select" id="tlistSelect" aria-label="Pilih topik latihan"></select>
   <div id="lbody"></div>
  </div>
 </section>
@@ -374,6 +384,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:880px){.tgrid{grid-template-columns:minmax(0,1fr)}}
 .nums{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:12px}
 .nums button{min-height:28px;padding:0;font-size:12px;border-radius:6px;font-variant-numeric:tabular-nums;font-weight:500}
+@media(max-width:880px){.nums{grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}.nums button{min-height:44px;font-size:13px}}
 .nums button.a{background:var(--ink);border-color:var(--ink);color:var(--bg)}.nums button.f{background:light-dark(#f6e7cc,#3a3020);border-color:light-dark(#d9a441,#a37b2c);color:var(--ink)}
 .nums button.c{outline:2px solid var(--red);outline-offset:1px}
 .sub{font-size:13px;color:var(--mut);margin:16px 0 4px}.sub:first-of-type{margin-top:0}
@@ -389,7 +400,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
  .result-support p,.result-support .row{grid-column:1/-1}
  .result-support .row>*{flex:auto;justify-content:center;padding-inline:8px;white-space:normal}
 }
-#score-coach{margin:0 0 24px;display:grid;gap:16px}
+#score-coach{margin:16px 0 24px;display:grid;gap:16px}
 .coach-head,.goal-form,.goal-options{display:flex;align-items:center;gap:10px}
 .coach-head img{object-fit:contain;flex:none}
 .goal-form{flex-wrap:wrap;padding-block:14px;border-block:1px solid var(--line)}
@@ -402,6 +413,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 #goal-summary ul{padding-left:20px;margin:4px 0 0}
 #goal-practice{margin:0}
 #goal-practice:empty{display:none}
+#tbody .row a,#rankResult a,#targetResult a{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
 #lbody{scroll-margin-top:98px}
 @media(max-width:560px){
  #score-coach{padding:16px}

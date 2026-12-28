@@ -729,7 +729,23 @@ const PG=[['TWK',65,150],['TIU',80,175],['TKP',166,225]];
 const NEW='<span class="new">baru 2026</span>';
 const ico=(n,c='')=>`<svg class="ico ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const acc=k=>{const s=ST[k];return s&&s.n?s.c/s.n:null};
+const goalKeyFor=userId=>'skd26.goal.'+(userId||'guest');
+function hasLearningProgress(){
+ const hist=LS.get('skd26.hist',[]),practice=LS.get('skd26.practiceHist',[]);
+ const daily=LS.get('skd26.daily.v1.'+(accessState.userId||'guest'),null);
+ return hist.length>0||practice.length>0||Boolean(daily&&((daily.plan&&Array.isArray(daily.plan.scores)&&daily.plan.scores.length)||(Array.isArray(daily.days)&&daily.days.length)||Object.keys(daily.bank||{}).length));
+}
+function arrangeHome(){
+ const view=$('#v-beranda'),hero=view?.querySelector('.hero'),daily=$('#daily-home');
+ if(!view||!hero||!daily)return;
+ const returning=hasLearningProgress();
+ view.classList.toggle('returning',returning);
+ view.classList.toggle('beginner',!returning);
+ if(returning){if(daily.nextElementSibling!==hero)hero.before(daily);}
+ else if(hero.nextElementSibling!==daily)hero.after(daily);
+}
 function home(){if(accessState.checking||accessState.error){setProgressSyncStatus('Memeriksa akun…',false);$('#reco').innerHTML='';$('#pgmeters').innerHTML=PG.map(([s,p,m])=>'<div class="pgrow"><div class="top"><span>'+s+' <span class="mut">· ambang umum '+p+'</span></span><span>maks '+m+'</span></div><div class="bar"><i style="width:0%"></i><s style="left:'+p/m*100+'%"></s></div></div>').join('');$('#board').innerHTML=Array.from({length:110},(_,i)=>'<span class="'+(i<30?'t':i<65?'i':'k')+'">'+(i+1)+'</span>').join('');$('#legend').innerHTML='<span><i style="background:light-dark(#f7dde1,#3d2226)"></i>TWK 1–30</span><span><i style="background:light-dark(#f6e7cc,#3a3020)"></i>TIU 31–65</span><span><i style="background:light-dark(#dfe5ec,#232a33)"></i>TKP 66–110</span>';$('#prog').innerHTML='<p class="sec">Memeriksa progres akun…</p>';$('#practice-hist').innerHTML='<p class="sec">Memeriksa riwayat latihan…</p>';$('#hist').innerHTML='<p class="sec">Memeriksa riwayat tryout…</p>';return}$('#cd').textContent='Jan–Mar';
+ arrangeHome();
  const hist=LS.get('skd26.hist',[]),last=hist[0];
  $('#pgmeters').innerHTML=PG.map(([s,p,m])=>{const v=last?last[s]:0;return `<div class="pgrow"><div class="top"><span>${s} <span class="mut">· ambang ${p}</span></span><span>${last?v+' / '+m:'maks '+m}</span></div><div class="bar"><i style="width:${v/m*100}%"></i><s style="left:${p/m*100}%"></s></div></div>`}).join('');
  const r=last&&last.r;
@@ -754,7 +770,7 @@ $('#mbody').onclick=e=>{const b=e.target.closest('[data-go]');if(b){lk=b.dataset
 
 /* ---------- latihan ---------- */
 let lk='kon',LSess=null;
-function tlist(){let h='';for(const s in TOP){h+=`<h4>${s}</h4>`;for(const t of TOP[s]){const n=GEN[t.k]?'∞':pool(t.k).length;h+=`<button class="${t.k==lk?'on':''}" data-k="${t.k}" aria-current="${t.k==lk}"><span>${t.n}${t.b?' <span class="new" title="Materi baru 2026"></span>':''}</span><span class="c">${n}</span></button>`}}$('#tlist').innerHTML=h}
+function tlist(){let h='',o='';for(const s in TOP){h+=`<h4>${s}</h4>`;o+=`<optgroup label="${s}">`;for(const t of TOP[s]){const n=GEN[t.k]?'∞':pool(t.k).length;h+=`<button class="${t.k==lk?'on':''}" data-k="${t.k}" aria-current="${t.k==lk}"><span>${t.n}${t.b?' <span class="new" title="Materi baru 2026"></span>':''}</span><span class="c">${n}</span></button>`;o+=`<option value="${t.k}" ${t.k==lk?'selected':''}>${t.n}${t.b?' · baru 2026':''} · ${n}</option>`}o+='</optgroup>'}$('#tlist').innerHTML=h;$('#tlistSelect').innerHTML=o}
 
 function savePracticeSession(S,key){
  if(S.saved)return;
@@ -779,6 +795,7 @@ function latihan(anim){tlist();const t=T[lk];
  if(rv){$('#lnext').focus({preventScroll:true});$('#lnext').onclick=()=>{S.i++;S.sel=null;latihan(1);$('#lbody').scrollIntoView({block:'nearest'})}}
 }
 $('#tlist').onclick=e=>{const b=e.target.closest('button');if(b){lk=b.dataset.k;LSess=null;latihan(1)}};
+$('#tlistSelect').onchange=e=>{lk=e.target.value;LSess=null;latihan(1);$('#lbody').scrollIntoView({block:'start'})};
 $('#lbody').addEventListener('click',async e=>{const b=e.target.closest('.opt');if(!b||!LSess||LSess.sel!==null)return;const S=LSess,it=S.items[S.i],i=+b.dataset.i;S.sel=i;
  const sc=it.tkp?it.w[i]:(i===it.a?5:0);S.score+=sc;S.max+=5;
  if(it.tkp){if(sc===5)S.bestScores++}else if(i===it.a)S.correct++;else S.incorrect++;
@@ -921,20 +938,20 @@ function resultSupport(){
  };
 }
 function scoreCoach(topics,passed){
- const key='skd26.goal.'+accessState.userId;
+ const key=goalKeyFor(accessState.userId);
  const valid=n=>Number.isInteger(n)&&n>=1&&n<=550;
  const saved=LS.get(key,null);
  const initial=valid(saved)?saved:425;
  const root=$('#score-coach');
  root.innerHTML=`<div class="coach-head"><img src="/assets/daon.png" width="102" height="68" alt="">
   <div><h2>Rekomendasi Daon</h2><p class="sm mut">Target pribadi untuk latihan, bukan prediksi kelulusan.</p></div></div>
+  <div id="goal-summary" role="status"></div><div id="goal-practice" class="row"></div>
   <form class="goal-form">
    <label for="goal-value">Target skor</label>
    <input id="goal-value" type="number" inputmode="numeric" min="1" max="550" step="1" required value="${initial}">
    <button type="submit">Terapkan</button>
    <div class="goal-options">${[400,425,450,475].map(n=>`<button type="button" data-goal="${n}">${n}</button>`).join('')}</div>
-  </form>
-  <div id="goal-summary" role="status"></div><div id="goal-practice" class="row"></div>`;
+  </form>`;
  const input=$('#goal-value');
  const showSupport=passed?resultSupport():null;
  function update(goal){
@@ -1024,9 +1041,9 @@ function evaluationMarkup(topics){
   <div class="eval-card"><h3>Perubahan per subtes</h3><table class="eval-table"><thead><tr><th>Subtes</th><th class="n">Sekarang</th><th class="n">Sebelumnya</th><th class="n">Selisih</th></tr></thead><tbody>${['TWK','TIU','TKP'].map(k=>`<tr><td>${k}</td><td class="n">${current[k]}</td><td class="n">${previous[k]}</td><td class="n">${fmtDelta(current[k]-previous[k])}</td></tr>`).join('')}</tbody></table><p class="eval-muted" style="margin-top:8px">Dibandingkan tryout tersimpan sebelumnya (${esc(previous.d||'tanggal tidak tersedia')}).</p></div>
  </div>`:`<div class="eval-card"><b>Ini tryout pertama yang tercatat.</b><p class="eval-muted" style="margin-top:6px">Setelah tryout berikutnya selesai, bagian ini akan membandingkan perubahan nilai total dan setiap subtes.</p></div>`;
  return `<section class="eval-section" id="tryout-evaluation">
-  <div class="eval-head"><div><div class="eyebrow">Evaluasi performa</div><h2>Langkah belajar berikutnya</h2></div><span class="eval-muted">Berdasarkan ${TO.items.length} soal tryout ini</span></div>
+  <div class="eval-head"><div><div class="eyebrow">Evaluasi performa</div><h2>Analisis performa tryout</h2></div><span class="eval-muted">Berdasarkan ${TO.items.length} soal tryout ini</span></div>
   <div class="eval-grid">
-   <div class="eval-card"><h3>Topik yang perlu diprioritaskan</h3><p class="eval-muted">Hingga tiga subtopik dengan persentase terendah.</p>${weakHtml||'<p class="eval-muted">Semua topik sudah mencapai skor maksimal.</p>'}</div>
+   <div class="eval-card"><h3>Topik dengan capaian terendah</h3><p class="eval-muted">Hingga tiga subtopik dengan persentase terendah untuk analisis.</p>${weakHtml||'<p class="eval-muted">Semua topik sudah mencapai skor maksimal.</p>'}</div>
    <div class="eval-card"><h3>Ringkasan pengerjaan</h3>${['TWK','TIU','TKP'].map(k=>{const items=TO.items.filter(x=>x.s===k),answered=items.filter(x=>TO.ans[TO.items.indexOf(x)]!=null).length;return `<div class="eval-topic"><div><b>${k}</b><small>${answered} dari ${items.length} dijawab</small></div><span class="pct">${current[k]} poin</span><div class="bar"><i style="width:${Math.round(current[k]/({TWK:150,TIU:175,TKP:225}[k])*100)}%"></i></div></div>`}).join('')}<p class="eval-muted" style="margin-top:8px">Soal kosong bernilai 0. TKP memakai bobot 1–5.</p></div>
   </div>
   <div class="eval-card"><h3>Akurasi dan pencapaian skor per subtopik</h3><p class="eval-muted">TWK/TIU dihitung dari jawaban benar. TKP dihitung dari poin dibandingkan skor maksimal.</p>${groups}</div>
@@ -1038,9 +1055,9 @@ function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>
  $('#tbody').innerHTML=`<div class="head"><div><h1>Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Memenuhi indikator simulasi ambang batas kebutuhan umum':'Belum memenuhi indikator simulasi kebutuhan umum; periksa nilai tiap subtes'}</p></div></div>
  <p class="sm mut">Hasil beta ini tidak memprediksi kelulusan. Skor TKP mengikuti rubrik editorial Belajar SKD.</p>
  <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
- <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <section id="score-coach" class="panel"></section>
- <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button><a href="#kesalahan">Bank Kesalahan</a><a href="#perjalanan">Perjalanan seleksi</a></div>
+ <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
+ <div class="row" style="margin-top:0"><button id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button><a href="#kesalahan">Bank Kesalahan</a><a href="#perjalanan">Perjalanan seleksi</a></div>
  <div id="result-support"></div>
  ${TO.pilot?'<section class="qcard" style="margin-top:18px"><h3>Ekspor respons untuk uji kualitas soal</h3><p class="sm mut">Opsional. File CSV berisi ID peserta acak, ID sesi, ID soal, dan indeks opsi asli (0–4); tidak berisi nama, email, atau teks jawaban. File dibuat di perangkat ini dan tidak dikirim ke server. Respons kosong tetap dicatat sebagai kolom kosong.</p><div class="row"><button class="pri" id="tpilot-export">Unduh CSV respons</button><button id="tpilot-reset">Ganti ID peserta anonim</button></div><p id="tpilot-export-status" class="sm mut" aria-live="polite"></p><p class="sm mut">ID peserta berupa kode acak yang disimpan lokal agar beberapa sesi dari browser yang sama dapat dihubungkan. Pada perangkat bersama, buat ID baru sebelum peserta berikutnya. Tidak ada nama/email dan tidak ada unggahan otomatis. Skor TKP memakai rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.</p></section>':''}
  <div id="rankResult" role="status"></div><div id="targetResult"></div>
