@@ -343,6 +343,7 @@
       <a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener">SSCASN BKN</a>.
       Rujukan BPK · <a href="${c.source}" target="_blank" rel="noopener">Pengumuman</a> dan
       <a href="${c.supplement}" target="_blank" rel="noopener">tambahan jurusan</a>.</p></div></div>
+      <p><a href="#perjalanan">Pantau pengumuman incaran dan cek nomor peserta →</a></p>
       <p class="sm mut">Peminat menunjukkan jumlah akun Belajar SKD yang menyimpan formasi ini. Jumlah pelamar resmi SSCASN bisa berbeda.</p>
       <div class="panel focus-score">${score ? "Tryout terakhir · <strong>" + sum(score) + "/550</strong> · TWK " + score.TWK + " · TIU " + score.TIU + " · TKP " + score.TKP + " " + practice(score) : '<a href="#tryout">Kerjakan tryout</a> untuk membandingkan skormu.'}
       <p class="sm">Umum · TWK ≥65, TIU ≥80, TKP ≥166. Khusus BPK · TIU ≥60 dan total ≥286. Rekomendasi latihan memakai acuan umum.</p>
@@ -426,7 +427,7 @@
           <p class="sm target-interest">${Number.isInteger(count)
             ? `<strong>${count.toLocaleString("id-ID")} peminat</strong> di Belajar SKD${saved.has(f.id)?" · termasuk kamu":""}`
             : "Jumlah peminat belum tersedia"}</p>
-          <button data-target="${f.id}" aria-pressed="${saved.has(f.id)}">${saved.has(f.id) ? "Hapus dari incaran" : "Simpan incaran"}</button></article>`;
+          <button data-target="${f.id}" aria-pressed="${saved.has(f.id)}">${saved.has(f.id) ? "Hapus dari incaran" : "Simpan incaran"}</button>${saved.has(f.id)?'<p><a href="#perjalanan">Pengumuman instansi →</a></p>':""}</article>`;
           })
           .join("") ||
         (view.selectedIndex===2 ? "<p>Belum ada pembanding terverifikasi untuk filter ini. Coba cari di arsip 2024.</p>" :
@@ -452,6 +453,7 @@
         interest[target]=result.count;
         if (remove) saved.delete(target);
         else saved.add(target);
+        window.SKDNotices?.invalidate();
         render();
       } catch (err) {
         note.textContent = err.message;
@@ -687,5 +689,31 @@
       /* The local score must remain available offline. */
     }
   }
-  window.SKDCompetition = { welcome, page, result, post, analysis };
+  async function incaran(uid){
+    const {targets,userId}=await read(endpoint+'?welcome=1');
+    if(userId!==uid)throw Error('Akun berubah');
+    if(!targets.length)return [];
+    // The home badge needs no score history, archives or ranking data.
+    const rows=new Map();
+    if(targets.every(id=>id.startsWith("bpk26-"))){
+      for(const row of (await read("/data/formasi.json")).rows)rows.set(row.id,row);
+    }else{
+      const data=nationalCache ??= await read("/data/cpns-2026.json");
+      const wanted=new Set(targets);
+      for(const [id,a,r] of data.rows)if(wanted.has(id)){
+        const org=data.dicts[0][a];
+        rows.set(id,{short:agencies[org]||org,role:data.dicts[1][r]});
+      }
+    }
+    const groups=new Map();
+    for(const id of targets){
+      const row=rows.get(id);
+      if(!row)throw Error('Katalog belum lengkap');
+      const agency=row.short||row.agency||'BPK';
+      if(!groups.has(agency))groups.set(agency,new Set());
+      groups.get(agency).add(row.role);
+    }
+    return Array.from(groups,([agency,roles])=>({agency,roles:[...roles]}));
+  }
+  window.SKDCompetition = { incaran, welcome, page, result, post, analysis };
 })();

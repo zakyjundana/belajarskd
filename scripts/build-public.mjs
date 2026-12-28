@@ -7,6 +7,7 @@ const output = join(root, "dist");
 const files = new Set([
   "admin/analytics.html", "index.html", "account.html", "donate.html", "404.html", "favicon.svg",
   "_headers", "_routes.json", "sitemap.xml", "data/bank.json",
+  "assets/pdfjs/pdf.min.mjs", "assets/pdfjs/pdf.worker.min.mjs", "assets/pdfjs/LICENSE.txt",
   "assets/daon.png", "assets/daon-cendol.webp", "assets/competition.css", "data/formasi.json","data/cpns-2026.json","data/skd-history.json","data/skd-archive.json",
   "blog/index.html", "blog/feed.xml"
 ]);

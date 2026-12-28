@@ -163,6 +163,24 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .daily-list button{display:flex;align-items:center;justify-content:space-between;gap:12px;white-space:normal;text-align:left;height:auto;padding:16px}
 .daily-list small{display:block}
 .daily-list button span:last-child{font-size:14px;color:var(--red);flex-shrink:0}
+.daily-foot [data-notice-badge][hidden]{display:none}
+.daily-foot [data-notice-badge]{padding:6px 10px;background:var(--bg);border-radius:8px}
+.notices{margin:20px 0;padding:clamp(12px,3vw,22px);background:var(--bg);border-radius:14px;border:1px solid var(--line)}
+.notices h2,.notices h3{font-size:19px;margin:0}
+.notice-feed article,.notice-match{margin-top:14px;padding:16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.notice-feed article>div{margin-top:10px;font-size:14px}
+.notice-feed small,.notice-match label{display:block}
+.notice-item{border-top:1px solid var(--line);padding:12px 0;margin-top:10px}
+.notice-item>a{font-size:15px;font-weight:600}
+.notice-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.notice-actions b{font-size:13px;color:var(--red)}
+.notice-actions button{font-size:14px;padding:8px 12px}
+.notice-match label{font-size:14px;margin-top:12px;font-weight:600}
+.notice-match input:not([type=checkbox]),.notice-match select{display:block;width:100%;min-width:0;box-sizing:border-box;max-width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:10px;font:inherit;border-radius:10px;margin-top:6px}
+.notice-result:not(:empty){border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.notice-match .notice-verify{display:flex;align-items:flex-start;gap:10px;margin-bottom:15px}
+.notice-verify input{flex:none;width:18px;height:18px;accent-color:var(--red)}
+.notices button:disabled{opacity:.55;cursor:not-allowed}
 .journey-progress{color:var(--red);font-weight:600;padding:6px 0 12px}
 .journey details{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--card)}
 .journey summary{display:flex;align-items:center;gap:12px;padding:15px;list-style:none}
@@ -500,6 +518,7 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
 <script src="/assets/pilot-capture.js"></script>
 <script src="/assets/competition.js"></script>
 <script src="/assets/attribution.js"></script>
+<script src="/assets/announcements.js"></script>
 <script src="/assets/daon-daily.js"></script>
 <script src="/assets/app.js"></script>
 </body>

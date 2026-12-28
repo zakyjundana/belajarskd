@@ -365,7 +365,8 @@
         <strong>Learning Streak · ${streak(state,date)} hari</strong><div class="daily-week">${week}</div>
         <p>Rekor ${state.best|0} hari · ${due} soal siap diulang</p>
         ${due && !n && state.plan?.day!==date?'<p>Misi mendahulukan hingga 5 soal dari bank.</p>':''}</div>
-        <div class="daily-foot"><button data-go="kesalahan">Bank Kesalahan (${ids.length})</button><a href="#perjalanan">Perjalanan Seleksi CPNS →</a><small data-daily-status>${note()}</small></div>`;
+        <div class="daily-foot"><button data-go="kesalahan">Bank Kesalahan (${ids.length})</button><a href="#perjalanan">Perjalanan Seleksi CPNS →</a><a href="#perjalanan" data-notice-badge hidden></a><small data-daily-status>${note()}</small></div>`;
+      window.SKDNotices?.watch(uid);
     }
     function journey() {
       const marks=state.journey||{};
@@ -373,7 +374,13 @@
       const last=LS.get('skd26.hist',[])[0];
       const summary=last?'Tryout terakhir '+Number(last.TWK+last.TIU+last.TKP)+' · Target '+Number(preferences().goal):'Target latihan '+Number(preferences().goal);
       root.innerHTML=`<div class="daily-head"><h1>Perjalanan Seleksi CPNS</h1><button data-go="beranda">Beranda</button></div>
-        <p>Buka tahap yang kamu perlukan. Centang sendiri kegiatan yang sudah dilakukan. Daon hanya menyimpan tanda centang dan tidak mengakses akun SSCASN atau dokumenmu.</p>
+        <p>Buka tahap yang kamu perlukan. Centang sendiri kegiatan yang sudah dilakukan. Daon tidak terhubung ke akun SSCASN. Hanya kegiatan yang kamu konfirmasi yang ditandai.</p>
+        <section class="notices">
+          <div class="daily-head"><h2>Pengumuman incaran</h2><button data-refresh>Muat ulang</button></div>
+          <p class="sm">Pengumuman tingkat instansi untuk CPNS 2026. Daftar diperiksa saat dibuka dan setiap jam selama halaman aktif. Status baca tersimpan di browser ini. Data dapat tersimpan hingga satu jam. <a href="#formasi">Atur incaran</a></p>
+          <div class="notice-feed" aria-live="polite">Memuat incaran…</div>
+          <div class="notice-match"></div>
+        </section>
         <div class="journey-progress" role="status"></div>
         <div class="journey">${stages.map(([title,intro,tasks,href,label],i)=>`
           <details><summary><span class="step-no">0${i+1}</span><strong>${title}</strong><span class="step-count"></span></summary>
@@ -384,6 +391,13 @@
         <p class="sm mut">Jadwal dan syarat mengikuti pengumuman terbaru instansi. Sebagai contoh alur periode 2024, lihat
         <a href="https://www.bkn.go.id/unggahan/2024/12/00-Pengumuman-Jadwal-SKB-CAT-CPNS-BKN-TA-2024.pdf" target="_blank" rel="noopener">jadwal SKB BKN</a> dan
         <a href="https://www.bkn.go.id/unggahan/2025/01/Pengumuman-Hasil-Akhir-Pasca-Sanggah-CPNS-BKN-TA-2024.pdf" target="_blank" rel="noopener">hasil pascasanggah dan pemberkasan BKN</a>.</p>`;
+      window.SKDNotices?.mount(root.querySelector('.notices'),uid,id=>{
+        const box=root.querySelector('[data-mark="'+id+'"]');
+        if(!box)return;
+        box.closest('details').open=true;
+        if(!box.checked){box.checked=true;box.dispatchEvent(new Event('change',{bubbles:true}))}
+        box.closest('details').scrollIntoView({block:'start'});
+      });
       const next=progress.findIndex(p=>p.count<p.total);
       if(next>=0)root.querySelectorAll('.journey details')[next].open=true;
       appendStatus();
