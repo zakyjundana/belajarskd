@@ -154,3 +154,19 @@ test('focused missions still take due reviews first and never overwrite started 
   assert.deepEqual([...state.plan.ids.slice(0,3)],['b','i','j']);
   assert.equal(planFor(state,2,ids,topic,{},x=>x,'c'),state.plan);
 });
+
+test('journey tracks manual steps, independent from streak, bank and simulated score',()=>{
+  const {stages,checklist}=window.DaonDaily;
+  assert.equal(stages.length,7);
+  assert.match(stages[4][0],/SKB/);
+  assert.match(stages[5][0],/sanggah/);
+  assert.match(stages[6][0],/NIP/);
+  const left={...empty(),journey:{'5-1':101,'6-1':102,'7-3':110},days:[20800]};
+  const right={...empty(),journey:{'6-1':-105,'7-1':108}};
+  const merged=mergeDaily(left,right);
+  assert.equal(checklist(4,merged.journey).count,1);
+  assert.equal(checklist(5,merged.journey).count,0);
+  assert.equal(checklist(6,merged.journey).count,2);
+  assert.equal(merged.best,1);
+  assert.deepEqual(mergeDaily(merged,left),merged);
+});

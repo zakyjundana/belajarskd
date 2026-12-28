@@ -418,3 +418,16 @@ test('study preferences and lesson persist across legacy writes, invalid setting
   assert.deepEqual(loaded.study,study);
   assert.deepEqual(loaded.lesson,lesson);
 });
+
+test('journey keeps unchecked items across older clients and rejects unknown tasks or uploaded text',async()=>{
+  const db=new ProgressD1(),a=await sessionFor(db,'user-a'),b=await sessionFor(db,'user-a');
+  const save=(rev,journey)=>writeProgress(a.env,a.cookie,'user-a',rev,{...snapshot(),daily:{...dailyFixture(),journey}});
+  for(const bad of [{'5-5':1},{'6-4':1},{'7-1':'text'},{'1-1':0},{'8-1':2}]){
+    assert.equal((await save(0,bad)).response.status,400);
+  }
+  assert.equal((await save(0,{'5-4':1,'6-3':2,'7-4':3})).response.status,200);
+  assert.equal((await save(1,{'7-4':-4})).response.status,200);
+  assert.equal((await save(2,undefined)).response.status,200);
+  const saved=(await readProgress(b.env,b.cookie)).body.progress.daily;
+  assert.deepEqual(saved.journey,{'5-4':1,'6-3':2,'7-4':-4});
+});
