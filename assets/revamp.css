@@ -103,7 +103,16 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
 .home-intro .home-lead{max-width:58ch;color:var(--sec);font-size:16px;line-height:1.55}
 .view.returning .hero{display:none}
 .view.beginner .home-intro{display:none}
-.view.beginner #daily-home{display:none!important}
+.beginner-plan{margin:14px 0 0;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:0 16px}
+.beginner-plan summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:12px 0;font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer;list-style:none}
+.beginner-plan summary::-webkit-details-marker{display:none}
+.beginner-plan summary:after{content:'+';font-family:var(--sans);font-size:22px;line-height:1;color:var(--sec);flex:none}
+.beginner-plan[open] summary:after{content:'−'}
+.beginner-plan #beginnerPlanBody{padding-top:14px;border-top:1px solid var(--line)}
+.beginner-plan #beginnerPlanBody:empty{display:none}
+.view.beginner #beginnerPlan .mission-daon{display:none}
+.view.beginner #beginnerPlan .mission-card{grid-template-columns:minmax(0,1fr) auto}
+.view.beginner #beginnerPlan .plan-top .eyebrow{display:none}
 .side-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
 .side-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .side-eyebrow{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:600}
@@ -302,6 +311,7 @@ body.exam-mode main.wrap{max-width:1120px;padding-top:16px}
   .res{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:700px){
+  .view.beginner #beginnerPlan .mission-card{grid-template-columns:minmax(0,1fr)}
   .home-intro h1{font-size:clamp(36px,10vw,46px)}
   .home-intro .home-lead{font-size:14.5px}
   .plan-top{align-items:flex-start}

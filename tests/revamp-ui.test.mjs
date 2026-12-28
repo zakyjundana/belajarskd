@@ -97,7 +97,10 @@ test('home mission block uses one visible Daon and prioritizes the CTA over mobi
   assert.match(css, /\.plan-stats\{display:none/);
   assert.match(css, /\.plan-stats\{display:grid\}/);
   assert.match(css, /\.study-tasks\{[^}]*width:100%/);
-  assert.match(css, /\.view\.beginner #daily-home\{display:none!important\}/);
+  assert.match(css, /\.beginner-plan\{/);
+  assert.doesNotMatch(css, /\.view\.beginner #daily-home\{display:none/);
+  assert.match(app, /planBody&&daily\.parentElement!==planBody\}\);planBody\.append\(daily\)|planBody\.append\(daily\)/);
+  assert.match(html, /id="beginnerPlan"/);
   assert.match(css, /\.home-start\{[^}]*background:var\(--mission-bg\)/);
 });
 

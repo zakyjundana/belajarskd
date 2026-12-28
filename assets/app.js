@@ -751,8 +751,14 @@ function arrangeHome(){
  const returning=hasLearningProgress();
  view.classList.toggle('returning',returning);
  view.classList.toggle('beginner',!returning);
- if(returning){if(daily.nextElementSibling!==hero)hero.before(daily);}
- else if(hero.nextElementSibling!==daily)hero.after(daily);
+ const planBody=$('#beginnerPlanBody'),planDetails=$('#beginnerPlan'),homeMain=view.querySelector('.home-main');
+ if(returning){
+  if(planDetails)planDetails.hidden=true;
+  if(homeMain&&daily.parentElement!==homeMain)hero.before(daily);
+ } else {
+  if(planDetails)planDetails.hidden=false;
+  if(planBody&&daily.parentElement!==planBody)planBody.append(daily);
+ }
  const dateText=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'});
  const kicker=$('#homeKicker'),title=$('#homeTitle'),lead=$('#homeLead');
  if(kicker)kicker.textContent=dateText+' · CPNS 2026';
