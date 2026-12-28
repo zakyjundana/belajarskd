@@ -201,9 +201,10 @@
       const trend = sortedTryouts.slice(0,7).reverse();
       $("#dashTrend").innerHTML = trend.length ? trend.map(h => {
         const score = Number(h.TWK || 0) + Number(h.TIU || 0) + Number(h.TKP || 0);
-        const height = Math.max(3, Math.round(score / 550 * 100));
-        const label = h.d || formatDate(h.createdAt);
-        return `<div class="dash-trend-item" title="${escapeHTML(label)} · ${score}/550"><span class="dash-muted">${score}</span><div class="dash-trend-bar" style="height:${height}%"></div><small>${escapeHTML(label).slice(0,10)}</small></div>`;
+        const width = Math.min(100, Math.max(0, score / 550 * 100));
+        const label = String(h.d || formatDate(h.createdAt));
+        const shortDate = label.replace(/,?\s+\d{1,2}[:.]\d{2}.*$/, "");
+        return `<div class="dash-trend-item" title="${escapeHTML(label)} · ${score}/550"><small>${escapeHTML(shortDate)}</small><span class="dash-track"><span class="dash-trend-bar" style="width:${width}%"></span></span><strong>${score}</strong></div>`;
       }).join("") : '<div class="dash-empty" style="width:100%;align-self:center">Grafik akan muncul setelah tryout pertama selesai.</div>';
 
       const activities = [
@@ -211,7 +212,7 @@
         ...sortedTryouts.map(item => ({kind:"tryout",item,date:item.createdAt || ""}))
       ].sort((a,b) => Date.parse(b.date || 0) - Date.parse(a.date || 0)).slice(0,20);
 
-      $("#dashHistory").innerHTML = activities.length ? activities.map(({kind,item}) => {
+      $("#dashActivities").innerHTML = activities.length ? activities.map(({kind,item}) => {
         if (kind === "practice") {
           const score = Number(item.score || 0), max = Number(item.max || 0);
           const title = [item.subtest, item.title].filter(Boolean).join(" · ") || "Latihan topik";
@@ -245,7 +246,7 @@
         $("#learningDashboard").classList.remove("hidden");
         $("#dashStats").innerHTML = "";
         $("#dashTrend").innerHTML = '<div class="dash-empty" style="width:100%">Grafik belum tersedia.</div>';
-        $("#dashHistory").innerHTML = '<div class="dash-empty">Riwayat belum dapat dimuat. Periksa koneksi lalu muat ulang halaman.</div>';
+        $("#dashActivities").innerHTML = '<div class="dash-empty">Riwayat belum dapat dimuat. Periksa koneksi lalu muat ulang halaman.</div>';
         $("#dashStatus").textContent = error.message;
       }
     }
