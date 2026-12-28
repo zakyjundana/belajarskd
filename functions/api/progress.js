@@ -100,10 +100,16 @@ const validRef = id => typeof id === "string" &&
 const validTime = t => safeInteger(t, 1, 8640000000000000);
 function validateDaily(data) {
   if (!isObject(data) || !isObject(data.bank) || !isObject(data.cleared) ||
-      Object.keys(data).some(k => !["plan","bank","days","best","cleared"].includes(k)) ||
+      Object.keys(data).some(k => !["plan","bank","days","best","cleared","study","lesson"].includes(k)) ||
       !Array.isArray(data.days) || data.days.length > 36500 ||
       !data.days.every((d,i) => validDay(d) && (!i || d > data.days[i-1])) ||
       !safeInteger(data.best,0,data.days.length)) return false;
+  const {study,lesson}=data;
+  if (study !== undefined && (!isObject(study) || Object.keys(study).length !== 4 ||
+      !safeInteger(study.goal,1,550) || ![10,20,30,45].includes(study.minutes) ||
+      !(study.exam===null || validDay(study.exam)) || !validTime(study.at))) return false;
+  if (lesson !== undefined && (!isObject(lesson) || Object.keys(lesson).length !== 3 ||
+      !validDay(lesson.day) || !validTime(lesson.at) || !TOPIC_KEYS.has(lesson.k))) return false;
   const plan = data.plan;
   if (plan !== null && (!isObject(plan) || Object.keys(plan).length !== 3 ||
       !validDay(plan.day) || !Array.isArray(plan.ids) || plan.ids.length !== 5 ||
@@ -212,6 +218,12 @@ export async function onRequestPut({ request, env }) {
     // Older clients know only the base fields and must not erase Daon.
     const previous = existing && parseStoredProgress(existing);
     if (existing && !previous) return errorResponse("Progres akun perlu diperiksa.", 500);
+    // Clients released before the study planner may send a complete mission without preferences.
+    if (daily && previous?.daily) {
+      for (const field of ["study","lesson"]) {
+        if (previous.daily[field]?.at > (daily[field]?.at || 0)) daily[field]=previous.daily[field];
+      }
+    }
     const progressJson = JSON.stringify({...base, daily: daily ?? previous?.daily});
     if (new TextEncoder().encode(progressJson).length > MAX_PROGRESS_BYTES) {
       return errorResponse("Ukuran progres belajar terlalu besar.", 413);

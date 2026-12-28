@@ -314,6 +314,7 @@ function validSet08Scores(item){
    return typeof note==='string'&&note.startsWith(prefix)&&note.slice(prefix.length).trim().length>0;
   });
 }
+let daily;
 const pool=k=>Q.concat(BANK).filter(x=>x.k==k);
 window.SKD_BANK_V3_STATUS={loaded:false,status:'loading',count:0,replaced:0};
 function transferBankNotes(oldItem,newItem,field){
@@ -365,11 +366,13 @@ fetch('/data/bank.json',{cache:'no-cache'})
   BANK.push(...items);
   window.SKD_BANK_V3_STATUS={loaded:true,status:d.status||'unknown',version:d.version||null,count:BANK.length,replaced:removed.size};
   if(['#misi','#kesalahan'].includes(location.hash))daily?.render();
+  else daily?.summary();
   if(location.hash==='#latihan'&&$('#v-latihan')?.classList.contains('on')){tlist();if(!LSess)latihan(1);}
  })
  .catch(error=>{
   window.SKD_BANK_V3_STATUS={loaded:false,status:'unavailable',count:0};
   if(['#misi','#kesalahan'].includes(location.hash))daily?.render();
+  else daily?.summary();
   console.warn('Bank v3 tidak dimuat; bank bawaan tetap digunakan.',error);
  });
 function inst(raw){if(!raw)return null;
@@ -768,7 +771,7 @@ function latihan(anim){tlist();const t=T[lk];
   savePracticeSession(S,lk);
   const pc=Math.round(S.score/S.max*100),isTkp=!!(S.items[0]&&S.items[0].tkp);
   const detail=isTkp?S.bestScores+' dari '+S.items.length+' pilihan mendapat skor 5':S.correct+' benar · '+S.incorrect+' belum tepat';
-  $('#lbody').innerHTML='<div class="qcard enter"><div class="qhead"><span>'+t.n+'</span><span>Selesai · tersimpan</span></div><div class="big">'+pc+'%</div><p class="sec" style="margin-top:8px">Skor '+S.score+' dari '+S.max+' poin. '+detail+'. '+(pc>=70?'Pertahankan hasilnya, lalu coba topik lain atau tryout penuh.':'Baca ringkasan materi dan ulangi topik ini untuk memperkuat pemahaman.')+'</p><div class="row"><button class="pri" id="lagain">Ulangi topik</button><button id="lmat">Baca materi</button><a href="#kesalahan">Bank Kesalahan</a></div></div>';
+  $('#lbody').innerHTML='<div class="qcard enter"><div class="qhead"><span>'+t.n+'</span><span>Selesai · tersimpan</span></div><div class="big">'+pc+'%</div><p class="sec" style="margin-top:8px">Skor '+S.score+' dari '+S.max+' poin. '+detail+'. '+(pc>=70?'Pertahankan hasilnya, lalu coba topik lain atau tryout penuh.':'Baca ringkasan materi dan ulangi topik ini untuk memperkuat pemahaman.')+'</p><div class="row"><button class="pri" id="lagain">Ulangi topik</button><button id="lmat">Baca materi</button><a href="#beranda">Rencana belajar</a><a href="#kesalahan">Bank Kesalahan</a></div></div>';
   $('#lagain').onclick=()=>{LSess=null;latihan(1)};$('#lmat').onclick=()=>{mSel=t.s;location.hash='materi'};return
  }
  const it=S.items[S.i],rv=S.sel!==null;
@@ -953,6 +956,7 @@ function scoreCoach(topics,passed){
  function save(goal){
   if(!valid(goal))return;
   LS.set(key,goal);
+  daily?.setGoal(goal);
   update(goal);
  }
  root.querySelector('form').onsubmit=e=>{e.preventDefault();save(input.valueAsNumber)};
@@ -961,14 +965,22 @@ function scoreCoach(topics,passed){
   if(!b)return;
   if(b.dataset.goal)save(Number(b.dataset.goal));
   if(b.dataset.practice){
-   const go=()=>{lk=b.dataset.practice;LSess=null;focusPractice=true;location.hash='latihan'};
-   if(LSess&&LSess.i<LSess.items.length)ask('Ganti latihan?','Latihan yang belum selesai akan diganti dengan topik pilihanmu.',go);
-   else go();
+   practiceTopic(b.dataset.practice);
   }
  };
  update(initial);
 }
 let focusPractice=false;
+function practiceTopic(key){
+ if(!Object.hasOwn(T,key))return;
+ const pending=LSess&&LSess.i<LSess.items.length;
+ const go=()=>{
+  if(!pending||lk!==key)LSess=null;
+  lk=key;focusPractice=true;location.hash='latihan';
+ };
+ if(pending&&lk!==key)ask('Ganti latihan?','Latihan yang belum selesai akan diganti dengan topik pilihanmu.',go);
+ else go();
+}
 function evaluationDashboard(){
  const by={};
  TO.items.forEach((it,i)=>{
@@ -1059,7 +1071,6 @@ $('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<
 /* Jadwal SKD/SKB ditampilkan sebagai rentang rencana resmi BKN; tidak ada countdown tanggal pasti. */
 
 /* ---------- router + permanent donation access ---------- */
-let daily;
 const V=['beranda','misi','kesalahan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber'];
 const ACCESS_PROTECTED=new Set(['misi','kesalahan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber']);
 const accessState={checking:true,error:false,authenticated:false,userId:null,requiresDonation:false,fullAccess:true};
@@ -1089,7 +1100,7 @@ function route(){
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
  if(!accessState.checking&&!accessState.error&&(!accessState.requiresDonation||accessState.fullAccess)&&window.DaonDaily){
-  daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf,scheduleSync:accessState.authenticated&&accessState.userId?scheduleProgressSync:null});
+  daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf,M,LS,scorePlan,practice:practiceTopic,scheduleSync:accessState.authenticated&&accessState.userId?scheduleProgressSync:null});
   if(v==='beranda')daily.summary();
  }
  if(v==='misi'||v==='kesalahan'){

@@ -108,3 +108,49 @@ test('equal offline missions keep the server sequence, newer daily plan supersed
   b.plan=make(b,8);
   assert.equal(mergeDaily(a,b).plan.day,8);
 });
+
+const app=readFileSync(new URL('../assets/app.js',import.meta.url),'utf8');
+const scorePlan=runInNewContext(app.match(/const PG=.*?;/)[0]+app.slice(app.indexOf('function scorePlan('),app.indexOf('function scoreCoach('))+';scorePlan');
+const base={today:20800,scorePlan,study:{goal:425,exam:null,minutes:30,at:1},
+  latest:{TWK:90,TIU:95,TKP:211},
+  T:{nas:{s:'TWK',n:'Nasionalisme'},hit:{s:'TIU',n:'Berhitung'},der:{s:'TIU',n:'Deret'},pel:{s:'TKP',n:'Pelayanan'}},
+  stats:{hit:{n:20,c:15},der:{n:25,c:10}},due:{},history:[]};
+const agenda=changes=>window.DaonDaily.agenda({...base,...changes});
+test('396/425 targets the weaker TIU topic, while unmet thresholds outrank a met total',()=>{
+  assert.equal(agenda().score.gap,29);
+  assert.equal(agenda().focus,'der');
+  assert.equal(agenda({due:{hit:2}}).focus,'hit');
+  const high=agenda({latest:{TWK:60,TIU:175,TKP:220},due:{der:9}});
+  assert.equal(high.score.gap,0);
+  assert.equal(high.focus,'nas');
+  assert.match(high.reason,/5 poin/);
+  assert.equal(agenda({latest:null,stats:{},due:{pel:1}}).focus,'pel');
+});
+test('time budgets include the same ten-minute mission, lighter H-2 and no stale exam limit',()=>{
+  for(const minutes of [10,20,30,45]){
+    const study={...base.study,minutes};
+    assert.equal(agenda({study}).tasks.reduce((n,t)=>n+t.min,10),minutes);
+    assert.equal(agenda({study:{...study,exam:20802}}).minutes,Math.min(20,minutes));
+    assert.equal(agenda({study:{...study,exam:20799}}).minutes,minutes);
+  }
+});
+test('WIB completion markers retain actual topics, expire tomorrow and never award a streak',()=>{
+  const history=[{createdAt:new Date(20800*86400000).toISOString(),k:'hit'}];
+  const lesson={day:20800,k:'nas',at:123};
+  const done=agenda({history,lesson});
+  assert.deepEqual(Array.from(done.tasks,t=>t.k),['nas','hit']);
+  assert.ok(done.tasks.every(t=>t.done));
+  assert.ok(agenda({history,lesson,today:20801}).tasks.every(t=>!t.done));
+  const merged=mergeDaily({...empty(),study:base.study,lesson},{...empty(),study:{...base.study,at:2,goal:450}});
+  assert.equal(merged.study.goal,450);
+  assert.equal(merged.lesson.k,'nas');
+  assert.equal(streak(merged,20800),0);
+});
+test('focused missions still take due reviews first and never overwrite started work',()=>{
+  const state=empty();
+  record(state,'b',0,1);
+  const topic=id=>['i','j'].includes(id)?'der':id;
+  state.plan=planFor(state,2,ids,topic,{},x=>x,'der');
+  assert.deepEqual([...state.plan.ids.slice(0,3)],['b','i','j']);
+  assert.equal(planFor(state,2,ids,topic,{},x=>x,'c'),state.plan);
+});
