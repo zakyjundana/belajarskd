@@ -26,7 +26,7 @@ for (const pathname of [
   "/blog/",
   "/blog/panduan-belajar-skd-cpns-2026-dari-nol/",
   "/blog/feed.xml",
-  "/sitemap.xml"
+  "/sitemap.xml", "/robots.txt"
 ]) {
   test(`public content route is accessible without a session: ${pathname}`, async () => {
     const { response, nextCalled } = await requestPath(pathname);

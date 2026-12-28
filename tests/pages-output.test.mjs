@@ -9,7 +9,7 @@ function fixture(t) {
   const cwd = mkdtempSync(join(tmpdir(), "skd-pages-"));
   t.after(() => rmSync(cwd, { recursive: true, force: true }));
   for (const path of ["admin/analytics.html", "index.html", "account.html", "donate.html", "404.html", "favicon.svg",
-    "_headers", "_routes.json", "sitemap.xml", "blog", "assets", "question-bank", "qa",
+    "_headers", "_routes.json", "sitemap.xml", "robots.txt", "blog", "assets", "question-bank", "qa",
     "data/formasi.json","data/cpns-2026.json","data/skd-history.json","data/skd-archive.json", "data/bank.json", "data/BelajarSKD_QuestionBank_v3_draft.json",
     "scripts/build-public.mjs", "scripts/build-figural-preview.mjs"]) {
     cpSync(path, join(cwd, path), { recursive: true });
