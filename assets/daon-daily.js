@@ -353,7 +353,10 @@
         ${t.done?'':'<button data-'+t.type+'="'+t.k+'">'+(t.type==='lesson'?'Baca':'Latihan')+'</button>'}</div>`).join('');
       home.innerHTML=`<div class="study-title"><div class="daily-main"><img src="/assets/daon.png" alt="" width="86" height="58">
         <div><h2>Rencana Belajar Daon</h2><p>${finished} dari ${tasks.length+1} kegiatan selesai · ±${minutes} menit${timing}</p></div></div>
-        <button data-settings>Atur rencana</button></div>
+        <button class="study-settings" data-settings>Atur rencana</button></div>
+        <div class="study-quick">
+        <span class="study-streak"><strong>Learning Streak · ${streakDays} hari</strong><small>Rekor ${state.best|0} hari</small></span>
+        <button class="study-bank" data-go="kesalahan">Bank Kesalahan (${ids.length})</button></div>
         <div class="study-tasks"><div class="study-task">
         <span class="study-mark ${n===5?'done':''}" aria-hidden="true">${n===5?'✓':'○'}</span>
         <div><strong>Daily Mission Daon</strong><small>${n} / 5 soal · ${missionHint}${n===5?'':' · 10 menit'}</small>${bar(n)}</div>
@@ -362,10 +365,10 @@
         <div class="study-score"><strong>${score?'Skor '+score.total+' · ':''}Target ${goal}</strong>
         <p>${gap}. ${finished===tasks.length+1?'Agenda hari ini selesai. Besok kita lanjut lagi!':light?'Fokus pada pengulangan menjelang ujian.':reason}</p>
         ${!score?'<a class="study-baseline" href="#tryout">Ukur skor lewat tryout</a>':''}
-        <strong>Learning Streak · ${streak(state,date)} hari</strong><div class="daily-week">${week}</div>
-        <p>Rekor ${state.best|0} hari · ${due} soal siap diulang</p>
+        <div class="daily-week" aria-label="Tujuh hari terakhir">${week}</div>
+        <p>${due} soal siap diulang</p>
         ${due && !n && state.plan?.day!==date?'<p>Misi mendahulukan hingga 5 soal dari bank.</p>':''}</div>
-        <div class="daily-foot"><button data-go="kesalahan">Bank Kesalahan (${ids.length})</button><a href="#perjalanan">Perjalanan Seleksi CPNS →</a><a href="#perjalanan" data-notice-badge hidden></a><small data-daily-status>${note()}</small></div>`;
+        <div class="daily-foot"><a href="#perjalanan">Perjalanan Seleksi CPNS →</a><a href="#perjalanan" data-notice-badge hidden></a><small data-daily-status>${note()}</small></div>`;
       window.SKDNotices?.watch(uid);
     }
     function journey() {
