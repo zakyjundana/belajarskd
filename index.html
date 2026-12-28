@@ -180,7 +180,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <div><h2>Bantu kami menjaga akses belajar tetap gratis</h2>
    <p class="sm mut" style="margin-top:4px">Dukungan sukarela lewat Trakteer membantu membiayai server dan materi belajar baru.</p>
   </div>
-  <a class="support-link" href="https://trakteer.id/zaky_jundana/support" target="_blank" rel="noopener noreferrer">Dukung Pengembangan</a>
+  <a id="support-home" class="support-link" href="https://trakteer.id/zaky_jundana/support" target="_blank" rel="noopener noreferrer">Dukung Pengembangan</a>
  </aside>
 </section>
 
@@ -299,6 +299,17 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .nums button.c{outline:2px solid var(--red);outline-offset:1px}
 .sub{font-size:13px;color:var(--mut);margin:16px 0 4px}.sub:first-of-type{margin-top:0}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:24px 0}
+.result-support{margin-top:24px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 20px;align-items:center;background:var(--raised);padding:18px}
+.result-support img{grid-row:1/4;width:100%;height:auto}
+.result-support h3{font-size:19px;line-height:1.25}
+.result-support .row{margin-top:6px}
+.result-support button{background:transparent;border-color:transparent;color:var(--sec)}
+@media(max-width:560px){
+ .result-support{grid-template-columns:74px minmax(0,1fr);gap:8px 10px;padding:14px}
+ .result-support img{grid-row:1}
+ .result-support p,.result-support .row{grid-column:1/-1}
+ .result-support .row>*{flex:auto;justify-content:center;padding-inline:8px;white-space:normal}
+}
 #score-coach{margin:0 0 24px;display:grid;gap:16px}
 .coach-head,.goal-form,.goal-options{display:flex;align-items:center;gap:10px}
 .coach-head img{object-fit:contain;flex:none}
