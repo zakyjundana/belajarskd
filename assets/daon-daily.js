@@ -9,6 +9,10 @@
     const days = new Set();
     for (const source of [remote,local]) {
       if (!source) continue;
+      for(const [key,stamp] of Object.entries(source.journey||{})){
+        result.journey??={};
+        if(Math.abs(stamp)>Math.abs(result.journey[key]||0))result.journey[key]=stamp;
+      }
       if(source.study && source.study.at>(result.study?.at||0))result.study={...source.study};
       if(source.lesson && source.lesson.at>(result.lesson?.at||0))result.lesson={...source.lesson};
       for (const d of source.days) days.add(d);
@@ -68,6 +72,50 @@
         current.at = at;
       }
     }
+  }
+
+  // The checklist tracks personal actions only. Never infer eligibility from a practice score.
+  const stages=[
+    ['Pilih formasi','Cocokkan incaranmu dengan pengumuman instansi untuk periode yang kamu ikuti.',[
+      'Cek jabatan, kualifikasi pendidikan, dan unit penempatan.',
+      'Catat formasi pilihan dan tautan pengumuman instansi.'
+    ],'#formasi','Lihat formasi'],
+    ['Siapkan dokumen','Gunakan daftar persyaratan instansi. Simpan dokumen pribadi di tempat yang aman.',[
+      'Periksa kesesuaian identitas dan data pendidikan.',
+      'Cek format, ukuran, dan keterbacaan berkas yang diminta.'
+    ]],
+    ['Daftar dan cek hasil administrasi','Gunakan akun SSCASN milikmu. Jika hasil administrasi tidak sesuai, baca ketentuan sanggah pada pengumuman.',[
+      'Periksa data dan pilihan sebelum menyelesaikan pendaftaran.',
+      'Simpan bukti pendaftaran dan cek hasil administrasi serta pembaruannya.'
+    ]],
+    ['Persiapan SKD','Gunakan rencana belajar untuk latihan. Hanya pengumuman resmi yang menentukan peserta SKB.',[
+      'Susun target dan jadwal belajar.',
+      'Cek kartu peserta, jadwal, lokasi, dan ketentuan ujian.',
+      'Ikuti SKD sesuai ketentuan dan periksa pengumuman peserta SKB.'
+    ],'#beranda','Rencana Belajar Daon'],
+    ['Seleksi Kompetensi Bidang (SKB)','Jika namamu tercantum sebagai peserta SKB, ikuti petunjuk untuk jabatanmu. Jenis tes dan jadwal dapat berbeda antarinstansi.',[
+      'Cocokkan nomor peserta dan jabatan dengan daftar peserta SKB.',
+      'Cek materi pokok, tes CAT, dan tes tambahan jika diwajibkan.',
+      'Pilih lokasi bila diminta. Cek kartu, sesi, zona waktu, dan dokumen yang harus dibawa.',
+      'Ikuti seluruh tes yang diwajibkan dan simpan bukti kehadiran jika tersedia.'
+    ]],
+    ['Hasil akhir dan masa sanggah','Baca keterangan kode hasil pada lampiran instansi. Jika ada keberatan, cek alasan yang diperbolehkan dan batas waktu sanggah. Tunggu keputusan resmi sebelum melanjutkan.',[
+      'Cek hasil integrasi SKD dan SKB untuk nomor peserta dan formasi yang benar.',
+      'Periksa jadwal sanggah dan ajukan melalui kanal resmi jika perlu.',
+      'Cek hasil pascasanggah atau pengumuman final yang berlaku. Simpan salinannya.'
+    ]],
+    ['Pemberkasan dan usul NIP','Khusus peserta yang dinyatakan lulus dalam pengumuman resmi. Jika masih menunggu hasil, kembali ke tahap 6. Instansi yang mengusulkan NIP.',[
+      'Cek instruksi pemberkasan, tenggat, dan daftar dokumen dari instansi.',
+      'Isi Daftar Riwayat Hidup (DRH) di SSCASN sesuai petunjuk dan cocokkan dengan dokumen asli.',
+      'Unggah berkas sesuai ketentuan di kanal resmi, periksa kembali, lalu simpan bukti penyelesaian.',
+      'Pantau permintaan perbaikan, perkembangan usul NIP, dan arahan berikutnya dari instansi.'
+    ]]
+  ];
+  // A signed timestamp preserves both checking and unchecking across offline devices.
+  function checklist(stage,marks={}) {
+    const tasks=stages[stage][2];
+    const checked=tasks.map((_,i)=>marks[(stage+1)+'-'+(i+1)]>0);
+    return {checked,count:checked.filter(Boolean).length,total:tasks.length};
   }
 
   const defaultStudy = {goal:425,minutes:30,exam:null,at:0};
@@ -258,7 +306,8 @@
       summary();
       if (!loading && ((location.hash==='#misi' && planChanged) ||
           (location.hash==='#kesalahan' && bankChanged && !current && !root.querySelector('[data-next]')))) render();
-      return state.study || state.lesson || state.plan || state.days.length || entries().length || Object.keys(state.cleared).length ? state : undefined;
+      refreshJourney();
+      return state.journey || state.study || state.lesson || state.plan || state.days.length || entries().length || Object.keys(state.cleared).length ? state : undefined;
     }
     function settled(ok,enabled) {
       if (!enabled) status('Sesi berubah. Muat ulang untuk menyinkronkan progres.');
@@ -266,7 +315,7 @@
       else if (!pending) status('Tersinkron ke akun.');
       if (loading) {
         loading=false;
-        if (['#misi','#kesalahan'].includes(location.hash)) render();
+        if (['#misi','#kesalahan','#perjalanan'].includes(location.hash)) render();
       }
     }
     function capture(items,answers) {
@@ -316,8 +365,53 @@
         <strong>Learning Streak · ${streak(state,date)} hari</strong><div class="daily-week">${week}</div>
         <p>Rekor ${state.best|0} hari · ${due} soal siap diulang</p>
         ${due && !n && state.plan?.day!==date?'<p>Misi mendahulukan hingga 5 soal dari bank.</p>':''}</div>
-        <div class="daily-foot"><button data-go="kesalahan">Bank Kesalahan (${ids.length})</button><small data-daily-status>${note()}</small></div>`;
+        <div class="daily-foot"><button data-go="kesalahan">Bank Kesalahan (${ids.length})</button><a href="#perjalanan">Perjalanan Seleksi CPNS →</a><small data-daily-status>${note()}</small></div>`;
     }
+    function journey() {
+      const marks=state.journey||{};
+      const progress=stages.map((_,i)=>checklist(i,marks));
+      const last=LS.get('skd26.hist',[])[0];
+      const summary=last?'Tryout terakhir '+Number(last.TWK+last.TIU+last.TKP)+' · Target '+Number(preferences().goal):'Target latihan '+Number(preferences().goal);
+      root.innerHTML=`<div class="daily-head"><h1>Perjalanan Seleksi CPNS</h1><button data-go="beranda">Beranda</button></div>
+        <p>Buka tahap yang kamu perlukan. Centang sendiri kegiatan yang sudah dilakukan. Daon hanya menyimpan tanda centang dan tidak mengakses akun SSCASN atau dokumenmu.</p>
+        <div class="journey-progress" role="status"></div>
+        <div class="journey">${stages.map(([title,intro,tasks,href,label],i)=>`
+          <details><summary><span class="step-no">0${i+1}</span><strong>${title}</strong><span class="step-count"></span></summary>
+          <div class="step-body"><p>${intro}</p>
+          ${i===3?'<strong>'+summary+'</strong>':''}
+          ${tasks.map((task,j)=>`<label><input type="checkbox" data-mark="${i+1}-${j+1}"><span>${task}</span></label>`).join('')}
+          <a href="${href||'https://sscasn.bkn.go.id/'}" ${href?'':'target="_blank" rel="noopener"'}>${label||'Buka SSCASN BKN ↗'}</a></div></details>`).join('')}</div>
+        <p class="sm mut">Jadwal dan syarat mengikuti pengumuman terbaru instansi. Sebagai contoh alur periode 2024, lihat
+        <a href="https://www.bkn.go.id/unggahan/2024/12/00-Pengumuman-Jadwal-SKB-CAT-CPNS-BKN-TA-2024.pdf" target="_blank" rel="noopener">jadwal SKB BKN</a> dan
+        <a href="https://www.bkn.go.id/unggahan/2025/01/Pengumuman-Hasil-Akhir-Pasca-Sanggah-CPNS-BKN-TA-2024.pdf" target="_blank" rel="noopener">hasil pascasanggah dan pemberkasan BKN</a>.</p>`;
+      const next=progress.findIndex(p=>p.count<p.total);
+      if(next>=0)root.querySelectorAll('.journey details')[next].open=true;
+      appendStatus();
+      refreshJourney();
+    }
+    function refreshJourney(){
+      if(location.hash!=='#perjalanan'||!root.querySelector('.journey'))return;
+      let count=0,total=0;
+      root.querySelectorAll('.journey details').forEach((section,i)=>{
+        const p=checklist(i,state.journey);
+        count+=p.count;total+=p.total;
+        section.querySelector('.step-count').textContent=p.count+' / '+p.total;
+        section.classList.toggle('checked',p.count===p.total);
+        section.querySelectorAll('input').forEach((box,j)=>box.checked=p.checked[j]);
+      });
+      root.querySelector('.journey-progress').textContent=count+' dari '+total+' kegiatan ditandai';
+    }
+    root.onchange=e=>{
+      const id=e.target.dataset.mark;
+      if(!id || location.hash!=='#perjalanan')return;
+      read();
+      state.journey??={};
+      const at=Math.max(Date.now(),Math.abs(state.journey[id]||0)+1);
+      state.journey[id]=e.target.checked?at:-at;
+      save();
+      refreshJourney();
+    };
+
     function bank() {
       current = null;
       const ids = entries().filter(id=>topic(id));
@@ -381,8 +475,9 @@
     function render() {
       current=null;
       summary();
-      if (!['#misi','#kesalahan'].includes(location.hash)) return;
+      if (!['#misi','#kesalahan','#perjalanan'].includes(location.hash)) return;
       if (loading) {root.textContent='Mengambil progres akun…';return;}
+      if(location.hash==='#perjalanan'){journey();root.scrollIntoView({block:'start'});return;}
       if (window.SKD_BANK_V3_STATUS?.status==='loading') {root.textContent='Menyiapkan soal…';return;}
       if (!fixed.size) catalog();
       if (location.hash==='#misi') {
@@ -431,6 +526,7 @@
       if(e.key!==key) return;
       const oldPlan=JSON.stringify(state.plan);
       summary();
+      refreshJourney();
       if(location.hash==='#misi' && oldPlan!==JSON.stringify(state.plan)) render();
       if(location.hash==='#kesalahan' && !current && !root.querySelector('[data-next]')) render();
     });
@@ -441,5 +537,5 @@
     setInterval(rollover,30000);
     return {render,capture,summary,reconcile,settled,uid,setGoal:goal=>setStudy({goal})};
   }
-  window.DaonDaily={create,day,empty,record,streak,answer,planFor,mergeDaily,agenda};
+  window.DaonDaily={create,day,empty,record,streak,answer,planFor,mergeDaily,agenda,checklist,stages};
 })();

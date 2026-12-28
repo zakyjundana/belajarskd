@@ -100,10 +100,14 @@ const validRef = id => typeof id === "string" &&
 const validTime = t => safeInteger(t, 1, 8640000000000000);
 function validateDaily(data) {
   if (!isObject(data) || !isObject(data.bank) || !isObject(data.cleared) ||
-      Object.keys(data).some(k => !["plan","bank","days","best","cleared","study","lesson"].includes(k)) ||
+      Object.keys(data).some(k => !["plan","bank","days","best","cleared","study","lesson","journey"].includes(k)) ||
       !Array.isArray(data.days) || data.days.length > 36500 ||
       !data.days.every((d,i) => validDay(d) && (!i || d > data.days[i-1])) ||
       !safeInteger(data.best,0,data.days.length)) return false;
+  if(data.journey!==undefined && (!isObject(data.journey) ||
+      Object.entries(data.journey).some(([id,stamp])=>!/^([1-7])-([1-4])$/.test(id) ||
+        Number(id[2])>[2,2,2,3,4,3,4][Number(id[0])-1] ||
+        !Number.isSafeInteger(stamp) || !validTime(Math.abs(stamp)))))return false;
   const {study,lesson}=data;
   if (study !== undefined && (!isObject(study) || Object.keys(study).length !== 4 ||
       !safeInteger(study.goal,1,550) || ![10,20,30,45].includes(study.minutes) ||
@@ -220,6 +224,10 @@ export async function onRequestPut({ request, env }) {
     if (existing && !previous) return errorResponse("Progres akun perlu diperiksa.", 500);
     // Clients released before the study planner may send a complete mission without preferences.
     if (daily && previous?.daily) {
+      for(const [key,stamp] of Object.entries(previous.daily.journey||{})){
+        daily.journey??={};
+        if(Math.abs(stamp)>Math.abs(daily.journey[key]||0))daily.journey[key]=stamp;
+      }
       for (const field of ["study","lesson"]) {
         if (previous.daily[field]?.at > (daily[field]?.at || 0)) daily[field]=previous.daily[field];
       }

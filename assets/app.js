@@ -1040,7 +1040,7 @@ function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>
  <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <section id="score-coach" class="panel"></section>
- <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button><a href="#kesalahan">Bank Kesalahan</a></div>
+ <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button><a href="#kesalahan">Bank Kesalahan</a><a href="#perjalanan">Perjalanan seleksi</a></div>
  <div id="result-support"></div>
  ${TO.pilot?'<section class="qcard" style="margin-top:18px"><h3>Ekspor respons untuk uji kualitas soal</h3><p class="sm mut">Opsional. File CSV berisi ID peserta acak, ID sesi, ID soal, dan indeks opsi asli (0–4); tidak berisi nama, email, atau teks jawaban. File dibuat di perangkat ini dan tidak dikirim ke server. Respons kosong tetap dicatat sebagai kolom kosong.</p><div class="row"><button class="pri" id="tpilot-export">Unduh CSV respons</button><button id="tpilot-reset">Ganti ID peserta anonim</button></div><p id="tpilot-export-status" class="sm mut" aria-live="polite"></p><p class="sm mut">ID peserta berupa kode acak yang disimpan lokal agar beberapa sesi dari browser yang sama dapat dihubungkan. Pada perangkat bersama, buat ID baru sebelum peserta berikutnya. Tidak ada nama/email dan tidak ada unggahan otomatis. Skor TKP memakai rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.</p></section>':''}
  <div id="rankResult" role="status"></div><div id="targetResult"></div>
@@ -1071,8 +1071,8 @@ $('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<
 /* Jadwal SKD/SKB ditampilkan sebagai rentang rencana resmi BKN; tidak ada countdown tanggal pasti. */
 
 /* ---------- router + permanent donation access ---------- */
-const V=['beranda','misi','kesalahan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber'];
-const ACCESS_PROTECTED=new Set(['misi','kesalahan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber']);
+const V=['beranda','misi','kesalahan','perjalanan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber'];
+const ACCESS_PROTECTED=new Set(['misi','kesalahan','perjalanan','materi','latihan','tryout','formasi','leaderboard','riwayat','sumber']);
 const accessState={checking:true,error:false,authenticated:false,userId:null,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
@@ -1103,7 +1103,7 @@ function route(){
   daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf,M,LS,scorePlan,practice:practiceTopic,scheduleSync:accessState.authenticated&&accessState.userId?scheduleProgressSync:null});
   if(v==='beranda')daily.summary();
  }
- if(v==='misi'||v==='kesalahan'){
+ if(v==='misi'||v==='kesalahan'||v==='perjalanan'){
   $('#v-misi').classList.add('on');
   daily?.render();
   return;
