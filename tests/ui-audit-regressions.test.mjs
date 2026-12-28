@@ -47,4 +47,26 @@ test('mobile practice keeps a compact topic picker, start action, and 44px tryou
   assert.match(html, /id="tlistSelect"/);
   assert.match(html, /\.nums\{grid-template-columns:repeat\(auto-fill,minmax\(44px,1fr\)\)/);
   assert.match(html, /\.qcard\.intro>\.row\{order:3/);
+  assert.match(html, /#daily-home \.study-settings\{order:4/);
+});
+
+test('saved practice counters classify a returning learner before a history entry exists', () => {
+  const source = app.slice(app.indexOf('function hasLearningProgress(){'), app.indexOf('function arrangeHome(){'));
+  const classify = (store, userId = null) => vm.runInNewContext(source + ';hasLearningProgress;', {
+    LS: { get: (key, fallback) => store.has(key) ? store.get(key) : fallback },
+    accessState: { userId }
+  })();
+  const store = new Map();
+  assert.equal(classify(store), false);
+  store.set('skd26.practiceStats', { der: { n: 5, c: 3 } });
+  assert.equal(classify(store), true);
+  assert.equal(classify(new Map([['skd26.practiceStats', { der: { n: 0, c: 0 } }]])), false);
+});
+
+test('mobile number jump scrolls below the sticky timer and focuses the active question', () => {
+  const jump = app.slice(app.indexOf('function gotoQuestion('), app.indexOf('function clock(){'));
+  assert.match(app, /gotoQuestion\(\+b\.dataset\.n\)/);
+  assert.ok(jump.includes("window.matchMedia?.('(max-width:880px)')"));
+  assert.match(jump, /bar\?bar\.getBoundingClientRect\(\)\.height/);
+  assert.match(jump, /card\.focus\(\{preventScroll:true\}\)/);
 });

@@ -731,9 +731,9 @@ const ico=(n,c='')=>`<svg class="ico ${c}" aria-hidden="true"><use href="#i-${n}
 const acc=k=>{const s=ST[k];return s&&s.n?s.c/s.n:null};
 const goalKeyFor=userId=>'skd26.goal.'+(userId||'guest');
 function hasLearningProgress(){
- const hist=LS.get('skd26.hist',[]),practice=LS.get('skd26.practiceHist',[]);
+ const hist=LS.get('skd26.hist',[]),practice=LS.get('skd26.practiceHist',[]),stats=LS.get('skd26.practiceStats',{});
  const daily=LS.get('skd26.daily.v1.'+(accessState.userId||'guest'),null);
- return hist.length>0||practice.length>0||Boolean(daily&&((daily.plan&&Array.isArray(daily.plan.scores)&&daily.plan.scores.length)||(Array.isArray(daily.days)&&daily.days.length)||Object.keys(daily.bank||{}).length));
+ return hist.length>0||practice.length>0||Object.values(stats).some(s=>Number(s?.n)>0)||Boolean(daily&&((daily.plan&&Array.isArray(daily.plan.scores)&&daily.plan.scores.length)||(Array.isArray(daily.days)&&daily.days.length)||Object.keys(daily.bank||{}).length));
 }
 function arrangeHome(){
  const view=$('#v-beranda'),hero=view?.querySelector('.hero'),daily=$('#daily-home');
@@ -851,15 +851,26 @@ function tryout(anim){const B=$('#tbody');
  if(TO.done)return result();
  const it=TO.items[TO.i],sec=(a,b)=>TO.items.slice(a,b).map((_,j)=>{const i=a+j;return `<button data-n="${i}" class="${TO.flag[i]?'f':TO.ans[i]!=null?'a':''}${i==TO.i?' c':''}" aria-label="Soal ${i+1}">${i+1}</button>`}).join('');
  B.innerHTML=`<div class="tbar"><span class="timer" id="timer" role="timer"></span><span class="sm mut" id="tcount"></span><span style="margin-left:auto"></span><button class="pri" id="tfin">Selesai</button></div>
- <div class="tgrid"><div class="qcard${anim?' enter':''}"><div class="qhead"><span>${it.s}${T[it.k]?' · '+T[it.k].n:''}</span><span>${TO.i+1} / 110</span></div><div id="tq">${qHTML(it,TO.ans[TO.i]??null,false)}</div>
+ <div class="tgrid"><div class="qcard${anim?' enter':''}" id="tqcard" tabindex="-1" aria-label="Soal ${TO.i+1}"><div class="qhead"><span>${it.s}${T[it.k]?' · '+T[it.k].n:''}</span><span>${TO.i+1} / 110</span></div><div id="tq">${qHTML(it,TO.ans[TO.i]??null,false)}</div>
  <div class="row"><button id="tprev" ${TO.i==0?'disabled':''}>Sebelumnya</button><button id="tflag" aria-pressed="${!!TO.flag[TO.i]}">${ico('flag')} ${TO.flag[TO.i]?'Hapus tanda ragu':'Ragu-ragu'}</button><button class="pri" id="tnext" ${TO.i==109?'disabled':''}>Berikutnya</button></div></div>
  <div class="panel"><h2 style="font-size:16px">Nomor soal</h2><p class="sub">TWK</p><div class="nums">${sec(0,30)}</div><p class="sub">TIU</p><div class="nums">${sec(30,65)}</div><p class="sub">TKP</p><div class="nums">${sec(65,110)}</div><div class="legend"><span><i style="background:var(--ink)"></i>Dijawab</span><span><i style="background:light-dark(#f6e7cc,#3a3020)"></i>Ragu</span><span><i style="border:1px solid var(--line2)"></i>Kosong</span></div></div></div>`;
  clock();
  $('#tprev').onclick=()=>{TO.i--;tryout(1)};$('#tnext').onclick=()=>{TO.i++;tryout(1)};
  $('#tflag').onclick=()=>{TO.flag[TO.i]=!TO.flag[TO.i];tryout()};
  $('#tfin').onclick=()=>{const k=110-Object.keys(TO.ans).length;ask('Akhiri tryout?',k?`Masih ada ${k} soal belum dijawab. Soal kosong bernilai 0.`:'Semua soal sudah dijawab.',finish)};
- B.querySelector('.panel').onclick=e=>{const b=e.target.closest('[data-n]');if(b){TO.i=+b.dataset.n;tryout(1)}};
+ B.querySelector('.panel').onclick=e=>{const b=e.target.closest('[data-n]');if(b)gotoQuestion(+b.dataset.n)};
  $('#tq').onclick=e=>{const b=e.target.closest('.opt');if(b){TO.ans[TO.i]=+b.dataset.i;tryout()}}}
+function gotoQuestion(index){
+ if(!TO)return;
+ TO.i=index;tryout(1);
+ const card=$('#tqcard');if(!card)return;
+ if(window.matchMedia?.('(max-width:880px)').matches){
+  const bar=document.querySelector('.tbar');
+  const top=card.getBoundingClientRect().top+window.scrollY-(bar?bar.getBoundingClientRect().height:0)-12;
+  window.scrollTo(0,Math.max(0,top));
+ }
+ card.focus({preventScroll:true});
+}
 function clock(){const el=$('#timer');if(!el||!TO)return;const ms=Math.max(0,TO.end-Date.now()),m=Math.floor(ms/60000),s=Math.floor(ms%60000/1000);el.textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;el.classList.toggle('low',ms<5*60000);const c=$('#tcount');if(c)c.textContent=`${Object.keys(TO.ans).length} dari 110 terjawab`}
 function startTick(){clearInterval(tick);tick=setInterval(()=>{if(!TO||TO.done)return clearInterval(tick);if(Date.now()>=TO.end)return finish();clock()},1000)}
 function finish(){if(!TO||TO.done)return;TO.done=true;clearInterval(tick);const sc={TWK:0,TIU:0,TKP:0},r=[];

@@ -222,7 +222,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 #study-dialog small{color:var(--sec)}
 #study-dialog ul{padding-left:20px;line-height:1.55}
 #study-dialog h2{margin:6px 0}
-@media(max-width:780px){#daily-home:not([hidden]){grid-template-columns:minmax(0,1fr);padding:16px;gap:12px}.daily-main img{width:62px;height:auto}.daily-list button{align-items:flex-start;flex-direction:column}.daily-foot button{width:100%}.study-task{gap:8px}.study-task button{padding-inline:10px}.study-score{padding:14px}}
+@media(max-width:780px){#daily-home:not([hidden]){grid-template-columns:minmax(0,1fr);padding:16px;gap:12px}.daily-main img{width:62px;height:auto}.daily-list button{align-items:flex-start;flex-direction:column}.daily-foot button{width:100%}.study-task{gap:8px}.study-task button{padding-inline:10px}.study-score{padding:14px}#daily-home .study-title{display:contents}#daily-home .study-title .daily-main{order:1;grid-column:1/-1}#daily-home .study-quick{order:2}#daily-home .study-tasks{order:3}#daily-home .study-settings{order:4;justify-self:start}#daily-home .study-score{order:5}#daily-home .daily-foot{order:6}}
 @media(max-width:430px){.study-task{flex-wrap:wrap}.study-task div{flex-basis:80%}.study-task button{width:100%}.study-settings{width:auto}}
 </style>
 <section class="view" id="v-misi"><div class="qcard" id="daily-view"></div></section>
@@ -387,6 +387,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:880px){.nums{grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}.nums button{min-height:44px;font-size:13px}}
 .nums button.a{background:var(--ink);border-color:var(--ink);color:var(--bg)}.nums button.f{background:light-dark(#f6e7cc,#3a3020);border-color:light-dark(#d9a441,#a37b2c);color:var(--ink)}
 .nums button.c{outline:2px solid var(--red);outline-offset:1px}
+#tqcard:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .sub{font-size:13px;color:var(--mut);margin:16px 0 4px}.sub:first-of-type{margin-top:0}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:24px 0}
 .result-support{margin-top:24px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 20px;align-items:center;background:var(--raised);padding:18px}
