@@ -1,9 +1,11 @@
 (() => {
   const anchor = document.querySelector('#nav a[href="#tryout"]');
-  anchor?.insertAdjacentHTML(
-    "afterend",
-    '<a href="#leaderboard">Leaderboard</a><a href="#formasi">Formasi</a>',
-  );
+  if (anchor && !document.querySelector('#nav a[href="#leaderboard"]')) {
+    anchor.insertAdjacentHTML(
+      "afterend",
+      '<a href="#leaderboard">Leaderboard</a><a href="#formasi">Formasi</a>',
+    );
+  }
   const endpoint = "/api/competition";
   const esc = (x) =>
     String(x)

@@ -189,7 +189,7 @@
     return true;
   }
 
-  function create({uid,T,pool,GEN,inst,stats,rec,qHTML,practiceFeedback,hash,shuffle,scheduleSync,M,LS,scorePlan,practice}) {
+  function create({uid,T,pool,GEN,inst,stats,rec,qHTML,practiceFeedback,hash,shuffle,scheduleSync,M,LS,scorePlan,practice,onSummary}) {
     const key = 'skd26.daily.v1.' + uid;
     let state = empty(), volatile = false, current, filter = '', date = day();
     let loading = !!scheduleSync, pending = false;
@@ -351,25 +351,25 @@
         <div><strong>${t.type==='lesson'?'Pelajari':'Latihan'} ${T[t.k].n}</strong>
         <small>${T[t.k].s} · ${t.done?'Selesai':t.min+' menit'}</small></div>
         ${t.done?'':'<button data-'+t.type+'="'+t.k+'">'+(t.type==='lesson'?'Baca':'Latihan')+'</button>'}</div>`).join('');
-      home.innerHTML=`<div class="study-title"><div class="daily-main"><img src="/assets/daon.png" alt="" width="86" height="58">
-        <div><h2>Rencana Belajar Daon</h2><p>${finished} dari ${tasks.length+1} kegiatan selesai · ±${minutes} menit${timing}</p></div></div>
-        <button class="study-settings" data-settings>Atur rencana</button></div>
-        <div class="study-quick">
-        <span class="study-streak"><strong>Learning Streak · ${streakDays} hari</strong><small>Rekor ${state.best|0} hari</small></span>
-        <button class="study-bank" data-go="kesalahan">Bank Kesalahan (${ids.length})</button></div>
-        <div class="study-tasks"><div class="study-task">
-        <span class="study-mark ${n===5?'done':''}" aria-hidden="true">${n===5?'✓':'○'}</span>
-        <div><strong>Daily Mission Daon</strong><small>${n} / 5 soal · ${missionHint}${n===5?'':' · 10 menit'}</small>${bar(n)}</div>
-        <button class="pri" data-go="misi">${n===5?'Lihat hasil':n?'Lanjutkan misi':'Mulai misi'}</button></div>
-        ${todo}</div>
-        <div class="study-score"><strong>${score?'Skor '+score.total+' · ':''}Target ${goal}</strong>
-        <p>${gap}. ${finished===tasks.length+1?'Agenda hari ini selesai. Besok kita lanjut lagi!':light?'Fokus pada pengulangan menjelang ujian.':reason}</p>
-        ${!score?'<a class="study-baseline" href="#tryout">Ukur skor lewat tryout</a>':''}
-        <div class="daily-week" aria-label="Tujuh hari terakhir">${week}</div>
-        <p>${due} soal siap diulang</p>
-        ${due && !n && state.plan?.day!==date?'<p>Misi mendahulukan hingga 5 soal dari bank.</p>':''}</div>
+      const missionCta=n===5?'Lihat hasil':n?'Lanjutkan misi':'Mulai misi';
+      const missionTitle=n===5?'Misi hari ini selesai.':n>0?'Lanjutkan, tinggal '+(5-n)+' soal.':'Satu sesi kecil untuk hari ini.';
+      home.innerHTML=`<div class="plan-top"><div class="plan-title"><div><div class="eyebrow">Rencana Belajar Daon</div><h2>${missionTitle}</h2><p>${finished} dari ${tasks.length+1} kegiatan selesai · ±${minutes} menit${timing}</p></div></div>
+        <button class="study-settings pill" data-settings>Atur rencana</button></div>
+        <div class="mission-card">
+         <img class="mission-daon" src="/assets/daon.png" alt="" width="120" height="80">
+         <div class="mission-copy"><div class="eyebrow">Daily Mission Daon</div>
+         <div class="mission-line">${n} dari 5 soal<span>${missionHint}${n===5?'':' · ±10 menit'}</span></div>${bar(n)}</div>
+         <button class="pri pill mission-cta" data-go="misi">${missionCta}</button>
+        </div>
+        <div class="plan-stats">
+         <div class="plan-stat"><small>Learning streak</small><b>${streakDays} hari</b><span>Rekor ${state.best|0} hari</span></div>
+         <button class="plan-stat" data-go="kesalahan"><small>Bank Kesalahan</small><b>${ids.length} soal</b><span>${due} jatuh tempo</span></button>
+         <div class="plan-stat"><small>Target</small><b>${goal}</b><span>${gap}</span></div>
+        </div>
+        ${tasks.length?'<div class="agenda-head"><h3>Agenda hari ini</h3><span>±'+minutes+' menit</span></div><div class="study-tasks">'+todo+'</div>':''}
         <div class="daily-foot"><a href="#perjalanan">Perjalanan Seleksi CPNS →</a><a href="#perjalanan" data-notice-badge hidden></a><small data-daily-status>${note()}</small></div>`;
       window.SKDNotices?.watch(uid);
+      onSummary?.();
     }
     function journey() {
       const marks=state.journey||{};
@@ -547,12 +547,23 @@
       if(location.hash==='#misi' && oldPlan!==JSON.stringify(state.plan)) render();
       if(location.hash==='#kesalahan' && !current && !root.querySelector('[data-next]')) render();
     });
+    function snapshot() {
+      read();
+      const ids=entries(), plan=todayPlan();
+      const week=Array.from({length:7},(_,i)=>{
+        const d=date-6+i, label=['Min','Sen','Sel','Rab','Kam','Jum','Sab'][new Date(d*86400000).getUTCDay()];
+        return {label,done:state.days.includes(d)};
+      });
+      return {mission:count(),bank:ids.length,due:ids.filter(id=>state.bank[id].due<=date).length,
+        streak:streak(state,date),best:state.best|0,goal:preferences().goal,
+        focus:plan.focus,focusName:T[plan.focus]?.n||'',reason:plan.reason,score:plan.score,week};
+    }
     function rollover() {
       if (day()!==date) render();
     }
     window.addEventListener('focus',rollover);
     setInterval(rollover,30000);
-    return {render,capture,summary,reconcile,settled,uid,setGoal:goal=>setStudy({goal})};
+    return {render,capture,summary,reconcile,settled,uid,snapshot,setGoal:goal=>setStudy({goal})};
   }
   window.DaonDaily={create,day,empty,record,streak,answer,planFor,mergeDaily,agenda,checklist,stages};
 })();

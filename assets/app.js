@@ -39,6 +39,16 @@ function historyDashboard(){
  const latest=tryouts[0];
  const average=totalTryout?Math.round(tryouts.reduce((sum,h)=>sum+h.TWK+h.TIU+h.TKP,0)/totalTryout):0;
  const best=totalTryout?Math.max(...tryouts.map(h=>h.TWK+h.TIU+h.TKP)):0;
+ const latestTotal=latest?latest.TWK+latest.TIU+latest.TKP:null;
+ const goal=homeGoalFor();
+ const rec=latest?recommendTopic(latest,goal):null;
+ const latestBox=$('#history-latest');
+ if(latestBox)latestBox.innerHTML=latest?`<section class="history-latest" aria-label="Ringkasan skor terbaru"><div class="rank-latest">
+  <div class="rank-score"><div class="eyebrow">Skor terakhir</div><div class="rank-big">${latestTotal}<span>/ 550</span></div><p class="rank-meta">${esc(latest.d||'')} · ${latest.ok?'Semua ambang terpenuhi':'Ada ambang yang belum terpenuhi'}</p><div class="rank-meter" aria-label="Skor ${latestTotal} dari 550, target ${goal}"><i style="width:${Math.min(100,latestTotal/550*100)}%"></i><s style="left:${Math.max(0,Math.min(100,goal/550*100))}%"></s></div><div class="rank-scale"><span>0</span><span>Target ${goal}</span><span>550</span></div><div class="rank-target-row"><span>Target pribadi <b>${goal}</b></span><span>${latestTotal>=goal?'Tercapai':'Kurang '+(goal-latestTotal)+' poin'}</span></div></div>
+  <div class="rank-targetcard"><div class="eyebrow">Ambang tiap subtes</div><div class="rank-subtests">${PG.map(([s,p,m])=>`<div class="rank-sub"><div class="subtop"><span>${s}</span><b>${latest[s]}/${m}</b></div><div class="bar"><i style="width:${Math.min(100,latest[s]/m*100)}%"></i><s style="left:${p/m*100}%"></s></div><div class="threshold">Ambang ${p}${latest[s]<p?' · kurang '+(p-latest[s]):''}</div></div>`).join('')}</div></div>
+  <div class="rank-rec"><div class="eyebrow">Rekomendasi utama</div>${rec?`<h3>Latih ${esc(rec.n)}</h3><p>${scorePlan(latest,[],goal).below.length?'Prioritaskan ambang '+(scorePlan(latest,[],goal).below[0].s)+' sambil menemukan pola soal yang sering terlewat.':'Perkuat '+rec.s+' untuk mengejar target '+goal+' dengan langkah yang terukur.'}</p><button class="pri pill" type="button" data-history-practice="${esc(rec.k)}">Latih ${esc(rec.n)}</button><p class="rank-basis">${esc(rec.note||'')}</p>`:''}</div>
+ </div></section>`:'<section class="history-latest"><div class="history-empty">Belum ada skor tryout. Selesaikan satu simulasi untuk melihat skor nyata, target, dan ambang tiap subtes di sini.</div></section>';
+ if(latestBox)latestBox.onclick=e=>{const b=e.target.closest('[data-history-practice]');if(b)practiceTopic(b.dataset.historyPractice)};
  $('#history-stats').innerHTML=[
   ['Total latihan',totalPractice,'sesi latihan'],
   ['Total tryout',totalTryout,'simulasi selesai'],
@@ -737,15 +747,50 @@ function hasLearningProgress(){
 }
 function arrangeHome(){
  const view=$('#v-beranda'),hero=view?.querySelector('.hero'),daily=$('#daily-home');
- if(!view||!hero||!daily)return;
+ if(!view||!hero||!daily)return false;
  const returning=hasLearningProgress();
  view.classList.toggle('returning',returning);
  view.classList.toggle('beginner',!returning);
- if(returning){if(daily.nextElementSibling!==hero)hero.before(daily);}
- else if(hero.nextElementSibling!==daily)hero.after(daily);
+ const planBody=$('#beginnerPlanBody'),planDetails=$('#beginnerPlan'),homeMain=view.querySelector('.home-main');
+ if(returning){
+  if(planDetails)planDetails.hidden=true;
+  if(homeMain&&daily.parentElement!==homeMain)hero.before(daily);
+ } else {
+  if(planDetails)planDetails.hidden=false;
+  if(planBody&&daily.parentElement!==planBody)planBody.append(daily);
+ }
+ const dateText=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'});
+ const kicker=$('#homeKicker'),title=$('#homeTitle'),lead=$('#homeLead');
+ if(kicker)kicker.textContent=dateText+' · CPNS 2026';
+ if(title)title.textContent=returning?'Lanjutkan langkah kecil hari ini.':'Persiapan SKD yang tenang dan terarah.';
+ if(lead)lead.textContent=returning?'Misi, agenda, dan targetmu sudah disiapkan. Mulai dari yang paling dekat, lalu jaga ritme.':'Mulai latihan per topik atau coba tryout untuk melihat posisimu. Tidak perlu sempurna untuk memulai.';
+ return returning;
+}
+function homeGoalFor(){
+ const saved=Number(LS.get(goalKeyFor(accessState.userId),null));
+ return Number.isInteger(saved)&&saved>=1&&saved<=550?saved:(daily?.snapshot?.().goal||425);
+}
+function renderHomeSide(){
+ const host=$('#homeSnapshot');if(!host)return;
+ if(accessState.checking||accessState.error){host.innerHTML='';return}
+ const snap=daily?.snapshot?.();
+ const hist=LS.get('skd26.hist',[]),last=hist[0];
+ const total=last?last.TWK+last.TIU+last.TKP:null;
+ const goal=homeGoalFor();
+ const streak=snap?.streak??0,best=snap?.best??0;
+ const week=snap?.week||[];
+ const weekHtml=week.map(d=>'<span class="'+(d.done?'on':'')+'" title="'+(d.done?'Selesai':'Belum selesai')+'">'+esc(d.label)+'</span>').join('');
+ const pct=total!=null?Math.min(100,total/550*100):0;
+ const targetPct=Math.max(0,Math.min(100,goal/550*100));
+ const lastSub=last?'<div class="side-substats"><div><span>TWK</span><b>'+last.TWK+'/150</b></div><div><span>TIU</span><b>'+last.TIU+'/175</b></div><div><span>TKP</span><b>'+last.TKP+'/225</b></div></div>':'';
+ host.innerHTML='<section class="side-card"><div class="side-head"><span class="side-eyebrow">Learning streak</span><span class="side-meta">Rekor '+best+' hari</span></div><div class="side-big">'+streak+'<span>hari</span></div>'+(weekHtml?'<div class="side-week" aria-label="Tujuh hari terakhir">'+weekHtml+'</div>':'')+'<p class="side-note">'+(streak?'Satu sesi kecil hari ini menjaga ritme.':'Selesaikan Daily Mission untuk memulai streak.')+'</p></section>'
+ +'<section class="side-card"><div class="side-head"><span class="side-eyebrow">Skor terakhir</span><span class="side-meta">'+(last?esc(last.d):'Belum ada tryout')+'</span></div>'
+ +(last?'<div class="side-big">'+total+'<span>/ 550</span></div><div class="side-meter" aria-label="Skor '+total+' dari 550, target '+goal+'"><i style="width:'+pct+'%"></i><s style="left:'+targetPct+'%"></s></div><div class="side-head" style="margin-top:8px"><span class="side-meta">Target '+goal+'</span><span class="side-meta">'+(total>=goal?'Tercapai':'Kurang '+(goal-total)+' poin')+'</span></div>'+lastSub+'<a class="side-link" href="#riwayat">Lihat progres →</a>':'<p class="side-empty">Tryout pertamamu akan mengisi grafik skor dan target di sini.</p><a class="side-link" href="#tryout">Coba tryout →</a>')
+ +'</section><section class="side-card"><div class="side-head"><span class="side-eyebrow">Bank Kesalahan</span><span class="side-meta">'+(snap?.due??0)+' jatuh tempo</span></div><div class="side-big">'+(snap?.bank??0)+'<span>soal</span></div><p class="side-note">Soal yang salah atau skor rendah diulang bertahap sampai tuntas.</p><div class="row"><button class="pill" type="button" data-side-go="kesalahan">Tinjau Bank Kesalahan</button></div></section>'
+ +(snap?.focusName?'<section class="side-card side-focus"><div class="side-head"><span class="side-eyebrow">Prioritas Daon</span><span class="side-meta">'+esc(T[snap.focus]?.s||'')+'</span></div><div class="focus-topic">'+esc(snap.focusName)+'</div><p>'+esc(snap.reason||'Pilih topik ini untuk menjaga ritme belajar.')+'</p><button class="pill ghost" type="button" data-side-topic="'+snap.focus+'">Latih '+esc(snap.focusName)+'</button></section>':'');
 }
 function home(){if(accessState.checking||accessState.error){setProgressSyncStatus('Memeriksa akun…',false);$('#reco').innerHTML='';$('#pgmeters').innerHTML=PG.map(([s,p,m])=>'<div class="pgrow"><div class="top"><span>'+s+' <span class="mut">· ambang umum '+p+'</span></span><span>maks '+m+'</span></div><div class="bar"><i style="width:0%"></i><s style="left:'+p/m*100+'%"></s></div></div>').join('');$('#board').innerHTML=Array.from({length:110},(_,i)=>'<span class="'+(i<30?'t':i<65?'i':'k')+'">'+(i+1)+'</span>').join('');$('#legend').innerHTML='<span><i style="background:light-dark(#f7dde1,#3d2226)"></i>TWK 1–30</span><span><i style="background:light-dark(#f6e7cc,#3a3020)"></i>TIU 31–65</span><span><i style="background:light-dark(#dfe5ec,#232a33)"></i>TKP 66–110</span>';$('#prog').innerHTML='<p class="sec">Memeriksa progres akun…</p>';$('#practice-hist').innerHTML='<p class="sec">Memeriksa riwayat latihan…</p>';$('#hist').innerHTML='<p class="sec">Memeriksa riwayat tryout…</p>';return}$('#cd').textContent='Jan–Mar';
- arrangeHome();
+ arrangeHome();renderHomeSide();
  const hist=LS.get('skd26.hist',[]),last=hist[0];
  $('#pgmeters').innerHTML=PG.map(([s,p,m])=>{const v=last?last[s]:0;return `<div class="pgrow"><div class="top"><span>${s} <span class="mut">· ambang ${p}</span></span><span>${last?v+' / '+m:'maks '+m}</span></div><div class="bar"><i style="width:${v/m*100}%"></i><s style="left:${p/m*100}%"></s></div></div>`}).join('');
  const r=last&&last.r;
@@ -759,6 +804,12 @@ function home(){if(accessState.checking||accessState.error){setProgressSyncStatu
  $('#practice-hist').innerHTML=practiceHist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th>Topik</th><th class="n">Hasil</th><th class="n">Capaian</th></tr>${practiceHist.slice(0,8).map(h=>`<tr><td>${esc(h.d)}</td><td>${esc(h.subtest+' · '+h.title)}</td><td class="n">${h.tkp?h.bestScores+' skor 5':h.correct+' benar / '+h.total}</td><td class="n">${h.pct}%</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada sesi latihan. Pilih topik dan mulai latihan untuk membangun progres di sini.</p>';
  $('#hist').innerHTML=hist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th class="n">TWK</th><th class="n">TIU</th><th class="n">TKP</th><th class="n">Total</th><th>Status</th></tr>${hist.map(h=>`<tr><td>${esc(h.d)}</td><td class="n">${h.TWK}</td><td class="n">${h.TIU}</td><td class="n">${h.TKP}</td><td class="n">${h.TWK+h.TIU+h.TKP}</td><td class="${h.ok?'pass':'fail'}">${h.ok?'Memenuhi ambang umum':'Belum memenuhi ambang umum'}</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada tryout. Hasil tryout pertamamu akan tercatat di sini dan ditampilkan per nomor di papan soal.</p>'}
 $('#reco').onclick=e=>{const b=e.target.closest('[data-go]');if(b){lk=b.dataset.go;LSess=null;location.hash='latihan'}};
+$('#homeSnapshot')?.addEventListener('click',e=>{
+ const go=e.target.closest('[data-side-go]');
+ if(go){location.hash=go.dataset.sideGo;return}
+ const topic=e.target.closest('[data-side-topic]');
+ if(topic)practiceTopic(topic.dataset.sideTopic);
+});
 
 /* ---------- materi ---------- */
 let mSel='TWK';
@@ -827,7 +878,7 @@ function buildPilot(){
  items.form='SET'+key;
  return items;
 }
-function tryout(anim){const B=$('#tbody');
+function tryout(anim){syncExamMode();const B=$('#tbody');
  if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi beta berisi 110 soal. Tryout biasa memakai soal acak. Timer dimulai saat kamu memilih mode dan sesi berakhir otomatis saat waktu habis.</p></div></div>
   <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang simulasi</dt><dd>Kebutuhan umum: TWK minimal 65, TIU minimal 80, dan TKP minimal 166. Ketiganya merupakan syarat terpisah.</dd><dt>Durasi khusus</dt><dd>130 menit bagi pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus penyandang disabilitas. Simulasi situs memakai 100 menit sebagai pengaturan standar.</dd><dt>Skor beta</dt><dd>Skor TKP mengikuti rubrik editorial Belajar SKD. Hasil simulasi tidak memprediksi kelulusan.</dd></dl>
   <p class="sm mut"><strong>Pilot bersifat sukarela.</strong> Kamu mendapat satu dari 10 paket tetap berdasarkan ID acak di browser ini. Ekspor CSV dibuat di perangkatmu hanya jika kamu memilih mengunduhnya. Tidak meminta nama atau email dan tidak mengirim jawaban otomatis. Seperti tryout biasa, skor dan ringkasan hasil per soal tetap disinkronkan ke riwayat akun.</p>
@@ -843,11 +894,11 @@ function tryout(anim){const B=$('#tbody');
     const byId=new Map(BANK.map(q=>[q.id,q]));
     const items=ticket.ids.map((id,i)=>({...inst(byId.get(id)),s:i<30?'TWK':i<65?'TIU':'TKP'}));
     TO={items,ans:{},flag:{},i:0,end:ticket.end,done:false,pilot:false,rankId:ticket.id};
-    startTick();tryout(1);
+    startTick();tryout(1);gotoQuestion(0);
    }catch(err){b.disabled=false;$('#rankNote').textContent=err.message}
   };
-  $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:false};startTick();tryout(1)};
-  $('#tpilot').onclick=()=>{const items=buildPilot();if(!items){alert('Paket pilot memerlukan bank soal v3 yang sudah termuat lengkap. Muat ulang halaman lalu coba lagi.');return}TO={items,ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:true,pilotForm:items.form,pilotSessionId:progressId('pilot')+'-'+items.form};startTick();tryout(1)};return}
+  $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:false};startTick();tryout(1);gotoQuestion(0)};
+  $('#tpilot').onclick=()=>{const items=buildPilot();if(!items){alert('Paket pilot memerlukan bank soal v3 yang sudah termuat lengkap. Muat ulang halaman lalu coba lagi.');return}TO={items,ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false,pilot:true,pilotForm:items.form,pilotSessionId:progressId('pilot')+'-'+items.form};startTick();tryout(1);gotoQuestion(0)};return}
  if(TO.done)return result();
  const it=TO.items[TO.i],sec=(a,b)=>TO.items.slice(a,b).map((_,j)=>{const i=a+j;return `<button data-n="${i}" class="${TO.flag[i]?'f':TO.ans[i]!=null?'a':''}${i==TO.i?' c':''}" aria-label="Soal ${i+1}">${i+1}</button>`}).join('');
  B.innerHTML=`<div class="tbar"><span class="timer" id="timer" role="timer"></span><span class="sm mut" id="tcount"></span><span style="margin-left:auto"></span><button class="pri" id="tfin">Selesai</button></div>
@@ -855,7 +906,7 @@ function tryout(anim){const B=$('#tbody');
  <div class="row"><button id="tprev" ${TO.i==0?'disabled':''}>Sebelumnya</button><button id="tflag" aria-pressed="${!!TO.flag[TO.i]}">${ico('flag')} ${TO.flag[TO.i]?'Hapus tanda ragu':'Ragu-ragu'}</button><button class="pri" id="tnext" ${TO.i==109?'disabled':''}>Berikutnya</button></div></div>
  <div class="panel"><h2 style="font-size:16px">Nomor soal</h2><p class="sub">TWK</p><div class="nums">${sec(0,30)}</div><p class="sub">TIU</p><div class="nums">${sec(30,65)}</div><p class="sub">TKP</p><div class="nums">${sec(65,110)}</div><div class="legend"><span><i style="background:var(--ink)"></i>Dijawab</span><span><i style="background:light-dark(#f6e7cc,#3a3020)"></i>Ragu</span><span><i style="border:1px solid var(--line2)"></i>Kosong</span></div></div></div>`;
  clock();
- $('#tprev').onclick=()=>{TO.i--;tryout(1)};$('#tnext').onclick=()=>{TO.i++;tryout(1)};
+ $('#tprev').onclick=()=>gotoQuestion(TO.i-1);$('#tnext').onclick=()=>gotoQuestion(TO.i+1);
  $('#tflag').onclick=()=>{TO.flag[TO.i]=!TO.flag[TO.i];tryout()};
  $('#tfin').onclick=()=>{const k=110-Object.keys(TO.ans).length;ask('Akhiri tryout?',k?`Masih ada ${k} soal belum dijawab. Soal kosong bernilai 0.`:'Semua soal sudah dijawab.',finish)};
  B.querySelector('.panel').onclick=e=>{const b=e.target.closest('[data-n]');if(b)gotoQuestion(+b.dataset.n)};
@@ -909,6 +960,22 @@ function scorePlan(scores,topics,goal){
  return {total,gap,gains,below:rows.filter(r=>r.need),focus:gains.length?gains:rows.slice(0,1),
   projected:total+gains.reduce((n,r)=>n+r.gain,0)};
 }
+function recommendTopic(latest,goal){
+ const plan=scorePlan(latest,[],goal);
+ const sub=plan.below[0]?.s||plan.focus?.[0]?.s||'TIU';
+ const snap=daily?.snapshot?.();
+ if(snap?.focus&&T[snap.focus]){
+  return {k:snap.focus,n:T[snap.focus].n,s:T[snap.focus].s,basis:'agenda Daon',note:'Sejalan dengan agenda adaptif Daon hari ini.'};
+ }
+ const list=TOP[sub]||[];
+ const practiced=list.filter(t=>acc(t.k)!=null).sort((x,y)=>acc(x.k)-acc(y.k));
+ if(practiced.length){
+  const pick=practiced[0];
+  return {k:pick.k,n:pick.n,s:sub,basis:'statistik latihan',note:'Berdasarkan capaian latihan tersimpan; rincian per sesi tryout ada di halaman hasil.'};
+ }
+ const pick=list.find(t=>t.b)||list[0]||T.der;
+ return {k:pick.k,n:pick.n,s:sub,basis:'urutan topik',note:'Belum ada data latihan; topik dipilih dari prioritas subtes.'};
+}
 function resultSupport(){
  const slot=$('#result-support');
  const key='skd26.support.'+(accessState.userId||'guest');
@@ -921,7 +988,7 @@ function resultSupport(){
   <h3></h3><p class="sm sec">Kalau latihan ini membantu, kamu bisa traktir Daon es cendol lewat Trakteer. Dukunganmu ikut menjaga akses belajar tetap gratis.</p>
   <div class="row"><button type="button">Nanti aja</button></div>`;
  const link=$('#support-home').cloneNode(true);
- link.removeAttribute('id');
+ link.removeAttribute('id');link.classList?.remove('support-global');
  const later=card.querySelector('button');
  later.before(link);
  let dismissed=false;
@@ -929,7 +996,7 @@ function resultSupport(){
  const observer=new IntersectionObserver(entries=>{
   if(!card.isConnected||!entries.some(e=>e.isIntersecting&&e.intersectionRatio>=0.5))return;
   observer.disconnect();
-  if(LS.get(key,0)>Date.now()){dismissed=true;card.remove();return}
+  if(LS.get(key,0)>Date.now()){dismissed=true;card.remove();document.body?.classList?.remove('has-result-support');return}
   snooze(7);
   window.trackSupport?.("card_view");
  },{threshold:0.5});
@@ -939,6 +1006,7 @@ function resultSupport(){
   dismissed=true;
   snooze(30);
   card.remove();
+  document.body?.classList?.remove('has-result-support');
   $('#tnew').focus({preventScroll:true});
  };
  return (goal,reached)=>{
@@ -977,9 +1045,19 @@ function scoreCoach(topics,passed){
   const changes=gains.map(r=>r.s==='TKP'?`${r.gain} poin TKP`:`${r.gain/5} jawaban benar di ${r.s}`);
   const example=changes.length?`<p>Dengan tambahan ${changes.join(' dan ')}, skormu bisa jadi <b>${projected}</b> jika nilai lain tetap.</p>`:'';
   const practice=focus.filter(r=>r.topic&&T[r.topic.k]&&M[r.topic.k]&&(GEN[r.topic.k]||pool(r.topic.k).length));
+  const primaryPractice=practice[0];
   const notes=practice.map(({s,topic:x})=>`<li><b>${s} · ${esc(x.n)}</b><span class="sm mut" style="display:block">${x.tkp?x.score+' dari '+x.max+' poin':x.correct+' dari '+x.count+' benar'}${x.count>x.answered?' · '+(x.count-x.answered)+' kosong':''}</span></li>`).join('');
   $('#goal-summary').innerHTML=`<h3>${heading}</h3><p>${first}</p>${example}${notes?'<ul>'+notes+'</ul>':''}`;
-  $('#goal-practice').innerHTML=practice.map(({topic:x},i)=>`<button class="${i?'':'pri'}" data-practice="${esc(x.k)}">Latih ${esc(x.n)}</button>`).join('');
+  $('#goal-practice').innerHTML=primaryPractice?`<button class="pri" data-practice="${esc(primaryPractice.topic.k)}">Latih ${esc(primaryPractice.topic.n)}</button>`:'';
+  const resultTarget=$('#resultTarget');
+  if(resultTarget)resultTarget.innerHTML=`<span class="eyebrow">Target pribadi</span><strong>${gap?('Kurang '+gap+' poin'):'Tercapai'}</strong><small>Target ${goal}</small>`;
+  const marker=$('#resultMeter s');
+  if(marker)marker.style.left=Math.max(0,Math.min(100,goal/550*100))+'%';
+  const meter=$('#resultMeter');
+  if(meter)meter.setAttribute('aria-label','Skor '+total+' dari 550, target '+goal);
+  const meterTarget=$('#resultMeterTarget');
+  if(meterTarget)meterTarget.textContent='Target '+goal;
+  document.body.classList.toggle('has-result-support',location.hash==='#tryout'&&Boolean($('#result-support .result-support')));
  }
  function save(goal){
   if(!valid(goal))return;
@@ -1063,9 +1141,18 @@ function evaluationMarkup(topics){
 }
 function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166;
  const topics=evaluationDashboard();
- $('#tbody').innerHTML=`<div class="head"><div><h1>Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Memenuhi indikator simulasi ambang batas kebutuhan umum':'Belum memenuhi indikator simulasi kebutuhan umum; periksa nilai tiap subtes'}</p></div></div>
+ const savedGoal=Number(LS.get(goalKeyFor(accessState.userId),null));
+ const goal=Number.isInteger(savedGoal)&&savedGoal>=1&&savedGoal<=550?savedGoal:(daily?.snapshot?.().goal||425);
+ const pct=Math.min(100,tot/550*100),tpct=Math.max(0,Math.min(100,goal/550*100));
+ $('#tbody').innerHTML=`<div class="head"><div><div class="eyebrow">Hasil tryout · ${TO.items.length} soal</div><h1 style="margin-top:6px">Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Memenuhi indikator simulasi ambang batas kebutuhan umum':'Belum memenuhi indikator simulasi kebutuhan umum; periksa nilai tiap subtes'}</p></div></div>
+ <section class="result-hero" aria-label="Ringkasan skor tryout">
+  <div class="result-scoreline"><div><div class="eyebrow">Skor total</div><div class="result-score">${tot}<span>/ 550</span></div></div></div>
+  <div class="result-target" id="resultTarget"><span class="eyebrow">Target pribadi</span><strong>${tot>=goal?'Tercapai':'Kurang '+(goal-tot)+' poin'}</strong><small>Target ${goal}</small></div>
+  <div class="result-meter" id="resultMeter" aria-label="Skor ${tot} dari 550, target ${goal}"><i style="width:${pct}%"></i><s style="left:${tpct}%"></s></div>
+  <div class="result-meter-labels"><span>0</span><span id="resultMeterTarget">Target ${goal}</span><span>550</span></div>
+  <div class="result-verdict ${ok?'':'fail'}">${ok?'Semua ambang subtes terpenuhi.':'Ada ambang subtes yang belum terpenuhi.'}</div>
+ </section>
  <p class="sm mut">Hasil beta ini tidak memprediksi kelulusan. Skor TKP mengikuti rubrik editorial Belajar SKD.</p>
- <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
  <section id="score-coach" class="panel"></section>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <div class="row" style="margin-top:0"><button id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button><a href="#kesalahan">Bank Kesalahan</a><a href="#perjalanan">Perjalanan seleksi</a></div>
@@ -1082,7 +1169,8 @@ function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>
  }
  $('#tryout-evaluation').onclick=e=>{const b=e.target.closest('[data-eval-materi]');if(b){const key=b.dataset.evalMateri;mSel=T[key]?.s||'TWK';location.hash='materi'}};
  if(TO.pilot){const exportButton=$('#tpilot-export'),resetButton=$('#tpilot-reset');if(exportButton)exportButton.onclick=()=>{const status=$('#tpilot-export-status');try{const result=window.SKD_PILOT_CAPTURE.download({items:TO.items,answers:TO.ans,session:TO.pilotSessionId});if(status)status.textContent='Berhasil membuat '+result.filename+' dengan '+result.rowCount+' baris respons. File tidak dikirim otomatis; serahkan secara sukarela kepada pengelola pilot.'}catch(error){if(status)status.textContent='Ekspor belum berhasil: '+error.message}};if(resetButton)resetButton.onclick=()=>{const status=$('#tpilot-export-status');const id=window.SKD_PILOT_CAPTURE.resetParticipantId();if(status)status.textContent='ID peserta baru siap digunakan: '+id}}
- $('#tnew').onclick=()=>{TO=null;tryout(1)};$('#thome').onclick=()=>location.hash='beranda'}
+ $('#tnew').onclick=()=>{TO=null;tryout(1)};$('#thome').onclick=()=>location.hash='beranda';
+ window.scrollTo(0,0);}
 function ask(t,x,fn){const d=$('#modal');$('#mtitle').textContent=t;$('#mtext').textContent=x;$('#myes').onclick=()=>{d.close();fn()};$('#mno').onclick=()=>d.close();try{d.showModal()}catch(e){d.setAttribute('open','')}}
 
 /* ---------- sumber ---------- */
@@ -1121,14 +1209,26 @@ function competitionPage(page){
    lk=key;LSess=null;location.hash='latihan';
  });
 }
+const VIEW_LABELS={beranda:'Hari ini',misi:'Daily Mission',kesalahan:'Bank Kesalahan',perjalanan:'Perjalanan seleksi',materi:'Materi',latihan:'Latihan',tryout:'Tryout',formasi:'Formasi',leaderboard:'Peringkat',riwayat:'Progres',sumber:'Sumber',akses:'Akses'};
+function syncExamMode(){document.body.classList.toggle('exam-mode',location.hash==='#tryout'&&!!TO&&!TO.done)}
+function updateShell(v){
+ const crumb=$('#crumbSection');if(crumb)crumb.textContent=VIEW_LABELS[v]||'Belajar';
+ const date=$('#topbarDate');if(date&&!date.textContent)date.textContent=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'});
+ document.querySelectorAll('#mobileNav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));
+ const sheet=$('#mobileMenuSheet');if(sheet)sheet.hidden=true;
+ const menuBtn=$('#mobileMenuBtn');if(menuBtn)menuBtn.setAttribute('aria-expanded','false');
+ document.body.classList.toggle('has-result-support',v==='tryout'&&Boolean($('#result-support .result-support')));
+ syncExamMode();
+}
 function route(){
  const requested=location.hash.slice(1),target=V.includes(requested)?requested:'beranda';
  const blocked=ACCESS_PROTECTED.has(target)&&(accessState.checking||accessState.error||(accessState.requiresDonation&&!accessState.fullAccess));
  const v=blocked?'akses':target;
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
+ updateShell(v);
  if(!accessState.checking&&!accessState.error&&(!accessState.requiresDonation||accessState.fullAccess)&&window.DaonDaily){
-  daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf,M,LS,scorePlan,practice:practiceTopic,scheduleSync:accessState.authenticated&&accessState.userId?scheduleProgressSync:null});
+  daily??=window.DaonDaily.create({uid:accessState.userId||'guest',T,pool,GEN,inst,stats:()=>ST,rec,qHTML,practiceFeedback,hash:stableProgressHash,shuffle:shuf,M,LS,scorePlan,practice:practiceTopic,scheduleSync:accessState.authenticated&&accessState.userId?scheduleProgressSync:null,onSummary:renderHomeSide});
   if(v==='beranda')daily.summary();
  }
  if(v==='misi'||v==='kesalahan'||v==='perjalanan'){
@@ -1229,4 +1329,38 @@ document.getElementById("homePracticeBtn")?.addEventListener("click", () => { lo
  });
  window.addEventListener("resize",()=>{if(!menu.hidden)position()});
  window.addEventListener("scroll",()=>{if(!menu.hidden)close()},{passive:true});
+})();
+
+/* ---------- mobile menu sheet ---------- */
+(() => {
+ const button=document.getElementById('mobileMenuBtn');
+ const sheet=document.getElementById('mobileMenuSheet');
+ if(!button||!sheet)return;
+ const close=()=>{sheet.hidden=true;button.setAttribute('aria-expanded','false')};
+ button.addEventListener('click',()=>{
+  const opening=sheet.hidden;
+  sheet.hidden=!opening;
+  button.setAttribute('aria-expanded',String(opening));
+  if(opening)requestAnimationFrame(()=>sheet.querySelector('a,button')?.focus({preventScroll:true}));
+ });
+ document.getElementById('mobileSheetClose')?.addEventListener('click',()=>{close();button.focus({preventScroll:true})});
+ sheet.addEventListener('click',event=>{if(event.target.closest('a'))close()});
+ document.addEventListener('pointerdown',event=>{
+  if(!sheet.hidden&&!sheet.contains(event.target)&&!button.contains(event.target))close();
+ });
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!sheet.hidden){event.preventDefault();close();button.focus({preventScroll:true})}});
+ window.addEventListener('hashchange',close);
+})();
+
+/* ---------- skip link: focus current content without changing route ---------- */
+(() => {
+ const skip=document.querySelector('.skip-link');
+ const main=document.getElementById('main-content');
+ if(!skip||!main)return;
+ skip.addEventListener('click',event=>{
+  event.preventDefault();
+  main.setAttribute('tabindex','-1');
+  main.focus({preventScroll:true});
+  main.scrollIntoView({block:'start'});
+ });
 })();

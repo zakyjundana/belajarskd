@@ -57,6 +57,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible
 @media(max-width:600px){.account-menu{width:min(240px,calc(100vw - 24px));padding:7px}.account-menu a{padding:13px 12px;min-height:44px;display:flex;align-items:center}}
 </style>
 <link rel="stylesheet" href="/assets/competition.css">
+<link rel="stylesheet" href="/assets/revamp.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -65,91 +66,76 @@ button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible
  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4m0 0h13l-2 4 2 4H4"/></symbol>
  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 0-3 3z"/><path d="M5 4v16"/></symbol>
+ <symbol id="i-pencil" viewBox="0 0 24 24"><path d="m4 20 4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10z"/><path d="m13.5 6.5 4 4"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 2.5M9 2h6"/></symbol>
+ <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10m5 10V4m5 16v-7m5 7H2"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+ <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8m-4-4v4M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 6H3v2a3 3 0 0 0 3 3m11-5h4v2a3 3 0 0 1-3 3"/></symbol>
+ <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h5a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h7"/></symbol>
+ <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8v.5"/></symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6m-6 4h6"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
 </svg>
+<a class="skip-link" href="#main-content">Lewati ke konten</a>
 
 
 
 <style>
-header{background:var(--card);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
-.logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px;color:var(--ink);text-decoration:none;flex:none}
-.flag{width:20px;height:14px;border-radius:3px;border:1px solid var(--line2);background:linear-gradient(var(--red) 50%,#fff 50%);flex:none}
-nav{display:flex;align-items:center;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-nav a{display:flex;align-items:center;box-sizing:border-box;min-height:44px;line-height:1.2;flex:none;color:var(--sec);text-decoration:none;padding:8px 12px;border-radius:8px;font-size:15px;font-weight:500;transition:background-color 150ms var(--ease),color 150ms var(--ease)}
-nav a:hover{color:var(--ink)}nav a.on{background:var(--raised);color:var(--ink)}
-@media(max-width:600px){header .wrap{flex-wrap:wrap;gap:4px;padding-block:8px}nav{margin-left:-12px;width:calc(100% + 12px)}}
-main.wrap{padding-top:40px;padding-bottom:80px}
 .view{display:none}.view.on{display:block}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px}
-.lead{font-size:17px;color:var(--sec);max-width:62ch;margin-top:12px}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}
-
-.account-menu-logout{display:block;width:100%;min-height:44px;padding:11px 12px;border:0;border-top:1px solid var(--line);border-radius:0 0 8px 8px;margin-top:5px;background:transparent;color:var(--sec);font:inherit;font-size:14px;text-align:left;cursor:pointer}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.lead{font-size:16px;color:var(--sec);max-width:62ch;margin-top:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:20px}
+.account-menu-logout{display:flex;align-items:center;width:100%;min-height:44px;padding:10px 12px;border:0;border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:4px;background:transparent;color:var(--sec);font:inherit;font-size:14px;text-align:left;cursor:pointer}
 .account-menu-logout:hover,.account-menu-logout:focus-visible{background:var(--raised);color:var(--ink)}
 </style>
-<header><div class="wrap">
- <a class="logo" href="#beranda"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
- <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a id="redeemLink" style="display:none" href="/redeem.html">Redeem</a><div class="nav-account"><button id="accountMenuButton" class="nav-account-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="accountMenu">Akun <span aria-hidden="true">⌄</span></button></div></nav><div id="accountMenu" class="account-menu" role="menu" aria-labelledby="accountMenuButton" hidden><a role="menuitem" href="/account.html#learningDashboard">Dashboard</a><a role="menuitem" href="/account.html#dashHistory">Riwayat Belajar</a><button id="accountLogoutMenu" class="account-menu-logout" type="button" role="menuitem">Keluar</button></div>
-</div></header>
+<header class="app-rail">
+ <a class="rail-brand" href="#beranda" aria-label="Belajar SKD — beranda">b</a>
+ <nav id="nav" class="rail-nav" aria-label="Utama">
+  <a href="#beranda" title="Beranda"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span>Beranda</span></a>
+  <a href="#materi" title="Materi"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><span>Materi</span></a>
+  <a href="#latihan" title="Latihan"><svg class="ico" aria-hidden="true"><use href="#i-pencil"/></svg><span>Latihan</span></a>
+  <a href="#tryout" title="Tryout"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span>Tryout</span></a>
+  <a href="#riwayat" title="Progres"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg><span>Progres</span></a>
+  <a href="#formasi" title="Formasi"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg><span>Formasi</span></a>
+  <a href="#leaderboard" title="Peringkat"><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg><span>Peringkat</span></a>
+  <a href="#perjalanan" title="Perjalanan seleksi"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg><span>Perjalanan</span></a>
+  <a href="/blog/" title="Artikel"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg><span>Artikel</span></a>
+  <a href="#sumber" title="Sumber"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg><span>Sumber</span></a>
+ </nav>
+</header>
+<div class="app-shell">
+<header class="topbar">
+ <div class="topbar-left"><span class="topbar-brand">Belajar SKD <em>CPNS 2026</em></span><div class="crumb"><span>Belajar SKD</span><span aria-hidden="true">/</span><b id="crumbSection">Hari ini</b></div></div>
+ <div class="topbar-right">
+  <span class="topbar-date" id="topbarDate"></span>
+  <a id="redeemLink" class="topbar-redeem" style="display:none" href="/redeem.html">Redeem</a>
+  <a id="support-home" class="support-link support-global" href="https://trakteer.id/zaky_jundana/support" target="_blank" rel="noopener noreferrer">Dukung Pengembangan</a>
+  <div class="nav-account"><button id="accountMenuButton" class="nav-account-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="accountMenu">Akun <span aria-hidden="true">⌄</span></button></div>
+ </div>
+</header>
+<div id="accountMenu" class="account-menu" role="menu" aria-labelledby="accountMenuButton" hidden><a role="menuitem" href="/account.html#learningDashboard">Dashboard</a><a role="menuitem" href="/account.html#dashHistory">Riwayat Belajar</a><button id="accountLogoutMenu" class="account-menu-logout" type="button" role="menuitem">Keluar</button></div>
 
-<main class="wrap">
+<main class="wrap" id="main-content">
 <style>
-.source-disclaimer{margin:22px 0 30px;padding:14px 16px;border:1px solid var(--line2);border-left:4px solid var(--red);border-radius:10px;background:var(--card);color:var(--sec);font-size:13px;line-height:1.6}
+.source-disclaimer{margin:26px 0 0;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;background:var(--card);color:var(--sec);font-size:12px;line-height:1.55}
 .source-disclaimer strong{color:var(--ink)}
-.source-disclaimer a{font-weight:600}
-.threshold-extra{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--raised)}
-.threshold-extra summary{font-size:13px;font-weight:600}
-.threshold-extra ul{padding-left:19px;margin:0 0 12px;color:var(--sec);font-size:13px}
-.threshold-extra li{margin:5px 0}
-.threshold-note{margin-top:10px;color:var(--sec);font-size:12px;line-height:1.55}
 </style>
-<aside class="source-disclaimer" role="note" aria-label="Pemberitahuan sumber resmi">
- <strong>Bank soal beta.</strong> Soal latihan disusun mandiri, bukan naskah soal resmi BKN/PANRB. Bank soal ini belum divalidasi oleh ahli independen dan belum dikalibrasi dengan data peserta.
- <br><strong>Rujukan resmi pemerintah.</strong> Lihat halaman Sumber untuk aturan seleksi. Jika ada perubahan, ikuti pengumuman terbaru dari BKN, Kementerian PANRB, SSCASN, dan instansi yang dilamar.
-</aside>
-
-
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:48px;align-items:start}
-@media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr);gap:32px}}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:24px;border-block:1px solid var(--line)}
-.facts div{padding:12px 16px 12px 0}.facts div+div{padding-left:16px;border-left:1px solid var(--line)}
-.facts b{display:block;font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.2}.facts span{font-size:13px;color:var(--mut)}
-@media(max-width:560px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div,.facts div+div{padding:12px 0;border-left:0}}
-.reco{margin-top:32px}.reco h2{font-size:16px;margin-bottom:8px}
-.rrow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:12px 4px;min-height:52px}
-.rrow:hover{background:var(--raised)}.rrow .t{flex:1}.rrow .t small{display:block;color:var(--mut);font-size:13px;font-weight:400}.rrow .ico{color:var(--mut)}
-.pg{display:grid;gap:12px;margin:16px 0 20px}
-.pgrow .top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}.pgrow .top span:last-child{font-variant-numeric:tabular-nums;color:var(--sec)}
-.bar{height:8px;border-radius:4px;background:var(--raised);position:relative;overflow:hidden}
-.bar i{position:absolute;inset:0 auto 0 0;background:var(--red);border-radius:4px}
-.bar s{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
-.board{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
-.board span{aspect-ratio:1;border-radius:4px;font-size:11px;display:grid;place-items:center;font-variant-numeric:tabular-nums;color:var(--sec);background:var(--raised)}
-.board .t{background:light-dark(#f7dde1,#3d2226)}.board .i{background:light-dark(#f6e7cc,#3a3020)}.board .k{background:light-dark(#dfe5ec,#232a33)}
-.board .b{background:light-dark(#cfe9d7,#1f3a29);color:var(--ink)}.board .s{background:light-dark(#f6d0d0,#45201f);color:var(--ink)}.board .e{background:transparent;border:1px dashed var(--line2)}
-.board .k5{background:light-dark(#cfe9d7,#1f3a29)}.board .k4{background:light-dark(#e2f1e6,#1d2f23)}.board .k3{background:light-dark(#f1ede4,#2b2823)}.board .k2,.board .k1{background:light-dark(#f8e3e3,#3a2120)}
-.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--sec);margin-top:12px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.sect{margin-top:64px}
-.support-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--line2);border-radius:10px;color:var(--ink);background:var(--card);font-size:15px;font-weight:500;text-decoration:none}
-.support-link:hover,.support-link:focus-visible{border-color:var(--red);color:var(--red)}
-.plist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,296px),1fr));gap:24px 40px;align-items:start}
-.plist h3{font-size:15px;color:var(--sec);font-weight:500;padding:8px 0;border-bottom:1px solid var(--line2)}
-.prow{display:grid;grid-template-columns:minmax(0,1fr) 72px 44px;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
-.prow .bar{height:6px}.prow .bar i{background:var(--sec)}.prow .pc{text-align:right;font-variant-numeric:tabular-nums;color:var(--sec);font-size:14px}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:12px 8px;text-align:left}th{font-weight:500;color:var(--sec);font-size:14px}
 td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .pass{color:var(--ok)}.fail{color:var(--bad)}
 </style>
 <style>
-#daily-home:not([hidden]){display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px 30px;align-items:center;margin-bottom:24px}
+#daily-home:not([hidden]){display:flex;flex-direction:column;gap:14px;margin:0}
 #daily-home h2{font-size:21px;margin:0}
 #daily-home p,#daily-home small,#daily-view small{font-size:14px;color:var(--sec);line-height:1.5;margin:4px 0 0}
 .daily-main,.daily-foot,.daily-head{display:flex;align-items:center;gap:12px}
 .daily-main img{object-fit:contain}
 .daily-foot,.daily-head{flex-wrap:wrap;justify-content:space-between}
-.daily-foot{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px}
+.daily-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px;padding-top:2px}
 .daily-bar,.daily-week{display:flex;gap:5px;margin:10px 0}
 .daily-bar i,.daily-week span{flex:1;text-align:center;border-radius:6px;background:var(--bg);font-size:12px;padding:5px 0;border:1px solid var(--line)}
 .daily-bar i{padding:0;height:7px}
@@ -198,9 +184,9 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .step-body a,.daily-foot a{display:inline-block;color:var(--red);font-weight:600;font-size:15px;padding:8px 0}
 @media(max-width:450px){.journey summary{padding:12px 8px;gap:7px;font-size:14px}.step-body{padding:0 12px 12px}}
 .study-title,.study-task{display:flex;align-items:center;gap:12px}
-.study-title{grid-column:1/-1;justify-content:space-between;flex-wrap:wrap}
+.study-title{justify-content:space-between;flex-wrap:wrap}
 .study-settings{width:auto;padding:8px 12px;font-size:14px;color:var(--sec)}
-.study-quick{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.study-quick{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
 .study-streak{flex:1;min-width:132px;display:flex;flex-direction:column;justify-content:center;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
 .study-streak strong{font-size:14px}
 .study-streak small{font-size:12px;margin:0}
@@ -211,7 +197,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .study-task small{display:block}
 .study-task .daily-bar{margin:7px 0 0;max-width:180px}
 .study-mark{color:var(--mut);font-weight:700}
-.study-mark.done{color:var(--pass,#208552)}
+.study-mark.done{color:var(--ok)}
 .study-score{background:var(--bg);padding:18px;border-radius:14px}
 .study-score strong{display:block}
 .study-score strong:not(:first-child){margin-top:16px}
@@ -222,51 +208,69 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 #study-dialog small{color:var(--sec)}
 #study-dialog ul{padding-left:20px;line-height:1.55}
 #study-dialog h2{margin:6px 0}
-@media(max-width:780px){#daily-home:not([hidden]){grid-template-columns:minmax(0,1fr);padding:16px;gap:12px}.daily-main img{width:62px;height:auto}.daily-list button{align-items:flex-start;flex-direction:column}.daily-foot button{width:100%}.study-task{gap:8px}.study-task button{padding-inline:10px}.study-score{padding:14px}#daily-home .study-title{display:contents}#daily-home .study-title .daily-main{order:1;grid-column:1/-1}#daily-home .study-quick{order:2}#daily-home .study-tasks{order:3}#daily-home .study-settings{order:4;justify-self:start}#daily-home .study-score{order:5}#daily-home .daily-foot{order:6}}
+@media(max-width:780px){#daily-home:not([hidden]){gap:12px}.daily-main img{width:62px;height:10px}.daily-list button{align-items:flex-start;flex-direction:column}.daily-foot button{width:100%}.study-task{gap:8px}.study-task button{padding-inline:10px}.study-score{padding:14px}#daily-home .study-title{display:contents}#daily-home .study-title .daily-main{order:1;grid-column:1/-1}#daily-home .study-quick{order:2}#daily-home .study-tasks{order:3}#daily-home .study-settings{order:4;justify-self:start}#daily-home .study-score{order:5}#daily-home .daily-foot{order:6}}
 @media(max-width:430px){.study-task{flex-wrap:wrap}.study-task div{flex-basis:80%}.study-task button{width:100%}.study-settings{width:auto}}
 </style>
 <section class="view" id="v-misi"><div class="qcard" id="daily-view"></div></section>
 <section class="view" id="v-beranda">
- <section class="panel" id="daily-home" hidden></section>
- <div class="hero">
-  <div>
-   <h1>Persiapan SKD CPNS 2026 sesuai kisi-kisi terbaru</h1>
-   <p class="lead">Rujukan materi dan format SKD mengikuti KepmenPANRB Nomor 674 Tahun 2026: TWK, TIU, dan TKP. Contoh dan soal latihan disusun mandiri untuk membantu belajar, bukan soal resmi pemerintah.</p>
-   <div class="row"><button class="pri" id="homePracticeBtn">Mulai latihan</button><button id="homeTryoutBtn">Coba tryout</button></div>
-   <div class="facts">
-    <div><b>110</b><span>soal</span></div>
-    <div><b>100</b><span>menit</span></div>
-    <div><b>550</b><span>skor maksimal</span></div>
-    <div><b id="cd">Jan–Mar</b><span>rencana SKD/SKB 2027</span></div>
+ <div class="home-grid">
+  <div class="home-main">
+   <header class="home-intro" id="homeIntro">
+    <div class="eyebrow" id="homeKicker">CPNS 2026</div>
+    <h1 id="homeTitle">Persiapan SKD yang tenang dan terarah.</h1>
+    <p class="home-lead" id="homeLead">Mulai latihan per topik atau coba tryout untuk melihat posisimu. Tidak perlu sempurna untuk memulai.</p>
+   </header>
+   <section id="daily-home" hidden></section>
+   <div class="hero">
+    <section class="home-start">
+     <div class="home-start-copy">
+      <div class="eyebrow">CPNS 2026 · Langkah pertama</div>
+      <h1>Persiapan SKD yang tenang dan terarah.</h1>
+      <p>Mulai latihan per topik atau coba tryout untuk melihat posisimu. Tidak perlu sempurna untuk memulai.</p>
+      <div class="row home-cta"><button class="pri pill" id="homePracticeBtn">Mulai latihan</button><button class="pill" id="homeTryoutBtn">Coba tryout</button></div>
+     </div>
+     <img class="home-daon" src="/assets/daon.png" alt="" width="116" height="78">
+    </section>
+    <details class="beginner-plan" id="beginnerPlan">
+     <summary>Rencana Belajar Daon — atur target &amp; mulai misi</summary>
+     <div id="beginnerPlanBody"></div>
+    </details>
+    <div class="facts">
+     <div><b>110</b><span>soal</span></div>
+     <div><b>100</b><span>menit</span></div>
+     <div><b>550</b><span>skor maksimal</span></div>
+     <div><b id="cd">Jan–Mar</b><span>rencana SKD/SKB 2027</span></div>
+    </div>
+    <div class="reco"><h2>Mulai dari sini</h2><div id="reco"></div></div>
    </div>
-   <div class="reco"><h2>Mulai dari sini</h2><div id="reco"></div></div>
   </div>
-  <div class="panel">
-   <h2 style="font-size:18px">Ambang batas kebutuhan umum</h2>
-   <p class="sm mut" style="margin-top:6px">Setiap subtes memiliki ambang masing-masing; bukan satu ambang total.</p>
-   <div class="pg" id="pgmeters"></div>
-   <div class="board" id="board" aria-label="Papan nomor soal"></div>
-   <div class="legend" id="legend"></div>
-   <p class="threshold-note">Ketentuan kebutuhan umum: TWK ≥65, TIU ≥80, dan TKP ≥166. Ketiganya wajib dipenuhi secara terpisah.</p>
-   <details class="threshold-extra">
-    <summary>Ambang batas kebutuhan khusus</summary>
-    <ul>
-     <li><strong>Cum laude dan diaspora:</strong> nilai kumulatif SKD minimal 311 dan TIU minimal 85.</li>
-     <li><strong>Penyandang disabilitas dan putra/putri Papua:</strong> nilai kumulatif SKD minimal 286 dan TIU minimal 60.</li>
-     <li><strong>Olahragawan berprestasi:</strong> ambang batas berdasarkan nilai terendah pelamar pada kebutuhan khusus olahragawan berprestasi.</li>
-    </ul>
-    <p class="threshold-note">Rincian jenis kebutuhan dan persyaratan tetap mengikuti pengumuman instansi serta KepmenPANRB Nomor 674 Tahun 2026.</p>
-   </details>
-  </div>
+  <aside class="home-side" aria-label="Ringkasan belajar">
+   <div id="homeSnapshot"></div>
+   <section class="side-card" id="homeThresholds">
+    <div class="side-head"><h2>Ambang batas</h2><span class="side-eyebrow">Kebutuhan umum</span></div>
+    <p class="side-note">Setiap subtes punya ambang sendiri; bukan satu ambang total.</p>
+    <div class="pg" id="pgmeters"></div>
+    <div class="board" id="board" aria-label="Papan nomor soal"></div>
+    <div class="legend" id="legend"></div>
+    <p class="threshold-note">Ketentuan kebutuhan umum: TWK ≥65, TIU ≥80, dan TKP ≥166. Ketiganya wajib dipenuhi secara terpisah.</p>
+    <details class="threshold-extra">
+     <summary>Ambang batas kebutuhan khusus</summary>
+     <ul>
+      <li><strong>Cum laude dan diaspora:</strong> nilai kumulatif SKD minimal 311 dan TIU minimal 85.</li>
+      <li><strong>Penyandang disabilitas dan putra/putri Papua:</strong> nilai kumulatif SKD minimal 286 dan TIU minimal 60.</li>
+      <li><strong>Olahragawan berprestasi:</strong> ambang batas berdasarkan nilai terendah pelamar pada kebutuhan khusus olahragawan berprestasi.</li>
+     </ul>
+     <p class="threshold-note">Rincian jenis kebutuhan dan persyaratan tetap mengikuti pengumuman instansi serta KepmenPANRB Nomor 674 Tahun 2026.</p>
+    </details>
+   </section>
+  </aside>
  </div>
  <section class="sect"><div class="head"><div><h2>Progres latihan</h2><p class="sm mut" id="progress-sync-status" role="status" aria-live="polite" style="margin-top:4px">Progres latihan tersimpan di perangkat dan disinkronkan ke akun saat tersedia.</p></div></div><div class="plist" id="prog"></div></section>
  <section class="sect"><div class="head"><div><h2>Riwayat latihan</h2><p class="sm mut" style="margin-top:4px">Sesi latihan tersimpan terpisah dari hasil tryout.</p></div></div><div id="practice-hist"></div></section>
  <section class="sect"><div class="head"><h2>Riwayat tryout</h2></div><div id="hist"></div></section>
- <aside class="sect head" aria-label="Dukungan sukarela">
-  <div><h2>Bantu kami menjaga akses belajar tetap gratis</h2>
-   <p class="sm mut" style="margin-top:4px">Dukungan sukarela lewat Trakteer membantu membiayai server dan materi belajar baru.</p>
-  </div>
-  <a id="support-home" class="support-link" href="https://trakteer.id/zaky_jundana/support" target="_blank" rel="noopener noreferrer">Dukung Pengembangan</a>
+ <aside class="source-disclaimer" role="note" aria-label="Pemberitahuan sumber resmi">
+  <strong>Bank soal beta.</strong> Soal latihan disusun mandiri, bukan naskah soal resmi BKN/PANRB. Bank soal ini belum divalidasi oleh ahli independen dan belum dikalibrasi dengan data peserta.
+  <br><strong>Rujukan resmi pemerintah.</strong> Lihat halaman Sumber untuk aturan seleksi. Jika ada perubahan, ikuti pengumuman terbaru dari BKN, Kementerian PANRB, SSCASN, dan instansi yang dilamar.
  </aside>
 </section>
 
@@ -312,6 +316,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
  <div class="history-intro">
   <div><h1>Riwayat Belajar</h1><p class="lead">Pantau perkembangan latihan dan hasil tryout kamu. Skor TKP beta mengikuti rubrik editorial Belajar SKD.</p></div>
  </div>
+ <div id="history-latest"></div>
  <div class="history-stats" id="history-stats"><div class="history-stat"><small>Memuat data</small><strong>—</strong></div></div>
  <section class="history-panel">
   <div class="history-intro"><div><h2>Perkembangan skor tryout</h2><p class="sm mut">Total skor dari maksimal 550 poin.</p></div><span class="sm mut" id="history-trend-caption"></span></div>
@@ -516,6 +521,27 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
 </section>
 
 </main>
+</div>
+
+<div class="mobile-sheet" id="mobileMenuSheet" hidden>
+ <div class="mobile-sheet-head"><span>Menu belajar</span><button type="button" id="mobileSheetClose" aria-label="Tutup menu">Tutup</button></div>
+ <div class="mobile-sheet-grid">
+  <a href="#materi"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg> Materi</a>
+  <a href="#formasi"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg> Formasi</a>
+  <a href="#leaderboard"><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg> Peringkat</a>
+  <a href="#perjalanan"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg> Perjalanan seleksi</a>
+  <a href="/blog/"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg> Artikel</a>
+  <a href="#sumber"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg> Sumber</a>
+ </div>
+ <div class="mobile-sheet-account"><a href="/account.html#learningDashboard">Dashboard</a><a href="/account.html#dashHistory">Riwayat Belajar</a></div>
+</div>
+<nav class="bottom-nav" id="mobileNav" aria-label="Navigasi utama">
+ <a href="#beranda"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span>Beranda</span></a>
+ <a href="#latihan"><svg class="ico" aria-hidden="true"><use href="#i-pencil"/></svg><span>Latihan</span></a>
+ <a href="#tryout"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span>Tryout</span></a>
+ <a href="#riwayat"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg><span>Progres</span></a>
+ <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileMenuSheet"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span>Menu</span></button>
+</nav>
 
 <script src="/question-bank/batch-01.js"></script>
 <script src="/question-bank/batch-02.js"></script>

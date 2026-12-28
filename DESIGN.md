@@ -21,11 +21,10 @@ jadi kerapian dan keterbacaan menang atas ekspresi.
 Dilarang: gradien antarwarna, teks gradien, glow, bayangan berwarna, ungu.
 
 ## Typography
-Plus Jakarta Sans 400 / 500 / 600 (dinamai dari kota Jakarta). Tanpa 700–900.
-- H1 32–44px, tracking −0.02em, line-height 1.15
-- H2 24px, H3 18px, body 16–17px, meta 13–14px
+Plus Jakarta Sans 400 / 500 / 600 (dinamai dari kota Jakarta) untuk isi dan kontrol, dipasangkan dengan serif editorial sistem (Iowan Old Style / Palatino / Georgia) untuk judul halaman dan blok rencana. Tanpa 700–900 pada sans.
+- Judul editorial 32–56px, line-height 1.02–1.15; H2 24–34px, H3 18px, body 16–17px, meta 12–14px
 - Angka selalu tabular-nums (timer, skor, nomor soal)
-- Sentence case di semua label. Tanpa label kapital berjarak lebar, tanpa titik di akhir label/tombol
+- Label kecil memakai sentence case atau uppercase ringkas dengan tracking sedang; tidak ada titik di akhir label/tombol. Kicker hanya pada pembuka blok rencana atau hasil, bukan di setiap kartu.
 
 ## Geometry & depth
 Grid 4px. Radius: kontrol 8–10, opsi jawaban 12, kartu/panel 16, nomor soal 4–6.
@@ -43,10 +42,9 @@ Satu kurva: cubic-bezier(.23,1,.32,1). Hover 150ms, press 120ms, pergantian soal
 dialog 200ms. Tidak ada animasi berulang, tidak ada animasi saat navigasi keyboard. Mati total di prefers-reduced-motion.
 
 ## Layout
-Konten maks 1120px. Beranda: teks kiri, panel ambang + papan kanan. Latihan: daftar topik 264px + kartu soal.
-Tryout: kartu soal + panel nomor 320px, bar timer menempel di atas. Di bawah 880px semua jadi satu kolom.
-Nav menjadi satu baris yang bisa digeser di layar kecil.
+Konten maks 1280px. Desktop memakai rail vertikal berikon dan label (96px) dengan topbar tipis; beranda berisi blok rencana + agenda di tengah dan panel skor/streak 334px di kanan. Latihan: daftar topik 264px + kartu soal.
+Tryout: kartu soal + panel nomor 320px, bar timer menempel di atas; saat mengerjakan, chrome dan promosi disembunyikan. Di bawah 960px tampilan menjadi satu kolom dengan bottom nav berlabel dan safe-area.
 
 ## Anti-patterns
-Emoji, badge pill "Baru", header berwarna penuh, kartu sama besar berderet, kicker di atas judul,
-angka hero dalam kotak-kotak, transition: all, warna sebagai satu-satunya penanda benar/salah.
+Emoji, badge pill "Baru", header berwarna penuh, kartu sama besar berderet tanpa hierarki,
+kicker berulang di setiap kartu, angka hero dalam kotak-kotak, transition: all, warna sebagai satu-satunya penanda benar/salah.
