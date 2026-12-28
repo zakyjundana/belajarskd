@@ -291,3 +291,12 @@ test("practice feedback renders concept, selected and shuffled option breaks wit
   assert.ok(html.includes("Alasan untuk jawabanmu</b><p>Tiga<br>Lanjut&lt;i&gt;</p>"));
   assert.ok(html.includes("<b>A. C</b><small>Skor 3/5</small><p>Tiga<br>Lanjut&lt;i&gt;</p>"));
 });
+
+test('generated review replays the original prompt, choices and answer from its seed',async()=>{
+  const {sandbox}=await loadApp(async()=>({ok:false}));
+  for(const [k,gen] of Object.entries(sandbox.__GEN)){
+    const item=sandbox.__inst({gen,k});
+    const replay=sandbox.__inst({gen,k,seed:item.seed});
+    assert.deepEqual(replay,item);
+  }
+});
