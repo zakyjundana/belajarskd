@@ -51,6 +51,7 @@ function realSendEnv(db, overrides = {}) {
     RESEND_API_KEY: "re_test_key",
     EMAIL_FROM: "Belajar SKD <no-reply@example.invalid>",
     NEWSLETTER_DAILY_QUOTA: "100",
+    NEWSLETTER_TRANSACTIONAL_RESERVE: "0",
     ...overrides
   };
 }

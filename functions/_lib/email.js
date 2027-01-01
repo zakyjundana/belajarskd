@@ -42,6 +42,24 @@ async function sendEmail(env, to, subject, html, text) {
     const detail = await response.text().catch(() => "");
     throw new Error("Email provider returned " + response.status + ": " + detail.slice(0, 300));
   }
+
+  await recordTransactionalSend(env);
+}
+
+// Transactional email shares the Resend daily quota with the newsletter. The
+// counter is best-effort accounting only: a D1 error must never delay or block
+// verification or password reset email.
+async function recordTransactionalSend(env) {
+  if (!env?.DB) return;
+  try {
+    const day = new Date().toISOString().slice(0, 10);
+    await env.DB.prepare(
+      "INSERT INTO newsletter_quota_usage (day, transactional_sent) VALUES (?, 1) " +
+      "ON CONFLICT(day) DO UPDATE SET transactional_sent = transactional_sent + 1, updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now')"
+    ).bind(day).run();
+  } catch {
+    // Ignored on purpose: see comment above.
+  }
 }
 
 export async function sendVerificationEmail(env, request, email, displayName, token) {

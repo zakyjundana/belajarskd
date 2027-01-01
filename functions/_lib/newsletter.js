@@ -1,4 +1,5 @@
 import { renderCampaignEmail } from "./newsletter-templates.js";
+import { resolveNewsletterSendBudget } from "./newsletter-config.js";
 
 export const CONSENT_POLICY_VERSION = "2026-12-24";
 export const SITE_ORIGIN = "https://belajarskd.pages.dev";
@@ -522,14 +523,62 @@ export async function sentTodayCount(env, now = new Date()) {
   return Number(row?.total || 0);
 }
 
-// Sends in flight count against the daily quota too, so two parallel workers
-// cannot both consume the last remaining slot.
-async function reservedTodayCount(env, now = new Date()) {
+// One SQL snapshot of today's shared Resend usage: newsletter slots already
+// consumed (sent today even after a bounce/complaint webhook, plus live
+// claims; each row is counted once) and transactional email recorded today.
+// When the 0011 counter table is missing the combined query fails and we fall
+// back to the delivery count alone, so the static reserve still applies.
+async function sharedQuotaSnapshot(env, now = new Date()) {
   const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
-  const row = await env.DB.prepare(
-    "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE (status = 'sent' AND sent_at >= ?) OR (status = 'processing' AND claimed_at >= ?)"
-  ).bind(start, start).first();
-  return Number(row?.total || 0);
+  try {
+    const row = await env.DB.prepare(
+      "SELECT " +
+      "(SELECT COUNT(*) FROM newsletter_deliveries WHERE (sent_at >= ? AND status IN ('sent', 'bounced', 'complained')) OR (status = 'processing' AND claimed_at >= ?)) AS reserved, " +
+      "(SELECT transactional_sent FROM newsletter_quota_usage WHERE day = ?) AS transactional"
+    ).bind(start, start, utcDay(now)).first();
+    const transactional = Number(row?.transactional);
+    return {
+      reserved: Number(row?.reserved || 0),
+      transactionalUsed: Number.isSafeInteger(transactional) && transactional > 0 ? transactional : 0
+    };
+  } catch {
+    const row = await env.DB.prepare(
+      "SELECT COUNT(*) AS total FROM newsletter_deliveries WHERE (sent_at >= ? AND status IN ('sent', 'bounced', 'complained')) OR (status = 'processing' AND claimed_at >= ?)"
+    ).bind(start, start).first();
+    return { reserved: Number(row?.total || 0), transactionalUsed: 0 };
+  }
+}
+
+function utcDay(now) {
+  return now.toISOString().slice(0, 10);
+}
+
+// Transactional emails (verification, password reset) share the Resend daily
+// quota. The counter is best-effort: a missing table or a D1 error reports
+// `available: false` and the static reserve alone is applied.
+export async function readTransactionalUsage(env, now = new Date()) {
+  try {
+    const row = await env.DB.prepare(
+      "SELECT transactional_sent FROM newsletter_quota_usage WHERE day = ? LIMIT 1"
+    ).bind(utcDay(now)).first();
+    const count = Number(row?.transactional_sent);
+    return { available: true, count: Number.isSafeInteger(count) && count > 0 ? count : 0 };
+  } catch {
+    return { available: false, count: 0 };
+  }
+}
+
+// Runtime budget resolver shared by the batch worker, the admin send endpoint,
+// the scheduler and the overview endpoint. `dailyQuota` is an optional lower
+// override; an invalid value fails closed.
+export async function resolveSendBudget(env, options = {}) {
+  const now = options.now instanceof Date ? options.now : new Date();
+  const usage = await readTransactionalUsage(env, now);
+  const budget = resolveNewsletterSendBudget(env, {
+    dailyQuotaOverride: options.dailyQuota,
+    transactionalUsedToday: usage.count
+  });
+  return { ...budget, transactionalUsageAvailable: usage.available };
 }
 
 export async function remainingQueued(env, campaignId) {
@@ -711,16 +760,29 @@ export async function settleCampaignStatus(env, campaignId, now = new Date()) {
 export async function processCampaignBatch(env, campaign, options = {}) {
   const now = options.now instanceof Date ? options.now : new Date();
   const limit = Math.max(1, Math.min(Number(options.limit) || 20, 50));
-  const dailyQuota = Number.isFinite(Number(options.dailyQuota))
-    ? Number(options.dailyQuota)
-    : Number(env.NEWSLETTER_DAILY_QUOTA || 100);
+  const dryRun = newsletterDryRun(env) || !newsletterSendEnabled(env);
+  const budget = await resolveSendBudget(env, { now, dailyQuota: options.dailyQuota });
   const claimId = options.claimId || crypto.randomUUID();
   const leaseMs = Math.max(1000, Number(options.leaseSeconds || CLAIM_LEASE_SECONDS) * 1000);
   const random = options.random || Math.random;
 
-  await recoverExpiredLeases(env, campaign.id, now);
+  // Fail closed before any row is claimed or any provider request is made.
+  if (!budget.ok) {
+    return {
+      processed: 0,
+      sent: 0,
+      failed: 0,
+      skipped: 0,
+      paused: false,
+      dryRun,
+      remaining: await remainingQueued(env, campaign.id),
+      quotaReached: false,
+      blocked: "invalid_quota",
+      error: budget.error
+    };
+  }
 
-  const dryRun = newsletterDryRun(env) || !newsletterSendEnabled(env);
+  await recoverExpiredLeases(env, campaign.id, now);
 
   const candidates = await env.DB.prepare(
     "SELECT id, subscriber_id, email, attempts FROM newsletter_deliveries WHERE campaign_id = ? " +
@@ -737,9 +799,12 @@ export async function processCampaignBatch(env, campaign, options = {}) {
       ).bind(now.toISOString(), row.id).run();
       if (Number(result?.meta?.changes || 0) === 1) marked += 1;
     }
-    return { processed: marked, sent: 0, failed: 0, skipped: 0, dryRun: true, remaining: await remainingQueued(env, campaign.id), locked: !newsletterSendEnabled(env) };
+    return { processed: marked, sent: 0, failed: 0, skipped: 0, dryRun: true, remaining: await remainingQueued(env, campaign.id), locked: !newsletterSendEnabled(env), blocked: null };
   }
 
+  // Recomputed from a fresh snapshot before every delivery so transactional
+  // email sent while the batch is running immediately reduces the allowance.
+  const allowedWith = (snapshot) => Math.max(0, budget.sharedCap - budget.transactionalReserve - snapshot.transactionalUsed);
   let sent = 0;
   let failed = 0;
   let skipped = 0;
@@ -751,6 +816,9 @@ export async function processCampaignBatch(env, campaign, options = {}) {
     const current = await env.DB.prepare("SELECT status FROM newsletter_campaigns WHERE id = ? LIMIT 1").bind(campaign.id).first();
     if (!current || current.status !== "sending") { paused = true; break; }
 
+    const beforeClaim = await sharedQuotaSnapshot(env, now);
+    if (beforeClaim.reserved >= allowedWith(beforeClaim)) { quotaReached = true; break; }
+
     if (!(await claimDelivery(env, row, campaignIdOf(campaign), claimId, now, leaseMs))) {
       // Either another worker owns the row, or the campaign stopped being
       // "sending" at the exact moment of the claim. Only the latter ends the
@@ -760,7 +828,8 @@ export async function processCampaignBatch(env, campaign, options = {}) {
       continue;
     }
 
-    if (await reservedTodayCount(env, now) > dailyQuota) {
+    const afterClaim = await sharedQuotaSnapshot(env, now);
+    if (afterClaim.reserved > allowedWith(afterClaim)) {
       await releaseClaim(env, row.id, claimId, now);
       quotaReached = true;
       break;
@@ -825,7 +894,8 @@ export async function processCampaignBatch(env, campaign, options = {}) {
     paused,
     dryRun: false,
     remaining: await remainingQueued(env, campaign.id),
-    quotaReached
+    quotaReached,
+    blocked: null
   };
 }
 

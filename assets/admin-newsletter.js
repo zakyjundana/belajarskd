@@ -78,7 +78,11 @@ function renderBanner() {
   parts.push(config.enabled ? "Newsletter aktif" : "NEWSLETTER_ENABLED=false (endpoint newsletter mati)");
   parts.push(config.sendEnabled && !config.dryRun ? "Pengiriman nyata AKTIF" : "Pengiriman terkunci / dry-run");
   parts.push(config.schedulerEnabled ? "Scheduler aktif" : "Scheduler nonaktif");
-  parts.push("Kuota harian " + config.dailyQuota);
+  if (config.quotaValid === false) {
+    parts.push("Konfigurasi kuota TIDAK VALID: pengiriman diblokir");
+  } else {
+    parts.push("Kuota harian " + config.dailyQuota + " · newsletter " + config.newsletterAllowance + "/hari (cadangan transaksi " + config.transactionalReserve + ")");
+  }
   banner.textContent = parts.join(" · ");
   banner.className = "banner" + (config.sendEnabled && !config.dryRun ? " locked" : "");
 }

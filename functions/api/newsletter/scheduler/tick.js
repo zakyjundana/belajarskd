@@ -5,6 +5,7 @@ import {
   newsletterSendEnabled,
   prepareRealSend,
   processCampaignBatch,
+  resolveSendBudget,
   settleCampaignStatus
 } from "../../../_lib/newsletter.js";
 
@@ -34,6 +35,11 @@ export async function onRequestPost({ request, env }) {
 
   const rehearsal = newsletterDryRun(env) || !newsletterSendEnabled(env);
   const now = new Date();
+
+  // Fail closed before any campaign is claimed or any provider is called.
+  const budget = await resolveSendBudget(env, { now });
+  if (!budget.ok) return errorResponse("Konfigurasi kuota newsletter tidak valid: " + budget.error, 503);
+
   const due = await env.DB.prepare(
     "SELECT id, name, template, subject, preheader, content_json, segment, status FROM newsletter_campaigns " +
     "WHERE (status = 'scheduled' AND scheduled_at IS NOT NULL AND scheduled_at <= ?) " +
@@ -59,9 +65,11 @@ export async function onRequestPost({ request, env }) {
     let skipped = 0;
     let batches = 0;
     let stopped = "";
+    let blocked = false;
     for (let round = 0; round < MAX_BATCHES_PER_CAMPAIGN; round += 1) {
       const batch = await processCampaignBatch(env, campaign, { limit: 25, now });
       batches += 1;
+      if (batch.blocked) { stopped = "invalid_quota"; blocked = true; break; }
       if (batch.dryRun) { stopped = "dry_run"; break; }
       sent += batch.sent;
       failed += batch.failed;
@@ -69,6 +77,14 @@ export async function onRequestPost({ request, env }) {
       if (batch.paused) { stopped = "paused"; break; }
       if (batch.quotaReached) { stopped = "quota"; break; }
       if (batch.processed === 0) { stopped = "idle"; break; }
+    }
+
+    if (blocked) {
+      if (startedScheduled && !rehearsal) {
+        await env.DB.prepare("UPDATE newsletter_campaigns SET status = 'scheduled', updated_at = ? WHERE id = ? AND status = 'sending'").bind(now.toISOString(), campaign.id).run();
+      }
+      results.push({ id: campaign.id, enqueued, batches, sent, failed, skipped, stopped, status: "unchanged" });
+      continue;
     }
 
     let status = "unchanged";
